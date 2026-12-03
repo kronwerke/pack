@@ -690,5 +690,7 @@ The quest book was read against the pack, chapter by chapter (20.11.2026): every
 
 ## 1.0.0 (in work)
 
+- Kronwerke Core 0.41.0: the pack updates itself (the starter `kronwerke-starter-1.jar` comes as a client mod of its own and stays as it is; the sync lies in `kronwerke/updater/sync.jar`), nobody joins with another pack version than the server's, the title screen offers the update, the world has an edge that is set on the server, the streamers' places and invitations survive a new world, the sorceress has her first idle animations.
+
 - Simple Discord Link and CraterLib are gone: the link was never set up (the own bot serves the Discord) and wrote "Missing bot token" as an error at every start of every server; only it needed CraterLib.
 - The pack updates itself from here on: `kronwerke/updater/sync.jar` (started before the game looks for its mods by a small starter jar in `mods/`) brings a game folder to the version the server runs. The build writes `kronwerke/pack.json` (the version, for the game and the sync) and hangs `client-manifest.json` on every release: every file a client needs, where to fetch it and its hash (`tools/update/client_manifest.py`; the build asks every mod's address whether the file is there).

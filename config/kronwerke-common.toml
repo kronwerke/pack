@@ -84,3 +84,11 @@
 	owners = ["Elchi_Sam"]
 	#The second line of the tab list header.
 	line = "ein Projekt von Elchi Studios"
+
+[winter]
+	#The winter of the season, drawn by the clients; nothing of it changes the world.
+	#Every server: rain falls as snow. The square of steady snowfall around the spawn is set on main alone (kronwerke/overrides.properties: winter.zone).
+	enabled = true
+	#The last day of full winter and the days over which it leaves afterwards (season start 16.01.2027: two weeks of full winter, gone by the end of February).
+	fullUntil = "2027-01-30"
+	fadeDays = 28

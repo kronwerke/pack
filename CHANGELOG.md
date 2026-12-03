@@ -677,3 +677,7 @@ The quest book was read against the pack, chapter by chapter (20.11.2026): every
 
 - Kronwerke Core 0.40.2: in the tab list the world's picture behind one's own name is back (ImmediatelyFast drew the row's highlight over it; seen by Samuel and with the test player on the real server), and Jade names the sorceress instead of showing `entity.kronwerke.npc`.
 - Seen: the picture in the own row in the Core-only client with ImmediatelyFast added. Not seen yet: in the whole pack.
+
+## 0.25.7
+
+- Core 0.40.3: the same seed gives the same biomes at every start. TerraBlender placed a region's biomes by the order in which the mods registered their regions, and that order changed from start to start (03.12.2026: the main world made again with the same seed had the same hills under other biomes). Core fixes the order before a server starts; it is the order of the start the season's spawn was chosen in.

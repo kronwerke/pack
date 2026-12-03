@@ -690,6 +690,8 @@ The quest book was read against the pack, chapter by chapter (20.11.2026): every
 
 ## 1.0.0 (in work)
 
+- The pause menu can stand in the middle (asked by Megakid on 03.12.2026): a button at its bottom moves it there and back. Both are FancyMenu layouts of their own (`kw_pause.txt`, `kw_pause_center.txt`, written by `tools/menus/build.py`), and the FancyMenu variable `kw_pause_side` on the player's side says which is shown; the default is the right. Not seen in the game yet, only in the offline preview.
+
 - Kronwerke Core 0.41.0: the pack updates itself (the starter `kronwerke-starter-1.jar` comes as a client mod of its own and stays as it is; the sync lies in `kronwerke/updater/sync.jar`), nobody joins with another pack version than the server's, the title screen offers the update, the world has an edge that is set on the server, the streamers' places and invitations survive a new world, the sorceress has her first idle animations.
 
 - Simple Discord Link and CraterLib are gone: the link was never set up (the own bot serves the Discord) and wrote "Missing bot token" as an error at every start of every server; only it needed CraterLib.

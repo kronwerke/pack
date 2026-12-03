@@ -336,27 +336,37 @@ def multiplayer():
 # pause screen: the world stays visible, logo on top, one column
 # ---------------------------------------------------------------------------------------------
 
-def pause():
-    """The same column as on the title screen, on the right, so the view and other mods' texts on the left stay free."""
-    L = 'pause'
-    x, y = COL, 80
+PAUSE_SIDE = 'kw_pause_side'      # FancyMenu variable on the player's side: "center" or anything else (right)
+
+
+def pause(center=False):
+    """The same column as on the title screen. On the right by default, so the view and other mods' texts on the
+    left stay free; in the middle for whoever likes it there (asked by Megakid on 03.12.2026). Both are layouts of
+    their own, and a variable the small button at the bottom sets says which one is shown."""
+    L = 'pause_c' if center else 'pause'
+    A = 'top-centered' if center else 'top-right'
+    x, y = (-CW // 2 if center else COL), 80
+    logo = (-LOGO[2] // 2, LOGO[1], LOGO[2], LOGO[3]) if center else LOGO
     left, right = ('btn_80.png', 'btn_80_hover.png'), ('btn_64.png', 'btn_64_hover.png')     # 80 wide: "Advancements" must fit
-    b = image(L + ':logo', 'logo.png', 'top-right', *LOGO)
-    b += vanilla('pause_return_to_game_button', 'top-right', x, y, CW, 20, 'btn_wide.png', 'btn_wide_hover.png', layout=L)
-    b += button(L + ':quests', local('quests'), 'top-right', x, y + 24, 80, 20, *left,
+    b = image(L + ':logo', 'logo.png', A, *logo)
+    b += vanilla('pause_return_to_game_button', A, x, y, CW, 20, 'btn_wide.png', 'btn_wide_hover.png', layout=L)
+    b += button(L + ':quests', local('quests'), A, x, y + 24, 80, 20, *left,
                 actions=[('closegui', ''), ('sendmessage', '/ftbquests open_book')])      # the book has no key in the pack
-    b += button(L + ':map', local('map'), 'top-right', x + 84, y + 24, 64, 20, *right,
+    b += button(L + ':map', local('map'), A, x + 84, y + 24, 64, 20, *right,
                 actions=[('closegui', ''), ('mimic_keybind', 'key.ftbchunks.map|||false|||100')])
-    b += vanilla('pause_advancements_button', 'top-right', x, y + 48, 80, 20, *left, layout=L)
-    b += vanilla('pause_stats_button', 'top-right', x + 84, y + 48, 64, 20, *right, layout=L)
-    b += vanilla('pause_options_button', 'top-right', x, y + 72, 80, 20, *left, label=local('options'), layout=L)
-    b += vanilla('398348', 'top-right', x + 84, y + 72, 64, 20, *right, layout=L)                  # NeoForge's Mods button
-    b += button(L + ':discord', '', 'top-right', x + 6, y + 96, 20, 20, 'icon_chat.png', 'icon_chat_hover.png', [('openlink', DISCORD)], tip=local('discord.tip'))
-    b += button(L + ':web', '', 'top-right', x + 30, y + 96, 20, 20, 'icon_home.png', 'icon_home_hover.png', [('openlink', WEBSITE)], tip=local('web.tip'))
-    b += button(L + ':status', '', 'top-right', x + 54, y + 96, 20, 20, 'icon_book.png', 'icon_book_hover.png', [('openlink', WEBSITE + '/status')], tip=local('status.tip'))
-    b += vanilla('pause_disconnect_button', 'top-right', x + 84, y + 96, 64, 20, *right, label=local('leave'), layout=L)
+    b += vanilla('pause_advancements_button', A, x, y + 48, 80, 20, *left, layout=L)
+    b += vanilla('pause_stats_button', A, x + 84, y + 48, 64, 20, *right, layout=L)
+    b += vanilla('pause_options_button', A, x, y + 72, 80, 20, *left, label=local('options'), layout=L)
+    b += vanilla('398348', A, x + 84, y + 72, 64, 20, *right, layout=L)                  # NeoForge's Mods button
+    b += button(L + ':discord', '', A, x + 6, y + 96, 20, 20, 'icon_chat.png', 'icon_chat_hover.png', [('openlink', DISCORD)], tip=local('discord.tip'))
+    b += button(L + ':web', '', A, x + 30, y + 96, 20, 20, 'icon_home.png', 'icon_home_hover.png', [('openlink', WEBSITE)], tip=local('web.tip'))
+    b += button(L + ':status', '', A, x + 54, y + 96, 20, 20, 'icon_book.png', 'icon_book_hover.png', [('openlink', WEBSITE + '/status')], tip=local('status.tip'))
+    b += vanilla('pause_disconnect_button', A, x + 84, y + 96, 64, 20, *right, label=local('leave'), layout=L)
+    b += button(L + ':side', local('side.right' if center else 'side.center'), A, x, y + 120, CW, 20, 'btn_wide.png', 'btn_wide_hover.png',
+                actions=[('set_variable', PAUSE_SIDE + (':right' if center else ':center')), ('update_screen', '')], tip=local('side.tip'))
     b += hide(L, 'pause_send_feedback_button', 'pause_report_bugs_button', 'pause_share_to_lan_button', '40')     # 40: the "Game Menu" line
-    return layout(L, 'pause_screen', b, scale=None)
+    shown = requirement(L + ':layout', lines=[('fancymenu_visibility_requirement_is_variable_value', 'if' if center else 'if_not', PAUSE_SIDE + ':center')])
+    return layout(L, 'pause_screen', b, scale=None, req=shown)
 
 
 # ---------------------------------------------------------------------------------------------
@@ -390,12 +400,12 @@ LANG = {
     'de_de': {
         'join': '§e§lKronwerke betreten', 'join.tip': 'Verbindet dich direkt mit dem Kronwerke-Server.', 'status': 'Online:',
         'servers': 'Serverliste', 'options': 'Optionen', 'quit': 'Beenden', 'discord.tip': 'Zum Discord', 'web.tip': 'kronwerke.com',
-        'lang.tip': 'Sprache', 'countdown.a': 'Season 2 startet in', 'countdown.b': 'Tagen', 'quests': 'Questbuch', 'map': 'Karte', 'leave': 'Verlassen', 'status.tip': 'Live-Status der Season',
+        'lang.tip': 'Sprache', 'countdown.a': 'Season 2 startet in', 'countdown.b': 'Tagen', 'quests': 'Questbuch', 'map': 'Karte', 'leave': 'Verlassen', 'status.tip': 'Live-Status der Season', 'side.center': 'Menü in die Mitte', 'side.right': 'Menü nach rechts', 'side.tip': 'Wo dieses Menü steht',
     },
     'en_us': {
         'join': '§e§lEnter Kronwerke', 'join.tip': 'Connects you straight to the Kronwerke server.', 'status': 'Online:',
         'servers': 'Server list', 'options': 'Options', 'quit': 'Quit', 'discord.tip': 'Open Discord', 'web.tip': 'kronwerke.com',
-        'lang.tip': 'Language', 'countdown.a': 'Season 2 starts in', 'countdown.b': 'days', 'quests': 'Quest book', 'map': 'Map', 'leave': 'Leave', 'status.tip': 'Live status of the season',
+        'lang.tip': 'Language', 'countdown.a': 'Season 2 starts in', 'countdown.b': 'days', 'quests': 'Quest book', 'map': 'Map', 'leave': 'Leave', 'status.tip': 'Live status of the season', 'side.center': 'Menu to the middle', 'side.right': 'Menu to the right', 'side.tip': 'Where this menu stands',
     },
 }
 
@@ -597,6 +607,7 @@ def main():
     write(os.path.join(LAYOUTS, 'kw_universal.txt'), universal())
     write(os.path.join(LAYOUTS, 'kw_multiplayer.txt'), multiplayer())
     write(os.path.join(LAYOUTS, 'kw_pause.txt'), pause())
+    write(os.path.join(LAYOUTS, 'kw_pause_center.txt'), pause(center=True))
     write(os.path.join(FM, 'options.txt'), OPTIONS)
     write(os.path.join(ROOT, 'config', 'drippyloadingscreen', 'options.txt'), drippy_options())
     for name, content in OTHER.items():

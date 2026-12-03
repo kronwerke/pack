@@ -655,3 +655,11 @@ The quest book was read against the pack, chapter by chapter (20.11.2026): every
 - The new logo, drawn by Nycole (24.11.2026). The title screen, the pause screen, the loading screen and the early window show the painted logo where the pixel lettering stood, and the window's icon is the logo's ice crown. `tools/menus/build.py --brand` makes the files from `tools/menus/art/src/` and writes the layouts; the pixel art of the picture behind it is untouched.
 - Kronwerke Core 0.39.42: the server list entry shows the logo. Every server answers a ping with the crown as its icon and the name in the logo's colours; a client with the pack draws the logo's lettering as a picture in its place. The join screen and the header of the `/kw` window carry the lettering too.
 - Seen in the light menu client (FancyMenu, Drippy, Core) at 1920x1080 and 1366x768: early window, loading screen, title screen. Not seen: any of it with the whole pack, the pause screen, the window icon.
+
+## 0.25.4
+
+- Kronwerke Core 0.39.43 (03.12.2026, asked by Samuel): Core draws the tab list and the goal's boss bar itself.
+  - Tab list: a panel in the look of Core's windows. On top the Kronwerke logo with Tavuru's, the server's TPS in the left corner and the logo of Elchi Studios in the right one. The players stand by rank (owner, partner, omi, twitch, member), those of all servers mixed, each with head, badge, name and a small planet for the world they are in instead of the ping. Below: who is in which world, and the running goal as "Stufe n: name" with its bar. The list no longer reaches into the hotbar, and the boss bars step aside while it is open.
+  - Boss bar of the goal: a pixel art picture, a gold crown with points of ice on a forged bar with wings of ice, crystals and icicles, filling in the colour of the stage. It is drawn at half the interface's size and carries no text.
+  - Better Ping Display stays in the pack; Core's list does not show a ping, so the mod only shows in the game's own list (while a scoreboard uses it).
+- Seen in a test client with Core alone against the local test network, with 40 and 60 test players at interface sizes 2, 3 and 4. Not seen: any of it with the whole pack, with real skins, in German, a goal that waits for its event, the list on a side world.

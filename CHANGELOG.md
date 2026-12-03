@@ -687,3 +687,7 @@ The quest book was read against the pack, chapter by chapter (20.11.2026): every
 - Core 0.40.4: boosting with a Soul Elytra worn in the elytra slot works and no longer floods the server's log (Elytra Slot 9.0.2 read a setting of Deeper and Darker 1.4.1 where it no longer is; every boost threw an error two screens long).
 - Core 0.40.4: Born in Chaos keeps "You feel like something is chasing you..." and the distant roar to itself. The mod Samuel named for this, "I Do Not Feel Like Something Is Chasing Me", exists for Forge 1.20.1 only, so Core leaves both out of Born in Chaos' own procedure.
 - Seen on the local server with the whole pack: the three classes are patched as meant and the server starts. Not seen yet: a boost and a night with the stalker in the game.
+
+## 1.0.0 (in work)
+
+- Simple Discord Link and CraterLib are gone: the link was never set up (the own bot serves the Discord) and wrote "Missing bot token" as an error at every start of every server; only it needed CraterLib.

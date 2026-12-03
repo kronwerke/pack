@@ -690,6 +690,8 @@ The quest book was read against the pack, chapter by chapter (20.11.2026): every
 
 ## 1.0.0 (in work)
 
+- A server's console starts without one error (asked by Samuel on 03.12.2026). Read was the console of a server with the whole pack, from the first line to "Done"; the log files had hidden these, because Almost Unified writes to the console and to a log of its own. Almost Unified no longer tries to unify Botania's marimorphosis recipes (eight errors with a stack trace each at every start: their input is written `#botania:marimorphosis_convertable`, which it cannot read, and there is nothing in them to unify) and no longer names Create Deco, which is not in the pack. Stella Arcanum is an ore in stone only (`c:ores_in_ground/deepslate` loses it, items and blocks): the mod listed it under both, and Almost Unified reported that as an error twice. The one error left, about `Button$OnPress`, is kept quiet by Core, with its reason.
+
 - Sit 1.4 (asked for by players): a right click with an empty hand on a slab or stair sits down. Not seen in the game yet.
 
 - The pause menu can stand in the middle (asked by Megakid on 03.12.2026): a button at its bottom moves it there and back. Both are FancyMenu layouts of their own (`kw_pause.txt`, `kw_pause_center.txt`, written by `tools/menus/build.py`), and the FancyMenu variable `kw_pause_side` on the player's side says which is shown; the default is the right. Not seen in the game yet, only in the offline preview.

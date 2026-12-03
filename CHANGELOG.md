@@ -681,13 +681,3 @@ The quest book was read against the pack, chapter by chapter (20.11.2026): every
 ## 0.25.7
 
 - Core 0.40.3: the same seed gives the same biomes at every start. TerraBlender placed a region's biomes by the order in which the mods registered their regions, and that order changed from start to start (03.12.2026: the main world made again with the same seed had the same hills under other biomes). Core fixes the order before a server starts; it is the order of the start the season's spawn was chosen in.
-
-## 0.25.8
-
-- Core 0.40.4: boosting with a Soul Elytra worn in the elytra slot works and no longer floods the server's log (Elytra Slot 9.0.2 read a setting of Deeper and Darker 1.4.1 where it no longer is; every boost threw an error two screens long).
-- Core 0.40.4: Born in Chaos keeps "You feel like something is chasing you..." and the distant roar to itself. The mod Samuel named for this, "I Do Not Feel Like Something Is Chasing Me", exists for Forge 1.20.1 only, so Core leaves both out of Born in Chaos' own procedure.
-- Seen on the local server with the whole pack: the three classes are patched as meant and the server starts. Not seen yet: a boost and a night with the stalker in the game.
-
-## 1.0.0 (in work)
-
-- Simple Discord Link and CraterLib are gone: the link was never set up (the own bot serves the Discord) and wrote "Missing bot token" as an error at every start of every server; only it needed CraterLib.

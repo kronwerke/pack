@@ -663,3 +663,12 @@ The quest book was read against the pack, chapter by chapter (20.11.2026): every
   - Boss bar of the goal: a pixel art picture, a gold crown with points of ice on a forged bar with wings of ice, crystals and icicles, filling in the colour of the stage. It is drawn at half the interface's size and carries no text.
   - Better Ping Display stays in the pack; Core's list does not show a ping, so the mod only shows in the game's own list (while a scoreboard uses it).
 - Seen in a test client with Core alone against the local test network, with 40 and 60 test players at interface sizes 2, 3 and 4. Not seen: any of it with the whole pack, with real skins, in German, a goal that waits for its event, the list on a side world.
+
+## 0.25.5
+
+- WorldEdit 7.3.8 on the servers only (03.12.2026, Samuel builds the spawn of the season on the plateau of seed 100782). Clients do not get it; its commands are for operators.
+- Kronwerke Core 0.40.1:
+  - The pause menu keeps its size whatever interface size is chosen (Samuel: with the pack's small interface the menu was far too small).
+  - The first villager of the spawn, the sorceress, as an entity with a greeting, a speech box and a voice. `/kwnpc spawn sorceress` places her; nothing places her by itself yet.
+- Integrated Dynamics no longer hands its book to everyone at the first spawn (`config/integrateddynamics-common.toml`, `obtainOnSpawn = false`): the book belongs to stage 3 and lay locked in every new inventory.
+- Seen: the server starts with WorldEdit and Core 0.40.1 in the whole pack (local server); the pause menu with FancyMenu in the menu test client; the sorceress in the Core-only test client. Not seen yet: any of it in a client with the whole pack.

@@ -672,3 +672,8 @@ The quest book was read against the pack, chapter by chapter (20.11.2026): every
   - The first villager of the spawn, the sorceress, as an entity with a greeting, a speech box and a voice. `/kwnpc spawn sorceress` places her; nothing places her by itself yet.
 - Integrated Dynamics no longer hands its book to everyone at the first spawn (`config/integrateddynamics-common.toml`, `obtainOnSpawn = false`): the book belongs to stage 3 and lay locked in every new inventory.
 - Seen: the server starts with WorldEdit and Core 0.40.1 in the whole pack (local server); the pause menu with FancyMenu in the menu test client; the sorceress in the Core-only test client. Not seen yet: any of it in a client with the whole pack.
+
+## 0.25.6
+
+- Kronwerke Core 0.40.2: in the tab list the world's picture behind one's own name is back (ImmediatelyFast drew the row's highlight over it; seen by Samuel and with the test player on the real server), and Jade names the sorceress instead of showing `entity.kronwerke.npc`.
+- Seen: the picture in the own row in the Core-only client with ImmediatelyFast added. Not seen yet: in the whole pack.

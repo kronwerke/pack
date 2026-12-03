@@ -25,6 +25,15 @@ winter.zone=<x>,<z>,<size>
 
 `world.edge` is where the overworld ends (blocks, on chunk borders): outside it there is not one block, and chunks out there are neither read nor written, so the edge may lie inside ground that was generated before. `winter.zone` is the square of steady snowfall around the spawn (centre and side). The other servers get neither: their overworld is another world. The winter itself (`winter.enabled`, `winter.fullUntil`, `winter.fadeDays`) is the same on every server and ships with the pack.
 
+
+Switches for the players' games, on any server, for the day something Core draws misbehaves:
+
+```
+client.off=edge.trip,tab
+```
+
+Names: `edge.picture` (the nothing behind the edge), `edge.trip` (what walking into it does to the picture), `winter`, `tab` (Core's tab list), `goalbar`, `obelisk.effects`, `lockhints`, `loadpictures`, `pausesize`. Players are told when they join and again when the list changes: Core reads this file again whenever `config/kronwerke-common.toml` changes (saving that file unchanged is enough), so no restart is needed. Turning a thing off takes no rule away.
+
 ## FTB Chunks
 
 A copy of `config/ftbchunks-world.snbt` in `world/serverconfig/ftbchunks-world.snbt` wins over the shipped one and is never written by an update. Use it only for a value one server needs; everything the whole network needs goes into the pack.

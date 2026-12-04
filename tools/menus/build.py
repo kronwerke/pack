@@ -442,7 +442,8 @@ SCREENS = ['net.minecraft.client.gui.screens.TitleScreen',
            'net.minecraft.client.gui.screens.packs.PackSelectionScreen',
            'net.minecraft.client.gui.screens.DisconnectedScreen',
            'net.minecraft.client.gui.screens.ConfirmScreen',
-           'net.neoforged.neoforge.client.gui.ModListScreen']
+           'net.neoforged.neoforge.client.gui.ModListScreen',
+           'de.kronwerke.core.client.PackUpdateScreen']          # Core's screen while the pack updates in the open game
 
 TIPS = {
     'de': ['Das Questbuch zeigt dir den Weg durch alle Stufen.', 'Mit M öffnest du die Karte, mit C darin deine Claims.',

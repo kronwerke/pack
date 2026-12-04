@@ -16,7 +16,7 @@ Stage 1 means open from the start. Anything no rule matches is stage 1.
 DIMENSIONS = {
     2: ["minecraft:the_nether", "aether:the_aether"],
     3: ["undergarden:undergarden", "deeperdarker:otherside"],
-    4: ["minecraft:the_end", "eternal_starlight:starlight", "mahoutsukai:reality_marble"],
+    4: ["minecraft:the_end", "mahoutsukai:reality_marble"],
 }
 
 RULES = [
@@ -241,7 +241,9 @@ RULES = [
         "forbidden_arcanus:hephaestus_forge_tier_3", "reliquary:alkahestry_tome", "reliquary:rending_gale",
         "reliquary:emperor_chalice", "reliquary:infernal_chalice", "reliquary:midas_touchstone",
     ]),
-    (4, ["@eternal_starlight", "@mahoutsukai", "forbidden_arcanus:hephaestus_forge_tier_4", "forbidden_arcanus:hephaestus_forge_tier_5",
+    # Eternal Starlight is in no stage: every player unlocks it for themselves at the end of the sorceress's
+    # questline (Kronwerke Core, npc/village/locks.json: the dimension and every item of the mod).
+    (4, ["@mahoutsukai", "forbidden_arcanus:hephaestus_forge_tier_4", "forbidden_arcanus:hephaestus_forge_tier_5",
          "re:^forbidden_arcanus:draco_arcanus_"]),
 
     # Nature's Aura: the altar and infused iron from day one, the sky and the depths later

@@ -25,6 +25,10 @@ Everything else needs a start: every file in `mods/`, every other file in `confi
 
 So a version with only quests, recipes, loot, server settings or menus costs players a few seconds. A version with new pictures or texts costs them one reload. A version with a mod update, a new mod or a changed setting file of a mod costs them a start of the game, which takes about two minutes. It is worth collecting those.
 
+## What never goes through the pack
+
+The villagers. Their files (figures, movements, lines, voices) lie on the server under `kronwerke/npc/` and every game fetches them from the server it plays on (Core 0.43.0, `docs/SERVER.md`). A change to a villager is no pack version and no update of any game.
+
 ## Asking before a release
 
 The sync says which kind an update is, without changing anything. In a game folder on the old version:

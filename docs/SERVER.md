@@ -48,3 +48,26 @@ A copy of `config/ftbchunks-world.snbt` in `world/serverconfig/ftbchunks-world.s
 | `quarryplus.toml` | Chunk loader off, bedrock module off | Quarries load no chunks outside FTB Chunks' limits and open no holes to the void. |
 | `voicechat-server.properties` | Recording off | Nobody records the voice chat, as the privacy page says. |
 | `kronwerke-common.toml` | `streamersManageOwnSlots = false` | Places are given through the Discord bot, which checks the Discord membership. |
+
+## The villagers' files
+
+Nothing of a villager is in the pack or in a mod. What a villager is made of lies in the server's own folder, `kronwerke/npc/<kind>/`:
+
+| File | What it is |
+| --- | --- |
+| `model.json`, `texture.png` | the figure |
+| `anim/<name>.json` | a movement, twenty samples a second |
+| `lines.json` | the spoken lines with the time of every word |
+| `voice/<line>.ogg` | a line's voice, one channel |
+| `acts.json` | what the server reads: what she does by herself, and how long everything takes |
+
+Names have small letters, digits and `_` only; anything else is left out with a line in the log.
+
+Every game that joins is told the list and fetches what it does not have yet; it keeps the files, so the second join fetches nothing. The source of the files is the Core repository's folder `npc/` (written by `tools/npc/export.py` there).
+
+- `/kwnpc pull npc-<n>` fetches the release `npc-<n>` of the Core repository and puts its content in the folder's place. Everything that was in the folder before is replaced, also what was put there by hand. A tag `npc-<n>` on a commit makes the release by itself.
+- `/kwnpc reload` reads the folder again after a change by hand (the console's file page can write below `kronwerke/`).
+- After either, the games that are in the world fetch what changed, without leaving.
+- Only the server the villagers stand on needs the folder (main). A fresh server has none: `/kwnpc pull` with the newest set once.
+- `npc.source` in `config/kronwerke-common.toml` names where a set comes from, with `%s` for the set's name.
+

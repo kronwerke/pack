@@ -175,6 +175,8 @@ ICONS = {
     'exit': ['XXXXXX....', 'X....X....', 'X....X..X.', 'X.......XX', 'X...XXXXXX', 'X...XXXXXX', 'X.......XX', 'X....X..X.', 'X....X....', 'XXXXXX....'],
     'cog': ['...XXXX...', '.X.XXXX.X.', '.XXXXXXXX.', 'XXXX..XXXX', 'XXX....XXX', 'XXX....XXX', 'XXXX..XXXX', '.XXXXXXXX.', '.X.XXXX.X.', '...XXXX...'],
     'map': ['XXX....XXX', 'X.XXXXXX.X', 'X.X..X.X.X', 'X.X..X.X.X', 'X.X.XX.X.X', 'X.X.X..X.X', 'X.XXX..X.X', 'X.X....X.X', 'X.XXXXXX.X', 'XXX....XXX'],
+    'side_c': ['XXXXXXXXXX', 'X........X', 'X..XXXX..X', 'X..XXXX..X', 'X..XXXX..X', 'X..XXXX..X', 'X..XXXX..X', 'X..XXXX..X', 'X........X', 'XXXXXXXXXX'],     # the column in the middle
+    'side_r': ['XXXXXXXXXX', 'X........X', 'X....XXX.X', 'X....XXX.X', 'X....XXX.X', 'X....XXX.X', 'X....XXX.X', 'X....XXX.X', 'X........X', 'XXXXXXXXXX'],     # the column on the right
     'book': ['.XXXX.XXXX', 'XX..XXX..X', 'X.XX.X.XXX', 'X....X...X', 'X.XX.X.XXX', 'X....X...X', 'X.XX.X.XXX', 'X....X...X', 'XXXXXXXXXX', '....XX....'],
 }
 

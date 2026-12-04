@@ -690,6 +690,8 @@ The quest book was read against the pack, chapter by chapter (20.11.2026): every
 
 ## 1.0.0 (in work)
 
+- Kronwerke Core 0.41.4: the pause menu slides in and out (asked by Samuel on 04.12.2026), over the right edge or from above, whichever side it stands on; a server can turn it off with `pauseslide` in `client.off`.
+- The button that moves the pause menu to the middle and back is a small one with a picture (asked by Samuel on 04.12.2026): 20 by 20 under the column, showing where the column goes, with the words as its tooltip. It was as wide as the whole column.
 - Kronwerke Core 0.41.3: the nothing behind the world's edge has a voice, and the return a sound.
 - Kronwerke Core 0.41.2: a server can tell its players' games what to leave off (`client.off`: the edge's picture, the trip, the winter, the tab list, the goal's bar, the obelisk's effects, lock hints, loading pictures, the pause menu's size), for the day one of them misbehaves; no new pack is needed for it. Described in `docs/SERVER.md`.
 - Kronwerke Core 0.41.1: the winter of the season (snow instead of rain on every server; `config/kronwerke-common.toml` turns it on, full winter until 30.01.2027, gone four weeks later; the square of steady snowfall around the spawn and the world's edge are settings of main alone, in its `kronwerke/overrides.properties`), a quiet list for the servers' consoles, the edge neither reads nor writes chunks outside it, the pause menu keeps its size when the button moves it, the update button next to the join button.

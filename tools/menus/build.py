@@ -364,8 +364,10 @@ def pause(center=False):
     b += button(L + ':web', '', A, x + 30, y + 96, 20, 20, 'icon_home.png', 'icon_home_hover.png', [('openlink', WEBSITE)], tip=local('web.tip'))
     b += button(L + ':status', '', A, x + 54, y + 96, 20, 20, 'icon_book.png', 'icon_book_hover.png', [('openlink', WEBSITE + '/status')], tip=local('status.tip'))
     b += vanilla('pause_disconnect_button', A, x + 84, y + 96, 64, 20, *right, label=local('leave'), layout=L)
-    b += button(L + ':side', local('side.right' if center else 'side.center'), A, x, y + 120, CW, 20, 'btn_wide.png', 'btn_wide_hover.png',
-                actions=[('set_variable', PAUSE_SIDE + (':right' if center else ':center')), ('update_screen', '')], tip=local('side.tip'))
+    to = 'side_r' if center else 'side_c'                # the small button shows where the column goes
+    b += button(L + ':side', '', A, x + (CW // 2 - 10 if center else CW - 20), y + 120, 20, 20, 'icon_%s.png' % to, 'icon_%s_hover.png' % to,
+                actions=[('set_variable', PAUSE_SIDE + (':right' if center else ':center')), ('update_screen', '')],
+                tip=local('side.right' if center else 'side.center'))
     b += hide(L, 'pause_send_feedback_button', 'pause_report_bugs_button', 'pause_share_to_lan_button', '40')     # 40: the "Game Menu" line
     shown = requirement(L + ':layout', lines=[('fancymenu_visibility_requirement_is_variable_value', 'if' if center else 'if_not', PAUSE_SIDE + ':center')])
     return layout(L, 'pause_screen', b, scale=None, req=shown)
@@ -410,12 +412,12 @@ LANG = {
     'de_de': {
         'join': '§e§lKronwerke betreten', 'join.tip': 'Verbindet dich direkt mit dem Kronwerke-Server.', 'status': 'Online:',
         'servers': 'Serverliste', 'options': 'Optionen', 'quit': 'Beenden', 'discord.tip': 'Zum Discord', 'web.tip': 'kronwerke.com',
-        'lang.tip': 'Sprache', 'countdown.a': 'Season 2 startet in', 'countdown.b': 'Tagen', 'quests': 'Questbuch', 'map': 'Karte', 'leave': 'Verlassen', 'status.tip': 'Live-Status der Season', 'side.center': 'Menü in die Mitte', 'side.right': 'Menü nach rechts', 'side.tip': 'Wo dieses Menü steht',
+        'lang.tip': 'Sprache', 'countdown.a': 'Season 2 startet in', 'countdown.b': 'Tagen', 'quests': 'Questbuch', 'map': 'Karte', 'leave': 'Verlassen', 'status.tip': 'Live-Status der Season', 'side.center': 'Menü in die Mitte', 'side.right': 'Menü nach rechts',
     },
     'en_us': {
         'join': '§e§lEnter Kronwerke', 'join.tip': 'Connects you straight to the Kronwerke server.', 'status': 'Online:',
         'servers': 'Server list', 'options': 'Options', 'quit': 'Quit', 'discord.tip': 'Open Discord', 'web.tip': 'kronwerke.com',
-        'lang.tip': 'Language', 'countdown.a': 'Season 2 starts in', 'countdown.b': 'days', 'quests': 'Quest book', 'map': 'Map', 'leave': 'Leave', 'status.tip': 'Live status of the season', 'side.center': 'Menu to the middle', 'side.right': 'Menu to the right', 'side.tip': 'Where this menu stands',
+        'lang.tip': 'Language', 'countdown.a': 'Season 2 starts in', 'countdown.b': 'days', 'quests': 'Quest book', 'map': 'Map', 'leave': 'Leave', 'status.tip': 'Live status of the season', 'side.center': 'Menu to the middle', 'side.right': 'Menu to the right',
     },
 }
 

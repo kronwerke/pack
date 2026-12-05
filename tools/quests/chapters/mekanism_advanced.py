@@ -3,8 +3,9 @@ reinforced alloy, the osmium compressor, refined obsidian and glowstone, atomic 
 teleporter, the robit, the digital miner and the atomic disassembler, the advanced tier
 (installer, factory, transmitters, cube, tanks), the thermal evaporation plant (brine,
 lithium), the thermoelectric boiler with resistive heaters (steam), the industrial turbine,
-the advanced solar generator, the nutritional liquifier, and the stage 3 machines of
-Mekanism MoreMachine. Ore tripling lives in mekanism_ores.py. Numbers come from the jars and
+the advanced solar generator, the nutritional liquifier, the stage 3 machines of
+Mekanism MoreMachine, and the 3x ore line (purification chamber, clumps, dirty dust). What stands
+before the 3x line, and the rest of the ore ladder, lives in mekanism_ores.py. Numbers come from the jars and
 config/Mekanism (FE = J / 2.5). Recipes follow kubejs/server_scripts/kronwerke/tech.js and
 milestones.js."""
 from ftbq import (chapter, quest, task_item, task_checkmark, reward_item, reward_table, reward_xp,
@@ -143,6 +144,66 @@ quests = [
                  task_item("mekanismtools:refined_obsidian_leggings", 1), task_item("mekanismtools:refined_obsidian_boots", 1)],
           rewards=[reward_item("mekanism:ingot_refined_obsidian", 8), reward_table("s3_common"), reward_xp(10)],
           deps=["refined_obsidian"], icon="mekanismtools:refined_obsidian_chestplate", optional=True),
+
+    # ---- Die Dreifach-Straße (3x) ------------------------------------------------------
+    quest("purification", 12, 0.5, "&d&lBau eine Klärkammer",
+          subtitle="Drei Klumpen aus einem Erz.",
+          description=[
+              "&eRezept:&r eine &6Anreicherungskammer&r in die Mitte, Osmiumbarren links und rechts, &6Fortschrittliche Steuerschaltkreise&r oben und unten, Infundierte Legierung in die Ecken. Die Schaltkreise sind die vom Anfang dieses Kapitels.",
+              "",
+              "&eWas herauskommt:&r Ein Erzblock gibt &e3 Klumpen&r, ein Rohes Erz &e2 Klumpen&r, ein Block aus Rohem Erz &e18&r. Dabei frisst sie rund &e1 mB Sauerstoff pro Tick&r und etwa &d80 FE/t&r, viermal so viel wie die Anreicherungskammer.",
+              "",
+              "Den Sauerstoff bringst du mit Druckschläuchen vom Elektrolyseur, den du im Kapitel &5Mekanism: Erz Schritt für Schritt&r gebaut hast. Zum Testen tut es auch &6Feuerstein&r im Chemikalien-Slot: 10 mB pro Stück.",
+              "",
+              img(item_texture("mekanism:clump_iron"), 32, 32),
+              "",
+              "Die Aufgabe sind 16 Eisenklumpen.",
+          ],
+          tasks=[task_item("mekanism:clump_iron", 16)],
+          rewards=[reward_item("minecraft:raw_iron", 32), reward_table("s3_common"), reward_xp(10)],
+          deps=["welcome"], icon="mekanism:clump_iron", size=1.75, shape="hexagon", section="tripling"),
+
+    quest("crush", 14.5, 0.5, "&4Zerkleinere die Klumpen",
+          subtitle="Klumpen wird Dreckiger Staub.",
+          description=[
+              "Schick die &6Klumpen&r durch den &6Zerkleinerer&r. Jeder Klumpen wird ein &6Dreckiger Staub&r, eins zu eins, für etwa &d20 FE/t&r.",
+              "",
+              "&eRezept auf Kronwerke:&r Stahlgehäuse in die Mitte, links und rechts ein &6Mahlwerkrad&r von Create statt der Lavaeimer, Schaltkreise oben und unten, Redstone in die Ecken. Die Räder kommen aus den Mechanischen Handwerkseinheiten, zwei pro Rezept, siehe Kapitel Create: Messing.",
+              "",
+              "Der Zerkleinerer ist Stufe 2. Hast du ihn schon aus dem Kapitel Mekanism, stell ihn einfach hinter die Klärkammer.",
+          ],
+          tasks=[task_item("mekanism:dirty_dust_iron", 16)],
+          rewards=[reward_item("minecraft:raw_copper", 32), reward_xp(5)],
+          deps=["purification"], icon="mekanism:dirty_dust_iron", section="tripling"),
+
+    quest("clean", 17, 0.5, "&7Reinige den Staub und schmilz ihn",
+          subtitle="Anreicherungskammer, dann Schmelzer, wie gehabt.",
+          description=[
+              "&6Dreckiger Staub&r in die &6Anreicherungskammer&r: eins zu eins wird daraus sauberer &6Staub&r. Dann in den Schmelzer, Barren heraus.",
+              "",
+              "Die Dreifach-Straße ist also die Zweifach-Straße mit zwei Maschinen davor: &eKlärkammer, Zerkleinerer, Anreicherungskammer, Schmelzer&r. Kammer und Schmelzer von vorhin bleiben, wo sie sind.",
+              "",
+              "&cAchtung:&r Rohes Erz gehört jetzt vor die Klärkammer, nicht mehr in die Anreicherungskammer. Sonst verschenkst du einen Barren pro Erz.",
+          ],
+          tasks=[task_item("occultism:iron_dust", 48, title="Eisenstaub aus Dreckigem Staub")],
+          rewards=[reward_item("minecraft:raw_gold", 16), reward_item("mekanism:enriched_carbon", 16), reward_xp(5)],
+          deps=["crush"], icon="occultism:iron_dust", section="tripling"),
+
+    quest("tripling", 19.5, 0.5, "&d&lLass die Dreifach-Straße laufen",
+          subtitle="Drei Barren aus einem Erz.",
+          description=[
+              "Füttere die Straße mit allem, was du findest: &6Eisen, Kupfer, Gold, Osmium, Zinn, Blei, Uran&r. Zum Beweis 32 Osmiumklumpen und 16 Zinnklumpen.",
+              "",
+              "Wenn die Klärkammer stehen bleibt, fehlt fast immer Sauerstoff oder Strom: 80 FE/t für die Kammer, dazu Elektrolyseur, Pumpe und drei Maschinen dahinter. Ein Einfacher Energie-Würfel als Puffer und ein zweiter Wärmegenerator helfen.",
+              "",
+              "&eKronwerke:&r Für das Ziel von Stufe 3 (4 000 Stahlbarren) ist das die Eisenquelle. Stell die Stahlstraße direkt dahinter.",
+              "",
+              "&eNächste Stufe:&r 4x braucht die Chemische Injektionskammer mit Elitären Steuerschaltkreisen aus Stufe 4. Bis dahin ist 3x das Beste, was Mekanism kann.",
+          ],
+          tasks=[task_item("mekanism:clump_osmium", 32), task_item("mekanism:clump_tin", 16)],
+          rewards=[reward_item("minecraft:raw_iron", 64), reward_table("s3_uncommon"), reward_xp(15)],
+          deps=["clean"], icon="mekanism:clump_osmium", size=1.75, shape="gear", section="tripling"),
+
 
     # ---- Teleporter und Miner ----------------------------------------------------------
     quest("teleport_core", 0, 7, "&dBau einen Teleportationskern",
@@ -595,6 +656,7 @@ images = [
     head("title", "Mekanism: Fortgeschritten", 0, -3, height=1.6, kind="title"),
     head("stage", "Stufe 3: Stahlwerk", 0, -1.6, height=0.55, kind="note", colour="stone"),
     head("obsidian", "Diamant und Obsidian", 5, -0.6, colour="water"),
+    head("tripling", "Die Dreifach-Straße", 12, -0.6, colour="water"),
     head("teleport", "Teleporter und Miner", 0, 4.6, colour="magic"),
     head("advanced", "Fortschrittliche Stufe", 9.8, 4.6, colour="brass"),
     head("heat", "Wärme und Dampf", 0, 10.2, colour="fire"),

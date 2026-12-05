@@ -53,7 +53,20 @@ Decided by Samuel on 04.12.2026: the stages stay for the normal progress, and th
 
 The first one: **Eternal Starlight** is in no stage. The dimension and every item of the mod (but its guide book) are unlocked at the end of the sorceress's questline.
 
-For a rollout this means: the lock data must be on every server (`/kwnpc pull`) before a pack without the stage lock is, or Eternal Starlight is open to everybody.
+**The mechanic** hands out premium technology letter by letter, each for the one player (locks `mechanic_*`). Those items stay in their stages: the stage says from when the world can have them, the mechanic says who may use them, and his quests for a letter open in the same stage, so nobody waits twice.
+
+| Stage | Letter | What it opens |
+| --- | --- | --- |
+| 1 | Lehrbrief (apprentice's letter) | Create's stock network: stock link, stock ticker, redstone requester, factory gauge (stage 2 by its recipe) |
+| 2 | Werkstattschlüssel (workshop key) | Create's mechanical arm and the schematicannon |
+| 3 | Gesellenbrief (journeyman's letter) | the digital miner, Create Ore Excavation's drilling machine and extractor, the mining gadgets |
+| 3 | after the journeyman's exam | Mekanism's teleporter and portable teleporter, PneumaticCraft's drones |
+| 4 | with dragon metal | QIO, RFTools' builder, Draconic Evolution's energy core with its stabilizer and pylon |
+| 4 | Meisterbrief (master's letter) | the reactors: Mekanism's fission and fusion, NuclearCraft's solid fuel and molten salt fission and its fusion, Draconic Evolution's reactor |
+
+The one item group that leaves its stage for him is **Mekanism's fission reactor**: it is in no stage any more. Its ports and control rods need elite circuits and its fuel the isotopic centrifuge, so a master builds it from stage 4 on, a stage before everybody could. Stage 5 keeps its theme with the antimatter (SPS), the awakened and chaos tiers and the millions of items. Its nuclear waste is what the antimatter of the stage 5 goal is made of: it comes from the masters' reactors (anybody may run one a master has built) and from Productive Bees' radioactive bee. Draconic Evolution's reactor stays in stage 5 as well: it needs awakened draconium and chaos shards anyway.
+
+For a rollout this means: the lock data must be on every server (`/kwnpc pull`) before a pack without the stage lock is, or Eternal Starlight is open to everybody, and Mekanism's fission reactor to everybody from stage 4 on.
 
 ## Stage 1: Steinwerk
 
@@ -127,7 +140,7 @@ Theme: the End, the stars, the machines that eat power.
 
 **Newly open:** the End; the Hostile Neural Networks loot fabricator; PneumaticCraft armor and weapons; the Otherside warden gear; Mekanism elite and ultimate tier, QIO, fusion; AE2 64k and 256k, quantum and spatial; MEGA up to 4M; Advanced AE; RFTools Builder and Quarry Plus; NuclearCraft fission; Draconic Evolution basic (draconium, energy core, wyvern gear); Botania Gaia Guardian; Mahou Tsukai; Ars epic; Just Dire Things eclipse alloy and time crystals; Mystical Agriculture imperium; Sophisticated netherite; Apotheosis mythic; Iron's Spells legendary.
 
-**Still locked:** Draconic awakened and chaos tier; Mekanism antimatter and fission; MEGA 16M and up, bulk cells, the Advanced AE quantum computer; Mystical Agriculture supremium.
+**Still locked:** Draconic awakened and chaos tier; Mekanism antimatter; MEGA 16M and up, bulk cells, the Advanced AE quantum computer; Mystical Agriculture supremium. Mekanism's fission reactor is the mechanic's (see "What a villager unlocks"): a player with his master's letter builds it from here on.
 
 **Goal:** Das Licht des Drachen. The goal items are hard enough on their own, so there is no extra milestone.
 
@@ -144,7 +157,7 @@ Theme: the End, the stars, the machines that eat power.
 
 Theme: the last machines and the last fight.
 
-**Newly open:** everything. Draconic awakened and chaos tiers, Mekanism antimatter and fission, the millions of items: MEGA 16M to 256M cells, bulk cells and the quantum computer.
+**Newly open:** everything. Draconic awakened and chaos tiers, Mekanism antimatter, the millions of items: MEGA 16M to 256M cells, bulk cells and the quantum computer.
 
 **Goal:** Der Chaoswächter. The obelisk asks for the things that make the fight possible, and the fight itself is the finale.
 

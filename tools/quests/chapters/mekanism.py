@@ -2,7 +2,7 @@
 alloys, the basic control circuit (electron tube and redstone), steel and the steel casing
 (andesite alloy), the basic machines that are not part of the ore ladder, power (heat, wind,
 solar, bio and gas burning generators, ethene from the pressurized reaction chamber), fluid
-and chemical handling (pipes, tanks, rotary condensentrator, dynamic tank, jetpack), a
+and chemical handling (pipes, tanks, rotary condensentrator, dynamic tank, scuba gear), a
 checklist of every stage 2 gas and every upgrade, the basic factories, logistics and the
 steel line. Ore processing lives in mekanism_ores.py. Numbers come from the Mekanism jars and
 config/Mekanism (FE = J / 2.5). Recipes follow kubejs/server_scripts/kronwerke/tech.js and
@@ -470,36 +470,12 @@ quests = [
           rewards=[reward_item("mekanism:ingot_steel", 16), reward_table("s2_common"), reward_xp(8)],
           deps=["chem_tank"], icon="mekanism:dynamic_valve", size=1.5, shape="hexagon"),
 
-    quest("jetpack", 10, 13, "&eFlieg mit Wasserstoff",
-          subtitle="Das Jetpack von Mekanism.",
-          description=[
-              "Oben Stahl, Schaltkreis, Stahl, Mitte Zinn, Chemikalienbehälter, Zinn, unten Zinn. Es fasst &e24 000 mB Wasserstoff&r.",
-              "",
-              "Füllen: in den Itemslot eines Chemikalienbehälters voller Wasserstoff legen. Es hat die Modi normal und schweben.",
-          ],
-          tasks=[task_item("mekanism:jetpack", 1)],
-          rewards=[reward_item("mekanism:ingot_bronze", 8), reward_xp(5)],
-          deps=["chem_tank"], optional=True),
-
-    quest("jetpack_armored", 5, 14.75, "&ePanzer dein Jetpack",
-          subtitle="Fliegen, ohne die Brustplatte abzulegen.",
-          description=[
-              "Oben links und rechts &6Diamantstaub&r, in der Mitte Bronze, &6Stahlblock&r, Bronze, unten in der Mitte dein &6Jetpack&r. Der Wasserstoff im Tank bleibt erhalten.",
-              "",
-              "Das Jetpack sitzt im Brustplatz, also trägst du damit keine Rüstung. Das &6Gepanzerte Jetpack&r bringt &d8&r Rüstung und &d2&r Härte mit, so viel wie eine Diamantbrustplatte.",
-              "",
-              "Diamantstaub macht der Zerkleinerer aus einem Diamanten.",
-          ],
-          tasks=[task_item("mekanism:jetpack_armored", 1)],
-          rewards=[reward_item("mekanism:ingot_bronze", 8), reward_xp(5)],
-          deps=["jetpack"], icon="mekanism:jetpack_armored", optional=True),
-
     quest("scuba", 7.5, 14.75, "&bTauch mit Sauerstoff",
           subtitle="Tauchermaske und Taucherflasche.",
           description=[
               "&6Tauchermaske:&r oben Stahl, Mitte Glas, Schaltkreis, Glas, unten links und rechts Stahl. &6Taucherflasche:&r oben ein Schaltkreis, Mitte Legierung, &6Einfacher Chemikalienbehälter&r, Legierung, unten drei Stahl.",
               "",
-              "Die Flasche fasst &e24 000 mB Sauerstoff&r. Füllen wie beim Jetpack: in den Itemslot eines Chemikalienbehälters voller Sauerstoff legen. Den Sauerstoff liefert der Elektrolyseur.",
+              "Die Flasche fasst &e24 000 mB Sauerstoff&r. Füllen: in den Itemslot eines Chemikalienbehälters voller Sauerstoff legen. Den Sauerstoff liefert der Elektrolyseur.",
               "",
               "Zieh beides an und schalte die Flasche ein. Solange Sauerstoff drin ist, ertrinkst du nicht. Ideal für Ozeanmonumente und Salz unter Wasser.",
           ],

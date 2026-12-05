@@ -551,7 +551,7 @@ quests = [
           description=[
               "Zinn, ein Chemikalienbehälter, ein Feuerzeug, Bronze und ein Fortschrittlicher Steuerschaltkreis. Er verschießt brennenden &bWasserstoff&r.",
               "",
-              "Füll ihn wie das Jetpack in einem Chemikalienbehälter. Einer seiner Modi schmilzt, was er trifft.",
+              "Füll ihn im Itemslot eines Chemikalienbehälters voller Wasserstoff. Einer seiner Modi schmilzt, was er trifft.",
           ],
           tasks=[task_item("mekanism:flamethrower", 1)],
           rewards=[reward_item("mekanism:ingot_bronze", 8), reward_xp(3)],

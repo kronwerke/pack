@@ -125,7 +125,7 @@ Theme: the End, the stars, the machines that eat power.
 
 **Opens with the event:** the End portal is activated on stream. The dragon fight is the first shared boss.
 
-**Newly open:** the End; flight with Create Jetpack and Mekanism's HDPE elytra; the Hostile Neural Networks loot fabricator; PneumaticCraft armor and weapons; the Otherside warden gear; Mekanism elite and ultimate tier, QIO, fusion; AE2 64k and 256k, quantum and spatial; MEGA up to 4M; Advanced AE; RFTools Builder and Quarry Plus; NuclearCraft fission; Draconic Evolution basic (draconium, energy core, wyvern gear); Botania Gaia Guardian; Mahou Tsukai; Ars epic; Just Dire Things eclipse alloy and time crystals; Mystical Agriculture imperium; Sophisticated netherite; Apotheosis mythic; Iron's Spells legendary.
+**Newly open:** the End and with it flight, whatever a flying thing is built from: Create Jetpack, Mekanism's jetpack, armored jetpack and HDPE elytra, Oritech's jetpack, exo jetpack and boosted elytras, Ars Nouveau's ritual of flight; the Hostile Neural Networks loot fabricator; PneumaticCraft armor and weapons; the Otherside warden gear; Mekanism elite and ultimate tier, QIO, fusion; AE2 64k and 256k, quantum and spatial; MEGA up to 4M; Advanced AE; RFTools Builder and Quarry Plus; NuclearCraft fission; Draconic Evolution basic (draconium, energy core, wyvern gear); Botania Gaia Guardian; Mahou Tsukai; Ars epic; Just Dire Things eclipse alloy and time crystals; Mystical Agriculture imperium; Sophisticated netherite; Apotheosis mythic; Iron's Spells legendary.
 
 **Still locked:** Draconic awakened and chaos tier; Mekanism antimatter and fission; MEGA 16M and up, bulk cells, the Advanced AE quantum computer; Mystical Agriculture supremium.
 

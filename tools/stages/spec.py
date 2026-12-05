@@ -326,6 +326,10 @@ RULES = [
          "mekanism:induction_casing", "mekanism:induction_port", "mekanism:dust_lithium", "mekanism:dimensional_stabilizer",
          "mekanism:pigment_mixer", "mekanism:modification_station", "mekmm:presser", "mekmm:planting_station", "mekmm:ambient_gas_collector"]),
     (4, ["@create_jetpack", "mekanism:hdpe_elytra", "re:^cabletiers:.*mega_"]),
+    # flight comes with the End in stage 4 (docs/STAGES.md), whatever the jetpack is built from: Mekanism's two jetpacks,
+    # Oritech's jetpacks and boosted elytras, Ars Nouveau's ritual of flight
+    (4, ["mekanism:jetpack", "mekanism:jetpack_armored", "oritech:jetpack", "oritech:exo_jetpack", "oritech:jetpack_elytra",
+         "oritech:jetpack_exo_elytra", "ars_nouveau:ritual_flight"]),
     # The large wind generator makes more than the nitro reactor and the fusion reactor together.
     (5, ["mekmm:large_wind_generator"]),
     # Azure ore only generates in end stone.

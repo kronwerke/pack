@@ -2,9 +2,9 @@
 generator, machine cores and pipes, the pulverizer, powered furnace, foundry, centrifuge and
 plastic, the assembler, the enderic laser, the atomic forge and the frame machines, the ore
 line through the fragment forge (clumps, centrifuge gems, foundry 2 gems to 3 ingots), one
-quest per machine addon, the jetpack, the exo armour and the augments, and the nuclear
-reactor. Kronwerke removes the foundry netherite and brass, the atomic forge control circuits
-and the laser certus charging (kubejs/server_scripts/kronwerke/). Numbers come from the
+quest per machine addon, the exo armour and the augments, and the nuclear reactor (the
+jetpack is in the_end.py: flight comes with the End). Kronwerke removes the foundry netherite
+and brass, the atomic forge control circuits and the laser certus charging (kubejs/server_scripts/kronwerke/). Numbers come from the
 Oritech 1.2.12 jar (recipes, the in-jar wiki) and config/oritech-common.toml."""
 from ftbq import (chapter, quest, task_item, reward_item, reward_table, reward_xp, banner)
 
@@ -369,19 +369,6 @@ quests = [
           "oritech:machine_extender", [reward_item("oritech:machine_core_2", 2)]),
 
     # ---- Ausrüstung ----------------------------------------------------------
-    quest("jetpack", 15.5, 11, "&eFlieg mit dem Jetpack",
-          subtitle="Halte Springen, und du steigst.",
-          description=[
-              "Leder oben, drei &6Stahl&r in der Mitte, unten &6Lohenstaub&r, &6Redstoneblock&r, Lohenstaub. Es fasst &e100 000 RF&r und braucht &e128 RF/t&r unter Schub.",
-              "",
-              "Laden geht im &6Ausrüstungsladegerät&r (Stahl, Spender, Redstoneblock, Energierohre, Truhe). Dort tankst du auch &6Turbofuel&r, damit fliegt es schneller. Schweben gibt es nicht.",
-              "",
-              "Mit Elytra, zwei Verarbeitungseinheiten und fünf Schwarzpulver wird es zur &6Boosted Elytra&r, die beim Gleiten schiebt.",
-          ],
-          tasks=[task_item("oritech:jetpack", 1)],
-          rewards=[reward_item("minecraft:blaze_powder", 8), reward_xp(10)],
-          deps=["plastic"], icon="oritech:jetpack"),
-
     quest("exo", 18, 11, "&eZieh die Exo-Rüstung an",
           subtitle="Nachtsicht, Tempo, kein Fallschaden.",
           description=[
@@ -389,12 +376,12 @@ quests = [
               "",
               "Helm Nachtsicht, Hose schneller laufen, Stiefel kein Fallschaden. Die Brust fasst &e5 Millionen RF&r und lädt deine Stromwerkzeuge im Inventar.",
               "",
-              "Das &6Exo Jetpack&r (Ion Thruster, Brustplatte, Jetpack, kleine Tanks) fasst 5 Millionen RF und fliegt viel schneller. Siehe auch die Checkliste &eAusrüstung&r.",
+              "Das &6Exo Jetpack&r (Ion Thruster, Brustplatte, Jetpack, kleine Tanks) fasst 5 Millionen RF und fliegt viel schneller. Fliegen kommt auf Kronwerke mit dem End: Die Jetpacks von Oritech stehen im Kapitel &5Das End&r (Stufe 4).",
           ],
           tasks=[task_item("oritech:exo_helmet", 1), task_item("oritech:exo_chestplate", 1),
                  task_item("oritech:exo_leggings", 1), task_item("oritech:exo_boots", 1)],
           rewards=[reward_table("s3_uncommon"), reward_xp(15)],
-          deps=["jetpack", "laser"], icon="oritech:exo_chestplate"),
+          deps=["laser"], icon="oritech:exo_chestplate"),
 
     quest("augments", 20.5, 11, "&dBau dich selbst um",
           subtitle="Drei Herzen mehr, aus Platten und Biostahl.",
@@ -550,7 +537,7 @@ quests = [
           ],
           tasks=[task_item("oritech:charger_block", 1)],
           rewards=[reward_item("minecraft:redstone_block", 2), reward_xp(5)],
-          deps=["jetpack"], icon="oritech:charger_block"),
+          deps=["exo"], icon="oritech:charger_block"),
 
     quest("tools", 25.5, 11, "&eBau Handbohrer und Kettensäge",
           subtitle="Unzerstörbar, solange Strom drin ist.",

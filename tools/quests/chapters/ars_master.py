@@ -1,11 +1,12 @@
 """Ars Nouveau in stage 3: the Summon Wilden ritual and the Wilden Chimera, the Wither for its
 nether star, the Archmage Spell Book and every tier 3 glyph that does not need End materials
 (Ars Nouveau, Ars Elemental, Ars Additions, Ars Technica), Ars Elemental's Mark of Mastery and
-the major foci, the focus of summoning, and what else opens with stage 3: the flight, awakening,
+the major foci, the focus of summoning, and what else opens with stage 3: the awakening,
 disintegration, warping and island rituals, Amethyst Golem and Bookwyrm, the adjustable and timer
 turrets, the Arcanist and Battlemage robes with the first upgrade, the alteration table and threads,
 charged certus quartz for AE2 and Ars Technica's Mark of Technomancy. Sorcerer robes, the tier 3
-armor upgrade and the glyphs that need dragon's breath or elytra are stage 4 (ars_epic.py)."""
+armor upgrade, the glyphs that need dragon's breath or elytra and the ritual of flight are stage 4
+(ars_epic.py)."""
 from ftbq import (chapter, quest, task_item, task_checkmark, reward_item, reward_table,
                   reward_xp, banner, img, item_texture)
 
@@ -256,24 +257,13 @@ quests = [
     quest("stahlwerk", 0, 9.5, "&aSchau, was Stufe 3 bei Ars öffnet",
           subtitle="Rituale, Türme und Roben ohne Erzmagier-Buch.",
           description=[
-              "Mit dem Stahlwerk öffnen auch ohne neues Buch: die Rituale &aFlug&r, &aErwachen&r, &aZerfall&r, &aVerziehen&r und die zwei &aInseln&r, der &aVerstellbare&r und der &aTimer-Zauberturm&r, die Roben von &6Arkanist&r und &6Kampfmagier&r.",
+              "Mit dem Stahlwerk öffnen auch ohne neues Buch: die Rituale &aErwachen&r, &aZerfall&r, &aVerziehen&r und die zwei &aInseln&r, der &aVerstellbare&r und der &aTimer-Zauberturm&r, die Roben von &6Arkanist&r und &6Kampfmagier&r.",
               "",
               "Dazu von Ars Additions &aArcane Permanence&r (Kaskadierender Stamm, Netherstern, Quelljuwel, Erdessenz): lädt die Chunks um das Becken, solange Quelle fließt.",
           ],
           tasks=[task_checkmark("Gelesen")],
           rewards=[reward_item("ars_nouveau:source_gem", 8)],
           deps=["wilden_ritual"], icon="ars_nouveau:ritual_brazier"),
-
-    quest("ritual_flight", 2.5, 8.5, "&aMach die Tafel Flug",
-          subtitle="Fliegen wie im Kreativmodus, solange die Quelle reicht.",
-          description=[
-              "&5Ärgerlicher Stamm&r, &e3 Wilden-Flügel&r, &e2 Diamanten&r, &6Enderperle&r. Ars Elemental kennt eine zweite Tafel: Blitzender Stamm, Wilden-Flügel, 2 Diamanten, Feder.",
-              "",
-              "Spieler in der Nähe bekommen beim Springen den Effekt &eFlug&r, und das Ritual frischt ihn auf, solange sie in der Nähe bleiben. Jedes Mal kostet es Quelle aus den Gläsern.",
-          ],
-          tasks=[task_item("ars_nouveau:ritual_flight", 1)],
-          rewards=[reward_item("ars_nouveau:wilden_wing", 2), reward_xp(5)],
-          deps=["stahlwerk"], icon="ars_nouveau:ritual_flight"),
 
     quest("ritual_disintegration", 2.5, 10.5, "&aMach die Tafel Zerfall",
           subtitle="Monster werden zu Erfahrung.",
@@ -295,7 +285,7 @@ quests = [
           ],
           tasks=[task_item("ars_nouveau:ritual_awakening", 1)],
           rewards=[reward_item("ars_nouveau:source_gem", 8), reward_xp(5)],
-          deps=["ritual_flight"], icon="ars_nouveau:ritual_awakening"),
+          deps=["stahlwerk"], icon="ars_nouveau:ritual_awakening"),
 
     quest("golem_bookwyrm", 7.5, 8.5, "&dWeck Amethyst-Golem und Bücherwurm",
           subtitle="Juwelen-Nachschub und ein Lager für alles.",

@@ -300,12 +300,6 @@ quests = [
            "Alle Roben erhöhen die Manaregeneration und nehmen Fäden am Änderungstisch. Erste Aufwertung: 2 Lohenruten und 2 500 Quelle pro Teil."],
           task_checkmark("Robe getragen"), "ars_nouveau:novice_spell_book", ["s3"]),
 
-    entry("rending_gale", 2, 1, S3, "&bFlieg mit der Rending Gale", "Reliquary: Fliegen in Blickrichtung.",
-          ["Die &6Rending Gale&r (Reliquary, Stufe 3) hält dich in der Luft, solange du Rechtsklick hältst, und fliegt dorthin, wo du hinschaust. Shift und Mausrad wechseln den Modus.",
-           "",
-           "Kein sanfter Fall: Richtung Boden gedrückt halten, sonst tut die Landung weh. Sie stößt und zieht auch Mobs und ruft bei Gewitter Blitze. Kapitel &5Reliquary&r."],
-          task_checkmark("Mit der Rending Gale geflogen"), "minecraft:phantom_membrane", ["s3"]),
-
     entry("oritech", 3, 1, S3, "&eZieh die Exo-Rüstung an", "Oritech: Nachtsicht, Tempo, kein Fallschaden.",
           ["Oritech öffnet in Stufe 3. Die &6Exo-Rüstung&r: Stiefel ohne Fallschaden, Hose mit mehr Tempo, Brust lädt deine Stromgeräte.",
            "",
@@ -328,7 +322,7 @@ quests = [
     quest("s4", 0, S4 + 1, "&d&lRüste dich für Stufe 4",
           subtitle="Elytren, MekaSuit, Wyvern und Eclipse.",
           description=[
-              "Mit dem End kommt das Fliegen: die Elytren und damit das Create-Jetpack, die Seelenelytra und das Wyvern-Flugmodul, dazu die Jetpacks von Mekanism und Oritech und das Ritual des Fliegens von Ars Nouveau. Mekanism baut die MekaSuit, Just Dire Things die Eclipse-Rüstung, die fliegt.",
+              "Mit dem End kommt das Fliegen: die Elytren und damit das Create-Jetpack, die Seelenelytra und das Wyvern-Flugmodul, dazu die Jetpacks von Mekanism und Oritech, das Ritual des Fliegens von Ars Nouveau, die Besen von Hexerei und EvilCraft und die Rending Gale von Reliquary. Mekanism baut die MekaSuit, Just Dire Things die Eclipse-Rüstung, die fliegt.",
               "",
               "Auch die End-Metalle von Silent Gear liegen erst jetzt im Boden.",
           ],
@@ -443,6 +437,18 @@ quests = [
            "",
            "&6Exo-Jetpack&r und &6Boosted Elytra&r verbinden ihn mit der Exo-Rüstung oder einer Elytra. Kapitel &5Das End&r."],
           task_checkmark("Mit dem Oritech-Jetpack geflogen"), "minecraft:gunpowder", ["s4"]),
+
+    entry("rending_gale", 2, 2, S4, "&bFlieg mit der Rending Gale", "Reliquary: Fliegen in Blickrichtung.",
+          ["Die &6Rending Gale&r (Reliquary) hält dich in der Luft, solange du Rechtsklick hältst, und fliegt dorthin, wo du hinschaust. Shift und Mausrad wechseln den Modus.",
+           "",
+           "Kein sanfter Fall: Richtung Boden gedrückt halten, sonst tut die Landung weh. Sie stößt und zieht auch Mobs und ruft bei Gewitter Blitze. Kapitel &5Reliquary&r."],
+          task_checkmark("Mit der Rending Gale geflogen"), "minecraft:phantom_membrane", ["s4"]),
+
+    entry("brooms", 3, 2, S4, "&2Flieg auf einem Besen", "Hexerei und EvilCraft: Bürste oder Blut.",
+          ["Hexerei braut drei Besen im Mischkessel: Weide (langsam, gut zum Bauen), Zaubernuss und Mahagoni (der schnellste). Jeder braucht eine Bürste, die sich beim Fliegen abnutzt.",
+           "",
+           "EvilCraft baut seinen Besen aus Stiel, Bürste und Kappe und fliegt ihn mit Blut. Beide Mods sind seit Stufe 2 offen, ihre Besen kommen mit dem End. Kapitel &2Fliegende Besen&r."],
+          task_checkmark("Auf einem Besen geflogen"), "minecraft:wheat", ["s4"]),
 
     # ---- Stufe 5: Chaoswerk ----------------------------------------------------------------------
     quest("s5", 0, S5 + 1, "&c&lRüste dich für Stufe 5",

@@ -238,7 +238,7 @@ RULES = [
         "occultism:dimensional_matrix", "occultism:dimensional_mineshaft", "occultism:miner_djinni_ores",
         "occultism:miner_afrit_deeps", "occultism:miner_marid_master", "occultism:ritual_satchel_t2", "occultism:infused_pickaxe",
                 "@theurgy", "@eidolon_repraised", "@malum", "@undergarden",
-        "forbidden_arcanus:hephaestus_forge_tier_3", "reliquary:alkahestry_tome", "reliquary:rending_gale",
+        "forbidden_arcanus:hephaestus_forge_tier_3", "reliquary:alkahestry_tome",
         "reliquary:emperor_chalice", "reliquary:infernal_chalice", "reliquary:midas_touchstone",
     ]),
     # Eternal Starlight is in no stage: every player unlocks it for themselves at the end of the sorceress's
@@ -330,6 +330,11 @@ RULES = [
     # Oritech's jetpacks and boosted elytras, Ars Nouveau's ritual of flight
     (4, ["mekanism:jetpack", "mekanism:jetpack_armored", "oritech:jetpack", "oritech:exo_jetpack", "oritech:jetpack_elytra",
          "oritech:jetpack_exo_elytra", "ars_nouveau:ritual_flight"]),
+    # the same for what is ridden through the air: Hexerei's brooms with the parts that only a broom takes (brushes,
+    # tips, seat, satchels, keychain, whistle, stands), EvilCraft's broom and its parts, Reliquary's Rending Gale
+    (4, ["re:^hexerei:.*_broom(_stand)?$", "re:^hexerei:(wet_)?(herb_enhanced_broom|moon_dust|broom|broom_thruster)_brush$",
+         "re:^hexerei:broom_", "re:^hexerei:(small|medium|large|ender|replacer)_satchel$",
+         "evilcraft:broom", "evilcraft:broom_part", "reliquary:rending_gale"]),
     # The large wind generator makes more than the nitro reactor and the fusion reactor together.
     (5, ["mekmm:large_wind_generator"]),
     # Azure ore only generates in end stone.

@@ -79,12 +79,16 @@ RULES = [
     (5, [
         "mekanism:pellet_antimatter", "mekanism:antiprotonic_nucleosynthesizer", "mekanism:sps_casing", "mekanism:sps_port",
         "mekanism:pellet_plutonium", "mekanism:supercharged_coil",
-        "re:^mekanismgenerators:(fission_|control_rod_assembly)",
         "mekmm:replicator", "mekmm:fluid_replicator", "mekmm:chemical_replicator", "mekmm:uu_matter",
         "re:^mekmm:.*replicating_factory$", "mekmm:large_antiprotonic_nucleosynthesizer",
     ]),
     # mekmm's silver ore generates in the overworld; its raw materials stay usable
     (1, ["re:^mekmm:(silver_ore|deepslate_silver_ore|raw_silver|block_raw_silver)$"]),
+    # Mekanism's fission reactor is in no stage: every player unlocks it for themselves with the mechanic's master's
+    # letter (Kronwerke Core, npc/village/locks.json, mechanic_reactors). Its ports and control rods need elite
+    # circuits and its fuel the isotopic centrifuge, so a master builds it from stage 4 on, a stage before everybody
+    # could; the antimatter of stage 5 (SPS) stays where it is.
+    (1, ["re:^mekanismgenerators:(fission_|control_rod_assembly)"]),
 
     # ---------------------------------------------------------------- Immersive Engineering
     (2, ["@immersiveengineering"]),

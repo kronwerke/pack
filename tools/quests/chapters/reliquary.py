@@ -1,9 +1,9 @@
 """Reliquary in stage 2: the rare mob drops (zombie heart, rib bone, slime pearl, bat wing, molten
 core, nebulous heart) as a checklist, mob charms and the pedestal, the witherless rose, the lantern
 of paranoia, the coin of fortune and the hero's medallion, the void tear, the altar of light, the
-sojourner's staff and the ender staff with wraith nodes. The tome of alkahestry, the rending gale,
-the two chalices and the touchstone of Midas open in stage 3 and are only mentioned. Reliquary has
-no German translation, so item names stay English."""
+sojourner's staff and the ender staff with wraith nodes. The tome of alkahestry, the two chalices
+and the touchstone of Midas open in stage 3, the rending gale flies and opens in stage 4; they are
+only mentioned. Reliquary has no German translation, so item names stay English."""
 from ftbq import (chapter, quest, task_item, task_checkmark, reward_item, reward_table, reward_xp,
                   banner, img, item_texture)
 
@@ -184,7 +184,7 @@ quests = [
     quest("outlook", 11.6, 7.2, "&dAusblick auf Stufe 3",
           subtitle="Was Reliquary noch zurückhält.",
           description=[
-              "Mit &6Stufe 3&r öffnen die großen Reliquien: der &6Tome of Alkahestry&r verdoppelt Eisen, Gold, Diamanten und vieles mehr gegen Redstone-Ladung. Die &6Rending Gale&r (Bat Wings, Eye of the Storm von einem geladenen Creeper, Void Tear) lässt dich fliegen, Mobs wegstoßen und bei Regen Blitze werfen.",
+              "Mit &6Stufe 3&r öffnen die großen Reliquien: der &6Tome of Alkahestry&r verdoppelt Eisen, Gold, Diamanten und vieles mehr gegen Redstone-Ladung. Die &6Rending Gale&r (Bat Wings, Eye of the Storm von einem geladenen Creeper, Void Tear) lässt dich fliegen, Mobs wegstoßen und bei Regen Blitze werfen. Weil sie fliegt, öffnet sie erst mit dem End in &6Stufe 4&r.",
               "",
               "Dazu der &6Emperor's Chalice&r als unendlicher Wassereimer, der &6Infernal Chalice&r, der Lava speichert und dich vor Lava schützt, und der &6Touchstone of Midas&r, der Goldwerkzeug mit Glowstone repariert. Alles davon braucht eine Void Tear, also leg schon einmal zwei zur Seite.",
           ],

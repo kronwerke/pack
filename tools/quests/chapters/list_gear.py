@@ -134,9 +134,9 @@ quests = [
 
     # ---- Stufe 2: Messingwerk --------------------------------------------------------------------
     quest("s2", 0, S2 + 1, "&6&lRüste dich für Stufe 2",
-          subtitle="Netherit, Nether-Metalle, der erste Jetpack.",
+          subtitle="Netherit, Nether-Metalle, Stahl und Terrastahl.",
           description=[
-              "Mit dem Nether kommen Netherit, die Nether-Metalle von Silent Gear und Just Dire Things, Stahl von Mekanism und Terrastahl. Und der erste Flug: der Jetpack von Mekanism.",
+              "Mit dem Nether kommen Netherit, die Nether-Metalle von Silent Gear und Just Dire Things, Stahl von Mekanism und Terrastahl. Fliegen kommt erst mit dem End in Stufe 4.",
               "",
               "Ab hier sind die Einträge Haken. Hak ab, was du hast, die Belohnung ist klein, die Übersicht das Ziel.",
           ],
@@ -167,12 +167,6 @@ quests = [
            "",
            "1 000 Haltbarkeit, Tempo 8, 8 Schaden. &6Raffiniertes Glowstone&r gräbt mit Tempo 15, hält aber nur 768. Stahlrüstung: 20 Punkte, Zähigkeit 2."],
           task_checkmark("Stahlpaxel gebaut"), "minecraft:iron_axe", ["s2"]),
-
-    entry("mek_jetpack", 4, 0, S2, "&bFlieg mit dem Jetpack", "Mekanism: der erste Flug des Packs.",
-          ["Oben Stahl, Einfacher Steuerschaltkreis, Stahl, in der Mitte Zinn, &6Einfacher Chemietank&r, Zinn, unten Zinn. Füllen mit &bWasserstoff&r aus dem Elektrolyseur (Wasser und Strom).",
-           "",
-           "Fasst 24 000 mB. Taste für den Modus: Normal, Schweben, Aus. Die &6Free Runners&r (2 Schaltkreise, 2 Infundierte Legierungen, 2 Energietabletts) fangen Fallschaden ab und steigen Blöcke hoch."],
-          task_checkmark("Mit dem Jetpack geflogen"), "minecraft:feather", ["s2"]),
 
     entry("jdt_ferricore", 5, 0, S2, "&7Schmiede Ferricore", "Just Dire Things: Werkzeug mit Upgrades.",
           ["Eisen im Goo-Block zu Ferricore, drei Barren über zwei Stöcken. Upgrades am Schmiedetisch: Erzadern, Erzsuche, Baumfällen, Mob Scanner. Kapitel &aJust Dire Things&r.",
@@ -306,22 +300,10 @@ quests = [
            "Alle Roben erhöhen die Manaregeneration und nehmen Fäden am Änderungstisch. Erste Aufwertung: 2 Lohenruten und 2 500 Quelle pro Teil."],
           task_checkmark("Robe getragen"), "ars_nouveau:novice_spell_book", ["s3"]),
 
-    entry("ars_flight", 1, 1, S3, "&dFlieg mit dem Ritual", "Ars Nouveau: Flug wie im Kreativmodus.",
-          ["Ritual-Kohlenbecken mit der Tafel &6Ritual: Flug&r (Ärgerlicher Archwood-Stamm, 3 Wilden-Flügel, 2 Diamanten, Enderperle). Quellgläser daneben.",
+    entry("oritech", 3, 1, S3, "&eZieh die Exo-Rüstung an", "Oritech: Nachtsicht, Tempo, kein Fallschaden.",
+          ["Oritech öffnet in Stufe 3. Die &6Exo-Rüstung&r: Stiefel ohne Fallschaden, Hose mit mehr Tempo, Brust lädt deine Stromgeräte.",
            "",
-           "Wer in der Nähe springt, bekommt den Effekt Flug und fliegt frei, solange das Ritual Quelle hat. Die beste Baustellen-Flughilfe des Packs."],
-          task_checkmark("Mit dem Ritual geflogen"), "ars_nouveau:source_gem", ["s3"]),
-
-    entry("rending_gale", 2, 1, S3, "&bFlieg mit der Rending Gale", "Reliquary: Fliegen in Blickrichtung.",
-          ["Die &6Rending Gale&r (Reliquary, Stufe 3) hält dich in der Luft, solange du Rechtsklick hältst, und fliegt dorthin, wo du hinschaust. Shift und Mausrad wechseln den Modus.",
-           "",
-           "Kein sanfter Fall: Richtung Boden gedrückt halten, sonst tut die Landung weh. Sie stößt und zieht auch Mobs und ruft bei Gewitter Blitze. Kapitel &5Reliquary&r."],
-          task_checkmark("Mit der Rending Gale geflogen"), "minecraft:phantom_membrane", ["s3"]),
-
-    entry("oritech", 3, 1, S3, "&eZieh die Exo-Rüstung an", "Oritech: Jetpack mit Strom oder Turbofuel.",
-          ["Oritech öffnet in Stufe 3. Der &6Jetpack&r fliegt mit Strom oder Turbofuel, mit Turbofuel schneller. Die &6Exo-Rüstung&r: Stiefel ohne Fallschaden, Hose mit mehr Tempo, Brust lädt deine Stromgeräte.",
-           "",
-           "&6Exo-Jetpack&r und &6Jetpack-Elytra&r kombinieren beides. Kapitel &eOritech&r."],
+           "Die Jetpacks von Oritech fliegen und kommen deshalb erst mit Stufe 4. Kapitel &eOritech&r."],
           task_checkmark("Exo-Teil getragen"), "minecraft:copper_ingot", ["s3"]),
 
     entry("mining_gadget", 4, 1, S3, "&bBau das Mining Gadget", "Mining Gadgets: ein Laser statt einer Spitzhacke.",
@@ -340,7 +322,7 @@ quests = [
     quest("s4", 0, S4 + 1, "&d&lRüste dich für Stufe 4",
           subtitle="Elytren, MekaSuit, Wyvern und Eclipse.",
           description=[
-              "Mit dem End kommen die Elytren und damit das Create-Jetpack, die Seelenelytra und das Wyvern-Flugmodul. Mekanism baut die MekaSuit, Just Dire Things die Eclipse-Rüstung, die fliegt.",
+              "Mit dem End kommt das Fliegen: die Elytren und damit das Create-Jetpack, die Seelenelytra und das Wyvern-Flugmodul, dazu die Jetpacks von Mekanism und Oritech, das Ritual des Fliegens von Ars Nouveau, die Besen von Hexerei und EvilCraft und die Rending Gale von Reliquary. Mekanism baut die MekaSuit, Just Dire Things die Eclipse-Rüstung, die fliegt.",
               "",
               "Auch die End-Metalle von Silent Gear liegen erst jetzt im Boden.",
           ],
@@ -437,6 +419,36 @@ quests = [
            "",
            "Schaden des alten Schwerts plus ein Bonus für seine Verzauberungen, und Untote fliehen davor."],
           task_checkmark("Caliburn in der Hand"), "minecraft:golden_sword", ["s4"]),
+
+    entry("mek_jetpack", 7, 1, S4, "&bFlieg mit dem Jetpack", "Mekanism: Wasserstoff im Brustplatz.",
+          ["Oben Stahl, Einfacher Steuerschaltkreis, Stahl, in der Mitte Zinn, &6Einfacher Chemietank&r, Zinn, unten Zinn. Füllen mit &bWasserstoff&r aus dem Elektrolyseur (Wasser und Strom).",
+           "",
+           "Fasst 24 000 mB. Taste für den Modus: Normal, Schweben, Aus. Die &6Free Runners&r (2 Schaltkreise, 2 Infundierte Legierungen, 2 Energietabletts) fangen Fallschaden ab und steigen Blöcke hoch."],
+          task_checkmark("Mit dem Jetpack geflogen"), "minecraft:feather", ["s4"]),
+
+    entry("ars_flight", 0, 2, S4, "&dFlieg mit dem Ritual", "Ars Nouveau: Flug wie im Kreativmodus.",
+          ["Ritual-Kohlenbecken mit der Tafel &6Ritual: Flug&r (Ärgerlicher Archwood-Stamm, 3 Wilden-Flügel, 2 Diamanten, Enderperle). Quellgläser daneben.",
+           "",
+           "Wer in der Nähe springt, bekommt den Effekt Flug und fliegt frei, solange das Ritual Quelle hat. Die beste Baustellen-Flughilfe des Packs."],
+          task_checkmark("Mit dem Ritual geflogen"), "ars_nouveau:source_gem", ["s4"]),
+
+    entry("ori_jetpack", 1, 2, S4, "&eFlieg mit dem Oritech-Jetpack", "Oritech: Jetpack mit Strom oder Turbofuel.",
+          ["Der &6Jetpack&r von Oritech fliegt mit Strom oder Turbofuel, mit Turbofuel schneller. Gebaut wird er aus Teilen der Stufe 3, fliegen darf er mit dem End.",
+           "",
+           "&6Exo-Jetpack&r und &6Boosted Elytra&r verbinden ihn mit der Exo-Rüstung oder einer Elytra. Kapitel &5Das End&r."],
+          task_checkmark("Mit dem Oritech-Jetpack geflogen"), "minecraft:gunpowder", ["s4"]),
+
+    entry("rending_gale", 2, 2, S4, "&bFlieg mit der Rending Gale", "Reliquary: Fliegen in Blickrichtung.",
+          ["Die &6Rending Gale&r (Reliquary) hält dich in der Luft, solange du Rechtsklick hältst, und fliegt dorthin, wo du hinschaust. Shift und Mausrad wechseln den Modus.",
+           "",
+           "Kein sanfter Fall: Richtung Boden gedrückt halten, sonst tut die Landung weh. Sie stößt und zieht auch Mobs und ruft bei Gewitter Blitze. Kapitel &5Reliquary&r."],
+          task_checkmark("Mit der Rending Gale geflogen"), "minecraft:phantom_membrane", ["s4"]),
+
+    entry("brooms", 3, 2, S4, "&2Flieg auf einem Besen", "Hexerei und EvilCraft: Bürste oder Blut.",
+          ["Hexerei braut drei Besen im Mischkessel: Weide (langsam, gut zum Bauen), Zaubernuss und Mahagoni (der schnellste). Jeder braucht eine Bürste, die sich beim Fliegen abnutzt.",
+           "",
+           "EvilCraft baut seinen Besen aus Stiel, Bürste und Kappe und fliegt ihn mit Blut. Beide Mods sind seit Stufe 2 offen, ihre Besen kommen mit dem End. Kapitel &2Fliegende Besen&r."],
+          task_checkmark("Auf einem Besen geflogen"), "minecraft:wheat", ["s4"]),
 
     # ---- Stufe 5: Chaoswerk ----------------------------------------------------------------------
     quest("s5", 0, S5 + 1, "&c&lRüste dich für Stufe 5",

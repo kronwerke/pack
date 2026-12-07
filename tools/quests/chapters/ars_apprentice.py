@@ -846,7 +846,7 @@ quests = [
           description=[
               "Leg &e16 Quelljuwelblöcke&r auf Vorrat.",
               "",
-              "Relais tragen Quelle, Rituale ernten und schützen, Türme feuern, ein Motor treibt Create. Mit &6Stufe 3&r kommen das Erzmagier-Buch, Flug, Erwachen und die Roben. Weiter im Kapitel &dArs Nouveau: Meister&r.",
+              "Relais tragen Quelle, Rituale ernten und schützen, Türme feuern, ein Motor treibt Create. Mit &6Stufe 3&r kommen das Erzmagier-Buch, Erwachen und die Roben, mit &6Stufe 4&r das Ritual des Fliegens. Weiter im Kapitel &dArs Nouveau: Meister&r.",
               "",
               "&eKronwerke:&r Die Magie-Säule von Stufe 2 sind Manaperlen und Terrastahl aus Botania. Bring deine Quelljuwelen zu den Ingenieuren, sie brauchen sie für jeden Lohenbrenner.",
           ],

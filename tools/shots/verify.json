@@ -3,88 +3,88 @@
   -8,
   -8,
   428,
-  442
+  436
  ],
  "checks": [
   [
    "farms/wood_saw",
-   "execute in kronwerke:testworld unless block 24 64 33 create:linear_chassis"
+   "execute in kronwerke:testworld unless block 24 64 27 create:linear_chassis"
   ],
   [
    "farms/crops_harvester",
-   "execute in kronwerke:testworld unless block 40 64 33 create:linear_chassis"
+   "execute in kronwerke:testworld unless block 40 64 27 create:linear_chassis"
   ],
   [
    "create/water_wheel",
-   "execute in kronwerke:testworld unless data block 4 64 53 {Speed:0.0f}"
+   "execute in kronwerke:testworld unless data block 4 64 47 {Speed:0.0f}"
   ],
   [
    "create/water_wheel",
-   "execute in kronwerke:testworld if block 5 63 55 minecraft:water"
+   "execute in kronwerke:testworld if block 5 63 49 minecraft:water"
   ],
   [
    "create/windmill",
-   "execute in kronwerke:testworld unless block 23 74 55 create:white_sail"
+   "execute in kronwerke:testworld unless block 23 74 49 create:white_sail"
   ],
   [
    "create/washing",
-   "execute in kronwerke:testworld if block 84 64 54 create:belt"
+   "execute in kronwerke:testworld if block 84 64 48 create:belt"
   ],
   [
    "create/washing",
-   "execute in kronwerke:testworld if block 85 64 53 minecraft:water"
+   "execute in kronwerke:testworld if block 85 64 47 minecraft:water"
   ],
   [
    "create_brass/crushing_wheel",
-   "execute in kronwerke:testworld if block 226 65 53 create:crushing_wheel_controller"
+   "execute in kronwerke:testworld if block 226 65 47 create:crushing_wheel_controller"
   ],
   [
    "mekanism/dynamic_tank",
-   "execute in kronwerke:testworld if data block 20 65 107 inventory_id"
+   "execute in kronwerke:testworld if data block 20 65 101 inventory_id"
   ],
   [
    "mekanism_advanced/evap",
-   "execute in kronwerke:testworld if data block 200 66 107 inventory_id"
+   "execute in kronwerke:testworld if data block 200 66 101 inventory_id"
   ],
   [
    "mekanism_advanced/boiler",
-   "execute in kronwerke:testworld if data block 218 66 107 inventory_id"
+   "execute in kronwerke:testworld if data block 218 66 101 inventory_id"
   ],
   [
    "mekanism_advanced/turbine",
-   "execute in kronwerke:testworld if data block 235 66 107 inventory_id"
+   "execute in kronwerke:testworld if data block 235 66 101 inventory_id"
   ],
   [
    "mekanism_elite/induction_matrix",
-   "execute in kronwerke:testworld if data block 267 65 107 inventory_id"
+   "execute in kronwerke:testworld if data block 267 65 101 inventory_id"
   ],
   [
    "mekanism_elite/fusion",
-   "execute in kronwerke:testworld if data block 281 68 107 inventory_id"
+   "execute in kronwerke:testworld if data block 281 68 101 inventory_id"
   ],
   [
    "antimatter/sps",
-   "execute in kronwerke:testworld if data block 334 67 111 inventory_id"
+   "execute in kronwerke:testworld if data block 334 67 105 inventory_id"
   ],
   [
    "powah/reactor",
-   "execute in kronwerke:testworld if block 174 67 287 powah:reactor_starter"
+   "execute in kronwerke:testworld if block 174 67 281 powah:reactor_starter"
   ],
   [
    "ae2/cpu",
-   "execute in kronwerke:testworld if block 84 64 308 ae2:1k_crafting_storage[formed=true]"
+   "execute in kronwerke:testworld if block 84 64 302 ae2:1k_crafting_storage[formed=true]"
   ],
   [
    "ae2_advanced/bridge",
-   "execute in kronwerke:testworld if data block 110 65 307 inventory_id"
+   "execute in kronwerke:testworld if data block 110 65 301 inventory_id"
   ],
   [
    "storage/vault_big",
-   "execute in kronwerke:testworld if block 287 64 306 create:item_vault[large=true]"
+   "execute in kronwerke:testworld if block 287 64 300 create:item_vault[large=true]"
   ],
   [
    "list_dimensions/d_mining",
-   "execute in kronwerke:testworld if block 4 66 376 kronwerke:minenportal"
+   "execute in kronwerke:testworld if block 4 66 370 kronwerke:minenportal"
   ]
  ]
 }

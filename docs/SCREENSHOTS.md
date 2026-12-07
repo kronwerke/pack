@@ -116,7 +116,7 @@ Chapters without a list here (most of the stage 1 gap chapters from the first wa
 - mekanism/ore_line: the steel line from enrichment chamber to the obelisk chest
 - mekanism_ores/line2: chest, transporters, enrichment chamber, smelter, chest, cables
 - mekanism_ores/layout: the 3x line with all three transmitter types visible
-- mekanism_ores/tripling: purification chamber, crusher, enrichment chamber, smelter with separator and pump
+- mekanism_advanced/tripling: purification chamber, crusher, enrichment chamber, smelter with separator and pump
 - mekanism_ores/shards: the 4x line with injection chamber, two separators and chemical infuser
 - mekanism_ores/quintupling: the full eight machine ladder with gas tubes
 - mekanism_ores/full: a machine GUI with 8 speed and 8 energy upgrades
@@ -223,7 +223,7 @@ Chapters without a list here (most of the stage 1 gap chapters from the first wa
 - hexerei/blood: cauldron menu with the blood sigil
 - hexerei/sage_plate: burning sage plate with the smoke ring
 - hexerei/potion_brew: dipper dipping a candle into a potion
-- hexerei/willow_broom: flying on a broom, plus the broom menu
+- brooms/willow_broom: flying on a broom, plus the broom menu
 - hexerei/crow: crow on the shoulder, crow flute menu
 - hexerei/witch_house: a finished witch hut
 

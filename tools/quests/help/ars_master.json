@@ -281,30 +281,16 @@
  "stahlwerk": {
   "de": [
    "**Arcane Permanence gibt es auf diesem Server nicht:** Das Ritual ist in der Konfiguration von Ars Additions abgeschaltet, das Rezept fehlt. Chunks lädst du stattdessen mit FTB Chunks dauerhaft ({{tips/m_claim}}).",
-   "Alles andere aus der Liste öffnet mit Stufe 3 und hat eine eigene Quest in diesem Kapitel, etwa {{ars_master/ritual_flight}} oder {{ars_master/turrets}}."
+   "Alles andere aus der Liste öffnet mit Stufe 3 und hat eine eigene Quest in diesem Kapitel, etwa {{ars_epic/ritual_flight}} oder {{ars_master/turrets}}."
   ],
   "en": [
    "**Arcane Permanence does not exist on this server:** the ritual is switched off in the Ars Additions config, so the recipe is missing. Force load chunks with FTB Chunks instead ({{tips/m_claim}}).",
-   "Everything else in the list opens with stage 3 and has its own quest in this chapter, such as {{ars_master/ritual_flight}} or {{ars_master/turrets}}."
+   "Everything else in the list opens with stage 3 and has its own quest in this chapter, such as {{ars_epic/ritual_flight}} or {{ars_master/turrets}}."
   ],
   "sources": [
    "config/ars_additions-common.toml ([chunkloading] ritual_enabled = false)",
    "ars_additions jar: recipe/ritual/ritual_chunk_loading.json (condition ars_additions:config ritual_enabled); not in the recipe dump",
    "kubejs/data/kronwerke/chapters/stages/stage3.json"
-  ]
- },
- "ritual_flight": {
-  "de": [
-   "Das zweite Rezept von Ars Elemental ist billiger: Es braucht nur einen [[ars_nouveau:wilden_wing]] statt drei und eine Feder statt der Enderperle. Den [[ars_elemental:yellow_archwood_log]] liefern die goldenen Archwood-Bäume, die wie die anderen überall wachsen können.",
-   "Das Ritual zieht Quelle aus Gläsern in der Nähe, jedes Mal wenn es Flug gibt oder auffrischt. Stell genug Gläser oder ein Relais daneben, sonst fällst du."
-  ],
-  "en": [
-   "The second recipe from Ars Elemental is cheaper: it needs only one [[ars_nouveau:wilden_wing]] instead of three and a feather instead of the ender pearl. The [[ars_elemental:yellow_archwood_log]] comes from the golden archwood trees, which can grow anywhere like the others.",
-   "The ritual pulls source from jars nearby every time it grants or refreshes Flight. Put enough jars or a relay next to it, or you fall."
-  ],
-  "sources": [
-   "ars_nouveau:ritual_flight, ars_elemental:flight_alt",
-   "lang ars_nouveau.ritual_desc.ritual_flight, ars_elemental.page1.flashing_archwood"
   ]
  },
  "ritual_disintegration": {

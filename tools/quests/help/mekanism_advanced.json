@@ -148,6 +148,66 @@
    "srv/config/Mekanism/tools-materials-startup.toml (refined_obsidian*Armor, Toughness 5.0, KnockbackResistance 0.2)"
   ]
  },
+ "purification": {
+  "de": [
+   "Ein Gang dauert 200 Ticks und verbraucht dabei rund 200 mB Sauerstoff. Mit [[minecraft:flint]] im Chemikalien-Slot sind das 20 Stück pro Gang, für die 16 Klumpen aus Rohem Eisen also 160.",
+   "Den Fortschrittlichen Steuerschaltkreis baust du in {{mekanism_advanced/welcome}}, er braucht [[ae2:printed_silicon]] ({{ae2/silicon}}). Den Elektrolyseur für den Sauerstoff gibt es in {{mekanism_ores/separator}}."
+  ],
+  "en": [
+   "One pass takes 200 ticks and uses about 200 mB of oxygen. With [[minecraft:flint]] in the chemical slot that is 20 per pass, so 160 for the 16 clumps from raw iron.",
+   "You build the Advanced Control Circuit in {{mekanism_advanced/welcome}}, it needs [[ae2:printed_silicon]] ({{ae2/silicon}}). The electrolytic separator for the oxygen is in {{mekanism_ores/separator}}."
+  ],
+  "sources": [
+   "mekanism:processing/iron/clump/from_raw_ore (oxygen 1 per tick)",
+   "mekanism: TileEntityPurificationChamber (200 ticks)",
+   "mekanism:chemical_conversion/flint_to_oxygen (10 mB)",
+   "kronwerke:tech/advanced_control_circuit"
+  ]
+ },
+ "crush": {
+  "de": [
+   "Die [[create:crushing_wheel]] baust du in {{create_brass/crushing_wheel}}, sie sind Stufe 2. Den Zerkleinerer selbst gibt es in {{mekanism/crusher}}.",
+   "Für die 16 [[mekanism:dirty_dust_iron]] reichen 8 Rohes Eisen: Die Klärkammer macht daraus 16 Klumpen, der Zerkleinerer jeden zu einem Staub."
+  ],
+  "en": [
+   "You build the [[create:crushing_wheel]] in {{create_brass/crushing_wheel}}, they are stage 2. The crusher itself is in {{mekanism/crusher}}.",
+   "8 raw iron are enough for the 16 [[mekanism:dirty_dust_iron]]: the purification chamber makes 16 clumps from them, the crusher turns each into one dust."
+  ],
+  "sources": [
+   "kronwerke:tech/crusher",
+   "mekanism:processing/iron/dirty_dust/from_clump",
+   "mekanism:processing/iron/clump/from_raw_ore",
+   "kubejs/data/kronwerke/chapters/stages/stage2.json (create:crushing_wheel)"
+  ]
+ },
+ "clean": {
+  "de": [
+   "Die Aufgabe zählt jeden [[occultism:iron_dust]], auch Staub aus Rohem Eisen in der Kammer. Der Titel ist nur der gedachte Weg.",
+   "Hängt der Klärkammer der Sauerstoff, landet Rohes Erz schnell wieder in der Anreicherungskammer. Ein Logistischer Sortierer ({{mekanism_ores/sorter}}) mit Filter auf Rohes Erz hält beide Wege getrennt."
+  ],
+  "en": [
+   "The task counts any [[occultism:iron_dust]], dust from raw iron in the chamber too. The title is only the intended route.",
+   "When the purification chamber runs short of oxygen, raw ore easily ends up in the enrichment chamber again. A Logistical Sorter ({{mekanism_ores/sorter}}) filtering raw ore keeps both routes apart."
+  ],
+  "sources": [
+   "mekanism:processing/iron/dust/from_dirty_dust",
+   "mekanism:processing/iron/dust/from_raw_ore"
+  ]
+ },
+ "tripling": {
+  "de": [
+   "Für das Ziel von Stufe 3 zählt jeder Stahlbarren aus dem Tag c:ingots/steel. Die Menge wächst mit der Zahl aktiver Spieler, die echte Zahl zeigt dir der Obelisk ({{start_here/o_scale}}).",
+   "Die Stahlstraße hinter dem Schmelzer baust du in {{mekanism/ore_line}}. Einen Puffer für den Strom gibt der [[mekanism:basic_energy_cube]] ({{mekanism/cube}})."
+  ],
+  "en": [
+   "For the stage 3 goal every steel ingot of the tag c:ingots/steel counts. The amount grows with the number of active players, the obelisk shows the real number ({{start_here/o_scale}}).",
+   "You build the steel line behind the smelter in {{mekanism/ore_line}}. The [[mekanism:basic_energy_cube]] buffers the power ({{mekanism/cube}})."
+  ],
+  "sources": [
+   "config/kronwerke/goals.json (stage3 tech #c:ingots/steel base 4000, scale true)",
+   "mekanism:processing/osmium/clump/from_raw_ore"
+  ]
+ },
  "teleport_core": {
   "de": [
    "Auf Kronwerke ersetzen [[botania:mana_pearl]] die Enderperlen in den vier Ecken. Eine Manaperle ist eine Enderperle, die im Manapool 6 000 Mana aufnimmt, frag einen Botaniker oder bau dir einen Pool.",
@@ -316,11 +376,11 @@
  "adv_factory": {
   "de": [
    "An der Werkbank: [[mekanism:basic_purifying_factory]] in die Mitte, Infundierte Legierung in die Ecken, Fortschrittliche Steuerschaltkreise oben und unten, Osmium links und rechts. Die Einfache Fabrik selbst ist eine [[mekanism:purification_chamber]] mit dem Einfachen Installateur.",
-   "Wie die Klärkammer braucht sie Sauerstoff im Chemikalien-Slot. Wie die ganze Verdreifachung läuft, steht in {{mekanism_ores/tripling}}."
+   "Wie die Klärkammer braucht sie Sauerstoff im Chemikalien-Slot. Wie die ganze Verdreifachung läuft, steht in {{mekanism_advanced/tripling}}."
   ],
   "en": [
    "At the crafting table: [[mekanism:basic_purifying_factory]] in the middle, Infused Alloy in the corners, Advanced Control Circuits top and bottom, osmium left and right. The basic factory itself is a [[mekanism:purification_chamber]] with the Basic Tier Installer.",
-   "Like the Purification Chamber it needs oxygen in its chemical slot. The whole tripling line is in {{mekanism_ores/tripling}}."
+   "Like the Purification Chamber it needs oxygen in its chemical slot. The whole tripling line is in {{mekanism_advanced/tripling}}."
   ],
   "sources": [
    "mekanism:factory/advanced/purifying (ACA / IPI / ACA)",

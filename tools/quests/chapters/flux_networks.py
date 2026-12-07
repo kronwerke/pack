@@ -291,9 +291,9 @@ quests = [
     quest("charge_items", 7.5, 12, "&dTrag Werkzeug, das sich selbst lädt",
           subtitle="Nie wieder an die Ladestation.",
           description=[
-              "Alles mit FE-Speicher füllt sich am Körper von selbst: Mekanisms &6Energietablett&r, &6Atomzerleger&r und &6Freiläufer&r, die &6Drahtlose Konsole&r von AE2 im Schnellzugriff, Oritechs &6Jetpack&r auf dem Rücken.",
+              "Alles mit FE-Speicher füllt sich am Körper von selbst: Mekanisms &6Energietablett&r, &6Atomzerleger&r und &6Freiläufer&r, die &6Drahtlose Konsole&r von AE2 im Schnellzugriff, Oritechs &6Exo-Brustplatte&r am Körper.",
               "",
-              "Nicht geladen wird, was keinen Strom nimmt: Der Mekanism-Jetpack fliegt mit Wasserstoff, Create-Rückentanks mit Druckluft. Die bleiben an ihrer Füllstation.",
+              "Nicht geladen wird, was keinen Strom nimmt: Mekanisms Taucherflasche hält Sauerstoff, Create-Rückentanks halten Druckluft. Die bleiben an ihrer Füllstation.",
               "",
               "Ein Energietablett im Schnellzugriff ist der einfachste Test: Wenn seine Anzeige steigt, läuft das Laden.",
           ],
@@ -404,19 +404,6 @@ quests = [
           tasks=[task_checkmark("Reaktor speist das Netz")],
           rewards=[reward_table("s3_common"), reward_item("powah:uraninite", 8), reward_xp(10)],
           deps=["whole_base"], icon="powah:reactor_starter"),
-
-    quest("setup_jetpack", 8, 20, "&bLade den Jetpack von unterwegs",
-          subtitle="Oritech-Jetpack, voll, überall.",
-          description=[
-              "Der &6Jetpack&r von Oritech fasst &d100.000 FE&r, verbraucht &d128 FE/t&r unter Schub und lädt mit höchstens &d1.024 FE/t&r. Zieh ihn an, hak im Reiter &eDrahtloses Laden&r die &6Rüstung&r an, und der Controller zu Hause hält ihn voll, auch am anderen Ende der Karte.",
-              "",
-              "Ohne Controller ist eine Füllung nach etwa 40 Sekunden Schub leer. Mit Controller kommen im Flug 1.024 FE/t herein und 128 heraus, er wird also unterwegs voller statt leerer.",
-              "",
-              "Der &6Exo-Jetpack&r fasst 5 Millionen FE und lädt mit 10.000 FE/t, braucht aber die Kybernetik aus dem Kapitel &6Oritech&r. Das Laden läuft bei ihm genauso.",
-          ],
-          tasks=[task_item("oritech:jetpack", 1)],
-          rewards=[reward_table("s3_common"), reward_xp(10)],
-          deps=["whole_base"], icon="oritech:jetpack", optional=True),
 
     quest("setup_turbine", 8, 22, "&5Häng die Industrieturbine an",
           subtitle="Mekanism-Strom ins Netz.",

@@ -1294,7 +1294,7 @@ def _(b):
     b.b(3, 2, 5, "create:steam_engine[face=wall,facing=south,waterlogged=false]")
 
 
-@scene("mekanism_ores/tripling", w=10)
+@scene("mekanism_advanced/tripling", w=10)
 def _(b):
     # purification chamber, crusher, enrichment chamber and smelter side by side, each handing
     # on to the next; behind the purification chamber the separator with its oxygen tube, the
@@ -3264,7 +3264,7 @@ shelf("alfheim/corporea_index", ["botania:corporea_index"])
 shelf("alfheim/elementium_line", ["botania:elementium_ingot"])
 shelf("occultism/satchel", ["occultism:ritual_satchel_t1"])
 shelf("hexerei/blood", ["hexerei:blood_sigil", "hexerei:blood_bottle"])
-shelf("hexerei/willow_broom", ["hexerei:willow_broom"])
+shelf("brooms/willow_broom", ["hexerei:willow_broom"])
 shelf("hexerei/crow", ["hexerei:crow_flute"])
 shelf("industrial/transporters", ["industrialforegoing:item_transporter_type", "industrialforegoing:fluid_transporter_type"])
 shelf("logistics/counter", ["integrateddynamics:part_inventory_reader", "mekanism:ingot_steel"])

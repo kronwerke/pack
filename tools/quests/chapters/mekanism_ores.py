@@ -1,10 +1,11 @@
 """Mekanism ore processing as a ladder, one machine per quest in build order, like the ATM10
 Mekanism ore chapter: furnace (1x), enrichment chamber and energized smelter (2x, stage 2),
-electrolytic separator, pump, purification chamber, crusher, the pipes (3x, stage 3), chemical
+electrolytic separator, pump and the pipes that the 3x line of stage 3 will need, chemical
 infuser, brine and chlorine, chemical injection chamber (4x, stage 4), sulfur chain, dissolution
 chamber, washer, crystallizer (5x, stage 4), factories and upgrades, and how Create, the
-Metalworks foundry, the IE crusher and Oritech compare per stage. Stage 3 and 4 machines are
-only named; their quests check the stage 2 intermediates (clumps, dirty dust) or a checkmark.
+Metalworks foundry, the IE crusher and Oritech compare per stage. The purification chamber and
+the 3x line itself (clumps and dirty dust are stage 3) are quests of mekanism_advanced.py; this
+chapter builds what stands before them. Stage 4 machines are only named and checked off.
 Numbers come from the Mekanism recipe jsons, config/Mekanism/machine-usage.toml (Joules, FE =
 J / 2.5), tiers.toml and general.toml. Recipes follow kubejs/server_scripts/kronwerke/tech.js."""
 from ftbq import (chapter, quest, task_item, task_checkmark, reward_item, reward_table, reward_xp,
@@ -29,7 +30,7 @@ quests = [
               "",
               "Dieses Kapitel ist die Erzleiter von Mekanism: eine Maschine pro Quest, in der Reihenfolge, in der du sie baust. Ofen, dann Anreicherungskammer (2x), Klärkammer (3x), Injektionskammer (4x), Auflösungskammer (5x).",
               "",
-              "&eStufen:&r 2x geht sofort. 3x öffnet mit &6Stufe 3&r, 4x und 5x mit &6Stufe 4&r. Die Quests dieser Stufen stehen schon hier, damit du weißt, worauf du hinbaust, abhaken kannst du sie erst dann.",
+              "&eStufen:&r 2x geht sofort. 3x öffnet mit &6Stufe 3&r: Elektrolyseur, Pumpe und Leitungen baust du hier schon, die Klärkammer und die Dreifach-Straße selbst stehen im Kapitel &5Mekanism: Fortgeschritten&r. 4x und 5x öffnen mit &6Stufe 4&r. Ihre Quests stehen schon hier, damit du weißt, worauf du hinbaust, abhaken kannst du sie erst dann.",
               "",
               "Osmium, Infusionsanlage, Schaltkreise und Stahl: siehe Kapitel &5Mekanism&r. Hier geht es nur um die Straße.",
           ],
@@ -251,49 +252,6 @@ quests = [
           rewards=[reward_item("mekanism:basic_mechanical_pipe", 8), reward_xp(5)],
           deps=["separator"], icon="mekanism:electric_pump"),
 
-    quest("purification", 5, 9.5, "&d&lBau eine Klärkammer",
-          subtitle="Drei Klumpen aus einem Erz. Stufe 3.",
-          description=[
-              "&eRezept:&r eine &6Anreicherungskammer&r in die Mitte, Osmiumbarren links und rechts, &6Fortschrittliche Steuerschaltkreise&r oben und unten, Infundierte Legierung in die Ecken. Die Schaltkreise öffnen mit &6Stufe 3&r (Gedrucktes Silizium aus AE2), vorher geht hier nichts.",
-              "",
-              "&eWas herauskommt:&r Ein Erzblock gibt &e3 Klumpen&r, ein Rohes Erz &e2 Klumpen&r, ein Block aus Rohem Erz &e18&r. Dabei frisst sie rund &e1 mB Sauerstoff pro Tick&r und etwa &d80 FE/t&r, viermal so viel wie die Anreicherungskammer.",
-              "",
-              "Den Sauerstoff bringst du mit Druckschläuchen vom Elektrolyseur. Zum Testen tut es auch &6Feuerstein&r im Chemikalien-Slot: 10 mB pro Stück.",
-              "",
-              img(item_texture("mekanism:clump_iron"), 32, 32),
-              "",
-              "Die Aufgabe sind 16 Eisenklumpen. Die gibt es erst in Stufe 3, die Quest wartet so lange.",
-          ],
-          tasks=[task_item("mekanism:clump_iron", 16)],
-          rewards=[reward_item("minecraft:raw_iron", 32), reward_table("s2_common"), reward_xp(10)],
-          deps=["separator"], icon="mekanism:clump_iron", size=1.75, shape="hexagon"),
-
-    quest("crush", 7.5, 9.5, "&4Zerkleinere die Klumpen",
-          subtitle="Klumpen wird Dreckiger Staub.",
-          description=[
-              "Schick die &6Klumpen&r durch den &6Zerkleinerer&r. Jeder Klumpen wird ein &6Dreckiger Staub&r, eins zu eins, für etwa &d20 FE/t&r.",
-              "",
-              "&eRezept auf Kronwerke:&r Stahlgehäuse in die Mitte, links und rechts ein &6Mahlwerkrad&r von Create statt der Lavaeimer, Schaltkreise oben und unten, Redstone in die Ecken. Die Räder kommen aus den Mechanischen Handwerkseinheiten, zwei pro Rezept, siehe Kapitel Create: Messing.",
-              "",
-              "Der Zerkleinerer ist Stufe 2. Hast du ihn schon aus dem Kapitel Mekanism, stell ihn einfach hinter die Klärkammer.",
-          ],
-          tasks=[task_item("mekanism:dirty_dust_iron", 16)],
-          rewards=[reward_item("minecraft:raw_copper", 32), reward_xp(5)],
-          deps=["purification"], icon="mekanism:dirty_dust_iron"),
-
-    quest("clean", 10, 9.5, "&7Reinige den Staub und schmilz ihn",
-          subtitle="Anreicherungskammer, dann Schmelzer, wie gehabt.",
-          description=[
-              "&6Dreckiger Staub&r in die &6Anreicherungskammer&r: eins zu eins wird daraus sauberer &6Staub&r. Dann in den Schmelzer, Barren heraus.",
-              "",
-              "Die Dreifach-Straße ist also die Zweifach-Straße mit zwei Maschinen davor: &eKlärkammer, Zerkleinerer, Anreicherungskammer, Schmelzer&r. Kammer und Schmelzer von vorhin bleiben, wo sie sind.",
-              "",
-              "&cAchtung:&r Rohes Erz gehört jetzt vor die Klärkammer, nicht mehr in die Anreicherungskammer. Sonst verschenkst du einen Barren pro Erz.",
-          ],
-          tasks=[task_item("occultism:iron_dust", 48, title="Eisenstaub aus Dreckigem Staub")],
-          rewards=[reward_item("minecraft:raw_gold", 16), reward_item("mekanism:enriched_carbon", 16), reward_xp(5)],
-          deps=["crush"], icon="occultism:iron_dust"),
-
     quest("layout", 2.5, 11.75, "&eVerlege die Leitungen",
           subtitle="Transporter, Druckschläuche, Rohrleitungen.",
           description=[
@@ -304,25 +262,12 @@ quests = [
               "&eDurchsatz der einfachen Stufe:&r Transporter 1 Gegenstand pro halbe Sekunde, Druckschlauch 750 mB/t, Rohrleitung 250 mB/t. Das reicht für Einzelmaschinen; Fabriken wollen später die fortschrittliche Stufe.",
               "",
               "&eTipp:&r Leitungen verbinden sich mit allem Passenden daneben. Mit dem Konfigurator färbst du Transporter oder stellst eine Seite auf &eKeine&r, dann bleiben zwei Straßen getrennt.",
+              "",
+              "&eWeiter in Stufe 3:&r Klärkammer, Zerkleinerer und die laufende Dreifach-Straße findest du im Kapitel &5Mekanism: Fortgeschritten&r.",
           ],
           tasks=[task_item("mekanism:basic_pressurized_tube", 16), task_item("mekanism:basic_universal_cable", 16)],
           rewards=[reward_item("mekanism:basic_logistical_transporter", 16), reward_table("s2_common"), reward_xp(5)],
           deps=["pump"], icon="mekanism:basic_pressurized_tube"),
-
-    quest("tripling", 12.5, 9.5, "&d&lLass die Dreifach-Straße laufen",
-          subtitle="Drei Barren aus einem Erz.",
-          description=[
-              "Füttere die Straße mit allem, was du findest: &6Eisen, Kupfer, Gold, Osmium, Zinn, Blei, Uran&r. Zum Beweis 32 Osmiumklumpen und 16 Zinnklumpen.",
-              "",
-              "Wenn die Klärkammer stehen bleibt, fehlt fast immer Sauerstoff oder Strom: 80 FE/t für die Kammer, dazu Elektrolyseur, Pumpe und drei Maschinen dahinter. Ein Einfacher Energie-Würfel als Puffer und ein zweiter Wärmegenerator helfen.",
-              "",
-              "&eKronwerke:&r Für das Ziel von Stufe 3 (4 000 Stahlbarren) ist das die Eisenquelle. Stell die Stahlstraße direkt dahinter.",
-              "",
-              "&eNächste Stufe:&r 4x braucht die Chemische Injektionskammer mit Elitären Steuerschaltkreisen aus Stufe 4. Bis dahin ist 3x das Beste, was Mekanism kann.",
-          ],
-          tasks=[task_item("mekanism:clump_osmium", 32), task_item("mekanism:clump_tin", 16)],
-          rewards=[reward_item("minecraft:raw_iron", 64), reward_table("s2_uncommon"), reward_xp(15)],
-          deps=["clean", "layout"], icon="mekanism:clump_osmium", size=1.75, shape="gear"),
 
     # ---- 4x: Injizieren -------------------------------------------------------------
     quest("infuser", 0, 15.5, "&bBau einen Chemischen Injektor",
@@ -338,7 +283,7 @@ quests = [
           ],
           tasks=[task_item("mekanism:chemical_infuser", 1)],
           rewards=[reward_item("mekanism:basic_chemical_tank", 2), reward_xp(5)],
-          deps=["tripling"], icon="mekanism:chemical_infuser"),
+          deps=["layout"], icon="mekanism:chemical_infuser"),
 
     quest("chlorine", 2.5, 15.5, "&aMach Chlor aus Sole",
           subtitle="Salz, Oxidierer, zweiter Elektrolyseur.",

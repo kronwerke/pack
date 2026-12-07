@@ -141,6 +141,14 @@ One crafted item per pillar in stages 1 to 3, registered in `kubejs/startup_scri
 
 Draconium ore only generates in the End: the overworld and Nether ore features are switched off in `kubejs/data/draconicevolution/neoforge/biome_modifier/`. Otherwise stage 4's draconium could be mined and smelted on day one.
 
+### Things nothing gave
+
+Found with the crafting trees of Kronwerke Core (`tools/trees`): items that no recipe, loot table, world generation or code of their mod gives in this pack. The script is `kubejs/server_scripts/kronwerke/holes.js`.
+
+| Recipe | Change | Why |
+| --- | --- | --- |
+| `kronwerke:holes/tremblecrust` | new: stonecutting `undergarden:depthrock` to `undergarden:tremblecrust` | The Undergarden 0.9.6 registers tremblecrust with its bricks, slabs, stairs, walls, button and plate, but neither its world generation nor a structure places the stone. Depthrock is the stone of the same dimension. |
+
 ### One of each material
 
 Almost Unified (pack 0.24.52) makes every recipe give and take one item per material and form: one lead ingot, one steel dust, one copper plate. 82 tags are unified, 164 items give way; they stay in the game for what already lies in a chest, but no recipe makes them and the recipe viewer hides them.

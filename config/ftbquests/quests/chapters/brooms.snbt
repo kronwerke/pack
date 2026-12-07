@@ -1,0 +1,597 @@
+{
+	id: "7B59E1CAF466EABD"
+	filename: "brooms"
+	icon: {
+		id: "hexerei:willow_broom"
+		count: 1
+	}
+	group: "13203A1312E25E36"
+	order_index: 72
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "577687BC3F3B4301"
+			x: 0.25d
+			y: 3.01d
+			icon: {
+				id: "minecraft:feather"
+				count: 1
+			}
+			size: 1.5d
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "7CD44F314D9679A5"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1E5FFABEC45CD00E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "168582899059FF96"
+			x: 3.5d
+			y: 7.16d
+			icon: {
+				id: "hexerei:broom_brush"
+				count: 1
+			}
+			hide_dependency_lines: true
+			dependencies: [
+				"577687BC3F3B4301"
+			]
+			tasks: [
+				{
+					id: "538BAAD388ED046F"
+					type: "item"
+					item: {
+						id: "hexerei:broom_brush"
+						count: 1
+					}
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "7AFEB8F31E5F1003"
+					type: "item"
+					item: {
+						id: "minecraft:wheat"
+						count: 1
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "1D2D83434936148F"
+			x: 5.5d
+			y: 7.16d
+			icon: {
+				id: "hexerei:willow_broom"
+				count: 1
+			}
+			size: 2.0d
+			shape: "diamond"
+			hide_dependent_lines: true
+			dependencies: [
+				"168582899059FF96"
+			]
+			tasks: [
+				{
+					id: "51D942EEE961208B"
+					type: "item"
+					item: {
+						id: "hexerei:willow_broom"
+						count: 1
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "6B1E842CA67A7A86"
+					type: "loot"
+					table_id: 2331452980220016310L
+				}
+				{
+					id: "7951E15D7F63676C"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "652A070811ED81BA"
+			x: 8.3d
+			y: 4.16d
+			icon: {
+				id: "hexerei:herb_enhanced_broom_brush"
+				count: 1
+			}
+			optional: true
+			dependencies: [
+				"1D2D83434936148F"
+			]
+			tasks: [
+				{
+					id: "7C9ECE8BF44D0B0D"
+					type: "item"
+					item: {
+						id: "hexerei:herb_enhanced_broom_brush"
+						count: 1
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "71D0D57E0E6A51AE"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "2BB194F52E8E2BA1"
+			x: 10.7d
+			y: 4.16d
+			icon: {
+				id: "hexerei:moon_dust_brush"
+				count: 1
+			}
+			optional: true
+			dependencies: [
+				"652A070811ED81BA"
+			]
+			tasks: [
+				{
+					id: "672D0B3DAAE6EE91"
+					type: "item"
+					item: {
+						id: "hexerei:moon_dust_brush"
+						count: 1
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "3F9EA5F7B8359AA6"
+					type: "item"
+					item: {
+						id: "minecraft:redstone"
+						count: 1
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "3983E96439ED7BE0"
+			x: 8.3d
+			y: 5.66d
+			icon: {
+				id: "hexerei:witch_hazel_broom"
+				count: 1
+			}
+			optional: true
+			dependencies: [
+				"1D2D83434936148F"
+			]
+			tasks: [
+				{
+					id: "537923E0FDC29784"
+					type: "item"
+					item: {
+						id: "hexerei:witch_hazel_broom"
+						count: 1
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "6E3B6A6D870CDC8E"
+					type: "item"
+					item: {
+						id: "minecraft:diamond"
+						count: 1
+					}
+					count: 1
+				}
+			]
+		}
+		{
+			id: "5560D57B59DE79D9"
+			x: 8.3d
+			y: 10.41d
+			icon: {
+				id: "hexerei:mahogany_broom"
+				count: 1
+			}
+			size: 1.5d
+			shape: "diamond"
+			dependencies: [
+				"1D2D83434936148F"
+			]
+			tasks: [
+				{
+					id: "1FC3C2811BDEFDC6"
+					type: "item"
+					item: {
+						id: "hexerei:mahogany_broom"
+						count: 1
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "1C0A8CD57FE95F07"
+					type: "loot"
+					table_id: 4738617146227273058L
+				}
+				{
+					id: "5756A7A0AD77800A"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "3E997521EE862837"
+			x: 10.7d
+			y: 10.41d
+			icon: {
+				id: "hexerei:broom_netherite_tip"
+				count: 1
+			}
+			optional: true
+			dependencies: [
+				"5560D57B59DE79D9"
+			]
+			tasks: [
+				{
+					id: "14E405E4DBA0B554"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1D5AF61D5E4755AD"
+					type: "item"
+					item: {
+						id: "minecraft:prismarine_shard"
+						count: 1
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "7208C07837C124B8"
+			x: 8.3d
+			y: 7.16d
+			icon: {
+				id: "hexerei:small_satchel"
+				count: 1
+			}
+			optional: true
+			dependencies: [
+				"1D2D83434936148F"
+			]
+			tasks: [
+				{
+					id: "7C21847F17ABD00E"
+					type: "item"
+					item: {
+						id: "hexerei:small_satchel"
+						count: 1
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "3D3FF5133777F606"
+					type: "item"
+					item: {
+						id: "minecraft:leather"
+						count: 1
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "451D75582222580B"
+			x: 10.3d
+			y: 5.81d
+			icon: {
+				id: "hexerei:large_satchel"
+				count: 1
+			}
+			optional: true
+			hide_dependency_lines: true
+			dependencies: [
+				"7208C07837C124B8"
+			]
+			tasks: [
+				{
+					id: "172A5E5B33CF5274"
+					type: "item"
+					item: {
+						id: "hexerei:large_satchel"
+						count: 1
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "181C5199071039EC"
+					type: "item"
+					item: {
+						id: "minecraft:leather"
+						count: 1
+					}
+					count: 8
+				}
+				{
+					id: "7F33490E2BB8476C"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+		}
+		{
+			id: "5B278ABD77FFCBBD"
+			x: 10.3d
+			y: 7.16d
+			icon: {
+				id: "hexerei:replacer_satchel"
+				count: 1
+			}
+			optional: true
+			hide_dependency_lines: true
+			dependencies: [
+				"7208C07837C124B8"
+			]
+			tasks: [
+				{
+					id: "4D3B98314E4DEC80"
+					type: "item"
+					item: {
+						id: "hexerei:replacer_satchel"
+						count: 1
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "2B7F031AAA5A47F5"
+					type: "item"
+					item: {
+						id: "hexerei:broom_brush"
+						count: 1
+					}
+					count: 2
+				}
+				{
+					id: "62BDCD681D44395D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "409E05FDE3EFB574"
+			x: 10.3d
+			y: 8.51d
+			icon: {
+				id: "hexerei:ender_satchel"
+				count: 1
+			}
+			optional: true
+			hide_dependency_lines: true
+			dependencies: [
+				"7208C07837C124B8"
+			]
+			tasks: [
+				{
+					id: "6F3FDBB9B161EF53"
+					type: "item"
+					item: {
+						id: "hexerei:ender_satchel"
+						count: 1
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "1C713877D3FADA5C"
+					type: "item"
+					item: {
+						id: "minecraft:obsidian"
+						count: 1
+					}
+					count: 6
+				}
+				{
+					id: "237A806BDB51646E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "2912436EB6CDA895"
+			x: 11.65d
+			y: 5.81d
+			icon: {
+				id: "hexerei:broom_seat"
+				count: 1
+			}
+			optional: true
+			hide_dependency_lines: true
+			dependencies: [
+				"7208C07837C124B8"
+			]
+			tasks: [
+				{
+					id: "1A316EA7AAEC7836"
+					type: "item"
+					item: {
+						id: "hexerei:broom_seat"
+						count: 1
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "52125E4ABAC0DF8B"
+					type: "item"
+					item: {
+						id: "minecraft:white_wool"
+						count: 1
+					}
+					count: 8
+				}
+				{
+					id: "1972EDAB24C929C8"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+		}
+		{
+			id: "3D6BE45682B68228"
+			x: 8.3d
+			y: 8.66d
+			icon: {
+				id: "hexerei:broom_whistle"
+				count: 1
+			}
+			optional: true
+			dependencies: [
+				"1D2D83434936148F"
+			]
+			tasks: [
+				{
+					id: "4AE6451F0DFD88AC"
+					type: "item"
+					item: {
+						id: "hexerei:broom_whistle"
+						count: 1
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "187E38A119C9E520"
+					type: "item"
+					item: {
+						id: "minecraft:bamboo"
+						count: 1
+					}
+					count: 8
+				}
+				{
+					id: "683A16BC363362CF"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+		}
+		{
+			id: "43D69255C43AA90A"
+			x: 0.0d
+			y: 14.26d
+			icon: {
+				id: "evilcraft:broom"
+				count: 1
+			}
+			optional: true
+			hide_dependency_lines: true
+			dependencies: [
+				"577687BC3F3B4301"
+			]
+			tasks: [
+				{
+					id: "41ED524A583DFAAF"
+					type: "item"
+					item: {
+						id: "evilcraft:broom"
+						count: 1
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "2CD3194376602432"
+					type: "loot"
+					table_id: 2331452980220016310L
+				}
+				{
+					id: "77B10CEA66EEE3BF"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+		}
+	]
+	images: [
+		{
+			id: "4F9D566490B48CEB"
+			image: "kronwerke:textures/quests/brooms/title.png"
+			x: 6.08d
+			y: 0.0d
+			width: 13.16d
+			height: 2.52d
+			rotation: 0.0d
+			order: 1
+		}
+		{
+			id: "26CA9ED14D1C7D93"
+			image: "kronwerke:textures/quests/brooms/stage.png"
+			x: 16.259999999999998d
+			y: 0.985d
+			width: 6.0d
+			height: 0.55d
+			rotation: 0.0d
+			order: 1
+		}
+		{
+			id: "26B39493F549CB17"
+			image: "kronwerke:textures/quests/brooms/hexerei.png"
+			x: 4.285d
+			y: 2.71d
+			width: 2.57d
+			height: 0.9d
+			rotation: 0.0d
+			order: 1
+		}
+		{
+			id: "2FB30CB8C846B079"
+			image: "kronwerke:textures/quests/brooms/evilcraft.png"
+			x: 1.11d
+			y: 12.809999999999999d
+			width: 3.22d
+			height: 0.9d
+			rotation: 0.0d
+			order: 1
+		}
+	]
+}

@@ -200,11 +200,11 @@
  "undead_tree": {
   "de": [
    "Den [[minecraft:dead_bush]] musst du nicht schneiden: Jeder Tote Busch aus Wüste oder Tafelbergen geht genauso. Entrindete Undead Logs geben in der [[create:mechanical_saw]] 6 Planken statt 4.",
-   "Die Dark Sticks brauchst du für {{evilcraft/vein_sword}}, {{evilcraft/broom}}, {{evilcraft/kineticator}} und die Gemstone Torch."
+   "Die Dark Sticks brauchst du für {{evilcraft/vein_sword}}, {{brooms/evil_broom}}, {{evilcraft/kineticator}} und die Gemstone Torch."
   ],
   "en": [
    "You do not have to cut the [[minecraft:dead_bush]] yourself: any dead bush from a desert or badlands works the same. Stripped Undead Logs give 6 planks instead of 4 in the [[create:mechanical_saw]].",
-   "You need the Dark Sticks for {{evilcraft/vein_sword}}, {{evilcraft/broom}}, {{evilcraft/kineticator}} and the Gemstone Torch."
+   "You need the Dark Sticks for {{evilcraft/vein_sword}}, {{brooms/evil_broom}}, {{evilcraft/kineticator}} and the Gemstone Torch."
   ],
   "sources": [
    "evilcraft:blood_infuser/base/undead_sapling (minecraft:dead_bush)",
@@ -223,22 +223,6 @@
   "sources": [
    "evilcraft:crafting/vein_sword (looting 2)",
    "/home/claude/kw/srv/config/evilcraft-common.toml (vein_sword extractionBoost 2.0, durability 32; blood_extractor 5 to 40 per HP)"
-  ]
- },
- "broom": {
-  "de": [
-   "Der Besen verbraucht **1 mB pro Tick**, ein Eimer reicht also für 50 Sekunden Flug. In EMI gibt es 40 Rezepte für Teile: Netherrack, Obsidian, Honigblöcke, Smaragde, Heuballen, Knochen, Köpfe und mehr, jedes gibt andere Werte.",
-   "Modifikatoren, die du später daraufcraftest, lassen sich nicht mehr entfernen. Gefundene Besen liegen mit 15 Prozent in Verliesen, Minenschächten, Festungsbibliotheken und Endstädten."
-  ],
-  "en": [
-   "The broom uses **1 mB per tick**, so a bucket lasts 50 seconds of flight. EMI shows 40 recipes for parts: netherrack, obsidian, honey blocks, emeralds, hay bales, bones, heads and more, each giving other stats.",
-   "Modifiers you craft onto it later can never be removed. Found brooms sit in 15 percent of dungeon, mineshaft, stronghold library and end city chests."
-  ],
-  "sources": [
-   "/home/claude/kw/srv/config/evilcraft-common.toml (broom bloodUsage 1)",
-   "helpq.py item evilcraft:broom_part (40 recipes)",
-   "evilcraft jar: assets/evilcraft/lang/en_us.json (info_book broom.modifiers.text.intro)",
-   "evilcraft jar: data/evilcraft/loot_modifiers/inject_broom.json (chance 0.15)"
   ]
  },
  "spiked_plate": {

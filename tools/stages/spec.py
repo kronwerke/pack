@@ -16,7 +16,7 @@ Stage 1 means open from the start. Anything no rule matches is stage 1.
 DIMENSIONS = {
     2: ["minecraft:the_nether", "aether:the_aether"],
     3: ["undergarden:undergarden", "deeperdarker:otherside"],
-    4: ["minecraft:the_end", "eternal_starlight:starlight", "mahoutsukai:reality_marble"],
+    4: ["minecraft:the_end", "mahoutsukai:reality_marble"],
 }
 
 RULES = [
@@ -34,7 +34,7 @@ RULES = [
         "create:elevator_pulley", "create:mechanical_roller", "create:potato_cannon", "create:extendo_grip", "create:wand_of_symmetry",
         "create:peculiar_bell", "create:haunted_bell", "create:content_observer", "create:stockpile_switch",
         "create:nixie_tube", "create:pulse_extender", "create:pulse_repeater", "create:pulse_timer",
-        "@create_enchantment_industry", "@create_connected", "@create_jetpack", "@create_dragons_plus",
+        "@create_enchantment_industry", "@create_connected", "@create_dragons_plus",
         "@railways", "@createaddition", "@powergrid", "@create_mechanical_spawner", "@createdieselgenerators",
     ]),
     (3, [
@@ -79,12 +79,16 @@ RULES = [
     (5, [
         "mekanism:pellet_antimatter", "mekanism:antiprotonic_nucleosynthesizer", "mekanism:sps_casing", "mekanism:sps_port",
         "mekanism:pellet_plutonium", "mekanism:supercharged_coil",
-        "re:^mekanismgenerators:(fission_|control_rod_assembly)",
         "mekmm:replicator", "mekmm:fluid_replicator", "mekmm:chemical_replicator", "mekmm:uu_matter",
         "re:^mekmm:.*replicating_factory$", "mekmm:large_antiprotonic_nucleosynthesizer",
     ]),
     # mekmm's silver ore generates in the overworld; its raw materials stay usable
     (1, ["re:^mekmm:(silver_ore|deepslate_silver_ore|raw_silver|block_raw_silver)$"]),
+    # Mekanism's fission reactor is in no stage: every player unlocks it for themselves with the mechanic's master's
+    # letter (Kronwerke Core, npc/village/locks.json, mechanic_reactors). Its ports and control rods need elite
+    # circuits and its fuel the isotopic centrifuge, so a master builds it from stage 4 on, a stage before everybody
+    # could; the antimatter of stage 5 (SPS) stays where it is.
+    (1, ["re:^mekanismgenerators:(fission_|control_rod_assembly)"]),
 
     # ---------------------------------------------------------------- Immersive Engineering
     (2, ["@immersiveengineering"]),
@@ -238,10 +242,12 @@ RULES = [
         "occultism:dimensional_matrix", "occultism:dimensional_mineshaft", "occultism:miner_djinni_ores",
         "occultism:miner_afrit_deeps", "occultism:miner_marid_master", "occultism:ritual_satchel_t2", "occultism:infused_pickaxe",
                 "@theurgy", "@eidolon_repraised", "@malum", "@undergarden",
-        "forbidden_arcanus:hephaestus_forge_tier_3", "reliquary:alkahestry_tome", "reliquary:rending_gale",
+        "forbidden_arcanus:hephaestus_forge_tier_3", "reliquary:alkahestry_tome",
         "reliquary:emperor_chalice", "reliquary:infernal_chalice", "reliquary:midas_touchstone",
     ]),
-    (4, ["@eternal_starlight", "@mahoutsukai", "forbidden_arcanus:hephaestus_forge_tier_4", "forbidden_arcanus:hephaestus_forge_tier_5",
+    # Eternal Starlight is in no stage: every player unlocks it for themselves at the end of the sorceress's
+    # questline (Kronwerke Core, npc/village/locks.json: the dimension and every item of the mod).
+    (4, ["@mahoutsukai", "forbidden_arcanus:hephaestus_forge_tier_4", "forbidden_arcanus:hephaestus_forge_tier_5",
          "re:^forbidden_arcanus:draco_arcanus_"]),
 
     # Nature's Aura: the altar and infused iron from day one, the sky and the depths later
@@ -316,7 +322,7 @@ RULES = [
          "nuclear_radiation:guide_book", "pneumaticcraft:manual_compressor", "powah:book", "rftoolsbase:manual",
          "theurgy:the_hermetica_icon", "occultism:dictionary_of_spirits", "occultism:dictionary_of_spirits_icon"]),
     # Items whose recipes need a later stage than their mod: the tooltip should say so.
-    (2, ["pylons:harvester_pylon", "mysticalagriculture:tinkering_table"]),
+    (2, ["mysticalagriculture:tinkering_table"]),
     (2, ["occultism:spirit_attuned_gem"]),
     (3, ["mekanism:atomic_disassembler", "mekanism:osmium_compressor", "mekanism:teleporter_frame",
          "re:^mekanism:thermal_evaporation_", "mekanism:boiler_valve", "mekanism:painting_machine", "mekanism:flamethrower"]),
@@ -324,6 +330,15 @@ RULES = [
          "mekanism:induction_casing", "mekanism:induction_port", "mekanism:dust_lithium", "mekanism:dimensional_stabilizer",
          "mekanism:pigment_mixer", "mekanism:modification_station", "mekmm:presser", "mekmm:planting_station", "mekmm:ambient_gas_collector"]),
     (4, ["@create_jetpack", "mekanism:hdpe_elytra", "re:^cabletiers:.*mega_"]),
+    # flight comes with the End in stage 4 (docs/STAGES.md), whatever the jetpack is built from: Mekanism's two jetpacks,
+    # Oritech's jetpacks and boosted elytras, Ars Nouveau's ritual of flight
+    (4, ["mekanism:jetpack", "mekanism:jetpack_armored", "oritech:jetpack", "oritech:exo_jetpack", "oritech:jetpack_elytra",
+         "oritech:jetpack_exo_elytra", "ars_nouveau:ritual_flight"]),
+    # the same for what is ridden through the air: Hexerei's brooms with the parts that only a broom takes (brushes,
+    # tips, seat, satchels, keychain, whistle, stands), EvilCraft's broom and its parts, Reliquary's Rending Gale
+    (4, ["re:^hexerei:.*_broom(_stand)?$", "re:^hexerei:(wet_)?(herb_enhanced_broom|moon_dust|broom|broom_thruster)_brush$",
+         "re:^hexerei:broom_", "re:^hexerei:(small|medium|large|ender|replacer)_satchel$",
+         "evilcraft:broom", "evilcraft:broom_part", "reliquary:rending_gale"]),
     # The large wind generator makes more than the nitro reactor and the fusion reactor together.
     (5, ["mekmm:large_wind_generator"]),
     # Azure ore only generates in end stone.
@@ -334,7 +349,7 @@ RULES = [
     (2, [
         "create:adjustable_chain_gearshift", "create:attribute_filter", "create:controls",
         "create:crafter_slot_cover", "create:factory_gauge", "create:flywheel", "create:railway_casing",
-        "create:schedule", "functionalstorage:storage_controller", "sophisticatedbackpacks:xp_pump_upgrade"
+        "create:schedule", "sophisticatedbackpacks:xp_pump_upgrade"
     ]),
     (3, [
         "hostilenetworks:fab_directive", "immersiveengineering:buzzsaw",
@@ -387,6 +402,69 @@ RULES = [
         "mekanism:qio_drive_time_dilating", "mekanism:reprocessed_fissile_fragment",
         "mekmm:wireless_transmission_station"
     ]),
+    # Checked with the crafting trees of Kronwerke Core (tools/trees, 2026-12-04): items that can only be made at a
+    # later stage than the one they were listed for move to that stage, unless the material that holds them back
+    # fits the earlier stage better.
+    # HDPE is made from stage 2 machines (the reaction chamber and the enrichment chamber); everything else that needs
+    # it is stage 4 anyway, so it opens with Mekanism and Mekanism Additions' plastic blocks with it.
+    (2, ["mekanism:hdpe_sheet", "mekanism:hdpe_rod", "mekanism:hdpe_stick"]),
+    # aqua and dark red come only from the pigment mixer
+    (4, ["re:^mekanismadditions:(aqua|dark_red)_"]),
+    # the 3x ore line needs the purification chamber (stage 3), so its clumps and the dirty dusts that only come from
+    # them open with it, and the quests of the 3x line stand in the stage 3 chapter; the 4x line needs the injection
+    # chamber, the 5x the crystallizer (both stage 4)
+    (3, ["re:^mekanism:clump_", "mekanism:dirty_dust_lead", "mekanism:dirty_dust_tin", "mekanism:dust_obsidian"]),
+    (4, ["re:^mekanism:(shard|crystal)_", "mekmm:shard_silver", "mekmm:crystal_silver"]),
+    # a fluid is locked with its bucket: these fluids are only made with the machines of a later stage
+    (3, ["mekanism:lithium_bucket", "mekanism:steam_bucket", "createdieselgenerators:diesel_bucket",
+         "createdieselgenerators:gasoline_bucket", "create_dragons_plus:dragon_breath_bucket",
+         "create_enchantment_industry:infused_dragon_breath_bucket", "productivemetalworks:molten_enderium_bucket",
+         "productivemetalworks:molten_platinum_bucket"]),
+    (4, ["mekanism:hydrofluoric_acid_bucket", "mekanism:uranium_hexafluoride_bucket", "mekanismgenerators:deuterium_bucket",
+         "mekanismgenerators:tritium_bucket", "productivemetalworks:molten_iridium_bucket"]),
+    # Immersive Engineering: what only its engineering block machines make (squeezer, fermenter, mixer, bottling
+    # machine, refinery, sawmill, metal press, sample drill) belongs to stage 3 with them
+    (3, [
+        "immersiveengineering:dust_hop_graphite", "immersiveengineering:plate_hop_graphite", "immersiveengineering:graphite_electrode",
+        "immersiveengineering:dust_saltpeter", "immersiveengineering:dust_wood", "immersiveengineering:dust_sulfur",
+        "immersiveengineering:plantoil_bucket", "immersiveengineering:ethanol_bucket", "immersiveengineering:biodiesel_bucket",
+        "immersiveengineering:acetaldehyde_bucket", "immersiveengineering:phenolic_resin_bucket", "immersiveengineering:duroplast",
+        "immersiveengineering:plate_duroplast", "immersiveengineering:fiberboard", "immersiveengineering:concrete_bucket",
+        "immersiveengineering:concrete_reinforced", "immersiveengineering:concrete_reinforced_tile",
+        "immersiveengineering:slab_concrete_reinforced", "immersiveengineering:slab_concrete_reinforced_tile",
+        "immersiveengineering:circuit_board", "immersiveengineering:reinforced_window", "immersiveengineering:speedloader",
+        "immersiveengineering:toolupgrade_skyhook_insulation", "immersiveengineering:capacitor_hv",
+        "immersiveengineering:fluorescent_tube", "immersiveengineering:coresample",
+    ]),
+    # Ars: the armors of Ars Technica are made from Ars Nouveau's battlemage and arcanist armor (stage 3) and the
+    # sorcerer's (stage 4); the greater foci of Ars Elemental and the warp index need stage 3 rituals
+    (3, ["re:^ars_technica:(machinaguard|technomancer)_", "ars_technica:mark_of_technomancy",
+         "re:^ars_elemental:(?!lesser_).*_focus$", "ars_additions:warp_index", "ars_additions:stabilized_warp_index"]),
+    (4, ["re:^ars_technica:artificer_"]),
+    # the warden's tools go with its armor and the template that makes them
+    (4, ["re:^deeperdarker:warden_(axe|hoe|pickaxe|shovel|sword)$"]),
+    # Botania: the three rings only come from the dice of fate, the dandelifeon needs gaia spirits
+    (4, ["botania:ring_of_thor", "botania:ring_of_loki", "botania:ring_of_odin", "botania:dandelifeon"]),
+    # Occultism: the chalks of the afrit and marid rituals need what those rituals give
+    (3, ["re:^occultism:chalk_(black|blue|cyan|magenta|red)(_impure)?$", "occultism:chalk_rainbow", "occultism:chalk_void"]),
+    # Productive Bees: the draconic line starts with a bee of a later stage
+    (3, ["productivebees:draconic_dust", "productivebees:draconic_chunk", "productivebees:inactive_dragon_egg",
+         "productivebees:heated_centrifuge"]),
+    (4, ["productivebees:dragon_egg_hive", "forbidden_arcanus:arcane_dragon_egg", "theurgy:alchemical_sulfur_dragon_egg",
+         "theurgy:alchemical_sulfur_iridium", "re:^malum:(fractured_)?cobalt_(impetus|node)$", "mekmm:empty_crystal", "mekmm:reflector",
+         "re:^forbidden_arcanus:tyr_", "rftoolsbase:dimensionalshard_end", "justdirethings:raw_coal_t4_ore"]),
+    # Mystical Agriculture: soulium seeds are infused with imperium essence
+    (4, ["mysticalagriculture:soulium_seeds", "mysticalagriculture:soulium_essence"]),
+    (5, ["mekmm:author_doll", "mekmm:modeler_doll"]),
+    # Nature's Aura: both need the sky ingot
+    (3, ["naturesaura:auto_crafter", "naturesaura:conversion_catalyst"]),
+    (3, ["hostilenetworks:prediction", "create_connected:fan_ending_catalyst_dragons_breath", "create_enchantment_industry:brass_bookshelf",
+         "justdirethings:upgrade_lingering", "pneumaticcraft:empty_spawner"]),
+
+    # The wither belongs to the Nether: its skull cannot be set down before stage 2, so it cannot be built from skulls
+    # that the wandering trader or overworld chests hand out early; the star goes with it.
+    (2, ["minecraft:wither_skeleton_skull", "minecraft:nether_star"]),
+
     # ---------------------------------------------------------------- Milestones (kubejs/startup_scripts/milestones.js)
     (2, ["kronwerke:brass_heart", "kronwerke:rune_core"]),
     (3, ["kronwerke:steel_core", "kronwerke:elven_star"]),

@@ -75,7 +75,7 @@ def requirement(name, hours=None, lines=None):
     return cid, [meta] + out
 
 
-def base(name, kind, anchor, x, y, w, h, req=None, opacity=1.0, parallax=None, anchor_el=None, ident=None, overlay='false', fade=None):
+def base(name, kind, anchor, x, y, w, h, req=None, opacity=1.0, parallax=None, anchor_el=None, ident=None, overlay='false', fade=None, top=None):
     cid, lines = req if req else requirement(name)
     p = [('element_type', kind), ('instance_identifier', ident or uid(name)),
          ('appearance_delay', 'no_delay'), ('disappearance_delay', 'no_delay'),
@@ -90,7 +90,7 @@ def base(name, kind, anchor, x, y, w, h, req=None, opacity=1.0, parallax=None, a
           ('load_once_per_session', 'false'), ('layer_hidden_in_editor', 'false'), ('advanced_rotation_mode', 'false'),
           ('advanced_vertical_tilt_mode', 'false'), ('advanced_horizontal_tilt_mode', 'false'),
           ('should_be_affected_by_decoration_overlays', overlay), ('in_editor_color', '#FFC800FF'),
-          ('advanced_posx', NONE), ('advanced_posy', NONE), ('advanced_width', NONE), ('advanced_height', NONE),
+          ('advanced_posx', NONE), ('advanced_posy', top if top is not None else NONE), ('advanced_width', NONE), ('advanced_height', NONE),
           ('stretch_x', 'false'), ('stretch_y', 'false'), ('appearance_delay_seconds', '1.0'), ('disappearance_delay_seconds', '1.0'),
           ('fade_in_speed', '1.0'), ('fade_out_speed', '1.0'), ('base_opacity', opacity),
           ('parallax_intensity_x', parallax or 0.5), ('parallax_intensity_y', parallax or 0.5),
@@ -214,6 +214,8 @@ CW = 148
 # four times the size they are shown at, so they are sharp at GUI scale 4 and thinned out below.
 LOGO = (COL + 8, 3, 132, 73)          # over the button column of the title and the pause screen
 LOGO_LOAD = (-80, -81, 160, 89)       # over the bar of the loading screen
+LOAD_AT = '0.35'                      # the loading screen hangs on this part of the height, as the early window does
+LOAD = {'logo': -45, 'bar': 50, 'tip': 76}   # tops in GUI pixels from there
 
 
 # The picture is painted 640x360 around its 480x270 middle (tools/menus/art/scene.py) and laid
@@ -336,27 +338,39 @@ def multiplayer():
 # pause screen: the world stays visible, logo on top, one column
 # ---------------------------------------------------------------------------------------------
 
-def pause():
-    """The same column as on the title screen, on the right, so the view and other mods' texts on the left stay free."""
-    L = 'pause'
-    x, y = COL, 80
+PAUSE_SIDE = 'kw_pause_side'      # FancyMenu variable on the player's side: "center" or anything else (right)
+
+
+def pause(center=False):
+    """The same column as on the title screen. On the right by default, so the view and other mods' texts on the
+    left stay free; in the middle for whoever likes it there (asked by Megakid on 03.12.2026). Both are layouts of
+    their own, and a variable the small button at the bottom sets says which one is shown."""
+    L = 'pause_c' if center else 'pause'
+    A = 'top-centered' if center else 'top-right'
+    x, y = (-CW // 2 if center else COL), 80
+    logo = (-LOGO[2] // 2, LOGO[1], LOGO[2], LOGO[3]) if center else LOGO
     left, right = ('btn_80.png', 'btn_80_hover.png'), ('btn_64.png', 'btn_64_hover.png')     # 80 wide: "Advancements" must fit
-    b = image(L + ':logo', 'logo.png', 'top-right', *LOGO)
-    b += vanilla('pause_return_to_game_button', 'top-right', x, y, CW, 20, 'btn_wide.png', 'btn_wide_hover.png', layout=L)
-    b += button(L + ':quests', local('quests'), 'top-right', x, y + 24, 80, 20, *left,
+    b = image(L + ':logo', 'logo.png', A, *logo)
+    b += vanilla('pause_return_to_game_button', A, x, y, CW, 20, 'btn_wide.png', 'btn_wide_hover.png', layout=L)
+    b += button(L + ':quests', local('quests'), A, x, y + 24, 80, 20, *left,
                 actions=[('closegui', ''), ('sendmessage', '/ftbquests open_book')])      # the book has no key in the pack
-    b += button(L + ':map', local('map'), 'top-right', x + 84, y + 24, 64, 20, *right,
+    b += button(L + ':map', local('map'), A, x + 84, y + 24, 64, 20, *right,
                 actions=[('closegui', ''), ('mimic_keybind', 'key.ftbchunks.map|||false|||100')])
-    b += vanilla('pause_advancements_button', 'top-right', x, y + 48, 80, 20, *left, layout=L)
-    b += vanilla('pause_stats_button', 'top-right', x + 84, y + 48, 64, 20, *right, layout=L)
-    b += vanilla('pause_options_button', 'top-right', x, y + 72, 80, 20, *left, label=local('options'), layout=L)
-    b += vanilla('398348', 'top-right', x + 84, y + 72, 64, 20, *right, layout=L)                  # NeoForge's Mods button
-    b += button(L + ':discord', '', 'top-right', x + 6, y + 96, 20, 20, 'icon_chat.png', 'icon_chat_hover.png', [('openlink', DISCORD)], tip=local('discord.tip'))
-    b += button(L + ':web', '', 'top-right', x + 30, y + 96, 20, 20, 'icon_home.png', 'icon_home_hover.png', [('openlink', WEBSITE)], tip=local('web.tip'))
-    b += button(L + ':status', '', 'top-right', x + 54, y + 96, 20, 20, 'icon_book.png', 'icon_book_hover.png', [('openlink', WEBSITE + '/status')], tip=local('status.tip'))
-    b += vanilla('pause_disconnect_button', 'top-right', x + 84, y + 96, 64, 20, *right, label=local('leave'), layout=L)
+    b += vanilla('pause_advancements_button', A, x, y + 48, 80, 20, *left, layout=L)
+    b += vanilla('pause_stats_button', A, x + 84, y + 48, 64, 20, *right, layout=L)
+    b += vanilla('pause_options_button', A, x, y + 72, 80, 20, *left, label=local('options'), layout=L)
+    b += vanilla('398348', A, x + 84, y + 72, 64, 20, *right, layout=L)                  # NeoForge's Mods button
+    b += button(L + ':discord', '', A, x + 6, y + 96, 20, 20, 'icon_chat.png', 'icon_chat_hover.png', [('openlink', DISCORD)], tip=local('discord.tip'))
+    b += button(L + ':web', '', A, x + 30, y + 96, 20, 20, 'icon_home.png', 'icon_home_hover.png', [('openlink', WEBSITE)], tip=local('web.tip'))
+    b += button(L + ':status', '', A, x + 54, y + 96, 20, 20, 'icon_book.png', 'icon_book_hover.png', [('openlink', WEBSITE + '/status')], tip=local('status.tip'))
+    b += vanilla('pause_disconnect_button', A, x + 84, y + 96, 64, 20, *right, label=local('leave'), layout=L)
+    to = 'side_r' if center else 'side_c'                # the small button shows where the column goes
+    b += button(L + ':side', '', A, x + (CW // 2 - 10 if center else CW - 20), y + 120, 20, 20, 'icon_%s.png' % to, 'icon_%s_hover.png' % to,
+                actions=[('set_variable', PAUSE_SIDE + (':right' if center else ':center')), ('update_screen', '')],
+                tip=local('side.right' if center else 'side.center'))
     b += hide(L, 'pause_send_feedback_button', 'pause_report_bugs_button', 'pause_share_to_lan_button', '40')     # 40: the "Game Menu" line
-    return layout(L, 'pause_screen', b, scale=None)
+    shown = requirement(L + ':layout', lines=[('fancymenu_visibility_requirement_is_variable_value', 'if' if center else 'if_not', PAUSE_SIDE + ':center')])
+    return layout(L, 'pause_screen', b, scale=None, req=shown)
 
 
 # ---------------------------------------------------------------------------------------------
@@ -365,22 +379,30 @@ def pause():
 # ---------------------------------------------------------------------------------------------
 
 def loading(name, art, hours):
-    """Logo and bar in the middle, where the early window before it has them. No scale of its own:
-    a forced scale is not applied to the positions in this overlay, only to the sizes, and
-    everything lands in the wrong place whenever the game's own GUI scale is another one."""
+    """Logo, bar and tip where the early window before it has its logo and bar. That window does not
+    hang them on its middle: the logo's top lies at 35 % of the window's height plus its offset,
+    the bar 32 pixels under the logo's box plus its own (measured on 03.12.2026 at 854x480 and
+    1600x900). So everything here hangs on 35 % of the height too (LOAD, in GUI pixels), and
+    the early window's numbers (EARLY) are these at GUI scale 2, the scale the pack's default
+    options set: a first start shows one picture that does not jump. No scale of its own: a
+    forced scale is not applied to the positions in this overlay, only to the sizes."""
     L = name
     b = picture(L, 'art_night.png' if 'night' in name else 'art_dusk.png')
-    b += image(L + ':logo', 'logo_load.png', 'mid-centered', *LOGO_LOAD)
-    b += image(L + ':frame', 'bar_frame.png', 'mid-centered', -74, 14, CW, 20)
-    p = base(L + ':bar', 'progress_bar', 'mid-centered', -70, 18, CW - 8, 12)
+
+    def top(k):
+        return ph('calc', expression='%s * %s %s %d' % (ph('guiheight'), LOAD_AT, '-' if k < 0 else '+', abs(k)), decimal='false')
+
+    b += image(L + ':logo', 'logo_load.png', 'mid-centered', *LOGO_LOAD, top=top(LOAD['logo']))
+    b += image(L + ':frame', 'bar_frame.png', 'mid-centered', -74, 14, CW, 20, top=top(LOAD['bar']))
+    p = base(L + ':bar', 'progress_bar', 'mid-centered', -70, 18, CW - 8, 12, top=top(LOAD['bar'] + 4))
     head = [('bar_color', '#E5B451FF'), ('bar_texture', A + 'bar_fill.png'), ('background_color', '#00000000'), ('direction', 'right'),
             ('progress_source', ph('game_loading_progress')), ('value_mode', 'percentage'), ('smooth_filling_animation', 'true')]
     b += block('element', head + p)
     for lang, mode in (('de', 'if'), ('en', 'if_not')):
         tip = ph('randomtext', source='/config/fancymenu/assets/kronwerke/tips_' + lang + '.txt', interval='6')
-        b += image(L + ':tipbg_' + lang, 'tip.png', 'mid-centered', -110, 40, 220, 26,
+        b += image(L + ':tipbg_' + lang, 'tip.png', 'mid-centered', -TIP[0] // 2, 40, TIP[0], TIP[1], top=top(LOAD['tip']),
                    req=requirement(L + ':tipbg_' + lang, lines=[('fancymenu_loading_requirement_is_language', mode, 'de_de')]))
-        b += text(L + ':tip_' + lang, centered(tip), 'mid-centered', -106, 43, 212, 24,
+        b += text(L + ':tip_' + lang, centered(tip), 'mid-centered', -TIP[0] // 2 + 4, 43, TIP[0] - 8, TIP[1] - 4, top=top(LOAD['tip'] + 3),
                   req=requirement(L + ':tip_' + lang, lines=[('fancymenu_loading_requirement_is_language', mode, 'de_de')]))
     b += hide(L, 'progress_bar', 'mojang_logo')
     return layout(name, 'drippy_loading_overlay', b, background=art, scale=None, req=requirement(name + ':layout', hours=hours))
@@ -390,12 +412,12 @@ LANG = {
     'de_de': {
         'join': '§e§lKronwerke betreten', 'join.tip': 'Verbindet dich direkt mit dem Kronwerke-Server.', 'status': 'Online:',
         'servers': 'Serverliste', 'options': 'Optionen', 'quit': 'Beenden', 'discord.tip': 'Zum Discord', 'web.tip': 'kronwerke.com',
-        'lang.tip': 'Sprache', 'countdown.a': 'Season 2 startet in', 'countdown.b': 'Tagen', 'quests': 'Questbuch', 'map': 'Karte', 'leave': 'Verlassen', 'status.tip': 'Live-Status der Season',
+        'lang.tip': 'Sprache', 'countdown.a': 'Season 2 startet in', 'countdown.b': 'Tagen', 'quests': 'Questbuch', 'map': 'Karte', 'leave': 'Verlassen', 'status.tip': 'Live-Status der Season', 'side.center': 'Menü in die Mitte', 'side.right': 'Menü nach rechts',
     },
     'en_us': {
         'join': '§e§lEnter Kronwerke', 'join.tip': 'Connects you straight to the Kronwerke server.', 'status': 'Online:',
         'servers': 'Server list', 'options': 'Options', 'quit': 'Quit', 'discord.tip': 'Open Discord', 'web.tip': 'kronwerke.com',
-        'lang.tip': 'Language', 'countdown.a': 'Season 2 starts in', 'countdown.b': 'days', 'quests': 'Quest book', 'map': 'Map', 'leave': 'Leave', 'status.tip': 'Live status of the season',
+        'lang.tip': 'Language', 'countdown.a': 'Season 2 starts in', 'countdown.b': 'days', 'quests': 'Quest book', 'map': 'Map', 'leave': 'Leave', 'status.tip': 'Live status of the season', 'side.center': 'Menu to the middle', 'side.right': 'Menu to the right',
     },
 }
 
@@ -420,18 +442,35 @@ SCREENS = ['net.minecraft.client.gui.screens.TitleScreen',
            'net.minecraft.client.gui.screens.packs.PackSelectionScreen',
            'net.minecraft.client.gui.screens.DisconnectedScreen',
            'net.minecraft.client.gui.screens.ConfirmScreen',
-           'net.neoforged.neoforge.client.gui.ModListScreen']
+           'net.neoforged.neoforge.client.gui.ModListScreen',
+           'de.kronwerke.core.client.PackUpdateScreen']          # Core's screen while the pack updates in the open game
 
 TIPS = {
     'de': ['Das Questbuch zeigt dir den Weg durch alle Stufen.', 'Mit M öffnest du die Karte, mit C darin deine Claims.',
            'Jede Stufe öffnet neue Mods und Dimensionen.', 'Der Obelisk sammelt, was alle gemeinsam einzahlen.',
-           'Farmwelt, Nether und End erreichst du durch ihre Portale.', 'R und U in JEI zeigen Rezepte und Verwendungen.',
+           'Farmwelt, Nether und End erreichst du durch Portale.', 'R und U in JEI zeigen Rezepte und Verwendungen.',
            'Auf kronwerke.com siehst du den Stand der Season live.'],
     'en': ['The quest book leads you through every stage.', 'M opens the map, C inside it shows your claims.',
            'Every stage unlocks new mods and dimensions.', 'The obelisk collects what everyone pays in together.',
-           'The mining world, the Nether and the End are reached through their portals.', 'R and U in JEI show recipes and uses.',
+           'Portals lead to the mining world, the Nether and the End.', 'R and U in JEI show recipes and uses.',
            'kronwerke.com shows the state of the season live.'],
 }
+
+# A tip is one line: the box on the loading screen is TIP wide, and a second line was cut off
+# in it (seen at a first start on 03.12.2026). Widths are those of the game's own font.
+TIP = (300, 18)
+NARROW = {'i': 2, 'l': 3, 't': 4, 'I': 4, 'f': 5, 'k': 5, ' ': 4, '.': 2, ',': 2, ':': 2, ';': 2, '!': 2, "'": 2, '|': 2,
+          '"': 4, '(': 4, ')': 4, '[': 4, ']': 4, '*': 4, '<': 5, '>': 5, '@': 7, '~': 7}
+
+
+def text_width(s):
+    return sum(NARROW.get(c, 6) for c in s)
+
+
+for _lang, _lines in TIPS.items():
+    for _line in _lines:
+        if text_width(_line) > TIP[0] - 12:
+            raise SystemExit(f'tip too long for one line ({text_width(_line)} of {TIP[0] - 12} px): {_line}')
 
 
 OPTIONS = """##[customization]
@@ -466,7 +505,7 @@ OTHER = {
 # The module places in plain pixels and does not scale with the window, so logo and bar stay in
 # the middle, where every window size shows them. Measured: at offset 0 the logo's centre sits
 # 46 above the middle, and the bar hangs below the logo (its y offset is relative to the logo).
-EARLY = {'logo': (0, -100, 640, 356), 'bar': (0, -14, 592, 80)}
+EARLY = {'logo': (0, 2 * LOAD['logo'], 2 * LOGO_LOAD[2], 2 * LOGO_LOAD[3]), 'bar': (0, 2 * (LOAD['bar'] - LOAD['logo']) - 2 * LOGO_LOAD[3] - 32, 2 * CW, 40)}
 
 
 def drippy_options():
@@ -548,10 +587,10 @@ def art():
     # larger copies for the early window, which smooths its textures
     for k in ('bar_frame', 'bar_fill'):
         im = Image.open(os.path.join(ASSETS, k + '.png'))
-        im.resize((im.width * 4, im.height * 4), Image.NEAREST).save(os.path.join(ASSETS, k + '_big.png'), optimize=True)
+        im.resize((im.width * 2, im.height * 2), Image.NEAREST).save(os.path.join(ASSETS, k + '_big.png'), optimize=True)
     fill = Image.new('RGBA', (148, 20), (0, 0, 0, 0))
     fill.paste(ui.bar_fill(140, 12).image(1, rgba=True), (4, 4))
-    fill.resize((592, 80), Image.NEAREST).save(os.path.join(ASSETS, 'bar_fill_early.png'), optimize=True)
+    fill.resize(EARLY['bar'][2:], Image.NEAREST).save(os.path.join(ASSETS, 'bar_fill_early.png'), optimize=True)
     # a dark shade for writing that stands on the picture
     Image.new('RGBA', (8, 8), (13, 11, 16, 150)).save(os.path.join(ASSETS, 'shade.png'))
     for lang, lines in TIPS.items():
@@ -597,6 +636,7 @@ def main():
     write(os.path.join(LAYOUTS, 'kw_universal.txt'), universal())
     write(os.path.join(LAYOUTS, 'kw_multiplayer.txt'), multiplayer())
     write(os.path.join(LAYOUTS, 'kw_pause.txt'), pause())
+    write(os.path.join(LAYOUTS, 'kw_pause_center.txt'), pause(center=True))
     write(os.path.join(FM, 'options.txt'), OPTIONS)
     write(os.path.join(ROOT, 'config', 'drippyloadingscreen', 'options.txt'), drippy_options())
     for name, content in OTHER.items():

@@ -56,6 +56,20 @@
    "lang ars_nouveau.augment_desc.glyph_glide_*; EffectGlide.defaultTier THREE"
   ]
  },
+ "ritual_flight": {
+  "de": [
+   "Das zweite Rezept von Ars Elemental ist billiger: Es braucht nur einen [[ars_nouveau:wilden_wing]] statt drei und eine Feder statt der Enderperle. Den [[ars_elemental:yellow_archwood_log]] liefern die goldenen Archwood-Bäume, die wie die anderen überall wachsen können.",
+   "Das Ritual zieht Quelle aus Gläsern in der Nähe, jedes Mal wenn es Flug gibt oder auffrischt. Stell genug Gläser oder ein Relais daneben, sonst fällst du."
+  ],
+  "en": [
+   "The second recipe from Ars Elemental is cheaper: it needs only one [[ars_nouveau:wilden_wing]] instead of three and a feather instead of the ender pearl. The [[ars_elemental:yellow_archwood_log]] comes from the golden archwood trees, which can grow anywhere like the others.",
+   "The ritual pulls source from jars nearby every time it grants or refreshes Flight. Put enough jars or a relay next to it, or you fall."
+  ],
+  "sources": [
+   "ars_nouveau:ritual_flight, ars_elemental:flight_alt",
+   "lang ars_nouveau.ritual_desc.ritual_flight, ars_elemental.page1.flashing_archwood"
+  ]
+ },
  "flask_cannon": {
   "de": [
    "In die Mitte des Apparats kommt die [[ars_nouveau:splash_flask_cannon]] aus {{ars_apprentice/flask_cannon}}, dazu Drachenatem und 2 Luftessenzen. Quelle braucht das Rezept nicht.",

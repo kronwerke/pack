@@ -1072,46 +1072,9 @@
 			]
 		}
 		{
-			id: "25A0BEA42EF796C4"
-			x: 11.35d
-			y: 21.674999999999997d
-			icon: {
-				id: "oritech:jetpack"
-				count: 1
-			}
-			optional: true
-			hide_dependency_lines: true
-			dependencies: [
-				"538B0C7E814E36A3"
-			]
-			tasks: [
-				{
-					id: "46DE9F4AF795DF48"
-					type: "item"
-					item: {
-						id: "oritech:jetpack"
-						count: 1
-					}
-					count: 1
-				}
-			]
-			rewards: [
-				{
-					id: "6E138947FA57015E"
-					type: "loot"
-					table_id: 6583846314806931712L
-				}
-				{
-					id: "38F5E5A7C4E71E89"
-					type: "xp_levels"
-					xp_levels: 10
-				}
-			]
-		}
-		{
 			id: "3B2FE6FB6C87C628"
 			x: 12.7d
-			y: 21.674999999999997d
+			y: 20.325d
 			icon: {
 				id: "mekanismgenerators:turbine_valve"
 				count: 1
@@ -1143,7 +1106,7 @@
 		{
 			id: "772585208CEF616C"
 			x: 11.35d
-			y: 23.025d
+			y: 21.674999999999997d
 			icon: {
 				id: "ae2:energy_acceptor"
 				count: 1
@@ -1184,7 +1147,7 @@
 		{
 			id: "54D2CA7891095547"
 			x: 12.7d
-			y: 23.025d
+			y: 21.674999999999997d
 			icon: {
 				id: "createaddition:electric_motor"
 				count: 1
@@ -1224,8 +1187,8 @@
 		}
 		{
 			id: "7DEE88AE42D6F2D4"
-			x: 12.7d
-			y: 20.325d
+			x: 11.35d
+			y: 23.025d
 			icon: {
 				id: "powah:energizing_orb"
 				count: 1

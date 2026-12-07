@@ -1562,8 +1562,10 @@
 				count: 1
 			}
 			optional: true
+			hide_dependency_lines: true
 			dependencies: [
 				"72173DD90F34093A"
+				"173A360655341784"
 			]
 			tasks: [
 				{
@@ -1599,6 +1601,87 @@
 					id: "42F8EC003E6B64BA"
 					type: "xp_levels"
 					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "173A360655341784"
+			x: 0.0d
+			y: 24.845d
+			icon: {
+				id: "mekanism:jetpack"
+				count: 1
+			}
+			optional: true
+			hide_dependency_lines: true
+			dependencies: [
+				"28CA7B6A7DBC85F5"
+			]
+			tasks: [
+				{
+					id: "580D87F56170432E"
+					type: "item"
+					item: {
+						id: "mekanism:jetpack"
+						count: 1
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "1A90955BF2E450E8"
+					type: "item"
+					item: {
+						id: "mekanism:ingot_bronze"
+						count: 1
+					}
+					count: 8
+				}
+				{
+					id: "17F3A9977CDBC6B5"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "7AA48872224F39FB"
+			x: 2.0d
+			y: 24.845d
+			icon: {
+				id: "mekanism:jetpack_armored"
+				count: 1
+			}
+			optional: true
+			dependencies: [
+				"173A360655341784"
+			]
+			tasks: [
+				{
+					id: "28795694C04EA6B6"
+					type: "item"
+					item: {
+						id: "mekanism:jetpack_armored"
+						count: 1
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "55CE34CA0F3916E0"
+					type: "item"
+					item: {
+						id: "mekanism:ingot_bronze"
+						count: 1
+					}
+					count: 8
+				}
+				{
+					id: "5DF6406CEAF62A27"
+					type: "xp_levels"
+					xp_levels: 5
 				}
 			]
 		}

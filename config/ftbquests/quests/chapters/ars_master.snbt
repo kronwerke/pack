@@ -950,45 +950,6 @@
 			]
 		}
 		{
-			id: "48399F469D493447"
-			x: 2.0d
-			y: 17.21d
-			icon: {
-				id: "ars_nouveau:ritual_flight"
-				count: 1
-			}
-			dependencies: [
-				"5D9581A486A0D250"
-			]
-			tasks: [
-				{
-					id: "7214352697866C4B"
-					type: "item"
-					item: {
-						id: "ars_nouveau:ritual_flight"
-						count: 1
-					}
-					count: 1
-				}
-			]
-			rewards: [
-				{
-					id: "22275497CDCB8BEA"
-					type: "item"
-					item: {
-						id: "ars_nouveau:wilden_wing"
-						count: 1
-					}
-					count: 2
-				}
-				{
-					id: "6D2CA2CEF58D8BFC"
-					type: "xp_levels"
-					xp_levels: 5
-				}
-			]
-		}
-		{
 			id: "2AA25AAEDABD9E60"
 			x: 2.0d
 			y: 15.709999999999999d
@@ -1029,14 +990,14 @@
 		}
 		{
 			id: "426C4D1C09A4C077"
-			x: 4.0d
+			x: 2.0d
 			y: 17.21d
 			icon: {
 				id: "ars_nouveau:ritual_awakening"
 				count: 1
 			}
 			dependencies: [
-				"48399F469D493447"
+				"5D9581A486A0D250"
 			]
 			tasks: [
 				{
@@ -1068,7 +1029,7 @@
 		}
 		{
 			id: "138F2D1FBD28707E"
-			x: 6.0d
+			x: 4.0d
 			y: 17.21d
 			icon: {
 				id: "ars_nouveau:amethyst_golem_charm"
@@ -1222,7 +1183,7 @@
 		}
 		{
 			id: "3CD8FF8245CE3372"
-			x: 13.0d
+			x: 11.0d
 			y: 17.06d
 			icon: {
 				id: "ars_nouveau:arcanist_robes"
@@ -1262,7 +1223,7 @@
 		}
 		{
 			id: "31BBD097DF9D408D"
-			x: 15.0d
+			x: 13.0d
 			y: 17.06d
 			icon: {
 				id: "minecraft:blaze_rod"
@@ -1296,7 +1257,7 @@
 		}
 		{
 			id: "7F0346A78EA8EE61"
-			x: 17.0d
+			x: 15.0d
 			y: 17.06d
 			icon: {
 				id: "ars_nouveau:alteration_table"
@@ -1344,7 +1305,7 @@
 		}
 		{
 			id: "1E59922B01A1E873"
-			x: 19.0d
+			x: 17.0d
 			y: 15.709999999999999d
 			icon: {
 				id: "ars_nouveau:thread_spellpower"
@@ -1412,7 +1373,7 @@
 		}
 		{
 			id: "14D74A089FE60670"
-			x: 19.0d
+			x: 17.0d
 			y: 18.41d
 			icon: {
 				id: "ars_nouveau:thread_magic_capacity"
@@ -1684,7 +1645,7 @@
 		}
 		{
 			id: "74BB471BE9492184"
-			x: 8.0d
+			x: 6.0d
 			y: 17.21d
 			icon: {
 				id: "ars_nouveau:storage_lectern"
@@ -1723,7 +1684,7 @@
 		}
 		{
 			id: "1D25DFC8891F045F"
-			x: 10.0d
+			x: 8.0d
 			y: 17.21d
 			icon: {
 				id: "ars_nouveau:repository"
@@ -1814,7 +1775,7 @@
 		}
 		{
 			id: "518EC580C41117AF"
-			x: 20.35d
+			x: 18.35d
 			y: 15.709999999999999d
 			icon: {
 				id: "ars_nouveau:thread_depths"
@@ -1882,7 +1843,7 @@
 		}
 		{
 			id: "226A79805651EEA1"
-			x: 19.0d
+			x: 17.0d
 			y: 17.06d
 			icon: {
 				id: "ars_nouveau:thread_immolation"
@@ -2082,7 +2043,7 @@
 		{
 			id: "2F73D999C3347BF8"
 			image: "kronwerke:textures/quests/ars_master/roben.png"
-			x: 14.96d
+			x: 12.96d
 			y: 14.259999999999998d
 			width: 4.92d
 			height: 0.9d

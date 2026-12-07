@@ -20,7 +20,7 @@
 
 [dimensions]
 	#Dimensions that open with a stage, as dimension=stage. A player without the stage cannot enter; creative players can.
-	locked = ["minecraft:the_nether=kronwerke:stage2", "aether:the_aether=kronwerke:stage2", "undergarden:undergarden=kronwerke:stage3", "deeperdarker:otherside=kronwerke:stage3", "minecraft:the_end=kronwerke:stage4", "eternal_starlight:starlight=kronwerke:stage4", "mahoutsukai:reality_marble=kronwerke:stage4"]
+	locked = ["minecraft:the_nether=kronwerke:stage2", "aether:the_aether=kronwerke:stage2", "undergarden:undergarden=kronwerke:stage3", "deeperdarker:otherside=kronwerke:stage3", "minecraft:the_end=kronwerke:stage4", "mahoutsukai:reality_marble=kronwerke:stage4"]
 
 [scaling]
 	#The base amounts in goals.json assume this many active players.
@@ -84,3 +84,11 @@
 	owners = ["Elchi_Sam"]
 	#The second line of the tab list header.
 	line = "ein Projekt von Elchi Studios"
+
+[winter]
+	#The winter of the season, drawn by the clients; nothing of it changes the world.
+	#Every server: rain falls as snow. The square of steady snowfall around the spawn is set on main alone (kronwerke/overrides.properties: winter.zone).
+	enabled = true
+	#The last day of full winter and the days over which it leaves afterwards (season start 16.01.2027: two weeks of full winter, gone by the end of February).
+	fullUntil = "2027-01-30"
+	fadeDays = 28

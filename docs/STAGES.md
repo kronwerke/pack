@@ -14,7 +14,7 @@ Our answer: five stages, each with a theme, each opened by a community goal that
 
 ## Rules
 
-1. **A stage opens for everyone at once.** No individual unlocks. The gate is a community goal at the spawn obelisk.
+1. **A stage opens for everyone at once.** The gate is a community goal at the spawn obelisk. Beside the stages, single strong things are unlocked by each player for themselves at a villager of the spawn (see "What a villager unlocks").
 2. **Every goal has two pillars, tech and magic. Both must fill.** A server that only builds machines does not progress.
 3. **The last step is an event.** The obelisk stops accepting at 98 percent. The team sets a date, every streamer goes live, the last items go in on stream, the stage opens.
 4. **Goals scale with the player count.** The base numbers below assume 30 active players. At stage open, the amount is set to `base * clamp(active / 30, 0.4, 1.5)`, where `active` is the number of players with more than one hour on the server in the last seven days. Then it is fixed for that stage.
@@ -43,15 +43,42 @@ The Chapters stage files in `kubejs/data/kronwerke/chapters/stages/` are generat
 
 Since Kronwerke Core 0.26.0 the lock holds for machines too: every recipe whose result belongs to a stage that is not open is held back when the server loads its recipes, so no machine, ritual, autocrafter or crafting grid makes it, and whoever tries (or stands next to the machine) is told which stage it needs. When a goal completes and its rite is over, the recipes load again with the new stage's recipes (a few seconds of lag). The open stage is kept in `kronwerke/stage.txt` next to the server, because recipes load before the world. Admins with `/kw admin bypass` still craft locked things by hand; `/kw admin locks off` turns the machine locks off for testing.
 
+The lists are checked against how things are really made with the crafting trees of Kronwerke Core (`tools/trees` in Core's repository, run on a facts dump of the server with `--stages` pointing at this folder). An item listed for a stage before the one it can first be made in moves to that stage, unless the material that holds it back fits the earlier stage better (HDPE, 2026-12-04). What is still listed early on purpose, and why, is in the comments of `tools/stages/spec.py`.
+
 Every goal has bulk items (thousands of a material) and milestone items: one crafted item per pillar from stage 1 to 3 (`kubejs/startup_scripts/milestones.js`), built from the best of that stage, tech and magic together. Milestones do not scale with the player count and are worth many points on the bar (Kronwerke Core 0.6.0: `fixed` and `weight`). Because they are crafted, nobody can build them before their stage opens.
+
+## What a villager unlocks
+
+Decided by Samuel on 04.12.2026: the stages stay for the normal progress, and the strong extras are locked per player behind the questlines of the villagers at the spawn. Such a lock is not in the stage files. It is data of Kronwerke Core on the server (`kronwerke/npc/village/locks.json`, from `npc/` in the Core repository; `docs/VILLAGE.md` there): which items, dimensions and enchantment levels a lock holds, and which unlock lifts it. A locked item behaves like one of a closed stage for the player who has not unlocked it (it can be carried, not held, worn, used or placed), and its tooltip says which villager to learn it from. Machines and other players are not held back by it.
+
+What the villagers hold, each in steps along a questline that runs from stage 1 to stage 4 (the questlines and the reasons are in Core's `npc/<villager>/` and `docs/VILLAGE.md`):
+
+- **Sorceress: enchantment levels and Eternal Starlight.** At the start an item may carry enchantments of level I only; levels II and III come in stage 1, IV in stage 2, V in stage 3, VI and up (Apothic Enchanting's levels beyond vanilla) at the end in stage 4. The lock is on using the item, not on enchanting it, so neither Create Enchantment Industry nor a gift gets round it. **Eternal Starlight** is in no stage: the dimension and every item of the mod (but its guide book) open at her Gatekeeper's trial, from stage 3.
+- **Smith: Apotheosis.** Which rarities of affix gear and which gem purities a player may use: Common and the two lowest purities from the start, Uncommon and Flawed in stage 1, Rare and Normal in stage 2, Epic and Flawless in stage 3, Mythic and Perfect in stage 4. A gem set into an item counts for the item. The tables and sigils are not locked.
+- **Huntress: Cataclysm's eyes and summonings.** The eyes that lead to the boss structures and call a boss again at its respawner, the burning ashes (Ignis), the abyssal sacrifice (the Leviathan), the desert necklace (the Ancient Remnant) and the summonings of the tameable small bosses, in three steps from stage 1 to 3. A boss found by exploring can be fought the first time without them.
+
+**The mechanic** hands out premium technology letter by letter, each for the one player (locks `mechanic_*`). Those items stay in their stages: the stage says from when the world can have them, the mechanic says who may use them, and his quests for a letter open in the same stage, so nobody waits twice.
+
+| Stage | Letter | What it opens |
+| --- | --- | --- |
+| 1 | Lehrbrief (apprentice's letter) | Create's stock network: stock link, stock ticker, redstone requester, factory gauge (stage 2 by its recipe) |
+| 2 | Werkstattschlüssel (workshop key) | Create's mechanical arm and the schematicannon |
+| 3 | Gesellenbrief (journeyman's letter) | the digital miner, Create Ore Excavation's drilling machine and extractor, the mining gadgets |
+| 3 | after the journeyman's exam | Mekanism's teleporter and portable teleporter, PneumaticCraft's drones |
+| 4 | with dragon metal | QIO, RFTools' builder, Draconic Evolution's energy core with its stabilizer and pylon |
+| 4 | Meisterbrief (master's letter) | the reactors: Mekanism's fission and fusion, NuclearCraft's solid fuel and molten salt fission and its fusion, Draconic Evolution's reactor |
+
+The one item group that leaves its stage for him is **Mekanism's fission reactor**: it is in no stage any more. Its ports and control rods need elite circuits and its fuel the isotopic centrifuge, so a master builds it from stage 4 on, a stage before everybody could. Stage 5 keeps its theme with the antimatter (SPS), the awakened and chaos tiers and the millions of items. Its nuclear waste is what the antimatter of the stage 5 goal is made of: it comes from the masters' reactors (anybody may run one a master has built) and from Productive Bees' radioactive bee. Draconic Evolution's reactor stays in stage 5 as well: it needs awakened draconium and chaos shards anyway.
+
+For a rollout this means: the lock data must be on every server (`/kwnpc pull`) before a pack without the stage lock is, or Eternal Starlight is open to everybody, and Mekanism's fission reactor to everybody from stage 4 on.
 
 ## Stage 1: Steinwerk
 
 Theme: wood, stone, water wheels, the first spells. Everyone starts here on day one.
 
-**Open:** vanilla overworld; Create up to andesite (water wheel, millstone, press, mixer without blaze burner, belts, fans, andesite funnels and casings, the package logistics); Ars Nouveau novice glyphs, source jars, sourcelinks, the imbuement chamber, the enchanting apparatus, Starbuncles; Botania up to the mana pool and mana spreader (no runic altar); Nature's Aura (natural altar, infused iron, gold leaf); Mystical Agriculture inferium; Iron Furnaces copper and iron; Farmer's Delight, Farming for Blockheads, Aquaculture; Silent Gear iron tier; Sophisticated Storage up to iron, Sophisticated Backpacks leather; Functional Storage wooden drawers; Waystones; Neo Origins; Apotheosis affixes up to rare; the mining world (a server of its own, reset every three days; its portal is a frame of ten Grubenrahmen, 4 andesite casings, 4 infused iron and a source gem for two, lit with a source gem); Cataclysm and Born in Chaos overworld structures.
+**Open:** vanilla overworld; Create up to andesite (water wheel, millstone, press, mixer without blaze burner, belts, fans, andesite funnels and casings, the package logistics); Ars Nouveau novice glyphs, source jars, sourcelinks, the imbuement chamber, the enchanting apparatus, Starbuncles; Botania up to the mana pool and mana spreader (no runic altar); Nature's Aura (natural altar, infused iron, gold leaf); Mystical Agriculture inferium; Iron Furnaces copper and iron; Farmer's Delight, Farming for Blockheads, Aquaculture; Silent Gear iron tier; Sophisticated Storage up to iron, Sophisticated Backpacks leather; Functional Storage wooden drawers; Waystones; Neo Origins; Apotheosis (which rarities and gem purities a player may use is the smith's, see "What a villager unlocks"); the mining world (a server of its own, reset every three days; its portal is a frame of ten Grubenrahmen, 4 andesite casings, 4 infused iron and a source gem for two, lit with a source gem); Cataclysm and Born in Chaos overworld structures.
 
-**Locked:** the Nether; Create brass and everything needing it, with all Create addons; Mekanism; AE2 and Refined Storage; Ender IO; Industrial Foregoing; Immersive Engineering; Powah; Oritech; Pipez, Modular Routers, LaserIO, XNet, Integrated Dynamics; Productive Bees and Productive Metalworks; Ars apprentice glyphs and above; Botania runic altar and above; Occultism rituals; Theurgy; Hexerei; Eidolon; Malum; EvilCraft; Forbidden and Arcanus; Reliquary; Mahou Tsukai; Iron's Spells above common; Undergarden, Eternal Starlight; Draconic Evolution; NuclearCraft.
+**Locked:** the Nether; Create brass and everything needing it, with all Create addons; Mekanism; AE2 and Refined Storage; Ender IO; Industrial Foregoing; Immersive Engineering; Powah; Oritech; Pipez, Modular Routers, LaserIO, XNet, Integrated Dynamics; Productive Bees and Productive Metalworks; Ars apprentice glyphs and above; Botania runic altar and above; Occultism rituals; Theurgy; Hexerei; Eidolon; Malum; EvilCraft; Forbidden and Arcanus; Reliquary; Mahou Tsukai; Iron's Spells above common; the Undergarden; Draconic Evolution; NuclearCraft.
 
 **Goal:** Das Fundament des Kronwerks (shown in German in game).
 
@@ -71,9 +98,9 @@ Theme: brass, the Nether, mana, the first machines that do work while you sleep.
 
 **Opens with the event:** the Nether portal at spawn is lit on stream.
 
-**Newly open:** the Nether; Create brass tier (blaze burner, brass funnels, tunnels, mechanical crafters, deployers, sequenced gearshift, trains, contraptions); Create addons (Enchantment Industry, Connected, Steam 'n' Rails, Crafts & Additions, Power Grid, Diesel Generators, Mechanical Spawner, Jetpack); Mekanism basic (metallurgic infuser, energized smelter, enrichment chamber, crusher, heat generator, basic cables, steel); Immersive Engineering up to the coke oven, blast furnace and windmill; Pipez basic and improved, Modular Routers; Productive Bees; Productive Metalworks; Ars apprentice glyphs, source relays, the ritual brazier, Ars Elemental; Botania runic altar and terra plate; Nature's Aura offering table and catalysts; Occultism first rituals (Foliot, Djinni) and the spirit attuned gem; Hexerei; EvilCraft; Forbidden and Arcanus; Reliquary; Just Dire Things (ferricore, blazegold); Mystical Agriculture prudentium; Iron Furnaces silver, gold and obsidian; Silent Gear steel; Sophisticated gold chests, copper and iron backpacks; compacting drawers; Iron's Spells uncommon and rare.
+**Newly open:** the Nether; Create brass tier (blaze burner, brass funnels, tunnels, mechanical crafters, deployers, sequenced gearshift, trains, contraptions); Create addons (Enchantment Industry, Connected, Steam 'n' Rails, Crafts & Additions, Power Grid, Diesel Generators, Mechanical Spawner; the Jetpack waits for stage 4 with flight); Mekanism basic (metallurgic infuser, energized smelter, enrichment chamber, crusher, heat generator, basic cables, steel, HDPE and with it Mekanism Additions' plastic blocks); Immersive Engineering up to the coke oven, blast furnace and windmill; Pipez basic and improved, Modular Routers; Productive Bees; Productive Metalworks; Ars apprentice glyphs, source relays, the ritual brazier, Ars Elemental; Botania runic altar and terra plate; Nature's Aura offering table and catalysts; Occultism first rituals (Foliot, Djinni) and the spirit attuned gem; Hexerei (its brooms wait for stage 4); EvilCraft (its broom waits for stage 4); Forbidden and Arcanus; Reliquary; Just Dire Things (ferricore, blazegold); Mystical Agriculture prudentium; Iron Furnaces silver, gold and obsidian; Silent Gear steel; Sophisticated gold chests, copper and iron backpacks; compacting drawers; Iron's Spells uncommon and rare; the wither: Kronwerke Core's boss gate (`bosses.gate` in `config/kronwerke-common.toml`) lets it come into being only once the stage that opens the Nether is open, whoever places the last skull, a player or a dispenser that a hopper fills; refused, the skulls and the soul sand stay where they are. Its skull and the nether star are stage 2 items as well, and the wandering trader no longer sells a beacon (Apotheosis' trade `apotheosis:beacon` is turned off in `kubejs/data/apotheosis/wanderer_trades/beacon.json`).
 
-**Still locked:** Alfheim; AE2; Ender IO; Industrial Foregoing; Powah; Oritech; Mekanism advanced tier and up; Theurgy; Eidolon; Malum; Mahou Tsukai; Undergarden and Eternal Starlight; the End; Draconic Evolution; NuclearCraft.
+**Still locked:** Alfheim; AE2; Ender IO; Industrial Foregoing; Powah; Oritech; Mekanism advanced tier and up; Theurgy; Eidolon; Malum; Mahou Tsukai; the Undergarden; the End; Draconic Evolution; NuclearCraft.
 
 **Goal:** Das Messingwerk.
 
@@ -92,9 +119,9 @@ Theme: brass, the Nether, mana, the first machines that do work while you sleep.
 
 Theme: steel, ore multiplication, storage networks, rituals with consequences.
 
-**Newly open:** Mekanism advanced tier (advanced control circuit, factories, ore tripling, digital miner, teleporter) and Mekanism More Machine basics; Flux Networks; PneumaticCraft advanced tier, assembly line and drones; the Hostile Neural Networks simulation chamber; the Otherside (Deeper and Darker) and the Aether dungeons; AE2 up to 16k cells with Extended AE, AppMek, Applied Flux; Refined Storage up to 16k and Cable Tiers; the Immersive Engineering machines built from engineering blocks; Ender IO; Industrial Foregoing; Powah up to spirited; Oritech; Integrated Dynamics, XNet, LaserIO, Mining Gadgets, Tempad; Create Ore Excavation, the big diesel engines and pumpjacks; Sophisticated diamond chests, gold and diamond backpacks; Ars master glyphs and Ars Technica rituals; Botania Alfheim (elven gateway, elementium, pixie dust, dragonstone, corporea); Occultism Afrit and Marid; Theurgy; Eidolon; Malum; Undergarden; Just Dire Things celestigem; Mystical Agriculture tertium; Iron Furnaces diamond and emerald; Iron's Spells epic.
+**Newly open:** Mekanism advanced tier (advanced control circuit, factories, ore tripling with the purification chamber, its clumps and the dirty dust made from them, digital miner, teleporter) and Mekanism More Machine basics; Flux Networks; PneumaticCraft advanced tier, assembly line and drones; the Hostile Neural Networks simulation chamber; the Otherside (Deeper and Darker) and the Aether dungeons; AE2 up to 16k cells with Extended AE, AppMek, Applied Flux; Refined Storage up to 16k and Cable Tiers; the Immersive Engineering machines built from engineering blocks; Ender IO; Industrial Foregoing; Powah up to spirited; Oritech; Integrated Dynamics, XNet, LaserIO, Mining Gadgets, Tempad; Create Ore Excavation, the big diesel engines and pumpjacks; Sophisticated diamond chests, gold and diamond backpacks; Ars master glyphs and Ars Technica rituals; Botania Alfheim (elven gateway, elementium, pixie dust, dragonstone, corporea); Occultism Afrit and Marid; Theurgy; Eidolon; Malum; Undergarden; Just Dire Things celestigem; Mystical Agriculture tertium; Iron Furnaces diamond and emerald; Iron's Spells epic.
 
-**Still locked:** the End; Mekanism elite and ultimate tier, fusion, antimatter; AE2 64k and up, quantum and spatial; MEGA and Advanced AE; Mahou Tsukai; Eternal Starlight; Gaia Guardian; Draconic Evolution; NuclearCraft.
+**Still locked:** the End; Mekanism elite and ultimate tier, fusion, antimatter; AE2 64k and up, quantum and spatial; MEGA and Advanced AE; Mahou Tsukai; Gaia Guardian; Draconic Evolution; NuclearCraft.
 
 **Goal:** Der Ofen schläft nie.
 
@@ -115,9 +142,9 @@ Theme: the End, the stars, the machines that eat power.
 
 **Opens with the event:** the End portal is activated on stream. The dragon fight is the first shared boss.
 
-**Newly open:** the End; Eternal Starlight; the Hostile Neural Networks loot fabricator; PneumaticCraft armor and weapons; the Otherside warden gear; Mekanism elite and ultimate tier, QIO, fusion; AE2 64k and 256k, quantum and spatial; MEGA up to 4M; Advanced AE; RFTools Builder and Quarry Plus; NuclearCraft fission; Draconic Evolution basic (draconium, energy core, wyvern gear); Botania Gaia Guardian; Mahou Tsukai; Ars epic; Just Dire Things eclipse alloy and time crystals; Mystical Agriculture imperium; Sophisticated netherite; Apotheosis mythic; Iron's Spells legendary.
+**Newly open:** the End and with it flight, whatever a flying thing is built from: Create Jetpack, Mekanism's jetpack, armored jetpack and HDPE elytra, Oritech's jetpack, exo jetpack and boosted elytras, Ars Nouveau's ritual of flight, the brooms of Hexerei and EvilCraft with the parts only a broom takes, Reliquary's Rending Gale; the Hostile Neural Networks loot fabricator; PneumaticCraft armor and weapons; the Otherside warden gear; Mekanism elite and ultimate tier, QIO, fusion; AE2 64k and 256k, quantum and spatial; MEGA up to 4M; Advanced AE; RFTools Builder and Quarry Plus; NuclearCraft fission; Draconic Evolution basic (draconium, energy core, wyvern gear); Botania Gaia Guardian; Mahou Tsukai; Ars epic; Just Dire Things eclipse alloy and time crystals; Mystical Agriculture imperium; Sophisticated netherite; Iron's Spells legendary.
 
-**Still locked:** Draconic awakened and chaos tier; Mekanism antimatter and fission; MEGA 16M and up, bulk cells, the Advanced AE quantum computer; Mystical Agriculture supremium.
+**Still locked:** Draconic awakened and chaos tier; Mekanism antimatter; MEGA 16M and up, bulk cells, the Advanced AE quantum computer; Mystical Agriculture supremium. Mekanism's fission reactor is the mechanic's (see "What a villager unlocks"): a player with his master's letter builds it from here on.
 
 **Goal:** Das Licht des Drachen. The goal items are hard enough on their own, so there is no extra milestone.
 
@@ -134,7 +161,7 @@ Theme: the End, the stars, the machines that eat power.
 
 Theme: the last machines and the last fight.
 
-**Newly open:** everything. Draconic awakened and chaos tiers, Mekanism antimatter and fission, the millions of items: MEGA 16M to 256M cells, bulk cells and the quantum computer.
+**Newly open:** everything. Draconic awakened and chaos tiers, Mekanism antimatter, the millions of items: MEGA 16M to 256M cells, bulk cells and the quantum computer.
 
 **Goal:** Der Chaoswächter. The obelisk asks for the things that make the fight possible, and the fight itself is the finale.
 

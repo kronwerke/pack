@@ -63,11 +63,11 @@
  "selenite": {
   "de": [
    "Die Geoden liegen unter Sumpfbiomen. Mit einer Spitzhacke gibt ein Cluster 4 [[hexerei:selenite_shard]], Glück erhöht das; mit anderem Werkzeug sind es nur 2, mit Behutsamkeit bekommst du den Cluster selbst.",
-   "Eine Scherbe mit einer Kerze verbunden gibt ihr einen Selenitsockel, eine weitere steckt in der Netherit-Spitze ({{hexerei/broom_tips}})."
+   "Eine Scherbe mit einer Kerze verbunden gibt ihr einen Selenitsockel, eine weitere steckt in der Netherit-Spitze ({{brooms/broom_tips}})."
   ],
   "en": [
    "The geodes sit under swamp biomes. With a pickaxe a cluster gives 4 [[hexerei:selenite_shard]], more with Fortune; any other tool gives only 2, and Silk Touch gives the cluster itself.",
-   "A shard crafted with a candle gives it a selenite base, and another goes into the netherite tip ({{hexerei/broom_tips}})."
+   "A shard crafted with a candle gives it a selenite base, and another goes into the netherite tip ({{brooms/broom_tips}})."
   ],
   "sources": [
    "hexerei: neoforge/biome_modifier/add_selenite_geode.json (#c:is_swamp)",
@@ -100,11 +100,11 @@
  "herb_mandrake": {
   "de": [
    "Die [[hexerei:mandrake_root]] ist das meistgebrauchte Kraut: 2 pro Besenbürste, 1 pro Besen, 2 für die Enhanced und 2 für die Moon Dust Brush. Auf Kronwerke steckt sie außerdem statt grünem Farbstoff in der Fertile Essence von Reliquary.",
-   "Getrocknete Blüten gehören in die {{hexerei/replacer_satchel}}."
+   "Getrocknete Blüten gehören in die {{brooms/replacer_satchel}}."
   ],
   "en": [
    "The [[hexerei:mandrake_root]] is the most used herb: 2 per broom brush, 1 per broom, 2 for the Enhanced and 2 for the Moon Dust Brush. On Kronwerke it also replaces the green dye in Reliquary's Fertile Essence.",
-   "Dried flowers go into the {{hexerei/replacer_satchel}}."
+   "Dried flowers go into the {{brooms/replacer_satchel}}."
   ],
   "sources": [
    "hexerei:wet_broom_brush_from_mixing_cauldron",
@@ -116,10 +116,10 @@
  },
  "herb_belladonna": {
   "de": [
-   "Die Beeren brauchst du für das Book of Colors, die Enhanced Brush, die Mindful Trance Blend und schwarzen Farbstoff für das {{hexerei/witch_armor}}. Getrocknete Blüten stecken nur in der {{hexerei/replacer_satchel}}."
+   "Die Beeren brauchst du für das Book of Colors, die Enhanced Brush, die Mindful Trance Blend und schwarzen Farbstoff für das {{hexerei/witch_armor}}. Getrocknete Blüten stecken nur in der {{brooms/replacer_satchel}}."
   ],
   "en": [
-   "You need the berries for the Book of Colors, the Enhanced Brush, the Mindful Trance Blend and black dye for the {{hexerei/witch_armor}}. Dried flowers only go into the {{hexerei/replacer_satchel}}."
+   "You need the berries for the Book of Colors, the Enhanced Brush, the Mindful Trance Blend and black dye for the {{hexerei/witch_armor}}. Dried flowers only go into the {{brooms/replacer_satchel}}."
   ],
   "sources": [
    "hexerei:book_of_colors",
@@ -293,20 +293,6 @@
    "hexerei book: items_coffer_5"
   ]
  },
- "satchel": {
-  "de": [
-   "Jede Tasche braucht 500 mB Wasser. Der Besen hat nur einen Satchel-Platz, der Besensitz und die Spezialtaschen teilen ihn sich ({{hexerei/broom_seat}}, {{hexerei/ender_satchel}}).",
-   "Die Small Satchel geht später in Medium und Large auf, bau also lieber gleich zwei ({{hexerei/large_satchel}})."
-  ],
-  "en": [
-   "Every satchel takes 500 mB of water. The broom has a single satchel slot, shared with the broom seat and the special satchels ({{hexerei/broom_seat}}, {{hexerei/ender_satchel}}).",
-   "The Small Satchel later goes into the Medium and Large ones, so better build two right away ({{hexerei/large_satchel}})."
-  ],
-  "sources": [
-   "hexerei:small_satchel_from_mixing_cauldron, medium_satchel, large_satchel (water 500)",
-   "hexerei book: entities_broom_page_7"
-  ]
- },
  "witch_armor": {
   "de": [
    "Die Robe braucht **8** Stoff, nicht 7: Hut 5, Robe 8, Stiefel 4 sind 17 [[hexerei:infused_fabric]], also 9 Mischungen. Dafür brauchst du 18 schwarzen Farbstoff, 36 Leder und 18 Fäden.",
@@ -326,10 +312,10 @@
  },
  "crystal_ball": {
   "de": [
-   "Das Rezept braucht 250 mB Lava und Hitze. Die Kugel zeigt dir, wann Vollmond ist; dann ist der Besen mit der {{hexerei/moon_brush}} am schnellsten."
+   "Das Rezept braucht 250 mB Lava und Hitze. Die Kugel zeigt dir, wann Vollmond ist; dann ist der Besen mit der {{brooms/moon_brush}} am schnellsten."
   ],
   "en": [
-   "The recipe takes 250 mB of lava and heat. The ball shows you when the full moon is up; that is when a broom with the {{hexerei/moon_brush}} is fastest."
+   "The recipe takes 250 mB of lava and heat. The ball shows you when the full moon is up; that is when a broom with the {{brooms/moon_brush}} is fastest."
   ],
   "sources": [
    "hexerei:crystal_ball_from_mixing_cauldron (diamond, 6 glass, stone, lava 250, heated)",
@@ -354,10 +340,10 @@
  },
  "dried_herbs": {
   "de": [
-   "Alle Blüten und Blätter brauchen gleich lang, 2000 Ticks. Getrocknete Belladonna-Blüten nutzt nur die {{hexerei/replacer_satchel}}, das Crow Ankh Amulet will getrocknete Mugwort- und Yellow-Dock-Teile ({{hexerei/crow_ankh}})."
+   "Alle Blüten und Blätter brauchen gleich lang, 2000 Ticks. Getrocknete Belladonna-Blüten nutzt nur die {{brooms/replacer_satchel}}, das Crow Ankh Amulet will getrocknete Mugwort- und Yellow-Dock-Teile ({{hexerei/crow_ankh}})."
   ],
   "en": [
-   "All flowers and leaves take the same 2000 ticks. Dried belladonna flowers are only used by the {{hexerei/replacer_satchel}}; the Crow Ankh Amulet wants dried mugwort and yellow dock parts ({{hexerei/crow_ankh}})."
+   "All flowers and leaves take the same 2000 ticks. Dried belladonna flowers are only used by the {{brooms/replacer_satchel}}; the Crow Ankh Amulet wants dried mugwort and yellow dock parts ({{hexerei/crow_ankh}})."
   ],
   "sources": [
    "hexerei:dried_*_from_drying_rack (dryingTime 2000)",
@@ -487,10 +473,10 @@
  },
  "candle_luck": {
   "de": [
-   "In Minecraft selbst hat der Dickflüssige Trank keinen Nutzen, Hexerei braucht ihn hier und in der {{hexerei/replacer_satchel}} wird er gebraucht. Glowstonestaub gibt es im Nether ({{nether/glowstone}})."
+   "In Minecraft selbst hat der Dickflüssige Trank keinen Nutzen, Hexerei braucht ihn hier und in der {{brooms/replacer_satchel}} wird er gebraucht. Glowstonestaub gibt es im Nether ({{nether/glowstone}})."
   ],
   "en": [
-   "In Minecraft itself the thick potion has no use; Hexerei needs it here and in the {{hexerei/replacer_satchel}}. Glowstone dust comes from the Nether ({{nether/glowstone}})."
+   "In Minecraft itself the thick potion has no use; Hexerei needs it here and in the {{brooms/replacer_satchel}}. Glowstone dust comes from the Nether ({{nether/glowstone}})."
   ],
   "sources": [
    "hexerei:candles/effects/apply_sunshine_effect_to_candle_from_dipper (minecraft:thick, hexerei:sunshine_effect)",
@@ -506,104 +492,6 @@
   ],
   "sources": [
    "hexerei:candles/effects/apply_poison_to_candle_from_dipper (minecraft:poison), apply_slowness (minecraft:slowness), apply_instant_damage (minecraft:harming)"
-  ]
- },
- "broom_brush": {
-  "de": [
-   "Die nasse Bürste braucht 500 mB Wasser. Eine Bürste fliegt 100 Haltbarkeitspunkte lang, danach fällt der Besen; nimm Ersatz in der Satchel mit oder bau die {{hexerei/replacer_satchel}}."
-  ],
-  "en": [
-   "The wet brush takes 500 mB of water. A brush flies for 100 durability points, then the broom drops; carry spares in the satchel or build the {{hexerei/replacer_satchel}}."
-  ],
-  "sources": [
-   "hexerei:wet_broom_brush_from_mixing_cauldron (water 500)",
-   "hexerei:broom_brush_from_drying_rack (dryingTime 1000)",
-   "config/Hexerei-common.toml (broom_brush_durability 100)",
-   "hexerei book: items_broom_brush_1"
-  ]
- },
- "willow_broom": {
-  "de": [
-   "Der Besen braucht 1 000 mB Wasser im Kessel. Fliegen: Hoch, runter und absteigen liegen auf eigenen Tasten von Hexerei, sonst lenkst du wie ein Boot.",
-   "Die zwei Goldblöcke sind der teuerste Teil, für den {{hexerei/witch_hazel_broom}} brauchst du stattdessen einen Diamanten."
-  ],
-  "en": [
-   "The broom takes 1,000 mB of water in the cauldron. Flying: up, down and dismount have their own Hexerei keys, otherwise you steer like a boat.",
-   "The two gold blocks are the expensive part; the {{hexerei/witch_hazel_broom}} takes a diamond instead."
-  ],
-  "sources": [
-   "hexerei:willow_broom_from_mixing_cauldron (water 1000)",
-   "hexerei book: entities_broom_page_4, entities_broom_page_5"
-  ],
-  "client": [
-   "the default keys for broom up, down and dismount"
-  ]
- },
- "enhanced_brush": {
-  "de": [
-   "Statt einer trockenen Bürste geht auch die nasse direkt in den Kessel, dann sparst du einen Trockengang. Im Kessel brauchst du 1 500 mB Wasser, auf dem Rack 120 Sekunden."
-  ],
-  "en": [
-   "Instead of a dry brush the wet one goes straight into the cauldron too, which saves one drying step. The cauldron needs 1,500 mB of water, the rack 120 seconds."
-  ],
-  "sources": [
-   "hexerei:wet_herb_enhanced_broom_brush_from_mixing_cauldron_wet (from wet_broom_brush)",
-   "hexerei:herb_enhanced_broom_brush_from_drying_rack (dryingTime 2400)",
-   "config/Hexerei-common.toml (herb_enhanced_brush_durability 200)"
-  ]
- },
- "moon_brush": {
-  "de": [
-   "Auch hier geht die nasse Enhanced Brush direkt hinein, ohne vorher zu trocknen. Der Kessel braucht 1 000 mB Wasser, eine Mischung Mondstaub reicht genau für eine Bürste.",
-   "Wann Vollmond ist, zeigt die {{hexerei/crystal_ball}}."
-  ],
-  "en": [
-   "Here too the wet Enhanced Brush goes straight in without drying first. The cauldron needs 1,000 mB of water, and one batch of moon dust is exactly one brush.",
-   "The {{hexerei/crystal_ball}} shows when the moon is full."
-  ],
-  "sources": [
-   "hexerei:wet_moon_dust_brush_from_mixing_cauldron_wet",
-   "hexerei:moon_dust_from_mixing_cauldron (gives 4)",
-   "hexerei:moon_brush_from_drying_rack (dryingTime 1200)",
-   "config/Hexerei-common.toml (moon_dust_brush_durability 200)"
-  ]
- },
- "witch_hazel_broom": {
-  "de": [
-   "Zaubernuss wächst nur im normalen Birkenwald ({{hexerei/woods}}). Du brauchst zwei Flaschen Blut, also sechs Sprünge in den Kessel ({{hexerei/blood}})."
-  ],
-  "en": [
-   "Witch hazel only grows in the plain birch forest ({{hexerei/woods}}). You need two bottles of blood, so six jumps into the cauldron ({{hexerei/blood}})."
-  ],
-  "sources": [
-   "hexerei:witch_hazel_broom_from_mixing_cauldron (diamond, 2 logs, 2 blood bottles, water 1000)",
-   "hexerei: neoforge/biome_modifier/add_witch_hazel_tree.json (birch_forest)"
-  ]
- },
- "mahogany_broom": {
-  "de": [
-   "Den Netheritbarren schmiedest du in {{nether/netherite}}; mit der Netherit-Spitze kommen noch drei dazu ({{hexerei/broom_tips}}). Zwei Flaschen Blut heißen sechs Sprünge in den Kessel."
-  ],
-  "en": [
-   "You forge the netherite ingot in {{nether/netherite}}; the netherite tip adds three more ({{hexerei/broom_tips}}). Two bottles of blood mean six jumps into the cauldron."
-  ],
-  "sources": [
-   "hexerei:mahogany_broom_from_mixing_cauldron (netherite ingot, 2 logs, 2 blood bottles, water 1000)",
-   "hexerei:broom_netherite_tip_from_mixing_cauldron (3 netherite ingots)"
-  ]
- },
- "broom_tips": {
-  "de": [
-   "Der Zubehörplatz nimmt nur ein Teil, Spitze, Besenkette oder Goldringe schließen sich also aus. Die Netherit-Spitze braucht **2 000 mB Lava** und Hitze, die wasserdichte Spitze einen [[minecraft:conduit]] in 1 000 mB Wasser."
-  ],
-  "en": [
-   "The misc slot holds one item, so a tip, the broom chain and the gold rings exclude each other. The netherite tip takes **2,000 mB of lava** and heat, the waterproof tip a [[minecraft:conduit]] in 1,000 mB of water."
-  ],
-  "sources": [
-   "hexerei:broom_netherite_tip_from_mixing_cauldron (lava 2000, heated)",
-   "hexerei:broom_waterproof_tip_from_mixing_cauldron (conduit, water 1000)",
-   "config/Hexerei-common.toml (netherite tip 200, waterproof tip 800)",
-   "hexerei book: entities_broom_page_6"
   ]
  },
  "crow": {
@@ -690,72 +578,6 @@
    "hexerei:book_of_colors (DLD/VBA/DLD, #c:dyes)",
    "hexerei:book_canvas ( S /SPS/ S )",
    "hexerei:dried_sage_from_drying_rack (dryingTime 2000)"
-  ]
- },
- "large_satchel": {
-  "de": [
-   "Ab null gerechnet kostet die Large Satchel zwei Small Satchels: eine geht direkt hinein, eine steckt in der Medium. Zusammen sind das 20 Leder, 7 Fäden und 2 Goldnuggets."
-  ],
-  "en": [
-   "Counted from scratch, the Large Satchel takes two Small Satchels: one goes in directly, one sits inside the Medium. Altogether that is 20 leather, 7 string and 2 gold nuggets."
-  ],
-  "sources": [
-   "hexerei:small_satchel_from_mixing_cauldron (6 leather, string, nugget)",
-   "hexerei:medium_satchel_from_mixing_cauldron (small, 6 leather, string)",
-   "hexerei:large_satchel_from_mixing_cauldron (small, medium, 2 leather, 4 string)"
-  ]
- },
- "replacer_satchel": {
-  "de": [
-   "1 000 mB Dickflüssiger Trank sind vier Flaschen; der Kessel muss nicht beheizt sein. Die [[hexerei:broom_brush]] im Rezept geht auf, leg also danach neue Bürsten in die Tasche."
-  ],
-  "en": [
-   "1,000 mB of thick potion are four bottles; the cauldron does not need heat. The [[hexerei:broom_brush]] in the recipe is used up, so put fresh brushes into the satchel afterwards."
-  ],
-  "sources": [
-   "hexerei:replacer_satchel_from_mixing_cauldron (minecraft:thick 1000 mB, no heatRequirement)",
-   "hexerei book: items_replacer_satchel_1"
-  ]
- },
- "ender_satchel": {
-  "de": [
-   "Das Rezept braucht 500 mB Lava und Hitze. Die Tasche hat selbst keine Plätze, sie öffnet die Endertruhe des Reiters; dafür nimmt sie den Satchel-Platz ein, eine zweite Tasche passt nicht."
-  ],
-  "en": [
-   "The recipe takes 500 mB of lava and heat. The satchel has no slots of its own, it opens the rider's ender chest; it takes the satchel slot, so no second satchel fits."
-  ],
-  "sources": [
-   "hexerei:ender_satchel_from_mixing_cauldron (lava 500, heated)",
-   "hexerei book: items_ender_satchel_1"
-  ]
- },
- "broom_whistle": {
-  "de": [
-   "Gebunden wird über ein eigenes Crafting-Rezept, Pfeife und Besen kommen danach beide wieder heraus. Lass den Besen also nicht in einer Kiste liegen, er muss in der Welt stehen und in Reichweite sein."
-  ],
-  "en": [
-   "Binding is its own crafting recipe, and both whistle and broom come back out. So do not leave the broom in a chest; it has to be placed in the world and within range."
-  ],
-  "sources": [
-   "hexerei:broom_whistle ( SM/ MM/B  )",
-   "hexerei:whistle_bind",
-   "hexerei book: items_broom_whistle_1"
-  ],
-  "client": [
-   "that the broom item comes back from the bind recipe",
-   "the whistle's range"
-  ]
- },
- "broom_seat": {
-  "de": [
-   "Aus einer Infused Fabric werden acht Stoffblöcke, die Wolle darf jede Farbe haben. Der Sitz nimmt den Satchel-Platz, also fliegt ihr zu zweit ohne Gepäck."
-  ],
-  "en": [
-   "One infused fabric makes eight fabric blocks, and the wool can be any colour. The seat takes the satchel slot, so two riders fly without luggage."
-  ],
-  "sources": [
-   "hexerei:infused_fabric/infused_fabric_block_from_mixing_cauldron (fabric, 7 #minecraft:wool, water 250, gives 8)",
-   "hexerei:broom_seat_from_mixing_cauldron (water 500)"
   ]
  },
  "entangled_coffer": {

@@ -1,5 +1,5 @@
 """Ars Nouveau in stage 4: dragon's breath and the tier 3 glyphs that need End materials (Linger,
-Wall, Glide), the void prism, the lingering flask cannon, the addons that use End materials (Ars
+Wall, Glide) with the ritual of flight (flight comes with the End), the void prism, the lingering flask cannon, the addons that use End materials (Ars
 Additions ender source jar, End charms, locate structure for end cities, warp index; Ars Elemental
 slipstream elevator and bangles; the warper relay), the sorcerer robes, the tier 3 armor upgrade
 (chorus fruit), the gliding and undying threads, the Ars Elemental and Ars Technica armor sets on
@@ -71,6 +71,19 @@ quests = [
           tasks=[task_item("ars_nouveau:glyph_glide", 1)],
           rewards=[reward_item("minecraft:firework_rocket", 16), reward_xp(5)],
           deps=["breath"], icon="ars_nouveau:glyph_glide"),
+
+    quest("ritual_flight", 5, 3.2, "&aMach die Tafel Flug",
+          subtitle="Fliegen wie im Kreativmodus, solange die Quelle reicht.",
+          description=[
+              "&5Ärgerlicher Stamm&r, &e3 Wilden-Flügel&r, &e2 Diamanten&r, &6Enderperle&r. Ars Elemental kennt eine zweite Tafel: Blitzender Stamm, Wilden-Flügel, 2 Diamanten, Feder.",
+              "",
+              "Spieler in der Nähe bekommen beim Springen den Effekt &eFlug&r, und das Ritual frischt ihn auf, solange sie in der Nähe bleiben. Jedes Mal kostet es Quelle aus den Gläsern.",
+              "",
+              "&eKronwerke:&r Fliegen kommt mit dem End, darum öffnet die Tafel erst mit Stufe 4.",
+          ],
+          tasks=[task_item("ars_nouveau:ritual_flight", 1)],
+          rewards=[reward_item("ars_nouveau:wilden_wing", 2), reward_xp(5)],
+          deps=["glide"], icon="ars_nouveau:ritual_flight", section="glyphen"),
 
     quest("flask_cannon", 5, -2, "&6Bau die Verweilende Flaschenkanone",
           subtitle="Trankwolken auf Knopfdruck.",

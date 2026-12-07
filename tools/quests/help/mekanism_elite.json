@@ -556,17 +556,44 @@
  },
  "modules": {
   "de": [
-   "Alle Module haben dasselbe Muster: oben Legierung, das besondere Teil, Legierung, Mitte Legierung, Basismodul, Legierung, unten drei HDPE Platten oder drei [[mekanism:pellet_polonium]]. Die Energie-Einheit nimmt eine Einfache Induktionszelle oben, die Jetpack-Einheit ein Jetpack oder ein Gepanzertes Jetpack ({{mekanism/jetpack}}).",
+   "Alle Module haben dasselbe Muster: oben Legierung, das besondere Teil, Legierung, Mitte Legierung, Basismodul, Legierung, unten drei HDPE Platten oder drei [[mekanism:pellet_polonium]]. Die Energie-Einheit nimmt eine Einfache Induktionszelle oben, die Jetpack-Einheit ein Jetpack oder ein Gepanzertes Jetpack ({{mekanism_elite/jetpack}}).",
    "HDPE unten haben Energie, Geiger, Strahlenschutz, Ausgrabung und Atmung, Polonium unten die übrigen Module dieses Kapitels."
   ],
   "en": [
-   "All modules share one pattern: top alloy, the special part, alloy; middle alloy, Module Base, alloy; bottom three HDPE Sheets or three [[mekanism:pellet_polonium]]. The Energy Unit takes a Basic Induction Cell on top, the Jetpack Unit a Jetpack or an Armored Jetpack ({{mekanism/jetpack}}).",
+   "All modules share one pattern: top alloy, the special part, alloy; middle alloy, Module Base, alloy; bottom three HDPE Sheets or three [[mekanism:pellet_polonium]]. The Energy Unit takes a Basic Induction Cell on top, the Jetpack Unit a Jetpack or an Armored Jetpack ({{mekanism_elite/jetpack}}).",
    "Energy, Geiger, Radiation Shielding, Excavation Escalation and Electrolytic Breathing have HDPE at the bottom, the other modules of this chapter polonium."
   ],
   "sources": [
    "mekanism:module_energy_unit (A#A / APA / HHH, H = hdpe_sheet)",
    "mekanism:module_jetpack_unit (# = jetpack or jetpack_armored, H = polonium)",
    "Mekanism jar: recipe/module_geiger_unit, module_radiation_shielding_unit (HDPE), module_motorized_servo_unit (polonium)"
+  ]
+ },
+ "jetpack": {
+  "de": [
+   "Das Füllen geht mit 16 mB pro Tick, ein leeres [[mekanism:jetpack]] ist nach gut einer Minute voll. Den Wasserstoff macht der Elektrolyseur aus Wasser ({{mekanism_ores/separator}}).",
+   "Weil es im Brustplatz sitzt, ersetzt es die Brustplatte; das behebt {{mekanism_elite/jetpack_armored}}."
+  ],
+  "en": [
+   "It fills at 16 mB per tick, so an empty [[mekanism:jetpack]] is full after a bit over a minute. The electrolytic separator makes the hydrogen from water ({{mekanism_ores/separator}}).",
+   "It sits in the chest slot and replaces the chestplate; {{mekanism_elite/jetpack_armored}} fixes that."
+  ],
+  "sources": [
+   "mekanism:jetpack (SCS ITI  I )",
+   "srv/config/Mekanism/gear.toml (jetpack capacity 24000, fillRate 16)"
+  ]
+ },
+ "jetpack_armored": {
+  "de": [
+   "Der [[mekanism:block_steel]] kostet neun Stahlbarren, den [[mekanism:dust_diamond]] macht der Zerkleinerer aus je einem Diamanten. Du brauchst zwei Diamantstaub."
+  ],
+  "en": [
+   "The [[mekanism:block_steel]] costs nine steel ingots, the crusher makes [[mekanism:dust_diamond]] from one diamond each. You need two."
+  ],
+  "sources": [
+   "mekanism:jetpack_armored (# # / ISI /  P )",
+   "mekanism:processing/diamond/to_dust",
+   "srv/config/Mekanism/startup.toml (armored_jetpack armor 8, toughness 2.0)"
   ]
  },
  "mekasuit": {

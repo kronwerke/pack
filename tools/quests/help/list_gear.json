@@ -359,11 +359,11 @@
  "mek_jetpack": {
   "de": [
    "Der [[mekanism:basic_chemical_tank]] sind 4 Grundlegierungen und 4 Osmiumbarren. Den Wasserstoff macht der [[mekanism:electrolytic_separator]] aus Wasser; der Jetpack nimmt höchstens 16 mB pro Tick auf, eine volle Füllung von 24 000 mB dauert also 75 Sekunden.",
-   "Hak die Quest ab, wenn du geflogen bist. Siehe {{mekanism/jetpack}} und {{mekanism/gas_hydrogen}}."
+   "Hak die Quest ab, wenn du geflogen bist. Siehe {{mekanism_elite/jetpack}} und {{mekanism/gas_hydrogen}}."
   ],
   "en": [
    "The [[mekanism:basic_chemical_tank]] is 4 basic alloys and 4 osmium ingots. The [[mekanism:electrolytic_separator]] makes the hydrogen from water; the jetpack takes at most 16 mB per tick, so a full 24 000 mB fill takes 75 seconds.",
-   "Tick the quest once you have flown. See {{mekanism/jetpack}} and {{mekanism/gas_hydrogen}}."
+   "Tick the quest once you have flown. See {{mekanism_elite/jetpack}} and {{mekanism/gas_hydrogen}}."
   ],
   "sources": [
    "mekanism:jetpack",
@@ -708,11 +708,11 @@
  "ars_flight": {
   "de": [
    "Billiger geht die Tafel über Ars Elemental: [[ars_elemental:yellow_archwood_log]], nur 1 [[ars_nouveau:wilden_wing]], 2 Diamanten und eine Feder. Die Wilden-Flügel kommen vom Wilden-Jäger.",
-   "Hak die Quest ab, wenn du geflogen bist ({{ars_master/ritual_flight}})."
+   "Hak die Quest ab, wenn du geflogen bist ({{ars_epic/ritual_flight}})."
   ],
   "en": [
    "The tablet is cheaper through Ars Elemental: a [[ars_elemental:yellow_archwood_log]], just 1 [[ars_nouveau:wilden_wing]], 2 diamonds and a feather. Wilden wings come from the Wilden Hunter.",
-   "Tick the quest once you have flown ({{ars_master/ritual_flight}})."
+   "Tick the quest once you have flown ({{ars_epic/ritual_flight}})."
   ],
   "sources": [
    "ars_nouveau:ritual_flight",
@@ -720,6 +720,20 @@
   ],
   "client": [
    "Wilden Wing drops from the Wilden Hunter"
+  ]
+ },
+ "ori_jetpack": {
+  "de": [
+   "Der [[oritech:jetpack]] ist Leder, 3 Stahl, 2 Schießpulver und eine Fortschrittliche Batterie; statt Batterie und Pulver gehen auch ein Redstoneblock und 2 Lohenstaub.",
+   "Hak die Quest ab, wenn du geflogen bist. Siehe {{the_end/oritech_jetpack}}."
+  ],
+  "en": [
+   "The [[oritech:jetpack]] is leather, 3 steel, 2 gunpowder and an advanced battery; a redstone block and 2 blaze powder can replace battery and gunpowder.",
+   "Tick the quest once you have flown. See {{the_end/oritech_jetpack}}."
+  ],
+  "sources": [
+   "oritech:crafting/basicjetpack",
+   "oritech:crafting/basicjetpackalt"
   ]
  },
  "rending_gale": {
@@ -737,16 +751,14 @@
  },
  "oritech": {
   "de": [
-   "Der [[oritech:jetpack]] ist Leder, 3 Stahl, 2 Schießpulver und eine Fortschrittliche Batterie; statt Batterie und Pulver gehen auch ein Redstoneblock und 2 Lohenstaub. Die Exo-Schuhe sind 2 Plattierungen und 2 Silizium.",
-   "Siehe {{oritech/jetpack}} und {{oritech/exo}}."
+   "Die Exo-Schuhe sind 2 Plattierungen und 2 Silizium.",
+   "Siehe {{oritech/exo}}."
   ],
   "en": [
-   "The [[oritech:jetpack]] is leather, 3 steel, 2 gunpowder and an advanced battery; a redstone block and 2 blaze powder can replace battery and gunpowder. The Exo Boots are 2 plating and 2 silicon.",
-   "See {{oritech/jetpack}} and {{oritech/exo}}."
+   "The Exo Boots are 2 plating and 2 silicon.",
+   "See {{oritech/exo}}."
   ],
   "sources": [
-   "oritech:crafting/basicjetpack",
-   "oritech:crafting/basicjetpackalt",
    "oritech:crafting/exoboots"
   ]
  },

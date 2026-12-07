@@ -1,6 +1,6 @@
 """The End in stage 4: the stage event activates the End portal for everyone. Arrival and gear,
 the dragon as the first shared boss (crystals, fight, breath, heart, egg, scales, respawning), the
-gateways and the outer islands (end cities, shulkers, elytra, chorus, the Biomes O' Plenty
+gateways and the outer islands (end cities, shulkers, elytra and Oritech's jetpack, chorus, the Biomes O' Plenty
 biomes), the structures of Dungeons and Taverns, Explorify and When Dungeons Arise, the Ruined
 Citadel of L_Ender's Cataclysm with Ender Golems, Endermapteras and the Ender Guardian, and the
 resources for the stage goal (draconium, elite circuits, the big cells, the mod ores). Numbers
@@ -215,6 +215,23 @@ quests = [
           tasks=[task_item("minecraft:elytra", 1)],
           rewards=[reward_item("minecraft:firework_rocket", 32), reward_item("minecraft:phantom_membrane", 4), reward_xp(15)],
           deps=["end_city"], icon="minecraft:elytra", size=1.5),
+
+    quest("oritech_jetpack", 12.5, 8, "&eFlieg mit dem Jetpack",
+          subtitle="Halte Springen, und du steigst.",
+          description=[
+              "Leder oben, drei &6Stahl&r in der Mitte, unten &6Lohenstaub&r, &6Redstoneblock&r, Lohenstaub. Es fasst &e100 000 RF&r und braucht &e128 RF/t&r unter Schub.",
+              "",
+              "Laden geht im &6Ausrüstungsladegerät&r (Stahl, Spender, Redstoneblock, Energierohre, Truhe). Dort tankst du auch &6Turbofuel&r, damit fliegt es schneller. Schweben gibt es nicht.",
+              "",
+              "Mit Elytra, zwei Verarbeitungseinheiten und fünf Schwarzpulver wird es zur &6Boosted Elytra&r, die beim Gleiten schiebt.",
+              "",
+              "Mit Flux Networks lädt es sich unterwegs: Zieh es an, hak im Reiter &eDrahtloses Laden&r die &6Rüstung&r an, dann hält der Controller zu Hause es voll, solange du auf seinem Server bist.",
+              "",
+              "&eKronwerke:&r Gebaut ist das Jetpack aus Teilen der Stufe 3. Fliegen kommt aber mit dem End, darum öffnen alle Jetpacks von Oritech erst mit Stufe 4.",
+          ],
+          tasks=[task_item("oritech:jetpack", 1)],
+          rewards=[reward_item("minecraft:blaze_powder", 8), reward_xp(10)],
+          deps=["elytra"], icon="oritech:jetpack", optional=True, section="islands"),
 
     quest("chorus", 5, 9.5, "&dErnte Chorusfrüchte",
           subtitle="Die Pflanze, die teleportiert.",

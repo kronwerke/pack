@@ -556,33 +556,6 @@
    "Mekanism jar: MultiblockData volume = bounds length x width x height"
   ]
  },
- "jetpack": {
-  "de": [
-   "Das Füllen geht mit 16 mB pro Tick, ein leeres [[mekanism:jetpack]] ist nach gut einer Minute voll. Den Wasserstoff macht der Elektrolyseur aus Wasser ({{mekanism_ores/separator}}).",
-   "Weil es im Brustplatz sitzt, ersetzt es die Brustplatte; das behebt {{mekanism/jetpack_armored}}."
-  ],
-  "en": [
-   "It fills at 16 mB per tick, so an empty [[mekanism:jetpack]] is full after a bit over a minute. The electrolytic separator makes the hydrogen from water ({{mekanism_ores/separator}}).",
-   "It sits in the chest slot and replaces the chestplate; {{mekanism/jetpack_armored}} fixes that."
-  ],
-  "sources": [
-   "mekanism:jetpack (SCS ITI  I )",
-   "srv/config/Mekanism/gear.toml (jetpack capacity 24000, fillRate 16)"
-  ]
- },
- "jetpack_armored": {
-  "de": [
-   "Der [[mekanism:block_steel]] kostet neun Stahlbarren, den [[mekanism:dust_diamond]] macht der Zerkleinerer aus je einem Diamanten. Du brauchst zwei Diamantstaub."
-  ],
-  "en": [
-   "The [[mekanism:block_steel]] costs nine steel ingots, the crusher makes [[mekanism:dust_diamond]] from one diamond each. You need two."
-  ],
-  "sources": [
-   "mekanism:jetpack_armored (# # / ISI /  P )",
-   "mekanism:processing/diamond/to_dust",
-   "srv/config/Mekanism/startup.toml (armored_jetpack armor 8, toughness 2.0)"
-  ]
- },
  "scuba": {
   "de": [
    "Den Sauerstoff macht der Elektrolyseur nebenbei zum Wasserstoff ({{mekanism_ores/separator}}). Schneller zum Ausprobieren: Feuerstein im Itemslot eines Chemikalienbehälters gibt je 10 mB Sauerstoff.",

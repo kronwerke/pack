@@ -34,7 +34,7 @@ RULES = [
         "create:elevator_pulley", "create:mechanical_roller", "create:potato_cannon", "create:extendo_grip", "create:wand_of_symmetry",
         "create:peculiar_bell", "create:haunted_bell", "create:content_observer", "create:stockpile_switch",
         "create:nixie_tube", "create:pulse_extender", "create:pulse_repeater", "create:pulse_timer",
-        "@create_enchantment_industry", "@create_connected", "@create_jetpack", "@create_dragons_plus",
+        "@create_enchantment_industry", "@create_connected", "@create_dragons_plus",
         "@railways", "@createaddition", "@powergrid", "@create_mechanical_spawner", "@createdieselgenerators",
     ]),
     (3, [
@@ -326,6 +326,10 @@ RULES = [
          "mekanism:induction_casing", "mekanism:induction_port", "mekanism:dust_lithium", "mekanism:dimensional_stabilizer",
          "mekanism:pigment_mixer", "mekanism:modification_station", "mekmm:presser", "mekmm:planting_station", "mekmm:ambient_gas_collector"]),
     (4, ["@create_jetpack", "mekanism:hdpe_elytra", "re:^cabletiers:.*mega_"]),
+    # flight comes with the End in stage 4 (docs/STAGES.md), whatever the jetpack is built from: Mekanism's two jetpacks,
+    # Oritech's jetpacks and boosted elytras, Ars Nouveau's ritual of flight
+    (4, ["mekanism:jetpack", "mekanism:jetpack_armored", "oritech:jetpack", "oritech:exo_jetpack", "oritech:jetpack_elytra",
+         "oritech:jetpack_exo_elytra", "ars_nouveau:ritual_flight"]),
     # The large wind generator makes more than the nitro reactor and the fusion reactor together.
     (5, ["mekmm:large_wind_generator"]),
     # Azure ore only generates in end stone.
@@ -397,10 +401,10 @@ RULES = [
     (2, ["mekanism:hdpe_sheet", "mekanism:hdpe_rod", "mekanism:hdpe_stick"]),
     # aqua and dark red come only from the pigment mixer
     (4, ["re:^mekanismadditions:(aqua|dark_red)_"]),
-    # the 4x ore line needs the injection chamber, the 5x the crystallizer (both stage 4). The clumps of the 3x line
-    # stay in stage 2 although the purification chamber is stage 3: the ore chapter of the quest book (stage 2) asks
-    # for them and waits for stage 3 on purpose.
-    (3, ["mekanism:dust_obsidian"]),
+    # the 3x ore line needs the purification chamber (stage 3), so its clumps and the dirty dusts that only come from
+    # them open with it, and the quests of the 3x line stand in the stage 3 chapter; the 4x line needs the injection
+    # chamber, the 5x the crystallizer (both stage 4)
+    (3, ["re:^mekanism:clump_", "mekanism:dirty_dust_lead", "mekanism:dirty_dust_tin", "mekanism:dust_obsidian"]),
     (4, ["re:^mekanism:(shard|crystal)_", "mekmm:shard_silver", "mekmm:crystal_silver"]),
     # a fluid is locked with its bucket: these fluids are only made with the machines of a later stage
     (3, ["mekanism:lithium_bucket", "mekanism:steam_bucket", "createdieselgenerators:diesel_bucket",

@@ -673,35 +673,9 @@
 			]
 		}
 		{
-			id: "6CC239453158173D"
-			x: 15.975d
-			y: 5.475d
-			icon: {
-				id: "minecraft:feather"
-				count: 1
-			}
-			hide_dependency_lines: true
-			dependencies: [
-				"6152796C85ECCA39"
-			]
-			tasks: [
-				{
-					id: "1B015F91A9785F66"
-					type: "checkmark"
-				}
-			]
-			rewards: [
-				{
-					id: "4D2BD3F13CB1E1FC"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-			]
-		}
-		{
 			id: "19B62475343876E0"
 			x: 15.975d
-			y: 6.825d
+			y: 5.475d
 			icon: {
 				id: "minecraft:iron_ingot"
 				count: 1
@@ -726,8 +700,8 @@
 		}
 		{
 			id: "52B40541879BF099"
-			x: 17.325d
-			y: 4.125d
+			x: 15.975d
+			y: 6.825d
 			icon: {
 				id: "minecraft:gold_nugget"
 				count: 1
@@ -753,7 +727,7 @@
 		{
 			id: "48D05FC96BE8C371"
 			x: 17.325d
-			y: 5.475d
+			y: 4.125d
 			icon: {
 				id: "botania:mana_diamond"
 				count: 1
@@ -779,7 +753,7 @@
 		{
 			id: "300502E45293D10D"
 			x: 17.325d
-			y: 6.825d
+			y: 5.475d
 			icon: {
 				id: "botania:livingwood_bow"
 				count: 1
@@ -804,8 +778,8 @@
 		}
 		{
 			id: "27A61206FA93B3A0"
-			x: 18.675d
-			y: 4.125d
+			x: 17.325d
+			y: 6.825d
 			icon: {
 				id: "mysticalagriculture:inferium_essence"
 				count: 1
@@ -831,7 +805,7 @@
 		{
 			id: "7ADC78E21BD37CA2"
 			x: 18.675d
-			y: 5.475d
+			y: 4.125d
 			icon: {
 				id: "minecraft:leather"
 				count: 1
@@ -857,7 +831,7 @@
 		{
 			id: "754E7FB09FAA4529"
 			x: 18.675d
-			y: 6.825d
+			y: 5.475d
 			icon: {
 				id: "ars_nouveau:source_gem_block"
 				count: 1
@@ -882,8 +856,8 @@
 		}
 		{
 			id: "43A52E158139267F"
-			x: 20.025d
-			y: 4.125d
+			x: 18.675d
+			y: 6.825d
 			icon: {
 				id: "minecraft:shield"
 				count: 1
@@ -909,7 +883,7 @@
 		{
 			id: "7D06DF94043D09D2"
 			x: 20.025d
-			y: 5.475d
+			y: 4.125d
 			icon: {
 				id: "sophisticatedbackpacks:backpack"
 				count: 1
@@ -935,7 +909,7 @@
 		{
 			id: "18159E5664289ADE"
 			x: 20.025d
-			y: 6.825d
+			y: 5.475d
 			icon: {
 				id: "minecraft:feather"
 				count: 1
@@ -960,8 +934,8 @@
 		}
 		{
 			id: "7DAF9CEEA0CE6DF8"
-			x: 21.375d
-			y: 4.125d
+			x: 20.025d
+			y: 6.825d
 			icon: {
 				id: "minecraft:diamond_helmet"
 				count: 1
@@ -1248,61 +1222,9 @@
 			]
 		}
 		{
-			id: "28868EFFD1C98F52"
-			x: 6.425000000000001d
-			y: 10.425d
-			icon: {
-				id: "ars_nouveau:source_gem"
-				count: 1
-			}
-			hide_dependency_lines: true
-			dependencies: [
-				"67D51A511C7AB0E3"
-			]
-			tasks: [
-				{
-					id: "290B3F2B110FD5DF"
-					type: "checkmark"
-				}
-			]
-			rewards: [
-				{
-					id: "3DB4BA96684E8616"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-			]
-		}
-		{
-			id: "288E9B1CAF3697EA"
-			x: 6.425000000000001d
-			y: 11.775d
-			icon: {
-				id: "minecraft:phantom_membrane"
-				count: 1
-			}
-			hide_dependency_lines: true
-			dependencies: [
-				"67D51A511C7AB0E3"
-			]
-			tasks: [
-				{
-					id: "2B16E8377600B552"
-					type: "checkmark"
-				}
-			]
-			rewards: [
-				{
-					id: "708D5CAEAFFBB9E2"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-			]
-		}
-		{
 			id: "7A0A6746756EA2D4"
 			x: 6.425000000000001d
-			y: 13.125d
+			y: 10.425d
 			icon: {
 				id: "minecraft:copper_ingot"
 				count: 1
@@ -1327,8 +1249,8 @@
 		}
 		{
 			id: "1A2F1D25417D3AEE"
-			x: 7.775d
-			y: 10.425d
+			x: 6.425000000000001d
+			y: 11.775d
 			icon: {
 				id: "minecraft:redstone_torch"
 				count: 1
@@ -1353,8 +1275,8 @@
 		}
 		{
 			id: "34E750AF19D363D7"
-			x: 7.775d
-			y: 11.775d
+			x: 6.425000000000001d
+			y: 13.125d
 			icon: {
 				id: "create:andesite_alloy"
 				count: 1
@@ -1379,7 +1301,7 @@
 		}
 		{
 			id: "605F56D49F6FF418"
-			x: 11.15d
+			x: 9.8d
 			y: 11.775d
 			icon: {
 				id: "minecraft:ender_pearl"
@@ -1408,7 +1330,7 @@
 		}
 		{
 			id: "35CE7D2ADB46E1E8"
-			x: 13.15d
+			x: 11.8d
 			y: 10.425d
 			icon: {
 				id: "minecraft:phantom_membrane"
@@ -1434,7 +1356,7 @@
 		}
 		{
 			id: "32DECCB3B2B3BCAE"
-			x: 13.15d
+			x: 11.8d
 			y: 11.775d
 			icon: {
 				id: "create:copper_backtank"
@@ -1460,7 +1382,7 @@
 		}
 		{
 			id: "3CCCC4EE41E4536E"
-			x: 13.15d
+			x: 11.8d
 			y: 13.125d
 			icon: {
 				id: "minecraft:diamond_chestplate"
@@ -1486,7 +1408,7 @@
 		}
 		{
 			id: "149E9A5BBE9D9BBC"
-			x: 14.5d
+			x: 13.15d
 			y: 10.425d
 			icon: {
 				id: "minecraft:diamond_axe"
@@ -1512,7 +1434,7 @@
 		}
 		{
 			id: "5AD1EB7E90E841A2"
-			x: 14.5d
+			x: 13.15d
 			y: 11.775d
 			icon: {
 				id: "minecraft:sculk"
@@ -1538,7 +1460,7 @@
 		}
 		{
 			id: "2006E7A7C37A3884"
-			x: 14.5d
+			x: 13.15d
 			y: 13.125d
 			icon: {
 				id: "minecraft:diamond_sword"
@@ -1564,7 +1486,7 @@
 		}
 		{
 			id: "5AE1619DF20D779C"
-			x: 15.850000000000001d
+			x: 14.5d
 			y: 10.425d
 			icon: {
 				id: "botania:mana_diamond"
@@ -1590,7 +1512,7 @@
 		}
 		{
 			id: "2BAF75FA7C49C846"
-			x: 15.850000000000001d
+			x: 14.5d
 			y: 11.775d
 			icon: {
 				id: "silentgear:paxel_head"
@@ -1616,7 +1538,7 @@
 		}
 		{
 			id: "5A45E093DB57D9C5"
-			x: 15.850000000000001d
+			x: 14.5d
 			y: 13.125d
 			icon: {
 				id: "minecraft:iron_chestplate"
@@ -1642,7 +1564,7 @@
 		}
 		{
 			id: "1F8A26B2CF9B4756"
-			x: 17.200000000000003d
+			x: 15.850000000000001d
 			y: 10.425d
 			icon: {
 				id: "minecraft:echo_shard"
@@ -1668,7 +1590,7 @@
 		}
 		{
 			id: "1B1A6C917E3CFB01"
-			x: 17.200000000000003d
+			x: 15.850000000000001d
 			y: 11.775d
 			icon: {
 				id: "ars_nouveau:novice_spell_book"
@@ -1694,7 +1616,7 @@
 		}
 		{
 			id: "1BF157B8422B52AE"
-			x: 17.200000000000003d
+			x: 15.850000000000001d
 			y: 13.125d
 			icon: {
 				id: "apotheosis:gem"
@@ -1720,7 +1642,7 @@
 		}
 		{
 			id: "53C53080300CB27D"
-			x: 18.55d
+			x: 17.200000000000003d
 			y: 10.425d
 			icon: {
 				id: "minecraft:ender_pearl"
@@ -1746,7 +1668,7 @@
 		}
 		{
 			id: "792DA1D54E1CD7A8"
-			x: 18.55d
+			x: 17.200000000000003d
 			y: 11.775d
 			icon: {
 				id: "minecraft:amethyst_shard"
@@ -1772,7 +1694,7 @@
 		}
 		{
 			id: "377B2C0BF51B169B"
-			x: 18.55d
+			x: 17.200000000000003d
 			y: 13.125d
 			icon: {
 				id: "minecraft:golden_sword"
@@ -1791,6 +1713,136 @@
 			rewards: [
 				{
 					id: "49B4C527F9931237"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "6CC239453158173D"
+			x: 18.55d
+			y: 10.425d
+			icon: {
+				id: "minecraft:feather"
+				count: 1
+			}
+			hide_dependency_lines: true
+			dependencies: [
+				"605F56D49F6FF418"
+			]
+			tasks: [
+				{
+					id: "1B015F91A9785F66"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4D2BD3F13CB1E1FC"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "28868EFFD1C98F52"
+			x: 18.55d
+			y: 11.775d
+			icon: {
+				id: "ars_nouveau:source_gem"
+				count: 1
+			}
+			hide_dependency_lines: true
+			dependencies: [
+				"605F56D49F6FF418"
+			]
+			tasks: [
+				{
+					id: "290B3F2B110FD5DF"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3DB4BA96684E8616"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "265D981EE46513DB"
+			x: 18.55d
+			y: 13.125d
+			icon: {
+				id: "minecraft:gunpowder"
+				count: 1
+			}
+			hide_dependency_lines: true
+			dependencies: [
+				"605F56D49F6FF418"
+			]
+			tasks: [
+				{
+					id: "150A00E7286EECFA"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "7B66F4039F815488"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "288E9B1CAF3697EA"
+			x: 19.900000000000002d
+			y: 10.425d
+			icon: {
+				id: "minecraft:phantom_membrane"
+				count: 1
+			}
+			hide_dependency_lines: true
+			dependencies: [
+				"605F56D49F6FF418"
+			]
+			tasks: [
+				{
+					id: "2B16E8377600B552"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "708D5CAEAFFBB9E2"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "560F780D8C0F00B0"
+			x: 19.900000000000002d
+			y: 11.775d
+			icon: {
+				id: "minecraft:wheat"
+				count: 1
+			}
+			hide_dependency_lines: true
+			dependencies: [
+				"605F56D49F6FF418"
+			]
+			tasks: [
+				{
+					id: "3EF6F76E167A17B9"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "637DF578D57FB2A9"
 					type: "xp_levels"
 					xp_levels: 2
 				}
@@ -1978,7 +2030,7 @@
 		{
 			id: "2C88F2B2D42C9F9B"
 			image: "kronwerke:textures/quests/list_gear/s4.png"
-			x: 13.515d
+			x: 12.165000000000001d
 			y: 8.975d
 			width: 6.48d
 			height: 0.9d

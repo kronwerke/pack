@@ -57,7 +57,7 @@
 		{
 			id: "6B7068DB0C72C3E9"
 			x: 4.0d
-			y: 10.37d
+			y: 7.12d
 			hide_dependency_lines: true
 			dependencies: [
 				"54963D0F4E454E78"
@@ -97,7 +97,7 @@
 		{
 			id: "36EDB6B17D96E31E"
 			x: 4.0d
-			y: 5.52d
+			y: 4.02d
 			icon: {
 				id: "mekanism:enriched_diamond"
 				count: 1
@@ -137,7 +137,7 @@
 		{
 			id: "6FD207C48096D020"
 			x: 6.0d
-			y: 4.02d
+			y: 5.52d
 			dependencies: [
 				"36EDB6B17D96E31E"
 			]
@@ -172,7 +172,7 @@
 		{
 			id: "22D3854A540448FE"
 			x: 6.0d
-			y: 5.52d
+			y: 4.02d
 			icon: {
 				id: "mekanism:osmium_compressor"
 				count: 1
@@ -211,7 +211,7 @@
 		{
 			id: "5D2F7A3290E4A328"
 			x: 8.0d
-			y: 5.52d
+			y: 4.02d
 			icon: {
 				id: "mekanism:ingot_refined_obsidian"
 				count: 1
@@ -264,7 +264,7 @@
 		{
 			id: "7E1A82B2D5A5882A"
 			x: 8.0d
-			y: 7.02d
+			y: 5.52d
 			icon: {
 				id: "mekanism:ingot_refined_glowstone"
 				count: 1
@@ -302,14 +302,15 @@
 		}
 		{
 			id: "4A16044EE4AB1568"
-			x: 10.0d
-			y: 5.52d
+			x: 13.545d
+			y: 4.27d
 			icon: {
 				id: "mekanism:alloy_atomic"
 				count: 1
 			}
 			size: 1.5d
 			shape: "hexagon"
+			hide_dependency_lines: true
 			dependencies: [
 				"6FD207C48096D020"
 				"5D2F7A3290E4A328"
@@ -350,7 +351,7 @@
 		{
 			id: "6DFD9CF214DC782B"
 			x: 10.0d
-			y: 7.27d
+			y: 4.02d
 			icon: {
 				id: "mekanismtools:refined_obsidian_paxel"
 				count: 1
@@ -390,7 +391,7 @@
 		{
 			id: "5E4C8AF28C5D23DA"
 			x: 10.0d
-			y: 8.77d
+			y: 5.52d
 			icon: {
 				id: "mekanismtools:refined_obsidian_chestplate"
 				count: 1
@@ -460,9 +461,198 @@
 			]
 		}
 		{
+			id: "3E46052B6824722C"
+			x: 13.545d
+			y: 6.395d
+			icon: {
+				id: "mekanism:clump_iron"
+				count: 1
+			}
+			size: 1.75d
+			shape: "hexagon"
+			hide_dependency_lines: true
+			dependencies: [
+				"54963D0F4E454E78"
+			]
+			tasks: [
+				{
+					id: "150B3FD2135BF4E3"
+					type: "item"
+					item: {
+						id: "mekanism:clump_iron"
+						count: 1
+					}
+					count: 16
+				}
+			]
+			rewards: [
+				{
+					id: "5514CD05E0A55111"
+					type: "item"
+					item: {
+						id: "minecraft:raw_iron"
+						count: 1
+					}
+					count: 32
+				}
+				{
+					id: "126EC1736EFEC85D"
+					type: "loot"
+					table_id: 6583846314806931712L
+				}
+				{
+					id: "6CC91BCF46C56C8E"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "1210DB286508BBDE"
+			x: 16.145d
+			y: 6.395d
+			icon: {
+				id: "mekanism:dirty_dust_iron"
+				count: 1
+			}
+			dependencies: [
+				"3E46052B6824722C"
+			]
+			tasks: [
+				{
+					id: "217E33339980D877"
+					type: "item"
+					item: {
+						id: "mekanism:dirty_dust_iron"
+						count: 1
+					}
+					count: 16
+				}
+			]
+			rewards: [
+				{
+					id: "5142CCE4EDE53939"
+					type: "item"
+					item: {
+						id: "minecraft:raw_copper"
+						count: 1
+					}
+					count: 32
+				}
+				{
+					id: "34F690F6A24A1C00"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "494110B71B3E4EA3"
+			x: 18.145d
+			y: 6.395d
+			icon: {
+				id: "occultism:iron_dust"
+				count: 1
+			}
+			dependencies: [
+				"1210DB286508BBDE"
+			]
+			tasks: [
+				{
+					id: "20DFAC4038F09623"
+					type: "item"
+					item: {
+						id: "occultism:iron_dust"
+						count: 1
+					}
+					count: 48
+				}
+			]
+			rewards: [
+				{
+					id: "259F61830C398616"
+					type: "item"
+					item: {
+						id: "minecraft:raw_gold"
+						count: 1
+					}
+					count: 16
+				}
+				{
+					id: "43FB046121A48595"
+					type: "item"
+					item: {
+						id: "mekanism:enriched_carbon"
+						count: 1
+					}
+					count: 16
+				}
+				{
+					id: "1A77B0B8E7FD0EAB"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "131DD97B303EF35C"
+			x: 20.145d
+			y: 6.395d
+			icon: {
+				id: "mekanism:clump_osmium"
+				count: 1
+			}
+			size: 1.75d
+			shape: "gear"
+			dependencies: [
+				"494110B71B3E4EA3"
+			]
+			tasks: [
+				{
+					id: "4FDE88200D044606"
+					type: "item"
+					item: {
+						id: "mekanism:clump_osmium"
+						count: 1
+					}
+					count: 32
+				}
+				{
+					id: "1917B576FA670D72"
+					type: "item"
+					item: {
+						id: "mekanism:clump_tin"
+						count: 1
+					}
+					count: 16
+				}
+			]
+			rewards: [
+				{
+					id: "16D552E275E63C35"
+					type: "item"
+					item: {
+						id: "minecraft:raw_iron"
+						count: 1
+					}
+					count: 64
+				}
+				{
+					id: "5D5C972F3AC0549F"
+					type: "loot"
+					table_id: 8923133104651443544L
+				}
+				{
+					id: "4858CA3AD9E609DC"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+		}
+		{
 			id: "754715686E891103"
-			x: 15.4d
-			y: 5.895d
+			x: 0.0d
+			y: 12.595d
 			icon: {
 				id: "mekanism:teleportation_core"
 				count: 1
@@ -501,8 +691,8 @@
 		}
 		{
 			id: "3681668078CC3487"
-			x: 17.4d
-			y: 7.77d
+			x: 2.0d
+			y: 14.47d
 			icon: {
 				id: "mekanism:teleporter"
 				count: 1
@@ -562,8 +752,8 @@
 		}
 		{
 			id: "6E3A1E12838FE053"
-			x: 19.8d
-			y: 7.77d
+			x: 4.4d
+			y: 14.47d
 			icon: {
 				id: "mekanism:portable_teleporter"
 				count: 1
@@ -602,8 +792,8 @@
 		}
 		{
 			id: "27376AC476255000"
-			x: 17.4d
-			y: 5.895d
+			x: 2.0d
+			y: 12.595d
 			icon: {
 				id: "mekanism:robit"
 				count: 1
@@ -641,8 +831,8 @@
 		}
 		{
 			id: "3794F3541B11A4F9"
-			x: 19.8d
-			y: 5.895d
+			x: 4.4d
+			y: 12.595d
 			icon: {
 				id: "mekanism:digital_miner"
 				count: 1
@@ -687,8 +877,8 @@
 		}
 		{
 			id: "1180EF03053017BE"
-			x: 12.4d
-			y: 5.52d
+			x: 16.145d
+			y: 4.27d
 			icon: {
 				id: "mekanism:atomic_disassembler"
 				count: 1
@@ -727,8 +917,8 @@
 		}
 		{
 			id: "363F2F6549495CBA"
-			x: 19.8d
-			y: 4.02d
+			x: 4.4d
+			y: 10.72d
 			icon: {
 				id: "mekanism:robit"
 				count: 1
@@ -762,8 +952,8 @@
 		}
 		{
 			id: "1D5D474B475C6466"
-			x: 22.4d
-			y: 5.895d
+			x: 7.0d
+			y: 12.595d
 			icon: {
 				id: "mekanism:digital_miner"
 				count: 1
@@ -797,8 +987,8 @@
 		}
 		{
 			id: "351A7A64120D5AF2"
-			x: 19.8d
-			y: 9.27d
+			x: 4.4d
+			y: 15.97d
 			icon: {
 				id: "mekanism:teleporter_frame"
 				count: 1
@@ -832,8 +1022,8 @@
 		}
 		{
 			id: "798C4551585C1E96"
-			x: 0.25d
-			y: 14.22d
+			x: 10.25d
+			y: 10.97d
 			icon: {
 				id: "mekanism:advanced_tier_installer"
 				count: 1
@@ -874,8 +1064,8 @@
 		}
 		{
 			id: "15C8A97E51E1DD37"
-			x: 2.65d
-			y: 14.22d
+			x: 12.65d
+			y: 10.97d
 			icon: {
 				id: "mekanism:advanced_purifying_factory"
 				count: 1
@@ -918,8 +1108,8 @@
 		}
 		{
 			id: "1135C188C41A2A52"
-			x: 2.65d
-			y: 17.22d
+			x: 12.65d
+			y: 13.97d
 			icon: {
 				id: "mekanism:advanced_universal_cable"
 				count: 1
@@ -961,8 +1151,8 @@
 		}
 		{
 			id: "13844516D73F8074"
-			x: 4.65d
-			y: 17.22d
+			x: 14.65d
+			y: 13.97d
 			optional: true
 			dependencies: [
 				"1135C188C41A2A52"
@@ -992,8 +1182,8 @@
 		}
 		{
 			id: "1978F0DBCC126085"
-			x: 4.65d
-			y: 15.72d
+			x: 14.65d
+			y: 12.47d
 			icon: {
 				id: "mekanism:advanced_enriching_factory"
 				count: 1
@@ -1055,8 +1245,8 @@
 		}
 		{
 			id: "1C92E630E7985B10"
-			x: 4.65d
-			y: 14.22d
+			x: 14.65d
+			y: 10.97d
 			icon: {
 				id: "mekanism:advanced_chemical_tank"
 				count: 1
@@ -1104,8 +1294,8 @@
 		}
 		{
 			id: "16ADC81D8EEB6C5D"
-			x: 9.52d
-			y: 17.72d
+			x: 19.52d
+			y: 14.47d
 			icon: {
 				id: "mekanism:thermal_evaporation_block"
 				count: 1
@@ -1153,8 +1343,8 @@
 		}
 		{
 			id: "25D4794FA27CA577"
-			x: 11.52d
-			y: 17.72d
+			x: 21.52d
+			y: 14.47d
 			icon: {
 				id: "mekanism:thermal_evaporation_controller"
 				count: 1
@@ -1208,8 +1398,8 @@
 		}
 		{
 			id: "470994827F2ECC74"
-			x: 13.92d
-			y: 17.72d
+			x: 23.92d
+			y: 14.47d
 			icon: {
 				id: "mekanism:lithium_bucket"
 				count: 1
@@ -1234,8 +1424,8 @@
 		}
 		{
 			id: "27771EEE904D63E2"
-			x: 9.52d
-			y: 14.22d
+			x: 19.52d
+			y: 10.97d
 			icon: {
 				id: "mekanism:resistive_heater"
 				count: 1
@@ -1283,8 +1473,8 @@
 		}
 		{
 			id: "54A58A31D8DE7224"
-			x: 11.52d
-			y: 15.97d
+			x: 21.52d
+			y: 12.72d
 			icon: {
 				id: "mekanism:fuelwood_heater"
 				count: 1
@@ -1323,8 +1513,8 @@
 		}
 		{
 			id: "2ACCF401A4BC26C4"
-			x: 11.52d
-			y: 14.22d
+			x: 21.52d
+			y: 10.97d
 			icon: {
 				id: "mekanism:boiler_valve"
 				count: 1
@@ -1387,8 +1577,8 @@
 		}
 		{
 			id: "66FF6DCC865DE35A"
-			x: 13.92d
-			y: 14.22d
+			x: 23.92d
+			y: 10.97d
 			icon: {
 				id: "mekanism:steam_bucket"
 				count: 1
@@ -1413,8 +1603,8 @@
 		}
 		{
 			id: "30B377D49F482D69"
-			x: 16.96d
-			y: 14.47d
+			x: 0.0d
+			y: 20.07d
 			icon: {
 				id: "mekanismgenerators:turbine_blade"
 				count: 1
@@ -1466,8 +1656,8 @@
 		}
 		{
 			id: "34E78833D7F6A2B2"
-			x: 18.96d
-			y: 14.47d
+			x: 2.0d
+			y: 20.07d
 			icon: {
 				id: "mekanismgenerators:turbine_casing"
 				count: 1
@@ -1514,8 +1704,8 @@
 		}
 		{
 			id: "19442DD35A319456"
-			x: 20.96d
-			y: 14.47d
+			x: 4.0d
+			y: 20.07d
 			icon: {
 				id: "mekanismgenerators:electromagnetic_coil"
 				count: 1
@@ -1562,8 +1752,8 @@
 		}
 		{
 			id: "674FA4D9163B17A3"
-			x: 22.96d
-			y: 14.47d
+			x: 6.0d
+			y: 20.07d
 			icon: {
 				id: "mekanismgenerators:turbine_valve"
 				count: 1
@@ -1628,8 +1818,8 @@
 		}
 		{
 			id: "3CBACA26528A2779"
-			x: 0.0d
-			y: 21.57d
+			x: 9.5d
+			y: 19.57d
 			optional: true
 			hide_dependency_lines: true
 			dependencies: [
@@ -1665,8 +1855,8 @@
 		}
 		{
 			id: "7B71ACAFDA314EEF"
-			x: 1.6d
-			y: 21.57d
+			x: 11.1d
+			y: 19.57d
 			icon: {
 				id: "mekanism:nutritional_liquifier"
 				count: 1
@@ -1715,8 +1905,8 @@
 		}
 		{
 			id: "4E5A0651DEED220F"
-			x: 4.800000000000001d
-			y: 21.57d
+			x: 14.3d
+			y: 19.57d
 			icon: {
 				id: "appmek:chemical_storage_cell_1k"
 				count: 1
@@ -1756,8 +1946,8 @@
 		}
 		{
 			id: "4E6CFFE083CDDAAE"
-			x: 3.2d
-			y: 21.57d
+			x: 12.7d
+			y: 19.57d
 			optional: true
 			hide_dependency_lines: true
 			dependencies: [
@@ -1793,8 +1983,8 @@
 		}
 		{
 			id: "54C48D8C04913A6E"
-			x: 8.05d
-			y: 21.82d
+			x: 17.55d
+			y: 19.82d
 			icon: {
 				id: "mekmm:cnc_stamper"
 				count: 1
@@ -1849,8 +2039,8 @@
 		}
 		{
 			id: "37D281EEB924371D"
-			x: 10.450000000000001d
-			y: 21.82d
+			x: 19.95d
+			y: 19.82d
 			icon: {
 				id: "mekmm:basic_stamping_factory"
 				count: 1
@@ -1889,8 +2079,8 @@
 		}
 		{
 			id: "69B3257A1E5B98E5"
-			x: 10.450000000000001d
-			y: 23.32d
+			x: 19.95d
+			y: 21.32d
 			icon: {
 				id: "mekmm:cnc_rolling_mill"
 				count: 1
@@ -1929,8 +2119,8 @@
 		}
 		{
 			id: "48F8A5EEC6ED4BDF"
-			x: 12.450000000000001d
-			y: 23.32d
+			x: 21.950000000000003d
+			y: 21.32d
 			icon: {
 				id: "mekmm:cnc_lathe"
 				count: 1
@@ -1971,8 +2161,8 @@
 		}
 		{
 			id: "47A37769886DAFD7"
-			x: 12.450000000000001d
-			y: 21.82d
+			x: 21.950000000000003d
+			y: 19.82d
 			icon: {
 				id: "mekmm:recycler"
 				count: 1
@@ -2011,8 +2201,8 @@
 		}
 		{
 			id: "28BC8AD98F603924"
-			x: 14.450000000000001d
-			y: 21.82d
+			x: 23.950000000000003d
+			y: 19.82d
 			icon: {
 				id: "mekmm:basic_mid_chemical_tank"
 				count: 1
@@ -2051,8 +2241,8 @@
 		}
 		{
 			id: "3CCE4F6E158FA081"
-			x: 17.825000000000003d
-			y: 22.32d
+			x: 0.375d
+			y: 25.67d
 			icon: {
 				id: "kronwerke:steel_core"
 				count: 1
@@ -2089,8 +2279,8 @@
 		}
 		{
 			id: "21C041B791510B65"
-			x: 20.425000000000004d
-			y: 22.32d
+			x: 2.975d
+			y: 25.67d
 			icon: {
 				id: "mekanism:ingot_steel"
 				count: 1
@@ -2176,69 +2366,79 @@
 		}
 		{
 			id: "159A2BF3FEAEAAEB"
-			image: "kronwerke:textures/quests/mekanism_advanced/teleport.png"
-			x: 18.485d
+			image: "kronwerke:textures/quests/mekanism_advanced/tripling.png"
+			x: 16.115d
 			y: 2.5700000000000003d
-			width: 7.17d
+			width: 6.89d
 			height: 0.9d
 			rotation: 0.0d
 			order: 1
 		}
 		{
 			id: "34C9CDE7895C8DD7"
-			image: "kronwerke:textures/quests/mekanism_advanced/advanced.png"
-			x: 3.26d
-			y: 12.52d
-			width: 7.52d
+			image: "kronwerke:textures/quests/mekanism_advanced/teleport.png"
+			x: 3.085d
+			y: 9.27d
+			width: 7.17d
 			height: 0.9d
 			rotation: 0.0d
 			order: 1
 		}
 		{
 			id: "250D7567180CA29F"
-			image: "kronwerke:textures/quests/mekanism_advanced/heat.png"
-			x: 11.74d
-			y: 12.52d
-			width: 5.44d
+			image: "kronwerke:textures/quests/mekanism_advanced/advanced.png"
+			x: 13.26d
+			y: 9.27d
+			width: 7.52d
 			height: 0.9d
 			rotation: 0.0d
 			order: 1
 		}
 		{
 			id: "2DC881DC9C234523"
-			image: "kronwerke:textures/quests/mekanism_advanced/turbine.png"
-			x: 19.26d
-			y: 12.52d
-			width: 5.6d
+			image: "kronwerke:textures/quests/mekanism_advanced/heat.png"
+			x: 21.74d
+			y: 9.27d
+			width: 5.44d
 			height: 0.9d
 			rotation: 0.0d
 			order: 1
 		}
 		{
 			id: "1586B086C8161346"
-			image: "kronwerke:textures/quests/mekanism_advanced/more.png"
-			x: 2.275d
-			y: 20.12d
-			width: 5.55d
+			image: "kronwerke:textures/quests/mekanism_advanced/turbine.png"
+			x: 2.3d
+			y: 18.12d
+			width: 5.6d
 			height: 0.9d
 			rotation: 0.0d
 			order: 1
 		}
 		{
 			id: "3039C4A447722D32"
-			image: "kronwerke:textures/quests/mekanism_advanced/mekmm.png"
-			x: 9.58d
-			y: 20.12d
-			width: 4.56d
+			image: "kronwerke:textures/quests/mekanism_advanced/more.png"
+			x: 11.775d
+			y: 18.12d
+			width: 5.55d
 			height: 0.9d
 			rotation: 0.0d
 			order: 1
 		}
 		{
 			id: "52772A3F12BA2DC9"
+			image: "kronwerke:textures/quests/mekanism_advanced/mekmm.png"
+			x: 19.080000000000002d
+			y: 18.12d
+			width: 4.56d
+			height: 0.9d
+			rotation: 0.0d
+			order: 1
+		}
+		{
+			id: "36396C85B92212D7"
 			image: "kronwerke:textures/quests/mekanism_advanced/goal.png"
-			x: 18.285000000000004d
-			y: 20.12d
+			x: 0.835d
+			y: 23.470000000000002d
 			width: 2.67d
 			height: 0.9d
 			rotation: 0.0d

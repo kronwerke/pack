@@ -144,7 +144,7 @@
 	]
 	chapter.37A8907441F6556E.title: "Applied Energistics 2: Fortgeschritten"
 	chapter.3D557E138EE8E5B4.chapter_subtitle: [
-		"Stufe 2. Kräuter, Kessel, Kerzen und Besen."
+		"Stufe 2. Kräuter, Kessel, Kerzen und Vertraute."
 	]
 	chapter.3D557E138EE8E5B4.title: "Hexerei"
 	chapter.3D7A09D77B464218.chapter_subtitle: [
@@ -287,6 +287,10 @@
 		"Messer, Kochtopf, reichhaltige Erde, Dünger, Tiere und Fischerei."
 	]
 	chapter.78CFBE2010B681F3.title: "Essen und Landwirtschaft"
+	chapter.7B59E1CAF466EABD.chapter_subtitle: [
+		"Stufe 4. Fliegen kommt mit dem End: die Besen von Hexerei und EvilCraft."
+	]
+	chapter.7B59E1CAF466EABD.title: "Fliegende Besen"
 	chapter.7E2C61BED7B0237E.chapter_subtitle: [
 		"Stufe 3: Integrated Dynamics, XNet, LaserIO und Mining Gadgets."
 	]
@@ -587,15 +591,6 @@
 	]
 	quest.10FC0C3B2554BEF2.quest_subtitle: "Für den Rest der Season genug Platz."
 	quest.10FC0C3B2554BEF2.title: "&bBau eine 256M-Zelle"
-	quest.11062793CCC81271.quest_desc: [
-		"Schick die &6Klumpen&r durch den &6Zerkleinerer&r. Jeder Klumpen wird ein &6Dreckiger Staub&r, eins zu eins, für etwa &d20 FE/t&r."
-		""
-		"&eRezept auf Kronwerke:&r Stahlgehäuse in die Mitte, links und rechts ein &6Mahlwerkrad&r von Create statt der Lavaeimer, Schaltkreise oben und unten, Redstone in die Ecken. Die Räder kommen aus den Mechanischen Handwerkseinheiten, zwei pro Rezept, siehe Kapitel Create: Messing."
-		""
-		"Der Zerkleinerer ist Stufe 2. Hast du ihn schon aus dem Kapitel Mekanism, stell ihn einfach hinter die Klärkammer."
-	]
-	quest.11062793CCC81271.quest_subtitle: "Klumpen wird Dreckiger Staub."
-	quest.11062793CCC81271.title: "&4Zerkleinere die Klumpen"
 	quest.110707208D725711.quest_desc: [
 		"&6Extended Machine Frame&r: vier Entro Infused Ingots, Kupfer, Eisen, Quarzglas. Rahmen, Fertigungskonsole, zwei Logikprozessoren, zwei Glaskabel und ein Himmelssteintank ergeben den &6Crystal Assembler&r."
 		""
@@ -1032,6 +1027,15 @@
 	]
 	quest.120E466F21A0C847.quest_subtitle: "Schaltkreise für den Obelisken."
 	quest.120E466F21A0C847.title: "&5&lBring Licht des Drachen zum Obelisken"
+	quest.1210DB286508BBDE.quest_desc: [
+		"Schick die &6Klumpen&r durch den &6Zerkleinerer&r. Jeder Klumpen wird ein &6Dreckiger Staub&r, eins zu eins, für etwa &d20 FE/t&r."
+		""
+		"&eRezept auf Kronwerke:&r Stahlgehäuse in die Mitte, links und rechts ein &6Mahlwerkrad&r von Create statt der Lavaeimer, Schaltkreise oben und unten, Redstone in die Ecken. Die Räder kommen aus den Mechanischen Handwerkseinheiten, zwei pro Rezept, siehe Kapitel Create: Messing."
+		""
+		"Der Zerkleinerer ist Stufe 2. Hast du ihn schon aus dem Kapitel Mekanism, stell ihn einfach hinter die Klärkammer."
+	]
+	quest.1210DB286508BBDE.quest_subtitle: "Klumpen wird Dreckiger Staub."
+	quest.1210DB286508BBDE.title: "&4Zerkleinere die Klumpen"
 	quest.121FA56ECD84E569.quest_desc: [
 		"{image:kronwerke:textures/quests/shots/antimatter_sps.png width:224 height:126 align:center}"
 		"Gehäuse als Kasten, Ports in die Hülle, Spule an einen Port, Strom an die Spule, Polonium in den Eingangsport."
@@ -1398,6 +1402,18 @@
 	]
 	quest.1318044860D7CA81.quest_subtitle: "Blöcke setzen und abbauen."
 	quest.1318044860D7CA81.title: "&cKonstruktor und Destruktor"
+	quest.131DD97B303EF35C.quest_desc: [
+		"{image:kronwerke:textures/quests/shots/mekanism_advanced_tripling.png width:224 height:126 align:center}"
+		"Füttere die Straße mit allem, was du findest: &6Eisen, Kupfer, Gold, Osmium, Zinn, Blei, Uran&r. Zum Beweis 32 Osmiumklumpen und 16 Zinnklumpen."
+		""
+		"Wenn die Klärkammer stehen bleibt, fehlt fast immer Sauerstoff oder Strom: 80 FE/t für die Kammer, dazu Elektrolyseur, Pumpe und drei Maschinen dahinter. Ein Einfacher Energie-Würfel als Puffer und ein zweiter Wärmegenerator helfen."
+		""
+		"&eKronwerke:&r Für das Ziel von Stufe 3 (4 000 Stahlbarren) ist das die Eisenquelle. Stell die Stahlstraße direkt dahinter."
+		""
+		"&eNächste Stufe:&r 4x braucht die Chemische Injektionskammer mit Elitären Steuerschaltkreisen aus Stufe 4. Bis dahin ist 3x das Beste, was Mekanism kann."
+	]
+	quest.131DD97B303EF35C.quest_subtitle: "Drei Barren aus einem Erz."
+	quest.131DD97B303EF35C.title: "&d&lLass die Dreifach-Straße laufen"
 	quest.132DD0CAAE8EFC95.quest_desc: [
 		"Fünf &6Druckeisenbarren&r um eine &6Truhe&r (zwei oben links, je einer links und rechts der Truhe, einer unten links) ergeben den &6Rundum-Trichter&r (Omnidirectional Hopper). Er braucht keine Luft."
 		""
@@ -1714,7 +1730,7 @@
 	quest.1438A506F83E986D.quest_desc: [
 		"Im beheizten Lavakessel: ein &6Diamant&r, &e6 Glas&r, ein &6Stein&r. Das ist die &6Crystal Ball&r."
 		""
-		"Sie zeigt die Mondphase, tagsüber die Sonne. Praktisch für die Moon Dust Brush, die bei Vollmond am schnellsten fliegt."
+		"Sie zeigt die Mondphase, tagsüber die Sonne. Praktisch in Stufe 4 für die Moon Dust Brush, die bei Vollmond am schnellsten fliegt."
 	]
 	quest.1438A506F83E986D.quest_subtitle: "Wie steht der Mond?"
 	quest.1438A506F83E986D.title: "&bSchmilz eine Kristallkugel"
@@ -2036,13 +2052,6 @@
 	]
 	quest.1511FADB80273BAF.quest_subtitle: "Wachsende Pflanzen erzeugen Quelle."
 	quest.1511FADB80273BAF.title: "&aBau einen Agronomischen Quelllink"
-	quest.1518C78A930F0F34.quest_desc: [
-		"&6Netherite Tip:&r Selenit, &e3 Netheritbarren&r, &e4 Netheritschrott&r im beheizten Kessel mit &e2 Eimern Lava&r. Fliegt durch Lava und Feuer, &e200&r Haltbarkeit."
-		"&6Waterproof Tip:&r Aquisitor, &e4 dunkler Prismarin&r, &e2 Prismarinscherben&r, Prismarin im Wasserkessel. Du bleibst unter Wasser sitzen, &e800&r Haltbarkeit."
-		"Beide gehören in den Zubehörplatz."
-	]
-	quest.1518C78A930F0F34.quest_subtitle: "Durch Lava oder unter Wasser."
-	quest.1518C78A930F0F34.title: "&6Steck eine Spitze an den Besen"
 	quest.151B9379079F445C.quest_desc: [
 		"&6Advanced Pattern Provider:&r Schablonen-Provider, Redstone, Enderperle und Logikprozessor. Mit einem Ex-Provider wird es die große Version mit 36 Plätzen."
 		""
@@ -2057,6 +2066,19 @@
 	]
 	quest.15395000DC1488E3.quest_subtitle: "Spitzhacke, Axt und Schaufel in einem."
 	quest.15395000DC1488E3.title: "&7Bau einen Spaxfel"
+	quest.15446CC60BB07A2F.quest_desc: [
+		"Leder oben, drei &6Stahl&r in der Mitte, unten &6Lohenstaub&r, &6Redstoneblock&r, Lohenstaub. Es fasst &e100 000 RF&r und braucht &e128 RF/t&r unter Schub."
+		""
+		"Laden geht im &6Ausrüstungsladegerät&r (Stahl, Spender, Redstoneblock, Energierohre, Truhe). Dort tankst du auch &6Turbofuel&r, damit fliegt es schneller. Schweben gibt es nicht."
+		""
+		"Mit Elytra, zwei Verarbeitungseinheiten und fünf Schwarzpulver wird es zur &6Boosted Elytra&r, die beim Gleiten schiebt."
+		""
+		"Mit Flux Networks lädt es sich unterwegs: Zieh es an, hak im Reiter &eDrahtloses Laden&r die &6Rüstung&r an, dann hält der Controller zu Hause es voll, solange du auf seinem Server bist."
+		""
+		"&eKronwerke:&r Gebaut ist das Jetpack aus Teilen der Stufe 3. Fliegen kommt aber mit dem End, darum öffnen alle Jetpacks von Oritech erst mit Stufe 4."
+	]
+	quest.15446CC60BB07A2F.quest_subtitle: "Halte Springen, und du steigst."
+	quest.15446CC60BB07A2F.title: "&eFlieg mit dem Jetpack"
 	quest.1545A0CB3299D6C2.quest_desc: [
 		"Drakonische Stufe. Katalysator: ein &6Drakonischer Kern&r. In die Injektoren: drakonische &6Spitzhacke, Schaufel und Schwert&r, ein &6Drakonischer Energiekontroller&r, &66 Erwachte Barren&r. Kostet 256 Millionen Energie."
 		""
@@ -2137,16 +2159,6 @@
 	]
 	quest.158E22BE3CD78D49.quest_subtitle: "Der Knopf, der die Welt tauscht."
 	quest.158E22BE3CD78D49.title: "&3Bau einen IO-Raumport"
-	quest.1594B2996DD40ED9.quest_desc: [
-		"{image:kronwerke:textures/quests/shots/hexerei_willow_broom.png width:224 height:126 align:center}"
-		"Im Wasserkessel: &6Bottle of Blood&r, &e2 Willow Logs&r, &e2 Goldblöcke&r, &e2 Weizen&r, eine &6Mandrake Root&r."
-		""
-		"Setz den Besen ab wie ein Boot, Rechtsklick setzt dich darauf. Er ist der langsamste, gut zum Bauen. Schleichend Rechtsklick öffnet drei Plätze: Zubehör, Satchel, Bürste."
-		""
-		"&eTipp:&r Im &eSchwebemodus&r bleibt der Besen in der Luft, wenn du absteigst. Ohne ihn gleitet er mit dir zu Boden."
-	]
-	quest.1594B2996DD40ED9.quest_subtitle: "Flieg!"
-	quest.1594B2996DD40ED9.title: "&2&lFlieg mit einem Weidenbesen"
 	quest.159897AC9FA16B2A.quest_desc: [
 		"Ein &6Druckluftrohr&r oben, ein &6Kleiner Tank&r zwischen zwei Rohren in der Mitte, drei &6Verstärkte Steinstufen&r unten ergeben den &6Gaslift&r (Gas Lift). Drei Rohre übereinander ergeben drei &6Bohrrohre&r (Drill Pipe), leg sie in sein Inventar."
 		""
@@ -2465,6 +2477,14 @@
 	]
 	quest.166708881713633F.quest_subtitle: "Was sonst noch im Dunkeln läuft."
 	quest.166708881713633F.title: "&8Checkliste: Andere Gestalten"
+	quest.168582899059FF96.quest_desc: [
+		"Im Wasserkessel: &e2 Mandrake Roots&r, &e4 Weizen&r, &6Mugwort Leaves&r, &6Yellow Dock Leaves&r ergeben eine &6Wet Broom Brush&r."
+		"Auf dem Drying Rack trocknet sie in &e50 Sekunden&r zur &6Broom Brush&r."
+		""
+		"Jeder neue Besen hat schon eine Bürste. Sie hält &e100&r Haltbarkeit und nutzt sich beim Fliegen ab. Haltbarkeit und Reparatur lassen sich auf Bürsten verzaubern."
+	]
+	quest.168582899059FF96.quest_subtitle: "Ohne Bürste kein Flug."
+	quest.168582899059FF96.title: "&6Binde eine Besenbürste"
 	quest.1685BEEF797367AB.quest_desc: [
 		"Zwei &6Behandelte Holzbretter&r übereinander ergeben vier &6Behandelte Stöcke&r."
 		""
@@ -2698,6 +2718,15 @@
 	]
 	quest.1730DFD7EEF30884.quest_subtitle: "Für Port, Melter und Chemical Reactor."
 	quest.1730DFD7EEF30884.title: "&7Bau einen Servo"
+	quest.173A360655341784.quest_desc: [
+		"Oben Stahl, Schaltkreis, Stahl, Mitte Zinn, Chemikalienbehälter, Zinn, unten Zinn. Es fasst &e24 000 mB Wasserstoff&r."
+		""
+		"Füllen: in den Itemslot eines Chemikalienbehälters voller Wasserstoff legen. Es hat die Modi normal und schweben."
+		""
+		"&eKronwerke:&r Fliegen kommt mit dem End. Darum öffnet das Jetpack erst mit Stufe 4, obwohl alle Teile aus Stufe 2 sind."
+	]
+	quest.173A360655341784.quest_subtitle: "Das Jetpack von Mekanism."
+	quest.173A360655341784.title: "&eFlieg mit Wasserstoff"
 	quest.173D201980468B57.quest_desc: [
 		"&6Glitzernde Melonenscheibe&r auf die Brazier. Auf die Hände: zwei &6Enchanted Ash&r, ein &6Heiltrank&r, zwei &6Soul Shards&r."
 		""
@@ -2901,14 +2930,6 @@
 	]
 	quest.17C62B7217169529.quest_subtitle: "160 FE/t aus Samen und Setzlingen."
 	quest.17C62B7217169529.title: "&dBetreib einen Biogenerator"
-	quest.17C91AA3D7D43887.quest_desc: [
-		"Im Wasserkessel: &e2 Mandrake Roots&r, &e4 Weizen&r, &6Mugwort Leaves&r, &6Yellow Dock Leaves&r ergeben eine &6Wet Broom Brush&r."
-		"Auf dem Drying Rack trocknet sie in &e50 Sekunden&r zur &6Broom Brush&r."
-		""
-		"Jeder neue Besen hat schon eine Bürste. Sie hält &e100&r Haltbarkeit und nutzt sich beim Fliegen ab. Haltbarkeit und Reparatur lassen sich auf Bürsten verzaubern."
-	]
-	quest.17C91AA3D7D43887.quest_subtitle: "Ohne Bürste kein Flug."
-	quest.17C91AA3D7D43887.title: "&6Binde eine Besenbürste"
 	quest.17CA3655D2C5898B.quest_desc: [
 		"&eRezept auf Kronwerke:&r drei &6Turbine Rotors&r oben und an den Seiten, ein &6Printed Circuit Board&r in der Mitte, unten ein &6Präzisionsgetriebe&r von Create. Fliegende Maschinen brauchen auf Kronwerke ein Getriebe, wie der Assembler von AE2."
 		""
@@ -4715,6 +4736,16 @@
 	]
 	quest.1D274D6E98168F3E.quest_subtitle: "2 Bar statt TNT."
 	quest.1D274D6E98168F3E.title: "&7Presse Eisen ohne Verlust"
+	quest.1D2D83434936148F.quest_desc: [
+		"{image:kronwerke:textures/quests/shots/brooms_willow_broom.png width:224 height:126 align:center}"
+		"Im Wasserkessel: &6Bottle of Blood&r, &e2 Willow Logs&r, &e2 Goldblöcke&r, &e2 Weizen&r, eine &6Mandrake Root&r. Wie du Blut abfüllst, steht im Kapitel &2Hexerei&r."
+		""
+		"Setz den Besen ab wie ein Boot, Rechtsklick setzt dich darauf. Er ist der langsamste, gut zum Bauen. Schleichend Rechtsklick öffnet drei Plätze: Zubehör, Satchel, Bürste."
+		""
+		"&eTipp:&r Im &eSchwebemodus&r bleibt der Besen in der Luft, wenn du absteigst. Ohne ihn gleitet er mit dir zu Boden."
+	]
+	quest.1D2D83434936148F.quest_subtitle: "Flieg!"
+	quest.1D2D83434936148F.title: "&2&lFlieg mit einem Weidenbesen"
 	quest.1D2E9747531D6EE6.quest_desc: [
 		"&6Futtertrog&r (Bretter, Heuballen, Goldene Karotte) ins Gehege, mit &6Weizen&r, Karotten oder Samen füllen. Tiere in der Nähe fressen daraus und vermehren sich, solange Futter drin ist."
 		""
@@ -5093,6 +5124,15 @@
 	]
 	quest.1E66081B7C2F3495.quest_subtitle: "Sechs Früchte von Bäumen aus dem Markt."
 	quest.1E66081B7C2F3495.title: "&aFüll einen Obstkorb"
+	quest.1E684317E234A501.quest_desc: [
+		"&5Ärgerlicher Stamm&r, &e3 Wilden-Flügel&r, &e2 Diamanten&r, &6Enderperle&r. Ars Elemental kennt eine zweite Tafel: Blitzender Stamm, Wilden-Flügel, 2 Diamanten, Feder."
+		""
+		"Spieler in der Nähe bekommen beim Springen den Effekt &eFlug&r, und das Ritual frischt ihn auf, solange sie in der Nähe bleiben. Jedes Mal kostet es Quelle aus den Gläsern."
+		""
+		"&eKronwerke:&r Fliegen kommt mit dem End, darum öffnet die Tafel erst mit Stufe 4."
+	]
+	quest.1E684317E234A501.quest_subtitle: "Fliegen wie im Kreativmodus, solange die Quelle reicht."
+	quest.1E684317E234A501.title: "&aMach die Tafel Flug"
 	quest.1E688BEACAAA3251.quest_desc: [
 		"&eStufe 1:&r Rohes Erz in den Ofen, Glück III an die Spitzhacke. Die Mahlwerkräder kommen erst mit Stufe 2, dann für Erzblöcke mit Behutsamkeit (bis 2,25) und für Nebenprodukte."
 		"&eStufe 2:&r Gießerei für zwei Barren ohne Strom. Anreicherungskammer für zwei Barren mit Strom und Angereichertem Kohlenstoff nebenbei, mit Glück rund 2,9 pro Block."
@@ -5310,7 +5350,7 @@
 		""
 		"Helm Nachtsicht, Hose schneller laufen, Stiefel kein Fallschaden. Die Brust fasst &e5 Millionen RF&r und lädt deine Stromwerkzeuge im Inventar."
 		""
-		"Das &6Exo Jetpack&r (Ion Thruster, Brustplatte, Jetpack, kleine Tanks) fasst 5 Millionen RF und fliegt viel schneller. Siehe auch die Checkliste &eAusrüstung&r."
+		"Das &6Exo Jetpack&r (Ion Thruster, Brustplatte, Jetpack, kleine Tanks) fasst 5 Millionen RF und fliegt viel schneller. Fliegen kommt auf Kronwerke mit dem End: Die Jetpacks von Oritech stehen im Kapitel &5Das End&r (Stufe 4)."
 	]
 	quest.1EEDF8B5BC5C01E4.quest_subtitle: "Nachtsicht, Tempo, kein Fallschaden."
 	quest.1EEDF8B5BC5C01E4.title: "&eZieh die Exo-Rüstung an"
@@ -6427,7 +6467,7 @@
 	quest.2210ED2A8D9BD49A.quest_desc: [
 		"Rechtsklick auf die reife &6Mandrake&r gibt &6Mandrake Root&r und &6Mandrake Flowers&r."
 		""
-		"Die Wurzel steckt in jeder Besenbürste, jedem Besen und dem Krähen-Amulett. Die Blüten brauchst du für die Enhanced und die Moon Dust Brush."
+		"Die Wurzel steckt im Krähen-Amulett und später (Stufe 4) in jeder Besenbürste und jedem Besen. Die Blüten brauchst du dann für die Enhanced und die Moon Dust Brush."
 	]
 	quest.2210ED2A8D9BD49A.quest_subtitle: "Wurzel und Blüte."
 	quest.2210ED2A8D9BD49A.title: "&2Ernte Mandrake"
@@ -7551,18 +7591,6 @@
 	]
 	quest.25688DAE48BD9558.quest_subtitle: "Ein Barren mit vier Splittern drumherum."
 	quest.25688DAE48BD9558.title: "&fFass Eisen in Prosperium"
-	quest.256FEE0738B8249E.quest_desc: [
-		"{image:kronwerke:textures/quests/shots/mekanism_ores_tripling.png width:224 height:126 align:center}"
-		"Füttere die Straße mit allem, was du findest: &6Eisen, Kupfer, Gold, Osmium, Zinn, Blei, Uran&r. Zum Beweis 32 Osmiumklumpen und 16 Zinnklumpen."
-		""
-		"Wenn die Klärkammer stehen bleibt, fehlt fast immer Sauerstoff oder Strom: 80 FE/t für die Kammer, dazu Elektrolyseur, Pumpe und drei Maschinen dahinter. Ein Einfacher Energie-Würfel als Puffer und ein zweiter Wärmegenerator helfen."
-		""
-		"&eKronwerke:&r Für das Ziel von Stufe 3 (4 000 Stahlbarren) ist das die Eisenquelle. Stell die Stahlstraße direkt dahinter."
-		""
-		"&eNächste Stufe:&r 4x braucht die Chemische Injektionskammer mit Elitären Steuerschaltkreisen aus Stufe 4. Bis dahin ist 3x das Beste, was Mekanism kann."
-	]
-	quest.256FEE0738B8249E.quest_subtitle: "Drei Barren aus einem Erz."
-	quest.256FEE0738B8249E.title: "&d&lLass die Dreifach-Straße laufen"
 	quest.257C717C0E99363E.quest_desc: [
 		"Formlos: eine &6Erde&r, zwei &6Stroh&r, zwei &6Knochenmehl&r, vier &6Baumrinde&r. Oder Erde, zwei Stroh, zwei Verrottetes Fleisch und vier Knochenmehl."
 		""
@@ -7654,15 +7682,6 @@
 	]
 	quest.259E3C04FBD08D97.quest_subtitle: "Trioxid plus Wasserdampf."
 	quest.259E3C04FBD08D97.title: "&fSchwefelsäure"
-	quest.25A0BEA42EF796C4.quest_desc: [
-		"Der &6Jetpack&r von Oritech fasst &d100.000 FE&r, verbraucht &d128 FE/t&r unter Schub und lädt mit höchstens &d1.024 FE/t&r. Zieh ihn an, hak im Reiter &eDrahtloses Laden&r die &6Rüstung&r an, und der Controller zu Hause hält ihn voll, auch am anderen Ende der Karte."
-		""
-		"Ohne Controller ist eine Füllung nach etwa 40 Sekunden Schub leer. Mit Controller kommen im Flug 1.024 FE/t herein und 128 heraus, er wird also unterwegs voller statt leerer."
-		""
-		"Der &6Exo-Jetpack&r fasst 5 Millionen FE und lädt mit 10.000 FE/t, braucht aber die Kybernetik aus dem Kapitel &6Oritech&r. Das Laden läuft bei ihm genauso."
-	]
-	quest.25A0BEA42EF796C4.quest_subtitle: "Oritech-Jetpack, voll, überall."
-	quest.25A0BEA42EF796C4.title: "&bLade den Jetpack von unterwegs"
 	quest.25B4DA49C85D1B2B.quest_desc: [
 		"Ein &6Uran-235&r und acht &6Uran-238&r an der Werkbank. Gibt drei &6LEU-235&r."
 		""
@@ -7827,6 +7846,13 @@
 	]
 	quest.2659AA9A33765995.quest_subtitle: "Das Pentakel für Afrit-Gegenstände."
 	quest.2659AA9A33765995.title: "&5Zeichne Sevira's Permanent Confinement"
+	quest.265D981EE46513DB.quest_desc: [
+		"Der &6Jetpack&r von Oritech fliegt mit Strom oder Turbofuel, mit Turbofuel schneller. Gebaut wird er aus Teilen der Stufe 3, fliegen darf er mit dem End."
+		""
+		"&6Exo-Jetpack&r und &6Boosted Elytra&r verbinden ihn mit der Exo-Rüstung oder einer Elytra. Kapitel &5Das End&r."
+	]
+	quest.265D981EE46513DB.quest_subtitle: "Oritech: Jetpack mit Strom oder Turbofuel."
+	quest.265D981EE46513DB.title: "&eFlieg mit dem Oritech-Jetpack"
 	quest.266777516EC1EE91.quest_desc: [
 		"{image:kronwerke:textures/quests/shots/silent_gear_stone_anvil.png width:224 height:126 align:center}"
 		"&eBlaupause:&r &6sechs Blaues Papier&r in den oberen zwei Reihen, &6ein Stock&r unten in der Mitte. Der Hammerkopf braucht &esechs&r Material."
@@ -7899,9 +7925,9 @@
 	quest.26AB1A4423157CE6.quest_desc: [
 		"Halte &e16 Kerzen&r und &e4 getrocknete Salbeibündel&r bereit. Dann ist deine Hütte fertig: Kräuter am Rack, Kessel am Dampfen, Salbei gegen Monster, Krähen beim Aufräumen."
 		""
-		"Hexerei hat keinen Platz im Stufenziel. Aber wer schnell fliegt, ist bei jedem Transport vorne, und Kerzen mit Regeneration oder Tempo helfen bei jeder Gemeinschaftsfarm."
+		"Hexerei hat keinen Platz im Stufenziel. Aber Kerzen mit Regeneration oder Tempo helfen bei jeder Gemeinschaftsfarm, und mit dem End (Stufe 4) kommen die Besen dazu."
 	]
-	quest.26AB1A4423157CE6.quest_subtitle: "Kerzen, Kräuter, ein Besen an der Tür."
+	quest.26AB1A4423157CE6.quest_subtitle: "Kerzen, Kräuter, eine Krähe auf dem Dach."
 	quest.26AB1A4423157CE6.title: "&2&lRichte ein Hexenhaus ein"
 	quest.26AB540A3B4BCAF6.quest_desc: [
 		"Chipped hat sechs Werkbänke, jede für eine Blockfamilie. Alle brauchen eine &6Werkbank&r in der Mitte:"
@@ -7982,14 +8008,6 @@
 	]
 	quest.26E0CFED88D85727.quest_subtitle: "Doppelt so viele Formen aus demselben Holz."
 	quest.26E0CFED88D85727.title: "&6&lBau eine Rahmensäge"
-	quest.26ECA6444DDF8B64.quest_desc: [
-		"Im Wasserkessel (1 500 mB): deine &6Broom Brush&r, &6Belladonna Flowers&r und &6Berries&r, &e2 Mandrake Roots&r, &6Mandrake&r-, &6Mugwort&r- und &6Yellow Dock Flowers&r."
-		"Auf dem Drying Rack trocknet sie in &e2 Minuten&r."
-		""
-		"Sie hält &e200&r statt 100, also doppelt so lange."
-	]
-	quest.26ECA6444DDF8B64.quest_subtitle: "Doppelt so lange in der Luft."
-	quest.26ECA6444DDF8B64.title: "&6Binde eine Enhanced Brush"
 	quest.26EE0B03130837E5.quest_desc: [
 		"Im Apparat: &6Goldblock&r in die Mitte, &e4 Luftessenzen&r, &6Wilden-Flügel&r, &e2 Shulkerschalen&r."
 		""
@@ -8281,13 +8299,6 @@
 	]
 	quest.279CDC4A076A8401.quest_subtitle: "Weniger Regen über der Basis."
 	quest.279CDC4A076A8401.title: "&6Häng einen Teru Teru Bozu auf"
-	quest.279E94B5E730EEF2.quest_desc: [
-		"&6Medium Satchel:&r Small Satchel, &e6 Leder&r und ein &6Faden&r im Wasserkessel (500 mB). &6Large Satchel:&r Small und Medium Satchel, &e2 Leder&r, &e4 Fäden&r, ebenfalls Wasser."
-		""
-		"Die große Tasche gibt dem Besen &e27 Plätze&r. Sie kommt in den Satchel-Platz, also nur eine Tasche pro Besen."
-	]
-	quest.279E94B5E730EEF2.quest_subtitle: "27 Plätze am Besen."
-	quest.279E94B5E730EEF2.title: "&6Näh eine Large Satchel"
 	quest.279FC42535D19652.quest_desc: [
 		"Material: &e4 Luft-Agglomerat&r (Glasflasche, Kies, Erde, Ton)."
 		""
@@ -8646,7 +8657,7 @@
 	quest.288E0C1EE22A463A.quest_subtitle: "Jeder Treffer bremst das Ziel."
 	quest.288E0C1EE22A463A.title: "&bSchmiede ein Froststahlschwert"
 	quest.288E9B1CAF3697EA.quest_desc: [
-		"Die &6Rending Gale&r (Reliquary, Stufe 3) hält dich in der Luft, solange du Rechtsklick hältst, und fliegt dorthin, wo du hinschaust. Shift und Mausrad wechseln den Modus."
+		"Die &6Rending Gale&r (Reliquary) hält dich in der Luft, solange du Rechtsklick hältst, und fliegt dorthin, wo du hinschaust. Shift und Mausrad wechseln den Modus."
 		""
 		"Kein sanfter Fall: Richtung Boden gedrückt halten, sonst tut die Landung weh. Sie stößt und zieht auch Mobs und ruft bei Gewitter Blitze. Kapitel &5Reliquary&r."
 	]
@@ -8719,15 +8730,6 @@
 	]
 	quest.28A4B7CD4EC9A8B6.quest_subtitle: "Ein Hühnerei und 4 mB Antimaterie."
 	quest.28A4B7CD4EC9A8B6.title: "&5Brüte ein Drachenei aus"
-	quest.28A9AD8037DF9AE5.quest_desc: [
-		"Oben links und rechts &6Diamantstaub&r, in der Mitte Bronze, &6Stahlblock&r, Bronze, unten in der Mitte dein &6Jetpack&r. Der Wasserstoff im Tank bleibt erhalten."
-		""
-		"Das Jetpack sitzt im Brustplatz, also trägst du damit keine Rüstung. Das &6Gepanzerte Jetpack&r bringt &d8&r Rüstung und &d2&r Härte mit, so viel wie eine Diamantbrustplatte."
-		""
-		"Diamantstaub macht der Zerkleinerer aus einem Diamanten."
-	]
-	quest.28A9AD8037DF9AE5.quest_subtitle: "Fliegen, ohne die Brustplatte abzulegen."
-	quest.28A9AD8037DF9AE5.title: "&ePanzer dein Jetpack"
 	quest.28BC8AD98F603924.quest_desc: [
 		"Sieben Dynamische Tanks um zwei Einfache Chemikalienbehälter geben den &6Basic Mid Chemical Tank&r. Der &6Max&r-Tank braucht zwei Mid-Tanks und weitere Dynamische Tanks, EMI zeigt das Muster."
 		""
@@ -8839,6 +8841,14 @@
 	]
 	quest.2910CD1D7775A23C.quest_subtitle: "Für den süßen Zahn."
 	quest.2910CD1D7775A23C.title: "&7Back einen Apfelkuchen"
+	quest.2912436EB6CDA895.quest_desc: [
+		"&6Infused Fabric Block:&r eine &6Infused Fabric&r und &e7 Wolle&r im Wasserkessel (250 mB), gibt acht."
+		"&6Broom Seat:&r Small Satchel, &e2 Fäden&r, &e3 Leder&r, &e2 Infused Fabric Blocks&r im Wasserkessel (500 mB)."
+		""
+		"Der Sitz kommt in den Satchel-Platz. Ein zweiter Spieler kann aufsteigen und mitfliegen. Sitzt du allein, sitzt du darauf und schaust nach vorn."
+	]
+	quest.2912436EB6CDA895.quest_subtitle: "Zu zweit fliegen."
+	quest.2912436EB6CDA895.title: "&6Bau einen Besensitz"
 	quest.292680ABCC01F192.quest_desc: [
 		"&6Item Card:&r Redstone, Lapis, Netherquarz, ein Logic Chip und drei Goldnuggets. Öffne einen Node, wähle eine Seite und steck die Karte hinein."
 		""
@@ -9342,7 +9352,7 @@
 	quest.2A9833FC215DAA3D.quest_desc: [
 		"&6Tauchermaske:&r oben Stahl, Mitte Glas, Schaltkreis, Glas, unten links und rechts Stahl. &6Taucherflasche:&r oben ein Schaltkreis, Mitte Legierung, &6Einfacher Chemikalienbehälter&r, Legierung, unten drei Stahl."
 		""
-		"Die Flasche fasst &e24 000 mB Sauerstoff&r. Füllen wie beim Jetpack: in den Itemslot eines Chemikalienbehälters voller Sauerstoff legen. Den Sauerstoff liefert der Elektrolyseur."
+		"Die Flasche fasst &e24 000 mB Sauerstoff&r. Füllen: in den Itemslot eines Chemikalienbehälters voller Sauerstoff legen. Den Sauerstoff liefert der Elektrolyseur."
 		""
 		"Zieh beides an und schalte die Flasche ein. Solange Sauerstoff drin ist, ertrinkst du nicht. Ideal für Ozeanmonumente und Salz unter Wasser."
 	]
@@ -9642,6 +9652,14 @@
 	]
 	quest.2BAF75FA7C49C846.quest_subtitle: "Silent Gear: die Metalle aus dem End."
 	quest.2BAF75FA7C49C846.title: "&bSchmiede Azur-Elektrum und Tyrann-Stahl"
+	quest.2BB194F52E8E2BA1.quest_desc: [
+		"&6Mondstaub:&r &e4 Redstone&r und &e4 Glowstonestaub&r im Wasserkessel ergeben &e4 Moon Dust&r."
+		"&6Bürste:&r Enhanced Brush, &e4 Moon Dust&r, &e2 Mandrake Roots&r, &6Mandrake Flowers&r im Wasserkessel, dann 60 Sekunden trocknen."
+		""
+		"Sie hält wie die Enhanced Brush &e200&r, macht den Besen aber schneller, am meisten bei Vollmond."
+	]
+	quest.2BB194F52E8E2BA1.quest_subtitle: "Schneller, vor allem bei Vollmond."
+	quest.2BB194F52E8E2BA1.title: "&9Binde eine Moon Dust Brush"
 	quest.2BB20719455725B0.quest_desc: [
 		"Zwei &6Behandelte Holzzäune&r übereinander auf einem &6Steinziegel&r ergeben einen &6Holzpfosten&r."
 		""
@@ -10593,7 +10611,7 @@
 		""
 		"{image:evilcraft:textures/item/dark_gem.png width:32 height:32 align:center}"
 		""
-		"&eTipp:&r Nimm &6Glück&r mit. Nur mit Glück fallen zusätzlich &6Crushed Dark Gems&r, und die brauchst du für Ringe, Besen und die Box of Eternal Closure. Später zerkleinern auch der Foliot-Zerkleinerer von Occultism (Stufe 2) und der Squeezer (Stufe 3) Dark Gems zu dem Pulver."
+		"&eTipp:&r Nimm &6Glück&r mit. Nur mit Glück fallen zusätzlich &6Crushed Dark Gems&r, und die brauchst du für Ringe, die Box of Eternal Closure und später (Stufe 4) den Besen. Später zerkleinern auch der Foliot-Zerkleinerer von Occultism (Stufe 2) und der Squeezer (Stufe 3) Dark Gems zu dem Pulver."
 	]
 	quest.2E6C9B50A5233C93.quest_subtitle: "Das dunkle Erz, mit dem alles anfängt."
 	quest.2E6C9B50A5233C93.title: "&5Grab Dark Gems aus"
@@ -11627,13 +11645,6 @@
 	]
 	quest.32640781356AF5A5.quest_subtitle: "Der erste und billigste Tausch."
 	quest.32640781356AF5A5.title: "&6Tausch Lebeholz gegen Traumholz"
-	quest.326910D90DB810B4.quest_desc: [
-		"Oben Stahl, Schaltkreis, Stahl, Mitte Zinn, Chemikalienbehälter, Zinn, unten Zinn. Es fasst &e24 000 mB Wasserstoff&r."
-		""
-		"Füllen: in den Itemslot eines Chemikalienbehälters voller Wasserstoff legen. Es hat die Modi normal und schweben."
-	]
-	quest.326910D90DB810B4.quest_subtitle: "Das Jetpack von Mekanism."
-	quest.326910D90DB810B4.title: "&eFlieg mit Wasserstoff"
 	quest.326EB49B64046721.quest_desc: [
 		"&6L_Ender's Cataclysm&r hat zwei Bosse im Nether. Nimm sie in dieser Reihenfolge: &cIgnis&r (450 Leben) in der &6Burning Arena&r, dann die &cNetherite Monstrosity&r (600 Leben) in der &6Soul Black Smith&r."
 		""
@@ -11873,13 +11884,6 @@
 	]
 	quest.33A292ED1B7739D0.quest_subtitle: "Rollen, die nicht verbraucht werden."
 	quest.33A292ED1B7739D0.title: "&6Näh das Zeichen der Ersten Magie"
-	quest.33A526D00BEC788D.quest_desc: [
-		"Im beheizten Kessel mit &e500 mB Lava&r: eine &6Medium Satchel&r, &e6 Obsidian&r und ein &6Enderauge&r."
-		""
-		"Öffnest du das Besen-Inventar, öffnet sich deine Endertruhe. Was du unterwegs findest, liegt damit gleich sicher zu Hause."
-	]
-	quest.33A526D00BEC788D.quest_subtitle: "Der Besen trägt deine Endertruhe."
-	quest.33A526D00BEC788D.title: "&5Misch eine Ender Satchel"
 	quest.33A77C7A7B152D16.quest_desc: [
 		"Am Tisch, &e160 Punkte&r: &6Manipulationsessenz&r, &5Drachenatem&r, &bDiamantblock&r, &e2 Lohenruten&r."
 		""
@@ -12927,6 +12931,7 @@
 	quest.3833D03F6FCCC0EE.title: "&aStimm den Tisch mit Melonshelves ab"
 	quest.3839EC013C49464F.quest_desc: [
 		"Im beheizten Kessel mit &e1 000 mB&r Trank der Schnelligkeit: eine &6Coffer&r, eine &6Echoscherbe&r, &e2 Enderaugen&r, &e4 Moon Dust&r. Heraus kommen &e2&r Entangled Coffers."
+		"&6Moon Dust:&r &e4 Redstone&r und &e4 Glowstonestaub&r im Wasserkessel ergeben vier."
 		""
 		"Beide teilen sich ein Inventar, egal wo sie stehen. Eine in die Basis, eine an die Farm oder zum Nachbarn: Was du in die eine legst, liegt auch in der anderen."
 	]
@@ -13167,6 +13172,13 @@
 	]
 	quest.397D01043565E0D3.quest_subtitle: "Ruf ihn, schlag ihn, nimm seine Essenz."
 	quest.397D01043565E0D3.title: "&c&lBesieg einen Unbound Afrit"
+	quest.3983E96439ED7BE0.quest_desc: [
+		"Im Wasserkessel: ein &6Diamant&r, &e2 Witch Hazel Logs&r, &e2 Bottles of Blood&r, &e2 Weizen&r, eine &6Mandrake Root&r."
+		""
+		"Schneller als Weide, langsamer als Mahagoni, und ohne Netherit."
+	]
+	quest.3983E96439ED7BE0.quest_subtitle: "Der goldene Mittelweg."
+	quest.3983E96439ED7BE0.title: "&2Bau einen Zaubernussbesen"
 	quest.39949DD23D8542B2.quest_desc: [
 		"Die &6Generalisierten Vorhersagen&r aus Ausgang 1 kannst du schon in Stufe 3 an der Werkbank verwerten, ohne Loot-Fabrikator:"
 		""
@@ -13409,7 +13421,7 @@
 		""
 		"{image:hexerei:textures/item/blood_bottle.png width:32 height:32 align:center}"
 		""
-		"Blut ist die Hauptzutat aller Besen. &cAchtung:&r Jeder Sprung kostet Leben, spring nicht halbtot hinein."
+		"Blut steckt in Kerzen und Amuletten und ist in Stufe 4 die Hauptzutat aller Besen. &cAchtung:&r Jeder Sprung kostet Leben, spring nicht halbtot hinein."
 	]
 	quest.3AE12336FF9ED04E.quest_subtitle: "Ein Opfer, das weh tut."
 	quest.3AE12336FF9ED04E.title: "&4Zapf Blut ab"
@@ -13484,15 +13496,6 @@
 	]
 	quest.3B2FE6FB6C87C628.quest_subtitle: "Mekanism-Strom ins Netz."
 	quest.3B2FE6FB6C87C628.title: "&5Häng die Industrieturbine an"
-	quest.3B304126E382EBE3.quest_desc: [
-		"&6Dreckiger Staub&r in die &6Anreicherungskammer&r: eins zu eins wird daraus sauberer &6Staub&r. Dann in den Schmelzer, Barren heraus."
-		""
-		"Die Dreifach-Straße ist also die Zweifach-Straße mit zwei Maschinen davor: &eKlärkammer, Zerkleinerer, Anreicherungskammer, Schmelzer&r. Kammer und Schmelzer von vorhin bleiben, wo sie sind."
-		""
-		"&cAchtung:&r Rohes Erz gehört jetzt vor die Klärkammer, nicht mehr in die Anreicherungskammer. Sonst verschenkst du einen Barren pro Erz."
-	]
-	quest.3B304126E382EBE3.quest_subtitle: "Anreicherungskammer, dann Schmelzer, wie gehabt."
-	quest.3B304126E382EBE3.title: "&7Reinige den Staub und schmilz ihn"
 	quest.3B432216DF00AFF9.quest_desc: [
 		"Oben Hardened Blood Shard, &6Diamant&r, Hardened Blood Shard. In der Mitte Diamant, &6Dark Stick&r, Diamant. Unten ein Dark Stick."
 		""
@@ -13622,15 +13625,6 @@
 	]
 	quest.3B963BA9115EAA68.quest_subtitle: "Ölseen liegen meist tief unter der Erde."
 	quest.3B963BA9115EAA68.title: "&8Such Öl mit dem Seismischen Sensor"
-	quest.3B9DC1FA5D32439D.quest_desc: [
-		"Leder oben, drei &6Stahl&r in der Mitte, unten &6Lohenstaub&r, &6Redstoneblock&r, Lohenstaub. Es fasst &e100 000 RF&r und braucht &e128 RF/t&r unter Schub."
-		""
-		"Laden geht im &6Ausrüstungsladegerät&r (Stahl, Spender, Redstoneblock, Energierohre, Truhe). Dort tankst du auch &6Turbofuel&r, damit fliegt es schneller. Schweben gibt es nicht."
-		""
-		"Mit Elytra, zwei Verarbeitungseinheiten und fünf Schwarzpulver wird es zur &6Boosted Elytra&r, die beim Gleiten schiebt."
-	]
-	quest.3B9DC1FA5D32439D.quest_subtitle: "Halte Springen, und du steigst."
-	quest.3B9DC1FA5D32439D.title: "&eFlieg mit dem Jetpack"
 	quest.3BA47BA4F53343F8.quest_desc: [
 		"Im Apparat: ein Robenteil der &eStufe 3&r, &6Mal der Technomantie&r (ein Mal der Meisterschaft geht auch), &6Netheritbarren&r, &e2 Messingbarren&r (beim Helm Messing und Ingenieursbrille), &d7 000 Quelle&r."
 		""
@@ -14027,19 +14021,6 @@
 	]
 	quest.3D12132AF9574661.quest_subtitle: "Drei Öfen in einem."
 	quest.3D12132AF9574661.title: "&aEinfache Schmelzfabrik"
-	quest.3D2084057D22EDCE.quest_desc: [
-		"&eRezept:&r eine &6Anreicherungskammer&r in die Mitte, Osmiumbarren links und rechts, &6Fortschrittliche Steuerschaltkreise&r oben und unten, Infundierte Legierung in die Ecken. Die Schaltkreise öffnen mit &6Stufe 3&r (Gedrucktes Silizium aus AE2), vorher geht hier nichts."
-		""
-		"&eWas herauskommt:&r Ein Erzblock gibt &e3 Klumpen&r, ein Rohes Erz &e2 Klumpen&r, ein Block aus Rohem Erz &e18&r. Dabei frisst sie rund &e1 mB Sauerstoff pro Tick&r und etwa &d80 FE/t&r, viermal so viel wie die Anreicherungskammer."
-		""
-		"Den Sauerstoff bringst du mit Druckschläuchen vom Elektrolyseur. Zum Testen tut es auch &6Feuerstein&r im Chemikalien-Slot: 10 mB pro Stück."
-		""
-		"{image:mekanism:textures/item/clump_iron.png width:32 height:32 align:center}"
-		""
-		"Die Aufgabe sind 16 Eisenklumpen. Die gibt es erst in Stufe 3, die Quest wartet so lange."
-	]
-	quest.3D2084057D22EDCE.quest_subtitle: "Drei Klumpen aus einem Erz. Stufe 3."
-	quest.3D2084057D22EDCE.title: "&d&lBau eine Klärkammer"
 	quest.3D30A98E855FD4DF.quest_desc: [
 		"Jede Stufe bringt allen ein &6Starterpaket&r. Wer später einsteigt, bekommt die Pakete aller Stufen, die schon offen sind. Mit Stufe 2 sind das 16 Messingbarren, ein Lohenbrenner, ein Quellglas und 8 Manaperlen."
 		""
@@ -14111,6 +14092,13 @@
 	]
 	quest.3D68AEC5831F6D62.quest_subtitle: "Ars Elemental: eine Schule wird stärker."
 	quest.3D68AEC5831F6D62.title: "&6Schleif einen Kleinen Fokus"
+	quest.3D6BE45682B68228.quest_desc: [
+		"&6Steinknopf&r oben in der Mitte, &e3 Mahagoniplanken&r rechts davon und darunter, &6Bambus&r unten links. Das ist die &6Broom Whistle&r."
+		""
+		"Leg Pfeife und Besen zusammen ins Crafting-Feld, dann ist sie gebunden. Rechtsklick ruft den Besen herbei, wenn er in Reichweite ist. Noch einmal allein ins Crafting-Feld gelegt löst sie die Bindung."
+	]
+	quest.3D6BE45682B68228.quest_subtitle: "Der Besen kommt, wenn du rufst."
+	quest.3D6BE45682B68228.title: "&6Schnitz eine Besenpfeife"
 	quest.3D7B3B704740B2A8.quest_desc: [
 		"Oben in der Mitte &6Flux-Staub&r und rechts ein &6Enderauge&r, in der mittleren Reihe &6Obsidian&r in der Mitte und Flux-Staub rechts, unten links noch ein Obsidian: Das ergibt den &6Flux-Konfigurator&r."
 		""
@@ -14308,6 +14296,19 @@
 	]
 	quest.3E43817C36C9EA11.quest_subtitle: "Dreifacher Schaden gegen Geister."
 	quest.3E43817C36C9EA11.title: "&6Binde ein Iesnium Butcher Knife"
+	quest.3E46052B6824722C.quest_desc: [
+		"&eRezept:&r eine &6Anreicherungskammer&r in die Mitte, Osmiumbarren links und rechts, &6Fortschrittliche Steuerschaltkreise&r oben und unten, Infundierte Legierung in die Ecken. Die Schaltkreise sind die vom Anfang dieses Kapitels."
+		""
+		"&eWas herauskommt:&r Ein Erzblock gibt &e3 Klumpen&r, ein Rohes Erz &e2 Klumpen&r, ein Block aus Rohem Erz &e18&r. Dabei frisst sie rund &e1 mB Sauerstoff pro Tick&r und etwa &d80 FE/t&r, viermal so viel wie die Anreicherungskammer."
+		""
+		"Den Sauerstoff bringst du mit Druckschläuchen vom Elektrolyseur, den du im Kapitel &5Mekanism: Erz Schritt für Schritt&r gebaut hast. Zum Testen tut es auch &6Feuerstein&r im Chemikalien-Slot: 10 mB pro Stück."
+		""
+		"{image:mekanism:textures/item/clump_iron.png width:32 height:32 align:center}"
+		""
+		"Die Aufgabe sind 16 Eisenklumpen."
+	]
+	quest.3E46052B6824722C.quest_subtitle: "Drei Klumpen aus einem Erz."
+	quest.3E46052B6824722C.title: "&d&lBau eine Klärkammer"
 	quest.3E476F6BD11012E2.quest_desc: [
 		"Bring &e16 Lohenruten&r, &e64 Netherquarz&r und &e32 Leuchtsteinstaub&r zusammen. Das hält eine Weile."
 		""
@@ -14399,6 +14400,13 @@
 	]
 	quest.3E8E13AF9A5B34EA.quest_subtitle: "Der nächste Kühlkörper nach Wasser."
 	quest.3E8E13AF9A5B34EA.title: "&bBau einen Redstone-Kühlkörper"
+	quest.3E997521EE862837.quest_desc: [
+		"&6Netherite Tip:&r Selenit, &e3 Netheritbarren&r, &e4 Netheritschrott&r im beheizten Kessel mit &e2 Eimern Lava&r. Fliegt durch Lava und Feuer, &e200&r Haltbarkeit."
+		"&6Waterproof Tip:&r Aquisitor, &e4 dunkler Prismarin&r, &e2 Prismarinscherben&r, Prismarin im Wasserkessel. Du bleibst unter Wasser sitzen, &e800&r Haltbarkeit."
+		"Beide gehören in den Zubehörplatz."
+	]
+	quest.3E997521EE862837.quest_subtitle: "Durch Lava oder unter Wasser."
+	quest.3E997521EE862837.title: "&6Steck eine Spitze an den Besen"
 	quest.3EB525DB212CC3D6.quest_desc: [
 		"{image:kronwerke:textures/quests/shots/industrial_laser.png width:224 height:126 align:center}"
 		"Im Auflösungsapparat: vier &6Glasscheiben&r, ein &6Farbstoff&r und &e250 mB Latex&r ergeben eine &6Laserlinse&r in der Farbe des Farbstoffs."
@@ -14460,13 +14468,6 @@
 	]
 	quest.3F05BE6E2C01A787.quest_subtitle: "Ein Blitz, 200 000 mL Luft."
 	quest.3F05BE6E2C01A787.title: "&eBau einen Electrostatic Compressor"
-	quest.3F108701026EFF92.quest_desc: [
-		"Im Wasserkessel: &e6 Leder&r, ein &6Faden&r, ein &6Goldnugget&r. Die &6Small Satchel&r gibt einem Besen &e9 Plätze&r."
-		""
-		"&6Medium&r (Small Satchel, 6 Leder, Faden) gibt 18, &6Large&r (Small und Medium Satchel, 2 Leder, 4 Fäden) gibt 27. Pack Ersatzbürsten hinein, ohne Bürste fliegt kein Besen."
-	]
-	quest.3F108701026EFF92.quest_subtitle: "Gepäck für den Besen."
-	quest.3F108701026EFF92.title: "&6Näh eine Small Satchel"
 	quest.3F10F6D7017454EA.quest_desc: [
 		"Aus dem &6Steinschneider&r kommen mit einem Zinkbarren auch die Formen von &6Copycats+&r. Zwei &6Copycat-Halbplatten&r (die von Copycats+, nicht die Copycat-Stufe von Create) übereinander ergeben einen &6Copycat-Block&r."
 		""
@@ -14867,6 +14868,13 @@
 	]
 	quest.40995844B154C20D.quest_subtitle: "Viele Blöcke auf einmal setzen."
 	quest.40995844B154C20D.title: "&6Bau ein Weltgestalter-Astrolab"
+	quest.409E05FDE3EFB574.quest_desc: [
+		"Im beheizten Kessel mit &e500 mB Lava&r: eine &6Medium Satchel&r, &e6 Obsidian&r und ein &6Enderauge&r."
+		""
+		"Öffnest du das Besen-Inventar, öffnet sich deine Endertruhe. Was du unterwegs findest, liegt damit gleich sicher zu Hause."
+	]
+	quest.409E05FDE3EFB574.quest_subtitle: "Der Besen trägt deine Endertruhe."
+	quest.409E05FDE3EFB574.title: "&5Misch eine Ender Satchel"
 	quest.40A70B21ED71996E.quest_desc: [
 		"&eImport from Inventory&r schickt die Drohne zur nächsten Kiste im angegebenen &eArea&r und lässt sie Gegenstände herausnehmen. Das Area-Teil kommt &erechts&r dran, ein &eItem Filter&r ebenfalls rechts."
 		""
@@ -14993,13 +15001,6 @@
 	]
 	quest.415E8B453D8F082E.quest_subtitle: "Der Rahmen für das Tor zur Farmwelt."
 	quest.415E8B453D8F082E.title: "&6Bau zehn Grubenrahmen"
-	quest.416366C37FD4E2B3.quest_desc: [
-		"Im Wasserkessel: ein &6Diamant&r, &e2 Witch Hazel Logs&r, &e2 Bottles of Blood&r, &e2 Weizen&r, eine &6Mandrake Root&r."
-		""
-		"Schneller als Weide, langsamer als Mahagoni, und ohne Netherit."
-	]
-	quest.416366C37FD4E2B3.quest_subtitle: "Der goldene Mittelweg."
-	quest.416366C37FD4E2B3.title: "&2Bau einen Zaubernussbesen"
 	quest.416DBD57A4EDBCD1.quest_desc: [
 		"{image:kronwerke:textures/quests/shots/create_trains_first_train.png width:224 height:126 align:center}"
 		"Rechtsklicke die Zugsteuerung. &eW&r und &eS&r fahren, an Weichen wählen &eA&r und &eD&r die Richtung, das Mausrad begrenzt das Tempo."
@@ -15560,6 +15561,17 @@
 	]
 	quest.43CEFC2210C2A552.quest_subtitle: "Zwei Portionen aus einem Topf."
 	quest.43CEFC2210C2A552.title: "&6Füll Teigtaschen"
+	quest.43D69255C43AA90A.quest_desc: [
+		"Ein Besen besteht aus drei Teilen. &6Bare Rod&r: ein Dark Stick oben und unten, in der Mitte Crushed Dark Gem, Dark Stick, Crushed Dark Gem. &6Bare Brush&r: drei Crushed Dark Gems über zwei Dark Sticks. &6Bare Cap&r: Crushed Dark Gem, Dark Gem, Crushed Dark Gem in einer Reihe."
+		""
+		"Veredle jedes Teil mit einem Material, zum Beispiel Rod mit zwei Brettern, Brush mit drei Federn, Cap mit zwei Dark Gems. Der Tooltip zeigt, was das Teil dem Besen gibt. Rod, Brush und Cap zusammen in der Werkbank ergeben den &6Broom&r."
+		""
+		"Füll ihn im Blood Infuser mit Blut, setz dich mit Rechtsklick drauf und flieg. Ohne Blut wird er sehr langsam. Alte Besen liegen auch in Verlieskisten; wer einen vor Stufe 4 findet, kann ihn tragen, aber nicht fliegen."
+		""
+		"Dark Sticks, Dark Gems und den Blood Infuser hast du aus dem Kapitel &cEvilCraft&r."
+	]
+	quest.43D69255C43AA90A.quest_subtitle: "Fliegen mit Blut im Tank."
+	quest.43D69255C43AA90A.title: "&cBau einen Besen aus Dark Sticks"
 	quest.43D847CCF4429AF2.quest_desc: [
 		"Im Apparat: &5Wilden-Tribut&r in die Mitte, &6Präzisionsgetriebe&r, &6Calibrated Precision Mechanism&r, &6Manipulationsessenz&r, Eisen, Kupfer, Zink, Messing- und Goldblech auf die Podeste, &d10 000 Quelle&r. Ergibt &e5 Male&r."
 		""
@@ -15715,7 +15727,7 @@
 		"&6Buch&r in die Mitte, &e2 Leder&r oben und unten, links etwas Schmelzbares (&6Animal Fat&r, Kerze oder Honigwabe), rechts ein &6Sage Seed&r. Das ist das &6Book of Shadows&r."
 		"Sage Seeds findest du wie Weizensamen beim Abbauen von Gras."
 		""
-		"&2Hexerei&r ist Hexenkunst zum Anfassen: Kräuter sammeln, trocknen, zerstoßen, im Kessel mischen, Kerzen ziehen und auf einem Besen davonfliegen. Die ganze Mod öffnet mit &6Stufe 2&r."
+		"&2Hexerei&r ist Hexenkunst zum Anfassen: Kräuter sammeln, trocknen, zerstoßen, im Kessel mischen, Kerzen ziehen, Krähen zähmen. Die Mod öffnet mit &6Stufe 2&r. Nur ihre Besen warten: Fliegen kommt mit dem End in &6Stufe 4&r, sie stehen im Kapitel &2Fliegende Besen&r."
 		""
 		"Im Buch zeigt eine Taste über jedem Item das Rezept in EMI. Lesezeichen setzt du oben links."
 	]
@@ -15843,6 +15855,13 @@
 	]
 	quest.44F6726A010EADF9.quest_subtitle: "Die Farm füllt die Truhe, du trägst sie hin."
 	quest.44F6726A010EADF9.title: "&6Bau eine Farm fürs Ziel"
+	quest.451D75582222580B.quest_desc: [
+		"&6Medium Satchel:&r Small Satchel, &e6 Leder&r und ein &6Faden&r im Wasserkessel (500 mB). &6Large Satchel:&r Small und Medium Satchel, &e2 Leder&r, &e4 Fäden&r, ebenfalls Wasser."
+		""
+		"Die große Tasche gibt dem Besen &e27 Plätze&r. Sie kommt in den Satchel-Platz, also nur eine Tasche pro Besen."
+	]
+	quest.451D75582222580B.quest_subtitle: "27 Plätze am Besen."
+	quest.451D75582222580B.title: "&6Näh eine Large Satchel"
 	quest.4520027E5F654845.quest_desc: [
 		"Nachts kommen die Monster aus &6Born in Chaos&r: &cZombie-Schläger&r (60 Lebenspunkte, schleudern dich weg), &cSkelett-Drescher&r (50, Rüstung 10, Hammerschlag für 8 mit viel Rückstoß), &cTürritter&r (30, Rüstung 7), &cKnochenrufer&r, die kleine Skelette rufen, und ab Stufe 2 &cGefallene Chaosritter&r (40 Lebenspunkte, Rüstung 20)."
 		""
@@ -16364,13 +16383,6 @@
 	]
 	quest.4779F1E7E612B991.quest_subtitle: "Das Schneidebrett ohne deine Hand."
 	quest.4779F1E7E612B991.title: "&7Lass den Werfer schneiden"
-	quest.478A601FB093DB34.quest_desc: [
-		"Im Kessel mit &e1 000 mB&r Dickflüssigem Trank (Wasserflasche plus Glowstonestaub): eine &6Medium Satchel&r, getrocknete &6Mandrake-, Belladonna-, Mugwort-&r und &6Yellow-Dock-Blüten&r, eine &6Broom Brush&r und &e2 Enderperlen&r."
-		""
-		"So groß wie die Medium Satchel. Bricht die aktive Bürste, setzt der Besen die Bürste oben links aus der Tasche ein. Auf langen Flügen fällst du nie wieder vom Himmel."
-	]
-	quest.478A601FB093DB34.quest_subtitle: "Die Bürste wechselt sich selbst."
-	quest.478A601FB093DB34.title: "&6Misch eine Replacer Satchel"
 	quest.479BDFDA8EB2572E.quest_desc: [
 		"&eRezept auf Kronwerke:&r oben Bretter, &6Klebriger Kolben&r, Bretter, in der Mitte Eisenbarren, &6Pinsel&r, Eisenbarren, unten drei Bretter. Die Mod lässt das Rezept weg, sobald Productive Bees dabei ist, Kronwerke gibt es zurück. Der &6Pollensieber&r holt aus Blättern &6Pollen&r der jeweiligen Baumart heraus."
 		""
@@ -16592,13 +16604,6 @@
 	]
 	quest.4824275E4DA2D186.quest_subtitle: "60 FE/t aus dem, was die Bienen ohnehin liefern."
 	quest.4824275E4DA2D186.title: "&6Mach Strom aus Honig"
-	quest.48399F469D493447.quest_desc: [
-		"&5Ärgerlicher Stamm&r, &e3 Wilden-Flügel&r, &e2 Diamanten&r, &6Enderperle&r. Ars Elemental kennt eine zweite Tafel: Blitzender Stamm, Wilden-Flügel, 2 Diamanten, Feder."
-		""
-		"Spieler in der Nähe bekommen beim Springen den Effekt &eFlug&r, und das Ritual frischt ihn auf, solange sie in der Nähe bleiben. Jedes Mal kostet es Quelle aus den Gläsern."
-	]
-	quest.48399F469D493447.quest_subtitle: "Fliegen wie im Kreativmodus, solange die Quelle reicht."
-	quest.48399F469D493447.title: "&aMach die Tafel Flug"
 	quest.484E378E6FC7D9F5.quest_desc: [
 		"{image:kronwerke:textures/quests/shots/start_here_v_claim.png width:224 height:126 align:center}"
 		"&eSo geht es:&r &eM&r öffnet die Karte von FTB Chunks, &eC&r die Claim-Ansicht. Linke Maustaste ziehen beansprucht, &eShift&r und ziehen lädt dauerhaft. Dein Team hat &e500 Claims&r und &e25 geladene Chunks&r, zusammen, nicht pro Kopf."
@@ -16765,6 +16770,15 @@
 	]
 	quest.493BA659596BA22E.quest_subtitle: "Mekanism Tools: 8 192 Haltbarkeit."
 	quest.493BA659596BA22E.title: "&5Bau Raffiniertes Obsidian"
+	quest.494110B71B3E4EA3.quest_desc: [
+		"&6Dreckiger Staub&r in die &6Anreicherungskammer&r: eins zu eins wird daraus sauberer &6Staub&r. Dann in den Schmelzer, Barren heraus."
+		""
+		"Die Dreifach-Straße ist also die Zweifach-Straße mit zwei Maschinen davor: &eKlärkammer, Zerkleinerer, Anreicherungskammer, Schmelzer&r. Kammer und Schmelzer von vorhin bleiben, wo sie sind."
+		""
+		"&cAchtung:&r Rohes Erz gehört jetzt vor die Klärkammer, nicht mehr in die Anreicherungskammer. Sonst verschenkst du einen Barren pro Erz."
+	]
+	quest.494110B71B3E4EA3.quest_subtitle: "Anreicherungskammer, dann Schmelzer, wie gehabt."
+	quest.494110B71B3E4EA3.title: "&7Reinige den Staub und schmilz ihn"
 	quest.494A21B1D6812CA7.quest_desc: [
 		"Halte eine Rune in der Hand und &eRechtsklick&r auf den Spawner. Jede Rune ist eine leere Spawner Rune mit vier gleichen Gegenständen drumherum:"
 		""
@@ -18000,7 +18014,7 @@
 	quest.4E6CFFE083CDDAAE.quest_desc: [
 		"Zinn, ein Chemikalienbehälter, ein Feuerzeug, Bronze und ein Fortschrittlicher Steuerschaltkreis. Er verschießt brennenden &bWasserstoff&r."
 		""
-		"Füll ihn wie das Jetpack in einem Chemikalienbehälter. Einer seiner Modi schmilzt, was er trifft."
+		"Füll ihn im Itemslot eines Chemikalienbehälters voller Wasserstoff. Einer seiner Modi schmilzt, was er trifft."
 	]
 	quest.4E6CFFE083CDDAAE.quest_subtitle: "Wasserstoff als Waffe."
 	quest.4E6CFFE083CDDAAE.title: "&cBau einen Flammenwerfer"
@@ -18821,7 +18835,7 @@
 	quest.523E88118DC60B60.quest_desc: [
 		"Leg &e16 Quelljuwelblöcke&r auf Vorrat."
 		""
-		"Relais tragen Quelle, Rituale ernten und schützen, Türme feuern, ein Motor treibt Create. Mit &6Stufe 3&r kommen das Erzmagier-Buch, Flug, Erwachen und die Roben. Weiter im Kapitel &dArs Nouveau: Meister&r."
+		"Relais tragen Quelle, Rituale ernten und schützen, Türme feuern, ein Motor treibt Create. Mit &6Stufe 3&r kommen das Erzmagier-Buch, Erwachen und die Roben, mit &6Stufe 4&r das Ritual des Fliegens. Weiter im Kapitel &dArs Nouveau: Meister&r."
 		""
 		"&eKronwerke:&r Die Magie-Säule von Stufe 2 sind Manaperlen und Terrastahl aus Botania. Bring deine Quelljuwelen zu den Ingenieuren, sie brauchen sie für jeden Lohenbrenner."
 	]
@@ -19473,6 +19487,13 @@
 	]
 	quest.555DD9CA6B18F83F.quest_subtitle: "Feuer und Luft ergeben fallendes Laub."
 	quest.555DD9CA6B18F83F.title: "&6Mach die Rune des Herbstes"
+	quest.5560D57B59DE79D9.quest_desc: [
+		"Im Wasserkessel: ein &6Netheritbarren&r, &e2 Mahogany Logs&r, &e2 Bottles of Blood&r, &e2 Weizen&r, eine &6Mandrake Root&r."
+		""
+		"Der schnellste der drei. Als Item ist er feuerfest wie Netherit. Beim Fliegen durch Lava schützt dich das nicht, dafür gibt es die Netherit-Spitze."
+	]
+	quest.5560D57B59DE79D9.quest_subtitle: "Der schnellste Besen am Himmel."
+	quest.5560D57B59DE79D9.title: "&2&lBau einen Mahagonibesen"
 	quest.55615F7EBE215146.quest_desc: [
 		"Ist der Wächter tot, lässt sich der &5Chaoskristall&r in der Mitte der Insel abbauen. Er gibt &e5 Chaosscherben&r, der Wächter selbst ein Drachenherz."
 		""
@@ -19613,6 +19634,13 @@
 	]
 	quest.5606FD87948917A9.quest_subtitle: "Ars Additions: Checkliste für Bosskämpfe."
 	quest.5606FD87948917A9.title: "&bFüll die schweren Charms"
+	quest.560F780D8C0F00B0.quest_desc: [
+		"Hexerei braut drei Besen im Mischkessel: Weide (langsam, gut zum Bauen), Zaubernuss und Mahagoni (der schnellste). Jeder braucht eine Bürste, die sich beim Fliegen abnutzt."
+		""
+		"EvilCraft baut seinen Besen aus Stiel, Bürste und Kappe und fliegt ihn mit Blut. Beide Mods sind seit Stufe 2 offen, ihre Besen kommen mit dem End. Kapitel &2Fliegende Besen&r."
+	]
+	quest.560F780D8C0F00B0.quest_subtitle: "Hexerei und EvilCraft: Bürste oder Blut."
+	quest.560F780D8C0F00B0.title: "&2Flieg auf einem Besen"
 	quest.56155C1029AC1BDD.quest_desc: [
 		"Am Tisch: ein &6Netherziegel&r."
 		""
@@ -19782,7 +19810,7 @@
 		""
 		"Dieses Kapitel ist die Erzleiter von Mekanism: eine Maschine pro Quest, in der Reihenfolge, in der du sie baust. Ofen, dann Anreicherungskammer (2x), Klärkammer (3x), Injektionskammer (4x), Auflösungskammer (5x)."
 		""
-		"&eStufen:&r 2x geht sofort. 3x öffnet mit &6Stufe 3&r, 4x und 5x mit &6Stufe 4&r. Die Quests dieser Stufen stehen schon hier, damit du weißt, worauf du hinbaust, abhaken kannst du sie erst dann."
+		"&eStufen:&r 2x geht sofort. 3x öffnet mit &6Stufe 3&r: Elektrolyseur, Pumpe und Leitungen baust du hier schon, die Klärkammer und die Dreifach-Straße selbst stehen im Kapitel &5Mekanism: Fortgeschritten&r. 4x und 5x öffnen mit &6Stufe 4&r. Ihre Quests stehen schon hier, damit du weißt, worauf du hinbaust, abhaken kannst du sie erst dann."
 		""
 		"Osmium, Infusionsanlage, Schaltkreise und Stahl: siehe Kapitel &5Mekanism&r. Hier geht es nur um die Straße."
 	]
@@ -19976,6 +20004,13 @@
 	]
 	quest.5774E97440BA7A66.quest_subtitle: "Einmal einstellen, zehnmal einfügen."
 	quest.5774E97440BA7A66.title: "&3Kopier Einstellungen mit der Konfigurationskarte"
+	quest.577687BC3F3B4301.quest_desc: [
+		"Auf Kronwerke kommt das Fliegen mit dem End. Das gilt für jedes Fluggerät, egal woraus es gebaut ist: Elytren, Jetpacks, das Ritual des Fliegens, und auch die Besen."
+		""
+		"&2Hexerei&r und &cEvilCraft&r sind seit Stufe 2 offen. Kessel, Kräuter, Blut, Dark Sticks und Blood Infuser hast du also längst. Nur die Besen selbst und alles, was allein an einen Besen gehört (Bürsten, Spitzen, Taschen, Sitz, Pfeife, Ständer), öffnen erst jetzt."
+	]
+	quest.577687BC3F3B4301.quest_subtitle: "Besen sind Fluggeräte, also Stufe 4."
+	quest.577687BC3F3B4301.title: "&2&lFlieg, sobald das End offen ist"
 	quest.5782EFB8EC701E98.quest_desc: [
 		"{image:kronwerke:textures/quests/shots/aether_queen.png width:224 height:126 align:center}"
 		"Sprich die &6Valkyrie Queen&r mit 10 Victory Medals im Gepäck an und fordere sie heraus. Sie teleportiert sich durch den Saal, stößt mit der Lanze nach dir und schickt &6Thunder Crystals&r, die auf dich zufliegen. Gummy Swets und ein Healing Stone gehören in die Leiste."
@@ -20212,13 +20247,6 @@
 	]
 	quest.5871F2C7F6FC9743.quest_subtitle: "Pfeile, die zaubern."
 	quest.5871F2C7F6FC9743.title: "&6Verzaubere einen Bogen"
-	quest.58753FE55EDBEE1B.quest_desc: [
-		"Im Wasserkessel: ein &6Netheritbarren&r, &e2 Mahogany Logs&r, &e2 Bottles of Blood&r, &e2 Weizen&r, eine &6Mandrake Root&r."
-		""
-		"Der schnellste der drei. Als Item ist er feuerfest wie Netherit. Beim Fliegen durch Lava schützt dich das nicht, dafür gibt es die Netherit-Spitze."
-	]
-	quest.58753FE55EDBEE1B.quest_subtitle: "Der schnellste Besen am Himmel."
-	quest.58753FE55EDBEE1B.title: "&2&lBau einen Mahagonibesen"
 	quest.587961BD31DD6602.quest_desc: [
 		"Langweiliges Schmuckstück in den Apparat. &e3 Diamanten, 5 Quelljuwelen&r ergeben das &6Amulett des Mana-Boosts&r, &e2 Diamanten, 2 Goldbarren, 4 Quelljuwelen&r das &6Amulett der Manaregeneration&r."
 		""
@@ -20750,11 +20778,11 @@
 	quest.5A75B4AB0897E764.quest_desc: [
 		"Leg einen &6Setzling&r mit einer &6Schere&r in die Werkbank, das gibt einen &6Toten Busch&r. Infundiere ihn mit 800 mB zum &6Undead Sapling&r und pflanz ihn. Der Baum wächst wie jeder andere."
 		""
-		"Ein &6Undead Log&r wird zu 4 &6Undead Planks&r. Ein &6Dark Gem&r über zwei Planken ergibt 4 &6Dark Sticks&r, der Stiel für Vein Sword, Kineticator, Besen und Gemstone Torch."
+		"Ein &6Undead Log&r wird zu 4 &6Undead Planks&r. Ein &6Dark Gem&r über zwei Planken ergibt 4 &6Dark Sticks&r, der Stiel für Vein Sword, Kineticator und Gemstone Torch, in Stufe 4 auch für den Besen."
 		""
 		"&eTipp:&r Unter dem Laub eines Undead Tree sammeln sich mit der Zeit kleine Blutflecken. Ein Sanguinary Pedestal daneben trinkt sie von selbst."
 	]
-	quest.5A75B4AB0897E764.quest_subtitle: "Dark Sticks für Werkzeuge und Besen."
+	quest.5A75B4AB0897E764.quest_subtitle: "Dark Sticks für Werkzeuge."
 	quest.5A75B4AB0897E764.title: "&4Züchte einen Undead Tree"
 	quest.5A8027BE844B0D12.quest_desc: [
 		"&5Pentakel:&r Abras' Conjure, 17x17: Kandar's Kreis plus &e16 rote&r Zeichen und &e4 Spirit Attuned Crystals&r."
@@ -20900,6 +20928,13 @@
 	]
 	quest.5B25DD50942C713A.quest_subtitle: "Stahl, ein Barren pro Minute."
 	quest.5B25DD50942C713A.title: "&8&lSchmilz deine ersten 16 Stahlbarren"
+	quest.5B278ABD77FFCBBD.quest_desc: [
+		"Im Kessel mit &e1 000 mB&r Dickflüssigem Trank (Wasserflasche plus Glowstonestaub): eine &6Medium Satchel&r, getrocknete &6Mandrake-, Belladonna-, Mugwort-&r und &6Yellow-Dock-Blüten&r, eine &6Broom Brush&r und &e2 Enderperlen&r."
+		""
+		"So groß wie die Medium Satchel. Bricht die aktive Bürste, setzt der Besen die Bürste oben links aus der Tasche ein. Auf langen Flügen fällst du nie wieder vom Himmel."
+	]
+	quest.5B278ABD77FFCBBD.quest_subtitle: "Die Bürste wechselt sich selbst."
+	quest.5B278ABD77FFCBBD.title: "&6Misch eine Replacer Satchel"
 	quest.5B2F65D98288796A.quest_desc: [
 		"Bäume vom Markt, Obst und Nüsse, Sägewerk und Kreuzungen. Die Hybriden kaufst du hier am Markt von Farming for Blockheads."
 	]
@@ -21332,7 +21367,7 @@
 	quest.5D8EFD1DEB9BCA03.quest_subtitle: "Eine eigene Welt im Glas."
 	quest.5D8EFD1DEB9BCA03.title: "&5Bau ein Planarium"
 	quest.5D9581A486A0D250.quest_desc: [
-		"Mit dem Stahlwerk öffnen auch ohne neues Buch: die Rituale &aFlug&r, &aErwachen&r, &aZerfall&r, &aVerziehen&r und die zwei &aInseln&r, der &aVerstellbare&r und der &aTimer-Zauberturm&r, die Roben von &6Arkanist&r und &6Kampfmagier&r."
+		"Mit dem Stahlwerk öffnen auch ohne neues Buch: die Rituale &aErwachen&r, &aZerfall&r, &aVerziehen&r und die zwei &aInseln&r, der &aVerstellbare&r und der &aTimer-Zauberturm&r, die Roben von &6Arkanist&r und &6Kampfmagier&r."
 		""
 		"Dazu von Ars Additions &aArcane Permanence&r (Kaskadierender Stamm, Netherstern, Quelljuwel, Erdessenz): lädt die Chunks um das Becken, solange Quelle fließt."
 	]
@@ -21936,7 +21971,7 @@
 	quest.605DFC279042734B.quest_subtitle: "Fliesen, Vasen und Kreischer, die rufen können."
 	quest.605DFC279042734B.title: "&5&lFinde einen Antiken Tempel"
 	quest.605F56D49F6FF418.quest_desc: [
-		"Mit dem End kommen die Elytren und damit das Create-Jetpack, die Seelenelytra und das Wyvern-Flugmodul. Mekanism baut die MekaSuit, Just Dire Things die Eclipse-Rüstung, die fliegt."
+		"Mit dem End kommt das Fliegen: die Elytren und damit das Create-Jetpack, die Seelenelytra und das Wyvern-Flugmodul, dazu die Jetpacks von Mekanism und Oritech, das Ritual des Fliegens von Ars Nouveau, die Besen von Hexerei und EvilCraft und die Rending Gale von Reliquary. Mekanism baut die MekaSuit, Just Dire Things die Eclipse-Rüstung, die fliegt."
 		""
 		"Auch die End-Metalle von Silent Gear liegen erst jetzt im Boden."
 	]
@@ -22147,11 +22182,11 @@
 	quest.614A73700EB8ED76.quest_subtitle: "Das Steinwerk läuft von allein."
 	quest.614A73700EB8ED76.title: "&6&lBau die Andesit-Fabrik"
 	quest.6152796C85ECCA39.quest_desc: [
-		"Mit dem Nether kommen Netherit, die Nether-Metalle von Silent Gear und Just Dire Things, Stahl von Mekanism und Terrastahl. Und der erste Flug: der Jetpack von Mekanism."
+		"Mit dem Nether kommen Netherit, die Nether-Metalle von Silent Gear und Just Dire Things, Stahl von Mekanism und Terrastahl. Fliegen kommt erst mit dem End in Stufe 4."
 		""
 		"Ab hier sind die Einträge Haken. Hak ab, was du hast, die Belohnung ist klein, die Übersicht das Ziel."
 	]
-	quest.6152796C85ECCA39.quest_subtitle: "Netherit, Nether-Metalle, der erste Jetpack."
+	quest.6152796C85ECCA39.quest_subtitle: "Netherit, Nether-Metalle, Stahl und Terrastahl."
 	quest.6152796C85ECCA39.title: "&6&lRüste dich für Stufe 2"
 	quest.6152D70576E31328.quest_desc: [
 		"&eRezept:&r oben drei &6Schwarzes Glas&r, in der Mitte Eisenbarren, &6Ofen&r, Eisenbarren, unten drei Eisenbarren. Der &6Backofen&r nimmt nur Essen, kein Erz, und gart bis zu neun Stücke gleichzeitig: drei Eingänge, neun Garplätze, drei Ausgänge."
@@ -22181,7 +22216,7 @@
 	quest.617C3AFAEF929D13.quest_desc: [
 		"Rechtsklick auf den reifen &6Mugwort&r gibt &6Mugwort Leaves&r und &6Mugwort Flowers&r."
 		""
-		"Die Blätter stecken in der normalen Besenbürste, die Blüten in der Enhanced Brush. Getrocknet gehören beide ins Krähen-Ankh."
+		"Getrocknet gehören Blätter und Blüten ins Krähen-Ankh. In Stufe 4 stecken die Blätter in der Besenbürste, die Blüten in der Enhanced Brush."
 	]
 	quest.617C3AFAEF929D13.quest_subtitle: "Blätter und Blüten."
 	quest.617C3AFAEF929D13.title: "&aErnte Mugwort"
@@ -22778,7 +22813,7 @@
 	quest.63B98263B476A026.quest_desc: [
 		"Unter Sümpfen liegen &6Selenit-Geoden&r. Brich die Cluster ab, dann bekommst du &6Selenite Shards&r."
 		""
-		"Selenit wird Sockel für Kerzen und steckt in der Netherit-Spitze für Besen."
+		"Selenit wird Sockel für Kerzen und steckt später (Stufe 4) in der Netherit-Spitze für Besen."
 	]
 	quest.63B98263B476A026.quest_subtitle: "Kristalle unter dem Sumpf."
 	quest.63B98263B476A026.title: "&6Brich Selenit ab"
@@ -23060,6 +23095,14 @@
 	]
 	quest.65140A8B6C58771A.quest_subtitle: "Crafting Tweaks: verdichten und nachfüllen."
 	quest.65140A8B6C58771A.title: "&7Press Barren mit einer Taste"
+	quest.652A070811ED81BA.quest_desc: [
+		"Im Wasserkessel (1 500 mB): deine &6Broom Brush&r, &6Belladonna Flowers&r und &6Berries&r, &e2 Mandrake Roots&r, &6Mandrake&r-, &6Mugwort&r- und &6Yellow Dock Flowers&r."
+		"Auf dem Drying Rack trocknet sie in &e2 Minuten&r."
+		""
+		"Sie hält &e200&r statt 100, also doppelt so lange."
+	]
+	quest.652A070811ED81BA.quest_subtitle: "Doppelt so lange in der Luft."
+	quest.652A070811ED81BA.title: "&6Binde eine Enhanced Brush"
 	quest.6531D5799455DC28.quest_desc: [
 		"Vier &6Seelenketten&r in die Ecken, vier &6Soulariumbarren&r an die Seiten, ein &6Netherquarz&r in die Mitte. Seelenkette: ein Soularium, zwei Soulariumnuggets, zwei Quarzstaub, gibt zwei."
 		""
@@ -24304,15 +24347,6 @@
 	]
 	quest.6ABC6EFAB9C1B498.quest_subtitle: "Hält länger, schneidet schneller."
 	quest.6ABC6EFAB9C1B498.title: "&7Schmiede ein Eisenküchenmesser"
-	quest.6ABEC2189EAC7037.quest_desc: [
-		"Ein Besen besteht aus drei Teilen. &6Bare Rod&r: ein Dark Stick oben und unten, in der Mitte Crushed Dark Gem, Dark Stick, Crushed Dark Gem. &6Bare Brush&r: drei Crushed Dark Gems über zwei Dark Sticks. &6Bare Cap&r: Crushed Dark Gem, Dark Gem, Crushed Dark Gem in einer Reihe."
-		""
-		"Veredle jedes Teil mit einem Material, zum Beispiel Rod mit zwei Brettern, Brush mit drei Federn, Cap mit zwei Dark Gems. Der Tooltip zeigt, was das Teil dem Besen gibt. Rod, Brush und Cap zusammen in der Werkbank ergeben den &6Broom&r."
-		""
-		"Füll ihn im Blood Infuser mit Blut, setz dich mit Rechtsklick drauf und flieg. Ohne Blut wird er sehr langsam. Alte Besen liegen auch in Verlieskisten."
-	]
-	quest.6ABEC2189EAC7037.quest_subtitle: "Fliegen mit Blut im Tank."
-	quest.6ABEC2189EAC7037.title: "&cBau einen Besen"
 	quest.6ACA3F652BC2C991.quest_desc: [
 		"&aMystical Agriculture&r lässt dich Rohstoffe anbauen: Stein, Erde, Holz, später Erze und sogar Monster. Alles beginnt mit &6Inferiumessenz&r. Du bekommst sie auf drei Wegen: aus &6Inferiumerz&r, von Mobs und vom Feld."
 		""
@@ -24642,21 +24676,13 @@
 	]
 	quest.6CAD20CEB435895A.quest_subtitle: "Ein Zahn vom Thirst Walker."
 	quest.6CAD20CEB435895A.title: "&cBau den Dagger of Hunger"
-	quest.6CB96BE277CE5B5E.quest_desc: [
-		"&6Mondstaub:&r &e4 Redstone&r und &e4 Glowstonestaub&r im Wasserkessel ergeben &e4 Moon Dust&r."
-		"&6Bürste:&r Enhanced Brush, &e4 Moon Dust&r, &e2 Mandrake Roots&r, &6Mandrake Flowers&r im Wasserkessel, dann 60 Sekunden trocknen."
-		""
-		"Sie hält wie die Enhanced Brush &e200&r, macht den Besen aber schneller, am meisten bei Vollmond."
-	]
-	quest.6CB96BE277CE5B5E.quest_subtitle: "Schneller, vor allem bei Vollmond."
-	quest.6CB96BE277CE5B5E.title: "&9Binde eine Moon Dust Brush"
 	quest.6CC239453158173D.quest_desc: [
 		"{image:kronwerke:textures/quests/shots/list_gear_mek_jetpack.png width:224 height:126 align:center}"
 		"Oben Stahl, Einfacher Steuerschaltkreis, Stahl, in der Mitte Zinn, &6Einfacher Chemietank&r, Zinn, unten Zinn. Füllen mit &bWasserstoff&r aus dem Elektrolyseur (Wasser und Strom)."
 		""
 		"Fasst 24 000 mB. Taste für den Modus: Normal, Schweben, Aus. Die &6Free Runners&r (2 Schaltkreise, 2 Infundierte Legierungen, 2 Energietabletts) fangen Fallschaden ab und steigen Blöcke hoch."
 	]
-	quest.6CC239453158173D.quest_subtitle: "Mekanism: der erste Flug des Packs."
+	quest.6CC239453158173D.quest_subtitle: "Mekanism: Wasserstoff im Brustplatz."
 	quest.6CC239453158173D.title: "&bFlieg mit dem Jetpack"
 	quest.6CC5E60D27AA22FA.quest_desc: [
 		"Bogenarme aus &edrei&r Material, ein Stiel und eine &6Sehne&r (Cord) ins Raster. Die Sehnen-Blaupause ist drei Blaues Papier neben drei Fäden."
@@ -24938,13 +24964,6 @@
 	]
 	quest.6DF888D56AB321F0.quest_subtitle: "Eine Enderperle auf Messing gebettet."
 	quest.6DF888D56AB321F0.title: "&bInfundiere Manaperlen"
-	quest.6DFB61F79C3F3102.quest_desc: [
-		"&6Steinknopf&r oben in der Mitte, &e3 Mahagoniplanken&r rechts davon und darunter, &6Bambus&r unten links. Das ist die &6Broom Whistle&r."
-		""
-		"Leg Pfeife und Besen zusammen ins Crafting-Feld, dann ist sie gebunden. Rechtsklick ruft den Besen herbei, wenn er in Reichweite ist. Noch einmal allein ins Crafting-Feld gelegt löst sie die Bindung."
-	]
-	quest.6DFB61F79C3F3102.quest_subtitle: "Der Besen kommt, wenn du rufst."
-	quest.6DFB61F79C3F3102.title: "&6Schnitz eine Besenpfeife"
 	quest.6DFD0126FEC2B19A.quest_desc: [
 		"Fünf Barren einer Legierung als Plus gelegt ergeben &e24&r Mahlkugeln. Eine Kugel kommt in den eigenen Slot der Sägemühle."
 		""
@@ -25750,6 +25769,13 @@
 	]
 	quest.7201DEE5406460F3.quest_subtitle: "Licht von hier nach dort."
 	quest.7201DEE5406460F3.title: "Bau einen Licht-Tunnel"
+	quest.7208C07837C124B8.quest_desc: [
+		"Im Wasserkessel: &e6 Leder&r, ein &6Faden&r, ein &6Goldnugget&r. Die &6Small Satchel&r gibt einem Besen &e9 Plätze&r."
+		""
+		"&6Medium&r (Small Satchel, 6 Leder, Faden) gibt 18, &6Large&r (Small und Medium Satchel, 2 Leder, 4 Fäden) gibt 27. Pack Ersatzbürsten hinein, ohne Bürste fliegt kein Besen."
+	]
+	quest.7208C07837C124B8.quest_subtitle: "Gepäck für den Besen."
+	quest.7208C07837C124B8.title: "&6Näh eine Small Satchel"
 	quest.72173DD90F34093A.quest_desc: [
 		"Bronzenuggets in die Ecken, Zinn an die Seiten, eine HDPE Platte in die Mitte, gibt zwei."
 		""
@@ -25952,9 +25978,9 @@
 	quest.72A545400BC9E18B.quest_subtitle: "Ohne ihn zieht kein Rohr."
 	quest.72A545400BC9E18B.title: "&7Mach einen Schraubenschlüssel"
 	quest.72A7A5C8817A1244.quest_desc: [
-		"Alles mit FE-Speicher füllt sich am Körper von selbst: Mekanisms &6Energietablett&r, &6Atomzerleger&r und &6Freiläufer&r, die &6Drahtlose Konsole&r von AE2 im Schnellzugriff, Oritechs &6Jetpack&r auf dem Rücken."
+		"Alles mit FE-Speicher füllt sich am Körper von selbst: Mekanisms &6Energietablett&r, &6Atomzerleger&r und &6Freiläufer&r, die &6Drahtlose Konsole&r von AE2 im Schnellzugriff, Oritechs &6Exo-Brustplatte&r am Körper."
 		""
-		"Nicht geladen wird, was keinen Strom nimmt: Der Mekanism-Jetpack fliegt mit Wasserstoff, Create-Rückentanks mit Druckluft. Die bleiben an ihrer Füllstation."
+		"Nicht geladen wird, was keinen Strom nimmt: Mekanisms Taucherflasche hält Sauerstoff, Create-Rückentanks halten Druckluft. Die bleiben an ihrer Füllstation."
 		""
 		"Ein Energietablett im Schnellzugriff ist der einfachste Test: Wenn seine Anzeige steigt, läuft das Laden."
 	]
@@ -26754,7 +26780,7 @@
 	quest.768C226660B1EF1E.quest_subtitle: "Ars Elemental: Ordnung für Schmuck und Charmes."
 	quest.768C226660B1EF1E.title: "&6Näh einen Trinkets Pouch"
 	quest.76A2A93DACC560B1.quest_desc: [
-		"Mit &6Stufe 3&r öffnen die großen Reliquien: der &6Tome of Alkahestry&r verdoppelt Eisen, Gold, Diamanten und vieles mehr gegen Redstone-Ladung. Die &6Rending Gale&r (Bat Wings, Eye of the Storm von einem geladenen Creeper, Void Tear) lässt dich fliegen, Mobs wegstoßen und bei Regen Blitze werfen."
+		"Mit &6Stufe 3&r öffnen die großen Reliquien: der &6Tome of Alkahestry&r verdoppelt Eisen, Gold, Diamanten und vieles mehr gegen Redstone-Ladung. Die &6Rending Gale&r (Bat Wings, Eye of the Storm von einem geladenen Creeper, Void Tear) lässt dich fliegen, Mobs wegstoßen und bei Regen Blitze werfen. Weil sie fliegt, öffnet sie erst mit dem End in &6Stufe 4&r."
 		""
 		"Dazu der &6Emperor's Chalice&r als unendlicher Wassereimer, der &6Infernal Chalice&r, der Lava speichert und dich vor Lava schützt, und der &6Touchstone of Midas&r, der Goldwerkzeug mit Glowstone repariert. Alles davon braucht eine Void Tear, also leg schon einmal zwei zur Seite."
 	]
@@ -27427,14 +27453,6 @@
 	]
 	quest.7952E48CECDB3BEC.quest_subtitle: "Der Kessel braut und tränkt."
 	quest.7952E48CECDB3BEC.title: "&5Füll einen Trank in den Kessel"
-	quest.797562CE942E1CCD.quest_desc: [
-		"&6Infused Fabric Block:&r eine &6Infused Fabric&r und &e7 Wolle&r im Wasserkessel (250 mB), gibt acht."
-		"&6Broom Seat:&r Small Satchel, &e2 Fäden&r, &e3 Leder&r, &e2 Infused Fabric Blocks&r im Wasserkessel (500 mB)."
-		""
-		"Der Sitz kommt in den Satchel-Platz. Ein zweiter Spieler kann aufsteigen und mitfliegen. Sitzt du allein, sitzt du darauf und schaust nach vorn."
-	]
-	quest.797562CE942E1CCD.quest_subtitle: "Zu zweit fliegen."
-	quest.797562CE942E1CCD.title: "&6Bau einen Besensitz"
 	quest.798C4551585C1E96.quest_desc: [
 		"&6Fortgeschrittener Stufen Installateur:&r Legierung in die Ecken, Fortschrittliche Steuerschaltkreise oben und unten, Osmium links und rechts, ein Brett. Rechtsklick auf eine Einfache Fabrik."
 		""
@@ -27579,11 +27597,11 @@
 	quest.7A096582D8DC418E.quest_subtitle: "Zehn Obsidian und ein Funke. Stufe 2."
 	quest.7A096582D8DC418E.title: "&cBau ein Netherportal"
 	quest.7A0A6746756EA2D4.quest_desc: [
-		"Oritech öffnet in Stufe 3. Der &6Jetpack&r fliegt mit Strom oder Turbofuel, mit Turbofuel schneller. Die &6Exo-Rüstung&r: Stiefel ohne Fallschaden, Hose mit mehr Tempo, Brust lädt deine Stromgeräte."
+		"Oritech öffnet in Stufe 3. Die &6Exo-Rüstung&r: Stiefel ohne Fallschaden, Hose mit mehr Tempo, Brust lädt deine Stromgeräte."
 		""
-		"&6Exo-Jetpack&r und &6Jetpack-Elytra&r kombinieren beides. Kapitel &eOritech&r."
+		"Die Jetpacks von Oritech fliegen und kommen deshalb erst mit Stufe 4. Kapitel &eOritech&r."
 	]
-	quest.7A0A6746756EA2D4.quest_subtitle: "Oritech: Jetpack mit Strom oder Turbofuel."
+	quest.7A0A6746756EA2D4.quest_subtitle: "Oritech: Nachtsicht, Tempo, kein Fallschaden."
 	quest.7A0A6746756EA2D4.title: "&eZieh die Exo-Rüstung an"
 	quest.7A0AD641B6612345.quest_desc: [
 		"Acht &6Gemüsesuppen&r, acht &6Rindfleischeintöpfe&r und acht &6Gebratener Reis&r."
@@ -27696,7 +27714,7 @@
 	quest.7A5C573A21DF9229.quest_subtitle: "Kleine Tische für Zutaten."
 	quest.7A5C573A21DF9229.title: "&aBau Arkane Podeste"
 	quest.7A5F4B8283E4DEDC.quest_desc: [
-		"{image:kronwerke:textures/quests/shots/mekanism_ores_tripling.png width:224 height:126 align:center}"
+		"{image:kronwerke:textures/quests/shots/mekanism_advanced_tripling.png width:224 height:126 align:center}"
 		"Drei Leitungen, alle aus zwei &6Stahlbarren&r und einem Teil in der Mitte, immer acht Stück: &6Logistiktransporter&r mit Schaltkreis für Gegenstände, &6Druckschlauch&r mit Glas für Gase, &6Rohrleitung&r mit Eimer für Flüssigkeiten."
 		""
 		"&eWas wohin:&r Rohrleitung von der Pumpe zum Elektrolyseur (Wasser). Druckschlauch vom Elektrolyseur zur Klärkammer (Sauerstoff). Transporter von der Kiste zu Klärkammer, Zerkleinerer, Anreicherungskammer, Schmelzer und in die Kiste. Universalkabel an alles."
@@ -27704,6 +27722,8 @@
 		"&eDurchsatz der einfachen Stufe:&r Transporter 1 Gegenstand pro halbe Sekunde, Druckschlauch 750 mB/t, Rohrleitung 250 mB/t. Das reicht für Einzelmaschinen; Fabriken wollen später die fortschrittliche Stufe."
 		""
 		"&eTipp:&r Leitungen verbinden sich mit allem Passenden daneben. Mit dem Konfigurator färbst du Transporter oder stellst eine Seite auf &eKeine&r, dann bleiben zwei Straßen getrennt."
+		""
+		"&eWeiter in Stufe 3:&r Klärkammer, Zerkleinerer und die laufende Dreifach-Straße findest du im Kapitel &5Mekanism: Fortgeschritten&r."
 	]
 	quest.7A5F4B8283E4DEDC.quest_subtitle: "Transporter, Druckschläuche, Rohrleitungen."
 	quest.7A5F4B8283E4DEDC.title: "&eVerlege die Leitungen"
@@ -27754,6 +27774,15 @@
 	]
 	quest.7AA0054BCF710AF5.quest_subtitle: "Mekanism, Rohrleitung: 250 mB pro Tick, Tank 32 Eimer."
 	quest.7AA0054BCF710AF5.title: "Lies: Mekanism-Rohre und -Tanks"
+	quest.7AA48872224F39FB.quest_desc: [
+		"Oben links und rechts &6Diamantstaub&r, in der Mitte Bronze, &6Stahlblock&r, Bronze, unten in der Mitte dein &6Jetpack&r. Der Wasserstoff im Tank bleibt erhalten."
+		""
+		"Das Jetpack sitzt im Brustplatz, also trägst du damit keine Rüstung. Das &6Gepanzerte Jetpack&r bringt &d8&r Rüstung und &d2&r Härte mit, so viel wie eine Diamantbrustplatte."
+		""
+		"Diamantstaub macht der Zerkleinerer aus einem Diamanten."
+	]
+	quest.7AA48872224F39FB.quest_subtitle: "Fliegen, ohne die Brustplatte abzulegen."
+	quest.7AA48872224F39FB.title: "&ePanzer dein Jetpack"
 	quest.7AA8D39A5638B696.quest_desc: [
 		"&dVerhexen&r (Abschwörungsessenz, Fermentiertes Spinnenauge, 3 Lohenruten, Wither-Rose): mehr Schaden unter Gift, Wither oder Feuer, halbe Heilung und Mana-Regeneration."
 		"&dVerdorren&r (Abschwörungsessenz, 3 Witherskelettschädel): Wither-Effekt."
@@ -28129,7 +28158,7 @@
 	quest.7CD7F18DC4EE3DD4.quest_desc: [
 		"&6Willow&r wächst in Sümpfen, &6Mahogany&r im Dschungel und Bambusdschungel, &6Witch Hazel&r im Birkenwald. Fäll von Weide und Mahagoni je 8 Stämme."
 		""
-		"Aus jeder Sorte wird ein eigener Besen. Die Planken brauchst du für Altar, Coffer, Krähenflöte und Kurier-Depots. Nimm Setzlinge mit."
+		"Die Planken brauchst du für Altar, Coffer, Krähenflöte und Kurier-Depots. Aus jeder Sorte wird in Stufe 4 ein eigener Besen. Nimm Setzlinge mit."
 	]
 	quest.7CD7F18DC4EE3DD4.quest_subtitle: "Weide, Mahagoni und Zaubernuss."
 	quest.7CD7F18DC4EE3DD4.title: "&2Fäll Hexenholz"
@@ -28867,9 +28896,11 @@
 	task.14A68ED0467C04E0.title: "Zeder (Weißtanne + Europäische Lärche, 10 %)"
 	task.14B67842FE7C9242.title: "Gelesen"
 	task.14C7BBA46D295445.title: "Die verfluchte Pyramide finden"
+	task.14E405E4DBA0B554.title: "Eine Besenspitze gebaut"
 	task.14E5CC63E1F2DBD4.title: "Das Frosted Prison finden"
 	task.14FAC82B655F3CF9.title: "Abgehakt"
 	task.14FEFB987CECE295.title: "Verstanden"
+	task.150A00E7286EECFA.title: "Mit dem Oritech-Jetpack geflogen"
 	task.1517D79E47D187F5.title: "Abgehakt"
 	task.151F2DC2D200AB08.title: "Mit einem fremden Netz verbunden"
 	task.15272547454BC9DB.title: "Einen Stranghoul anheuern"
@@ -29005,6 +29036,7 @@
 	task.20B6BE5D1780EAD0.title: "Gelesen"
 	task.20C14D2E8C3293FA.title: "Eine Industriepresse formen"
 	task.20C7FE76AFC7BE49.title: "Sykomore (Esche + Zuckerahorn, 10 %)"
+	task.20DFAC4038F09623.title: "Eisenstaub aus Dreckigem Staub"
 	task.20E1AD27199AB5BF.title: "Mandarine (Pomelo + Vogelkirsche, 10 %)"
 	task.20E74B646F6E85B7.title: "Verstanden"
 	task.20EA966A08E71E62.title: "Gelesen"
@@ -29074,7 +29106,6 @@
 	task.26498FD0322CB9F0.title: "Strecke verlegt"
 	task.264C5D7E493F954E.title: "Einen Draht spannen"
 	task.2663054419BFFAC3.title: "Gelesen"
-	task.2663E6496388CF6E.title: "Eisenstaub aus Dreckigem Staub"
 	task.26675ABD876FCEB2.title: "Gewürznelke (Kaffee + Teak, 10 %)"
 	task.266B501C944DD561.title: "Adlerholz (Teak + Ipe, 10 %)"
 	task.26BD280ED3D29033.title: "Verstanden"
@@ -29302,6 +29333,7 @@
 	task.3EC34A87DB37147E.title: "Ich bin in der Gruppe"
 	task.3ED76283DF42EA6F.title: "Wyvern-Stück gebaut"
 	task.3EE5908225241D98.title: "Kakao (Tropenbaum + Kirsche, 35 %)"
+	task.3EF6F76E167A17B9.title: "Auf einem Besen geflogen"
 	task.3F5120C6EBB106F9.title: "Einen Dorfbewohner gerufen"
 	task.3F5A0E83E7BD19F1.title: "Gelesen"
 	task.3F9721850BA4EAAA.title: "Eine Ader auf einmal abgebaut"
@@ -29376,7 +29408,6 @@
 	task.4B2784E06919FD55.title: "Verstanden"
 	task.4B281AC4A1FECDE9.title: "Gelesen"
 	task.4B4B126798CA5062.title: "Ein Tieropfer dargebracht"
-	task.4B8CDCF0BD27E200.title: "Eine Besenspitze gebaut"
 	task.4BA52826B5813CB3.title: "Liste durch"
 	task.4BA707C38DA0CE90.title: "Einen Tempel gefunden"
 	task.4BAEFFF75D4D02EE.title: "Sauerkirsche (Silberweide + Kirsche, 10 %)"
@@ -29741,6 +29772,7 @@
 	task.7C9F1D4F8FD84BDA.title: "Gelesen"
 	task.7CA254212E5A0523.title: "Einen Ghast mit einem Feuerball erlegen"
 	task.7CC48C5C54E3CCA9.title: "Verstanden"
+	task.7CD44F314D9679A5.title: "Gelesen"
 	task.7D1227E80B33AFFD.title: "Ausprobiert"
 	task.7D16C332EC968B2F.title: "Gelesen"
 	task.7D49967967630FFB.title: "Wenge (Balsa + Cocobolo, 10 %)"

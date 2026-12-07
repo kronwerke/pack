@@ -1557,48 +1557,8 @@
 			]
 		}
 		{
-			id: "3B9DC1FA5D32439D"
-			x: 0.0d
-			y: 26.724999999999998d
-			icon: {
-				id: "oritech:jetpack"
-				count: 1
-			}
-			hide_dependency_lines: true
-			dependencies: [
-				"2893D9A947F62A14"
-			]
-			tasks: [
-				{
-					id: "358D7C1929BE2C4A"
-					type: "item"
-					item: {
-						id: "oritech:jetpack"
-						count: 1
-					}
-					count: 1
-				}
-			]
-			rewards: [
-				{
-					id: "3FA18EAD147D8871"
-					type: "item"
-					item: {
-						id: "minecraft:blaze_powder"
-						count: 1
-					}
-					count: 8
-				}
-				{
-					id: "234A6C98E135F63F"
-					type: "xp_levels"
-					xp_levels: 10
-				}
-			]
-		}
-		{
 			id: "1EEDF8B5BC5C01E4"
-			x: 2.0d
+			x: 0.0d
 			y: 26.724999999999998d
 			icon: {
 				id: "oritech:exo_chestplate"
@@ -1606,7 +1566,6 @@
 			}
 			hide_dependency_lines: true
 			dependencies: [
-				"3B9DC1FA5D32439D"
 				"17CDF17B55F34B16"
 			]
 			tasks: [
@@ -1662,8 +1621,8 @@
 		}
 		{
 			id: "1ADC26DE74E315D7"
-			x: 4.0d
-			y: 26.724999999999998d
+			x: 2.0d
+			y: 28.224999999999998d
 			icon: {
 				id: "oritech:simple_augment_station"
 				count: 1
@@ -2193,13 +2152,13 @@
 		{
 			id: "1DC8862C667BE2D0"
 			x: 2.0d
-			y: 28.224999999999998d
+			y: 26.724999999999998d
 			icon: {
 				id: "oritech:charger_block"
 				count: 1
 			}
 			dependencies: [
-				"3B9DC1FA5D32439D"
+				"1EEDF8B5BC5C01E4"
 			]
 			tasks: [
 				{
@@ -2232,7 +2191,7 @@
 		{
 			id: "3DC4ED509279D8F2"
 			x: 4.0d
-			y: 28.224999999999998d
+			y: 26.724999999999998d
 			icon: {
 				id: "oritech:hand_drill"
 				count: 1

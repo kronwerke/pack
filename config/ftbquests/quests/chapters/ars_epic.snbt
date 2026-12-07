@@ -169,6 +169,45 @@
 			]
 		}
 		{
+			id: "1E684317E234A501"
+			x: 6.0d
+			y: 8.66d
+			icon: {
+				id: "ars_nouveau:ritual_flight"
+				count: 1
+			}
+			dependencies: [
+				"353F16A76929DD09"
+			]
+			tasks: [
+				{
+					id: "6DC073BD1A49D532"
+					type: "item"
+					item: {
+						id: "ars_nouveau:ritual_flight"
+						count: 1
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "2454FAD57E453B65"
+					type: "item"
+					item: {
+						id: "ars_nouveau:wilden_wing"
+						count: 1
+					}
+					count: 2
+				}
+				{
+					id: "5F6577A583F81482"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
 			id: "2264CC5EE2BEAD6A"
 			x: 6.0d
 			y: 4.16d
@@ -1298,8 +1337,8 @@
 		}
 		{
 			id: "4E660E87434B97A1"
-			x: 0.0d
-			y: 22.309999999999995d
+			x: 9.870000000000001d
+			y: 16.009999999999998d
 			icon: {
 				id: "ars_nouveau:wilden_spike"
 				count: 1
@@ -1356,8 +1395,8 @@
 		}
 		{
 			id: "3F1EF055276CDA53"
-			x: 2.0d
-			y: 22.309999999999995d
+			x: 11.870000000000001d
+			y: 16.009999999999998d
 			icon: {
 				id: "ars_nouveau:ritual_wilden_summon"
 				count: 1
@@ -1385,8 +1424,8 @@
 		}
 		{
 			id: "76C52AD80485F272"
-			x: 4.0d
-			y: 22.309999999999995d
+			x: 13.870000000000001d
+			y: 16.009999999999998d
 			icon: {
 				id: "ars_nouveau:wilden_tribute"
 				count: 1
@@ -1421,8 +1460,8 @@
 		}
 		{
 			id: "3168948D2B18FF4E"
-			x: 6.0d
-			y: 22.309999999999995d
+			x: 15.870000000000001d
+			y: 16.009999999999998d
 			icon: {
 				id: "ars_nouveau:wilden_tribute"
 				count: 1
@@ -1460,8 +1499,8 @@
 		}
 		{
 			id: "3ED9F8C49E3CEF37"
-			x: 8.0d
-			y: 22.309999999999995d
+			x: 17.87d
+			y: 16.009999999999998d
 			icon: {
 				id: "ars_nouveau:wilden_tribute"
 				count: 1
@@ -1546,8 +1585,8 @@
 		{
 			id: "10F988FFE646301B"
 			image: "kronwerke:textures/quests/ars_epic/chimaere.png"
-			x: 1.245d
-			y: 20.109999999999996d
+			x: 11.115000000000002d
+			y: 13.809999999999999d
 			width: 3.49d
 			height: 0.9d
 			rotation: 0.0d

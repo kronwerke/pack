@@ -144,7 +144,7 @@
 	]
 	chapter.37A8907441F6556E.title: "Applied Energistics 2: Advanced"
 	chapter.3D557E138EE8E5B4.chapter_subtitle: [
-		"Stage 2. Herbs, cauldrons, candles and brooms."
+		"Stage 2. Herbs, cauldrons, candles and familiars."
 	]
 	chapter.3D557E138EE8E5B4.title: "Hexerei"
 	chapter.3D7A09D77B464218.chapter_subtitle: [
@@ -287,6 +287,10 @@
 		"Knife, cooking pot, rich soil, fertilizer, animals and fishing."
 	]
 	chapter.78CFBE2010B681F3.title: "Food and Farming"
+	chapter.7B59E1CAF466EABD.chapter_subtitle: [
+		"Stage 4. Flight comes with the End: the brooms of Hexerei and EvilCraft."
+	]
+	chapter.7B59E1CAF466EABD.title: "Flying Brooms"
 	chapter.7E2C61BED7B0237E.chapter_subtitle: [
 		"Stage 3: Integrated Dynamics, XNet, LaserIO and Mining Gadgets."
 	]
@@ -587,15 +591,6 @@
 	]
 	quest.10FC0C3B2554BEF2.quest_subtitle: "Enough room for the rest of the season."
 	quest.10FC0C3B2554BEF2.title: "&bBuild a 256M Cell"
-	quest.11062793CCC81271.quest_desc: [
-		"Send the &6clumps&r through the &6Crusher&r. Every clump becomes one &6Dirty Dust&r, one to one, for about &d20 FE/t&r."
-		""
-		"&eRecipe on Kronwerke:&r Steel Casing in the middle, a Create &6Crushing Wheel&r left and right instead of the lava buckets, circuits top and bottom, redstone in the corners. The wheels come from the Mechanical Crafters, two per recipe, see the chapter Create: Brass."
-		""
-		"The Crusher is stage 2. If you already have it from the chapter Mekanism, just put it behind the Purification Chamber."
-	]
-	quest.11062793CCC81271.quest_subtitle: "Clump becomes dirty dust."
-	quest.11062793CCC81271.title: "&4Crush the clumps"
 	quest.110707208D725711.quest_desc: [
 		"&6Extended Machine Frame&r: four Entro Infused Ingots, copper, iron, quartz glass. A frame, a crafting terminal, two Logic Processors, two glass cables and a Sky Stone Tank give the &6Crystal Assembler&r."
 		""
@@ -1032,6 +1027,15 @@
 	]
 	quest.120E466F21A0C847.quest_subtitle: "Circuits for the obelisk."
 	quest.120E466F21A0C847.title: "&5&lBring Light of the Dragon to the Obelisk"
+	quest.1210DB286508BBDE.quest_desc: [
+		"Send the &6clumps&r through the &6Crusher&r. Every clump becomes one &6Dirty Dust&r, one to one, for about &d20 FE/t&r."
+		""
+		"&eRecipe on Kronwerke:&r Steel Casing in the middle, a Create &6Crushing Wheel&r left and right instead of the lava buckets, circuits top and bottom, redstone in the corners. The wheels come from the Mechanical Crafters, two per recipe, see the chapter Create: Brass."
+		""
+		"The Crusher is stage 2. If you already have it from the chapter Mekanism, just put it behind the Purification Chamber."
+	]
+	quest.1210DB286508BBDE.quest_subtitle: "Clump becomes dirty dust."
+	quest.1210DB286508BBDE.title: "&4Crush the clumps"
 	quest.121FA56ECD84E569.quest_desc: [
 		"{image:kronwerke:textures/quests/shots/antimatter_sps.png width:224 height:126 align:center}"
 		"Casings as a box, ports in the shell, coil on a port, power to the coil, polonium into the input port."
@@ -1398,6 +1402,18 @@
 	]
 	quest.1318044860D7CA81.quest_subtitle: "Place and break blocks."
 	quest.1318044860D7CA81.title: "&cConstructor and Destructor"
+	quest.131DD97B303EF35C.quest_desc: [
+		"{image:kronwerke:textures/quests/shots/mekanism_advanced_tripling.png width:224 height:126 align:center}"
+		"Feed the line with everything you find: &6iron, copper, gold, osmium, tin, lead, uranium&r. As proof, 32 osmium clumps and 16 tin clumps."
+		""
+		"If the Purification Chamber stalls, it is almost always missing oxygen or power: 80 FE/t for the chamber, plus Electrolytic Separator, pump and three machines behind it. A Basic Energy Cube as a buffer and a second Heat Generator help."
+		""
+		"&eKronwerke:&r for the stage 3 goal (4,000 steel ingots) this is the iron source. Put the steel line right behind it."
+		""
+		"&eNext step:&r 4x needs the Chemical Injection Chamber with Elite circuits from stage 4. Until then 3x is the best Mekanism can do."
+	]
+	quest.131DD97B303EF35C.quest_subtitle: "Three ingots from one ore."
+	quest.131DD97B303EF35C.title: "&d&lRun the triple line"
 	quest.132DD0CAAE8EFC95.quest_desc: [
 		"Five &6Compressed Iron Ingots&r around a &6chest&r (two top left, one each left and right of the chest, one bottom left) give the &6Omnidirectional Hopper&r. It needs no air."
 		""
@@ -1714,7 +1730,7 @@
 	quest.1438A506F83E986D.quest_desc: [
 		"In the heated lava cauldron: a &6diamond&r, &e6 glass&r, a &6stone&r. That is the &6Crystal Ball&r."
 		""
-		"It shows the moon phase, during the day the sun. Handy for the Moon Dust Brush, which flies fastest at full moon."
+		"It shows the moon phase, during the day the sun. Handy in stage 4 for the Moon Dust Brush, which flies fastest at full moon."
 	]
 	quest.1438A506F83E986D.quest_subtitle: "What is the moon doing?"
 	quest.1438A506F83E986D.title: "&bMelt a crystal ball"
@@ -2036,13 +2052,6 @@
 	]
 	quest.1511FADB80273BAF.quest_subtitle: "Growing plants make Source."
 	quest.1511FADB80273BAF.title: "&aBuild an Agronomic Sourcelink"
-	quest.1518C78A930F0F34.quest_desc: [
-		"&6Netherite Tip:&r selenite, &e3 netherite ingots&r, &e4 netherite scrap&r in the heated cauldron with &e2 buckets of lava&r. Flies through lava and fire, &e200&r durability."
-		"&6Waterproof Tip:&r conduit, &e4 dark prismarine&r, &e2 prismarine shards&r, prismarine in the water cauldron. You stay seated under water, &e800&r durability."
-		"Both go into the accessory slot."
-	]
-	quest.1518C78A930F0F34.quest_subtitle: "Through lava or under water."
-	quest.1518C78A930F0F34.title: "&6Put a tip on the broom"
 	quest.151B9379079F445C.quest_desc: [
 		"&6Advanced Pattern Provider:&r Pattern Provider, redstone, ender pearl and Logic Processor. With an Ex provider it becomes the large version with 36 slots."
 		""
@@ -2057,6 +2066,19 @@
 	]
 	quest.15395000DC1488E3.quest_subtitle: "Pickaxe, axe and shovel in one."
 	quest.15395000DC1488E3.title: "&7Build a paxel"
+	quest.15446CC60BB07A2F.quest_desc: [
+		"Leather at the top, three &6steel&r in the middle, at the bottom &6blaze powder&r, &6block of redstone&r, blaze powder. It holds &e100,000 RF&r and needs &e128 RF/t&r under thrust."
+		""
+		"You charge it in the &6Equipment Charger&r (steel, dispenser, block of redstone, Energy Pipes, chest). That is also where you fill in &6Turbofuel&r, which makes it fly faster. There is no hovering."
+		""
+		"With an elytra, two Processing Units and five gunpowder it becomes the &6Boosted Elytra&r, which pushes while gliding."
+		""
+		"With Flux Networks it charges on the go: put it on, tick &6armor&r in the &ewireless charging&r tab, and the controller at home keeps it full as long as you are on its server."
+		""
+		"&eKronwerke:&r The jetpack is built from stage 3 parts. But flight comes with the End, so all of Oritech's jetpacks only open with stage 4."
+	]
+	quest.15446CC60BB07A2F.quest_subtitle: "Hold jump and you rise."
+	quest.15446CC60BB07A2F.title: "&eFly with the Jetpack"
 	quest.1545A0CB3299D6C2.quest_desc: [
 		"Draconic tier. Catalyst: a &6Draconic Core&r. Into the injectors: Draconic &6pickaxe, shovel and sword&r, a &6Draconic Energy Controller&r, &66 Awakened ingots&r. Costs 256 million energy."
 		""
@@ -2137,16 +2159,6 @@
 	]
 	quest.158E22BE3CD78D49.quest_subtitle: "The button that swaps the world."
 	quest.158E22BE3CD78D49.title: "&3Build a Spatial IO Port"
-	quest.1594B2996DD40ED9.quest_desc: [
-		"{image:kronwerke:textures/quests/shots/hexerei_willow_broom.png width:224 height:126 align:center}"
-		"In the water cauldron: &6Bottle of Blood&r, &e2 Willow Logs&r, &e2 gold blocks&r, &e2 wheat&r, a &6Mandrake Root&r."
-		""
-		"Set the broom down like a boat, right click puts you on it. It is the slowest, good for building. Sneaking right click opens three slots: accessory, satchel, brush."
-		""
-		"&eTip:&r In &ehover mode&r the broom stays in the air when you get off. Without it, it glides to the ground with you."
-	]
-	quest.1594B2996DD40ED9.quest_subtitle: "Fly!"
-	quest.1594B2996DD40ED9.title: "&2&lFly on a willow broom"
 	quest.159897AC9FA16B2A.quest_desc: [
 		"A &6Pressure Tube&r on top, a &6Small Tank&r between two tubes in the middle, three &6Reinforced Stone Slabs&r at the bottom give the &6Gas Lift&r. Three tubes on top of each other give three &6Drill Pipes&r, put them in its inventory."
 		""
@@ -2465,6 +2477,14 @@
 	]
 	quest.166708881713633F.quest_subtitle: "What else walks in the dark."
 	quest.166708881713633F.title: "&8Checklist: Other Creatures"
+	quest.168582899059FF96.quest_desc: [
+		"In the water cauldron: &e2 Mandrake Roots&r, &e4 wheat&r, &6Mugwort Leaves&r, &6Yellow Dock Leaves&r make a &6Wet Broom Brush&r."
+		"On the Drying Rack it dries into the &6Broom Brush&r in &e50 seconds&r."
+		""
+		"Every new broom already has a brush. It has &e100&r durability and wears down while flying. Unbreaking and Mending can be enchanted onto brushes."
+	]
+	quest.168582899059FF96.quest_subtitle: "No flight without a brush."
+	quest.168582899059FF96.title: "&6Tie a broom brush"
 	quest.1685BEEF797367AB.quest_desc: [
 		"Two &6Treated Wood Planks&r on top of each other make four &6Treated Sticks&r."
 		""
@@ -2698,6 +2718,15 @@
 	]
 	quest.1730DFD7EEF30884.quest_subtitle: "For the port, melter and chemical reactor."
 	quest.1730DFD7EEF30884.title: "&7Build a Servo"
+	quest.173A360655341784.quest_desc: [
+		"Top steel, circuit, steel, middle tin, Chemical Tank, tin, bottom tin. It holds &e24,000 mB of hydrogen&r."
+		""
+		"Filling: put it into the item slot of a Chemical Tank full of hydrogen. It has the modes normal and hover."
+		""
+		"&eKronwerke:&r Flight comes with the End. That is why the jetpack only opens with stage 4, although all its parts are from stage 2."
+	]
+	quest.173A360655341784.quest_subtitle: "Mekanism's jetpack."
+	quest.173A360655341784.title: "&eFly with hydrogen"
 	quest.173D201980468B57.quest_desc: [
 		"&6Glistering melon slice&r on the brazier. On the hands: two &6Enchanted Ash&r, a &6potion of healing&r, two &6Soul Shards&r."
 		""
@@ -2901,14 +2930,6 @@
 	]
 	quest.17C62B7217169529.quest_subtitle: "160 FE/t from seeds and saplings."
 	quest.17C62B7217169529.title: "&dRun a Biofuel Generator"
-	quest.17C91AA3D7D43887.quest_desc: [
-		"In the water cauldron: &e2 Mandrake Roots&r, &e4 wheat&r, &6Mugwort Leaves&r, &6Yellow Dock Leaves&r make a &6Wet Broom Brush&r."
-		"On the Drying Rack it dries into the &6Broom Brush&r in &e50 seconds&r."
-		""
-		"Every new broom already has a brush. It has &e100&r durability and wears down while flying. Unbreaking and Mending can be enchanted onto brushes."
-	]
-	quest.17C91AA3D7D43887.quest_subtitle: "No flight without a brush."
-	quest.17C91AA3D7D43887.title: "&6Tie a broom brush"
 	quest.17CA3655D2C5898B.quest_desc: [
 		"&eRecipe on Kronwerke:&r three &6Turbine Rotors&r on top and on the sides, a &6Printed Circuit Board&r in the middle, a &6Precision Mechanism&r from Create at the bottom. On Kronwerke flying machines need a mechanism, like AE2's Assembler."
 		""
@@ -4715,6 +4736,16 @@
 	]
 	quest.1D274D6E98168F3E.quest_subtitle: "2 bar instead of TNT."
 	quest.1D274D6E98168F3E.title: "&7Press Iron without Loss"
+	quest.1D2D83434936148F.quest_desc: [
+		"{image:kronwerke:textures/quests/shots/brooms_willow_broom.png width:224 height:126 align:center}"
+		"In the water cauldron: &6Bottle of Blood&r, &e2 Willow Logs&r, &e2 gold blocks&r, &e2 wheat&r, a &6Mandrake Root&r. How to bottle blood is in the chapter &2Hexerei&r."
+		""
+		"Set the broom down like a boat, right click puts you on it. It is the slowest, good for building. Sneaking right click opens three slots: accessory, satchel, brush."
+		""
+		"&eTip:&r In &ehover mode&r the broom stays in the air when you get off. Without it, it glides to the ground with you."
+	]
+	quest.1D2D83434936148F.quest_subtitle: "Fly!"
+	quest.1D2D83434936148F.title: "&2&lFly on a willow broom"
 	quest.1D2E9747531D6EE6.quest_desc: [
 		"&6Feeding Trough&r (planks, hay bale, golden carrot) into the pen, filled with &6wheat&r, carrots or seeds. Animals nearby eat from it and breed as long as there is food inside."
 		""
@@ -5093,6 +5124,15 @@
 	]
 	quest.1E66081B7C2F3495.quest_subtitle: "Six fruits from trees from the Market."
 	quest.1E66081B7C2F3495.title: "&aFill a fruit basket"
+	quest.1E684317E234A501.quest_desc: [
+		"&5Vexing log&r, &e3 Wilden Wings&r, &e2 diamonds&r, &6ender pearl&r. Ars Elemental knows a second tablet: Flashing log, Wilden Wing, 2 diamonds, feather."
+		""
+		"Players nearby get the &eFlight&r effect when jumping, and the ritual refreshes it as long as they stay nearby. Each time it costs source from the jars."
+		""
+		"&eKronwerke:&r Flight comes with the End, so the tablet only opens with stage 4."
+	]
+	quest.1E684317E234A501.quest_subtitle: "Fly as in creative mode, as long as the source lasts."
+	quest.1E684317E234A501.title: "&aMake the Flight Tablet"
 	quest.1E688BEACAAA3251.quest_desc: [
 		"&eStage 1:&r Raw ore into the furnace, Fortune III on the pickaxe. The Crushing Wheels only come with stage 2, then for ore blocks mined with Silk Touch (up to 2.25) and for byproducts."
 		"&eStage 2:&r Foundry for two ingots without power. Enrichment Chamber for two ingots with power and Enriched Carbon on the side, with Fortune about 2.9 per block."
@@ -5310,7 +5350,7 @@
 		""
 		"Helmet night vision, leggings faster walking, boots no fall damage. The chest holds &e5 million RF&r and charges the power tools in your inventory."
 		""
-		"The &6Exo Jetpack&r (Ion Thruster, chestplate, jetpack, small tanks) holds 5 million RF and flies much faster. See also the checklist &eEquipment&r."
+		"The &6Exo Jetpack&r (Ion Thruster, chestplate, jetpack, small tanks) holds 5 million RF and flies much faster. On Kronwerke flight comes with the End: Oritech's jetpacks are in the chapter &5The End&r (stage 4)."
 	]
 	quest.1EEDF8B5BC5C01E4.quest_subtitle: "Night vision, speed, no fall damage."
 	quest.1EEDF8B5BC5C01E4.title: "&ePut On the Exo Armor"
@@ -6427,7 +6467,7 @@
 	quest.2210ED2A8D9BD49A.quest_desc: [
 		"Right click on the ripe &6Mandrake&r gives &6Mandrake Root&r and &6Mandrake Flowers&r."
 		""
-		"The root is in every broom brush, every broom and the crow amulet. The flowers you need for the Enhanced and the Moon Dust Brush."
+		"The root is in the crow amulet and later (stage 4) in every broom brush and every broom. The flowers you then need for the Enhanced and the Moon Dust Brush."
 	]
 	quest.2210ED2A8D9BD49A.quest_subtitle: "Root and flower."
 	quest.2210ED2A8D9BD49A.title: "&2Harvest Mandrake"
@@ -7551,18 +7591,6 @@
 	]
 	quest.25688DAE48BD9558.quest_subtitle: "An ingot with four shards around it."
 	quest.25688DAE48BD9558.title: "&fWrap Iron in Prosperity"
-	quest.256FEE0738B8249E.quest_desc: [
-		"{image:kronwerke:textures/quests/shots/mekanism_ores_tripling.png width:224 height:126 align:center}"
-		"Feed the line with everything you find: &6iron, copper, gold, osmium, tin, lead, uranium&r. As proof, 32 osmium clumps and 16 tin clumps."
-		""
-		"If the Purification Chamber stalls, it is almost always missing oxygen or power: 80 FE/t for the chamber, plus Electrolytic Separator, pump and three machines behind it. A Basic Energy Cube as a buffer and a second Heat Generator help."
-		""
-		"&eKronwerke:&r for the stage 3 goal (4,000 steel ingots) this is the iron source. Put the steel line right behind it."
-		""
-		"&eNext step:&r 4x needs the Chemical Injection Chamber with Elite circuits from stage 4. Until then 3x is the best Mekanism can do."
-	]
-	quest.256FEE0738B8249E.quest_subtitle: "Three ingots from one ore."
-	quest.256FEE0738B8249E.title: "&d&lRun the triple line"
 	quest.257C717C0E99363E.quest_desc: [
 		"Shapeless: one &6dirt&r, two &6straw&r, two &6bone meal&r, four &6tree bark&r. Or dirt, two straw, two rotten flesh and four bone meal."
 		""
@@ -7654,15 +7682,6 @@
 	]
 	quest.259E3C04FBD08D97.quest_subtitle: "Trioxide plus water vapour."
 	quest.259E3C04FBD08D97.title: "&fSulfuric acid"
-	quest.25A0BEA42EF796C4.quest_desc: [
-		"Oritech's &6Jetpack&r holds &d100,000 FE&r, uses &d128 FE/t&r under thrust and charges at most at &d1,024 FE/t&r. Put it on, tick &6armor&r in the &ewireless charging&r tab, and the controller at home keeps it full, even at the other end of the map."
-		""
-		"Without a controller one fill is empty after about 40 seconds of thrust. With a controller 1,024 FE/t come in during flight and 128 go out, so it gets fuller instead of emptier on the way."
-		""
-		"The &6Exo Jetpack&r holds 5 million FE and charges at 10,000 FE/t, but needs the cybernetics from the &6Oritech&r chapter. Charging works the same way for it."
-	]
-	quest.25A0BEA42EF796C4.quest_subtitle: "Oritech Jetpack, full, everywhere."
-	quest.25A0BEA42EF796C4.title: "&bCharge the Jetpack on the Go"
 	quest.25B4DA49C85D1B2B.quest_desc: [
 		"One &6uranium 235&r and eight &6uranium 238&r at the crafting table. Gives three &6LEU-235&r."
 		""
@@ -7827,6 +7846,13 @@
 	]
 	quest.2659AA9A33765995.quest_subtitle: "The pentacle for Afrit items."
 	quest.2659AA9A33765995.title: "&5Draw Sevira's Permanent Confinement"
+	quest.265D981EE46513DB.quest_desc: [
+		"Oritech's &6Jetpack&r flies with power or turbofuel, faster with turbofuel. It is built from stage 3 parts, but it may only fly once the End is open."
+		""
+		"The &6Exo Jetpack&r and the &6Boosted Elytra&r join it with the Exo armor or an elytra. Chapter &5The End&r."
+	]
+	quest.265D981EE46513DB.quest_subtitle: "Oritech: jetpack with power or turbofuel."
+	quest.265D981EE46513DB.title: "&eFly with the Oritech Jetpack"
 	quest.266777516EC1EE91.quest_desc: [
 		"{image:kronwerke:textures/quests/shots/silent_gear_stone_anvil.png width:224 height:126 align:center}"
 		"&eBlueprint:&r &6six Blueprint Paper&r in the top two rows, &6one stick&r at the bottom middle. The hammer head needs &esix&r material."
@@ -7899,9 +7925,9 @@
 	quest.26AB1A4423157CE6.quest_desc: [
 		"Have &e16 candles&r and &e4 dried sage bundles&r ready. Then your hut is done: herbs on the rack, cauldron steaming, sage against monsters, crows tidying up."
 		""
-		"Hexerei has no place in the stage goal. But whoever flies fast is ahead in every transport, and candles with regeneration or speed help at every community farm."
+		"Hexerei has no place in the stage goal. But candles with regeneration or speed help at every community farm, and with the End (stage 4) the brooms join them."
 	]
-	quest.26AB1A4423157CE6.quest_subtitle: "Candles, herbs, a broom at the door."
+	quest.26AB1A4423157CE6.quest_subtitle: "Candles, herbs, a crow on the roof."
 	quest.26AB1A4423157CE6.title: "&2&lFurnish a witch's house"
 	quest.26AB540A3B4BCAF6.quest_desc: [
 		"Chipped has six workbenches, each for one block family. All need a &6crafting table&r in the middle:"
@@ -7982,14 +8008,6 @@
 	]
 	quest.26E0CFED88D85727.quest_subtitle: "Twice as many shapes from the same wood."
 	quest.26E0CFED88D85727.title: "&6&lBuild a Framing Saw"
-	quest.26ECA6444DDF8B64.quest_desc: [
-		"In the water cauldron (1 500 mB): your &6Broom Brush&r, &6Belladonna Flowers&r and &6Berries&r, &e2 Mandrake Roots&r, &6Mandrake&r, &6Mugwort&r and &6Yellow Dock Flowers&r."
-		"On the Drying Rack it dries in &e2 minutes&r."
-		""
-		"It lasts &e200&r instead of 100, so twice as long."
-	]
-	quest.26ECA6444DDF8B64.quest_subtitle: "Twice as long in the air."
-	quest.26ECA6444DDF8B64.title: "&6Tie an Enhanced Brush"
 	quest.26EE0B03130837E5.quest_desc: [
 		"In the apparatus: &6gold block&r in the middle, &e4 Air Essences&r, &6Wilden Wing&r, &e2 shulker shells&r."
 		""
@@ -8281,13 +8299,6 @@
 	]
 	quest.279CDC4A076A8401.quest_subtitle: "Less rain over the base."
 	quest.279CDC4A076A8401.title: "&6Hang up a Teru Teru Bozu"
-	quest.279E94B5E730EEF2.quest_desc: [
-		"&6Medium Satchel:&r Small Satchel, &e6 leather&r and a &6string&r in the water cauldron (500 mB). &6Large Satchel:&r Small and Medium Satchel, &e2 leather&r, &e4 strings&r, water as well."
-		""
-		"The large bag gives the broom &e27 slots&r. It goes into the satchel slot, so only one bag per broom."
-	]
-	quest.279E94B5E730EEF2.quest_subtitle: "27 slots on the broom."
-	quest.279E94B5E730EEF2.title: "&6Sew a Large Satchel"
 	quest.279FC42535D19652.quest_desc: [
 		"Material: &e4 Air Agglomeratio&r (glass bottle, gravel, dirt, clay)."
 		""
@@ -8646,7 +8657,7 @@
 	quest.288E0C1EE22A463A.quest_subtitle: "Every hit slows the target."
 	quest.288E0C1EE22A463A.title: "&bForge a Froststeel Sword"
 	quest.288E9B1CAF3697EA.quest_desc: [
-		"The &6Rending Gale&r (Reliquary, stage 3) keeps you in the air as long as you hold right click, and flies where you look. Shift and mouse wheel switch the mode."
+		"The &6Rending Gale&r (Reliquary) keeps you in the air as long as you hold right click, and flies where you look. Shift and mouse wheel switch the mode."
 		""
 		"No soft fall: hold it pointed at the ground, otherwise the landing hurts. It also pushes and pulls mobs and calls lightning in thunderstorms. Chapter &5Reliquary&r."
 	]
@@ -8719,15 +8730,6 @@
 	]
 	quest.28A4B7CD4EC9A8B6.quest_subtitle: "A chicken egg and 4 mB of antimatter."
 	quest.28A4B7CD4EC9A8B6.title: "&5Hatch a Dragon Egg"
-	quest.28A9AD8037DF9AE5.quest_desc: [
-		"Top left and right &6diamond dust&r, middle bronze, &6block of steel&r, bronze, bottom middle your &6jetpack&r. The hydrogen in the tank is kept."
-		""
-		"The jetpack sits in the chest slot, so you wear no armour with it. The &6Armored Jetpack&r brings &d8&r armour and &d2&r toughness, as much as a diamond chestplate."
-		""
-		"The Crusher makes diamond dust from a diamond."
-	]
-	quest.28A9AD8037DF9AE5.quest_subtitle: "Flying without taking off the chestplate."
-	quest.28A9AD8037DF9AE5.title: "&eArmour your jetpack"
 	quest.28BC8AD98F603924.quest_desc: [
 		"Seven Dynamic Tanks around two Basic Chemical Tanks give the &6Basic Mid Chemical Tank&r. The &6Max&r tank needs two Mid tanks and more Dynamic Tanks; EMI shows the pattern."
 		""
@@ -8839,6 +8841,14 @@
 	]
 	quest.2910CD1D7775A23C.quest_subtitle: "For the sweet tooth."
 	quest.2910CD1D7775A23C.title: "&7Bake an apple pie"
+	quest.2912436EB6CDA895.quest_desc: [
+		"&6Infused Fabric Block:&r one &6Infused Fabric&r and &e7 wool&r in the water cauldron (250 mB), gives eight."
+		"&6Broom Seat:&r Small Satchel, &e2 strings&r, &e3 leather&r, &e2 Infused Fabric Blocks&r in the water cauldron (500 mB)."
+		""
+		"The seat goes into the satchel slot. A second player can get on and fly along. If you sit alone, you sit on it and look ahead."
+	]
+	quest.2912436EB6CDA895.quest_subtitle: "Flying as a pair."
+	quest.2912436EB6CDA895.title: "&6Build a broom seat"
 	quest.292680ABCC01F192.quest_desc: [
 		"&6Item Card:&r redstone, lapis, nether quartz, a Logic Chip and three gold nuggets. Open a node, choose a side and plug the card in."
 		""
@@ -9342,7 +9352,7 @@
 	quest.2A9833FC215DAA3D.quest_desc: [
 		"&6Scuba Mask:&r top steel, middle glass, circuit, glass, bottom left and right steel. &6Scuba Tank:&r top a circuit, middle alloy, &6Basic Chemical Tank&r, alloy, bottom three steel."
 		""
-		"The tank holds &e24,000 mB of oxygen&r. Filling like the jetpack: put it into the item slot of a Chemical Tank full of oxygen. The Electrolytic Separator supplies the oxygen."
+		"The tank holds &e24,000 mB of oxygen&r. Filling: put it into the item slot of a Chemical Tank full of oxygen. The Electrolytic Separator supplies the oxygen."
 		""
 		"Put both on and switch the tank on. As long as there is oxygen inside, you don't drown. Ideal for ocean monuments and salt under water."
 	]
@@ -9642,6 +9652,14 @@
 	]
 	quest.2BAF75FA7C49C846.quest_subtitle: "Silent Gear: the metals from the End."
 	quest.2BAF75FA7C49C846.title: "&bForge Azure Electrum and Tyrian Steel"
+	quest.2BB194F52E8E2BA1.quest_desc: [
+		"&6Moon dust:&r &e4 redstone&r and &e4 glowstone dust&r in the water cauldron make &e4 Moon Dust&r."
+		"&6Brush:&r Enhanced Brush, &e4 Moon Dust&r, &e2 Mandrake Roots&r, &6Mandrake Flowers&r in the water cauldron, then dry for 60 seconds."
+		""
+		"Like the Enhanced Brush it lasts &e200&r, but it makes the broom faster, most of all at full moon."
+	]
+	quest.2BB194F52E8E2BA1.quest_subtitle: "Faster, above all at full moon."
+	quest.2BB194F52E8E2BA1.title: "&9Tie a Moon Dust Brush"
 	quest.2BB20719455725B0.quest_desc: [
 		"Two &6Treated Wood Fences&r on top of each other on a &6stone brick&r make a &6Wooden Post&r."
 		""
@@ -10593,7 +10611,7 @@
 		""
 		"{image:evilcraft:textures/item/dark_gem.png width:32 height:32 align:center}"
 		""
-		"&eTip:&r Bring &6Fortune&r. Only with Fortune do &6Crushed Dark Gems&r drop as well, and you need them for rings, brooms and the Box of Eternal Closure. Later Occultism's Foliot crusher (stage 2) and the Squeezer (stage 3) also crush Dark Gems into the powder."
+		"&eTip:&r Bring &6Fortune&r. Only with Fortune do &6Crushed Dark Gems&r drop as well, and you need them for rings, the Box of Eternal Closure and later (stage 4) the broom. Later Occultism's Foliot crusher (stage 2) and the Squeezer (stage 3) also crush Dark Gems into the powder."
 	]
 	quest.2E6C9B50A5233C93.quest_subtitle: "The dark ore everything starts with."
 	quest.2E6C9B50A5233C93.title: "&5Mine Dark Gems"
@@ -11627,13 +11645,6 @@
 	]
 	quest.32640781356AF5A5.quest_subtitle: "The first and cheapest trade."
 	quest.32640781356AF5A5.title: "&6Trade Livingwood for Dreamwood"
-	quest.326910D90DB810B4.quest_desc: [
-		"Top steel, circuit, steel, middle tin, Chemical Tank, tin, bottom tin. It holds &e24,000 mB of hydrogen&r."
-		""
-		"Filling: put it into the item slot of a Chemical Tank full of hydrogen. It has the modes normal and hover."
-	]
-	quest.326910D90DB810B4.quest_subtitle: "Mekanism's jetpack."
-	quest.326910D90DB810B4.title: "&eFly with hydrogen"
 	quest.326EB49B64046721.quest_desc: [
 		"&6L_Ender's Cataclysm&r has two bosses in the Nether. Take them in this order: &cIgnis&r (450 health) in the &6Burning Arena&r, then the &cNetherite Monstrosity&r (600 health) in the &6Soul Black Smith&r."
 		""
@@ -11873,13 +11884,6 @@
 	]
 	quest.33A292ED1B7739D0.quest_subtitle: "Scrolls that are not used up."
 	quest.33A292ED1B7739D0.title: "&6Sew the Mystic Code of First Sorcery"
-	quest.33A526D00BEC788D.quest_desc: [
-		"In the heated cauldron with &e500 mB of lava&r: a &6Medium Satchel&r, &e6 obsidian&r and an &6eye of ender&r."
-		""
-		"When you open the broom's inventory, your ender chest opens. What you find on the way is safe at home at once."
-	]
-	quest.33A526D00BEC788D.quest_subtitle: "The broom carries your ender chest."
-	quest.33A526D00BEC788D.title: "&5Mix an Ender Satchel"
 	quest.33A77C7A7B152D16.quest_desc: [
 		"At the table, &e160 points&r: &6Manipulation Essence&r, &5dragon's breath&r, &bdiamond block&r, &e2 blaze rods&r."
 		""
@@ -12927,6 +12931,7 @@
 	quest.3833D03F6FCCC0EE.title: "&aTune the Table with Melonshelves"
 	quest.3839EC013C49464F.quest_desc: [
 		"In the heated cauldron with &e1 000 mB&r of Potion of Swiftness: a &6Coffer&r, an &6echo shard&r, &e2 eyes of ender&r, &e4 Moon Dust&r. Out come &e2&r Entangled Coffers."
+		"&6Moon Dust:&r &e4 redstone&r and &e4 glowstone dust&r in the water cauldron make four."
 		""
 		"Both share one inventory, wherever they stand. One in the base, one at the farm or at the neighbour's: what you put into one also lies in the other."
 	]
@@ -13167,6 +13172,13 @@
 	]
 	quest.397D01043565E0D3.quest_subtitle: "Summon it, beat it, take its essence."
 	quest.397D01043565E0D3.title: "&c&lDefeat an Unbound Afrit"
+	quest.3983E96439ED7BE0.quest_desc: [
+		"In the water cauldron: a &6diamond&r, &e2 Witch Hazel Logs&r, &e2 Bottles of Blood&r, &e2 wheat&r, a &6Mandrake Root&r."
+		""
+		"Faster than willow, slower than mahogany, and without netherite."
+	]
+	quest.3983E96439ED7BE0.quest_subtitle: "The golden middle way."
+	quest.3983E96439ED7BE0.title: "&2Build a witch hazel broom"
 	quest.39949DD23D8542B2.quest_desc: [
 		"You can already use the &6generalized predictions&r from output 1 at the crafting table in stage 3, without a Loot Fabricator:"
 		""
@@ -13409,7 +13421,7 @@
 		""
 		"{image:hexerei:textures/item/blood_bottle.png width:32 height:32 align:center}"
 		""
-		"Blood is the main ingredient of all brooms. &cCareful:&r Every jump costs health, do not jump in half dead."
+		"Blood goes into candles and amulets and is the main ingredient of all brooms in stage 4. &cCareful:&r Every jump costs health, do not jump in half dead."
 	]
 	quest.3AE12336FF9ED04E.quest_subtitle: "A sacrifice that hurts."
 	quest.3AE12336FF9ED04E.title: "&4Draw blood"
@@ -13484,15 +13496,6 @@
 	]
 	quest.3B2FE6FB6C87C628.quest_subtitle: "Mekanism power into the network."
 	quest.3B2FE6FB6C87C628.title: "&5Hook Up the Industrial Turbine"
-	quest.3B304126E382EBE3.quest_desc: [
-		"&6Dirty Dust&r into the &6Enrichment Chamber&r: one to one it becomes clean &6dust&r. Then into the smelter, ingots out."
-		""
-		"So the triple line is the double line with two machines in front: &ePurification Chamber, Crusher, Enrichment Chamber, smelter&r. Chamber and smelter from before stay where they are."
-		""
-		"&cCareful:&r raw ore now belongs in front of the Purification Chamber, not in the Enrichment Chamber any more. Otherwise you give away one ingot per ore."
-	]
-	quest.3B304126E382EBE3.quest_subtitle: "Enrichment Chamber, then smelter, as before."
-	quest.3B304126E382EBE3.title: "&7Clean the dust and smelt it"
 	quest.3B432216DF00AFF9.quest_desc: [
 		"On top Hardened Blood Shard, &6diamond&r, Hardened Blood Shard. In the middle diamond, &6Dark Stick&r, diamond. At the bottom a Dark Stick."
 		""
@@ -13622,15 +13625,6 @@
 	]
 	quest.3B963BA9115EAA68.quest_subtitle: "Oil lakes mostly lie deep underground."
 	quest.3B963BA9115EAA68.title: "&8Find Oil with the Seismic Sensor"
-	quest.3B9DC1FA5D32439D.quest_desc: [
-		"Leather at the top, three &6steel&r in the middle, at the bottom &6blaze powder&r, &6block of redstone&r, blaze powder. It holds &e100,000 RF&r and needs &e128 RF/t&r under thrust."
-		""
-		"You charge it in the &6Equipment Charger&r (steel, dispenser, block of redstone, Energy Pipes, chest). That is also where you fill in &6Turbofuel&r, which makes it fly faster. There is no hovering."
-		""
-		"With an elytra, two Processing Units and five gunpowder it becomes the &6Boosted Elytra&r, which pushes while gliding."
-	]
-	quest.3B9DC1FA5D32439D.quest_subtitle: "Hold jump and you rise."
-	quest.3B9DC1FA5D32439D.title: "&eFly with the Jetpack"
 	quest.3BA47BA4F53343F8.quest_desc: [
 		"In the apparatus: a &etier 3&r robe piece, &6Mark of Technomancy&r (a Mark of Mastery works too), &6netherite ingot&r, &e2 brass ingots&r (for the helmet brass and engineer's goggles), &d7,000 source&r."
 		""
@@ -14027,19 +14021,6 @@
 	]
 	quest.3D12132AF9574661.quest_subtitle: "Three furnaces in one."
 	quest.3D12132AF9574661.title: "&aBasic Smelting Factory"
-	quest.3D2084057D22EDCE.quest_desc: [
-		"&eRecipe:&r an &6Enrichment Chamber&r in the middle, Osmium Ingots left and right, &6Advanced Control Circuits&r top and bottom, Infused Alloy in the corners. The circuits unlock with &6stage 3&r (Printed Silicon from AE2), nothing works here before that."
-		""
-		"&eWhat comes out:&r an ore block gives &e3 clumps&r, a raw ore &e2 clumps&r, a block of raw ore &e18&r. It eats about &e1 mB of oxygen per tick&r and about &d80 FE/t&r, four times as much as the Enrichment Chamber."
-		""
-		"Bring the oxygen from the Electrolytic Separator with pressurized tubes. For testing, &6flint&r in the chemical slot works too: 10 mB each."
-		""
-		"{image:mekanism:textures/item/clump_iron.png width:32 height:32 align:center}"
-		""
-		"The task is 16 iron clumps. Those only exist from stage 3, the quest waits until then."
-	]
-	quest.3D2084057D22EDCE.quest_subtitle: "Three clumps from one ore. Stage 3."
-	quest.3D2084057D22EDCE.title: "&d&lBuild a Purification Chamber"
 	quest.3D30A98E855FD4DF.quest_desc: [
 		"Every stage brings everyone a &6starter kit&r. Whoever joins later gets the kits of every stage that is already open. With stage 2 that is 16 brass ingots, a Blaze Burner, a Source Jar and 8 Mana Pearls."
 		""
@@ -14111,6 +14092,13 @@
 	]
 	quest.3D68AEC5831F6D62.quest_subtitle: "Ars Elemental: one school gets stronger."
 	quest.3D68AEC5831F6D62.title: "&6Grind a Lesser Focus"
+	quest.3D6BE45682B68228.quest_desc: [
+		"A &6stone button&r at the top in the middle, &e3 mahogany planks&r to the right of it and below, &6bamboo&r at the bottom left. That is the &6Broom Whistle&r."
+		""
+		"Put whistle and broom together into the crafting grid, then it is bound. Right click calls the broom over when it is in range. Put into the crafting grid alone once more, it undoes the binding."
+	]
+	quest.3D6BE45682B68228.quest_subtitle: "The broom comes when you call."
+	quest.3D6BE45682B68228.title: "&6Carve a broom whistle"
 	quest.3D7B3B704740B2A8.quest_desc: [
 		"&6Flux Dust&r top middle and an &6eye of ender&r to its right, in the middle row &6obsidian&r in the middle and Flux Dust on the right, one more obsidian bottom left: that gives the &6Flux Configurator&r."
 		""
@@ -14308,6 +14296,19 @@
 	]
 	quest.3E43817C36C9EA11.quest_subtitle: "Triple damage against spirits."
 	quest.3E43817C36C9EA11.title: "&6Bind an Iesnium Butcher Knife"
+	quest.3E46052B6824722C.quest_desc: [
+		"&eRecipe:&r an &6Enrichment Chamber&r in the middle, Osmium Ingots left and right, &6Advanced Control Circuits&r top and bottom, Infused Alloy in the corners. The circuits are the ones from the start of this chapter."
+		""
+		"&eWhat comes out:&r an ore block gives &e3 clumps&r, a raw ore &e2 clumps&r, a block of raw ore &e18&r. It eats about &e1 mB of oxygen per tick&r and about &d80 FE/t&r, four times as much as the Enrichment Chamber."
+		""
+		"Bring the oxygen with pressurized tubes from the Electrolytic Separator you built in the chapter &5Mekanism: Ore step by step&r. For testing, &6flint&r in the chemical slot works too: 10 mB each."
+		""
+		"{image:mekanism:textures/item/clump_iron.png width:32 height:32 align:center}"
+		""
+		"The task is 16 iron clumps."
+	]
+	quest.3E46052B6824722C.quest_subtitle: "Three clumps from one ore."
+	quest.3E46052B6824722C.title: "&d&lBuild a Purification Chamber"
 	quest.3E476F6BD11012E2.quest_desc: [
 		"Bring together &e16 blaze rods&r, &e64 Nether quartz&r and &e32 glowstone dust&r. That lasts a while."
 		""
@@ -14399,6 +14400,13 @@
 	]
 	quest.3E8E13AF9A5B34EA.quest_subtitle: "The next heat sink after water."
 	quest.3E8E13AF9A5B34EA.title: "&bBuild a Redstone Heat Sink"
+	quest.3E997521EE862837.quest_desc: [
+		"&6Netherite Tip:&r selenite, &e3 netherite ingots&r, &e4 netherite scrap&r in the heated cauldron with &e2 buckets of lava&r. Flies through lava and fire, &e200&r durability."
+		"&6Waterproof Tip:&r conduit, &e4 dark prismarine&r, &e2 prismarine shards&r, prismarine in the water cauldron. You stay seated under water, &e800&r durability."
+		"Both go into the accessory slot."
+	]
+	quest.3E997521EE862837.quest_subtitle: "Through lava or under water."
+	quest.3E997521EE862837.title: "&6Put a tip on the broom"
 	quest.3EB525DB212CC3D6.quest_desc: [
 		"{image:kronwerke:textures/quests/shots/industrial_laser.png width:224 height:126 align:center}"
 		"In the Dissolution Chamber: four &6glass panes&r, one &6dye&r and &e250 mB of latex&r make a &6Laser Lens&r in the dye's color."
@@ -14460,13 +14468,6 @@
 	]
 	quest.3F05BE6E2C01A787.quest_subtitle: "One lightning bolt, 200,000 mL of air."
 	quest.3F05BE6E2C01A787.title: "&eBuild an Electrostatic Compressor"
-	quest.3F108701026EFF92.quest_desc: [
-		"In the water cauldron: &e6 leather&r, a &6string&r, a &6gold nugget&r. The &6Small Satchel&r gives a broom &e9 slots&r."
-		""
-		"&6Medium&r (Small Satchel, 6 leather, string) gives 18, &6Large&r (Small and Medium Satchel, 2 leather, 4 strings) gives 27. Pack spare brushes into it, without a brush no broom flies."
-	]
-	quest.3F108701026EFF92.quest_subtitle: "Luggage for the broom."
-	quest.3F108701026EFF92.title: "&6Sew a Small Satchel"
 	quest.3F10F6D7017454EA.quest_desc: [
 		"With a zinc ingot the &6stonecutter&r also gives the shapes from &6Copycats+&r. Two &6Copycat Slabs&r (the ones from Copycats+, not Create's Copycat Step) on top of each other give a &6Copycat Block&r."
 		""
@@ -14867,6 +14868,13 @@
 	]
 	quest.40995844B154C20D.quest_subtitle: "Place many blocks at once."
 	quest.40995844B154C20D.title: "&6Build a Worldshaper's Astrolabe"
+	quest.409E05FDE3EFB574.quest_desc: [
+		"In the heated cauldron with &e500 mB of lava&r: a &6Medium Satchel&r, &e6 obsidian&r and an &6eye of ender&r."
+		""
+		"When you open the broom's inventory, your ender chest opens. What you find on the way is safe at home at once."
+	]
+	quest.409E05FDE3EFB574.quest_subtitle: "The broom carries your ender chest."
+	quest.409E05FDE3EFB574.title: "&5Mix an Ender Satchel"
 	quest.40A70B21ED71996E.quest_desc: [
 		"&eImport from Inventory&r sends the drone to the nearest chest in the given &eArea&r and lets it take items out. The Area piece goes on the &eright&r, an &eItem Filter&r also on the right."
 		""
@@ -14993,13 +15001,6 @@
 	]
 	quest.415E8B453D8F082E.quest_subtitle: "The frame for the gate to the farm world."
 	quest.415E8B453D8F082E.title: "&6Build ten Mine Frames"
-	quest.416366C37FD4E2B3.quest_desc: [
-		"In the water cauldron: a &6diamond&r, &e2 Witch Hazel Logs&r, &e2 Bottles of Blood&r, &e2 wheat&r, a &6Mandrake Root&r."
-		""
-		"Faster than willow, slower than mahogany, and without netherite."
-	]
-	quest.416366C37FD4E2B3.quest_subtitle: "The golden middle way."
-	quest.416366C37FD4E2B3.title: "&2Build a witch hazel broom"
 	quest.416DBD57A4EDBCD1.quest_desc: [
 		"{image:kronwerke:textures/quests/shots/create_trains_first_train.png width:224 height:126 align:center}"
 		"Right click the Train Controls. &eW&r and &eS&r drive, at junctions &eA&r and &eD&r choose the direction, the mouse wheel limits the speed."
@@ -15560,6 +15561,17 @@
 	]
 	quest.43CEFC2210C2A552.quest_subtitle: "Two servings from one pot."
 	quest.43CEFC2210C2A552.title: "&6Fill dumplings"
+	quest.43D69255C43AA90A.quest_desc: [
+		"A broom consists of three parts. &6Bare Rod&r: a Dark Stick on top and bottom, in the middle Crushed Dark Gem, Dark Stick, Crushed Dark Gem. &6Bare Brush&r: three Crushed Dark Gems over two Dark Sticks. &6Bare Cap&r: Crushed Dark Gem, Dark Gem, Crushed Dark Gem in a row."
+		""
+		"Refine each part with a material, for example rod with two planks, brush with three feathers, cap with two Dark Gems. The tooltip shows what the part gives the broom. Rod, brush and cap together in the crafting table give the &6Broom&r."
+		""
+		"Fill it with blood in the Blood Infuser, sit on it with right click and fly. Without blood it becomes very slow. Old brooms also lie in dungeon chests; whoever finds one before stage 4 can carry it, but not fly it."
+		""
+		"You have Dark Sticks, Dark Gems and the Blood Infuser from the chapter &cEvilCraft&r."
+	]
+	quest.43D69255C43AA90A.quest_subtitle: "Flying with blood in the tank."
+	quest.43D69255C43AA90A.title: "&cBuild a Broom from Dark Sticks"
 	quest.43D847CCF4429AF2.quest_desc: [
 		"In the apparatus: &5Wilden Tribute&r in the middle, &6Precision Mechanism&r, &6Calibrated Precision Mechanism&r, &6Manipulation Essence&r, iron, copper, zinc, brass and gold sheets on the pedestals, &d10,000 source&r. Makes &e5 Marks&r."
 		""
@@ -15715,7 +15727,7 @@
 		"A &6book&r in the middle, &e2 leather&r above and below, on the left something that melts (&6Animal Fat&r, a candle or honeycomb), on the right a &6Sage Seed&r. That is the &6Book of Shadows&r."
 		"You find Sage Seeds like wheat seeds when breaking grass."
 		""
-		"&2Hexerei&r is witchcraft you can touch: gather herbs, dry them, grind them, mix them in the cauldron, dip candles and fly off on a broom. The whole mod opens with &6stage 2&r."
+		"&2Hexerei&r is witchcraft you can touch: gather herbs, dry them, grind them, mix them in the cauldron, dip candles, tame crows. The mod opens with &6stage 2&r. Only its brooms wait: flight comes with the End in &6stage 4&r, they are in the chapter &2Flying Brooms&r."
 		""
 		"In the book a key above every item shows the recipe in EMI. Bookmarks you set at the top left."
 	]
@@ -15843,6 +15855,13 @@
 	]
 	quest.44F6726A010EADF9.quest_subtitle: "The farm fills the chest, you carry it over."
 	quest.44F6726A010EADF9.title: "&6Build a farm for the goal"
+	quest.451D75582222580B.quest_desc: [
+		"&6Medium Satchel:&r Small Satchel, &e6 leather&r and a &6string&r in the water cauldron (500 mB). &6Large Satchel:&r Small and Medium Satchel, &e2 leather&r, &e4 strings&r, water as well."
+		""
+		"The large bag gives the broom &e27 slots&r. It goes into the satchel slot, so only one bag per broom."
+	]
+	quest.451D75582222580B.quest_subtitle: "27 slots on the broom."
+	quest.451D75582222580B.title: "&6Sew a Large Satchel"
 	quest.4520027E5F654845.quest_desc: [
 		"At night the monsters from &6Born in Chaos&r come: &cZombie Bruisers&r (60 health, fling you away), &cSkeleton Thrashers&r (50, armor 10, hammer blow for 8 with lots of knockback), &cDoor Knights&r (30, armor 7), &cBonescallers&r, who call small skeletons, and from stage 2 &cFallen Chaos Knights&r (40 health, armor 20)."
 		""
@@ -16364,13 +16383,6 @@
 	]
 	quest.4779F1E7E612B991.quest_subtitle: "The cutting board without your hand."
 	quest.4779F1E7E612B991.title: "&7Let the dispenser cut"
-	quest.478A601FB093DB34.quest_desc: [
-		"In the cauldron with &e1 000 mB&r of Thick Potion (water bottle plus glowstone dust): a &6Medium Satchel&r, dried &6Mandrake, Belladonna, Mugwort&r and &6Yellow Dock flowers&r, a &6Broom Brush&r and &e2 ender pearls&r."
-		""
-		"As big as the Medium Satchel. If the active brush breaks, the broom puts in the brush from the top left of the bag. On long flights you never fall from the sky again."
-	]
-	quest.478A601FB093DB34.quest_subtitle: "The brush changes itself."
-	quest.478A601FB093DB34.title: "&6Mix a Replacer Satchel"
 	quest.479BDFDA8EB2572E.quest_desc: [
 		"&eRecipe on Kronwerke:&r on top planks, &6sticky piston&r, planks, in the middle iron ingot, &6brush&r, iron ingot, three planks at the bottom. The mod drops the recipe as soon as Productive Bees is present, Kronwerke brings it back. The &6Pollen Sifter&r gets &6pollen&r of the respective tree kind out of leaves."
 		""
@@ -16592,13 +16604,6 @@
 	]
 	quest.4824275E4DA2D186.quest_subtitle: "60 FE/t from what the bees deliver anyway."
 	quest.4824275E4DA2D186.title: "&6Make Power from Honey"
-	quest.48399F469D493447.quest_desc: [
-		"&5Vexing log&r, &e3 Wilden Wings&r, &e2 diamonds&r, &6ender pearl&r. Ars Elemental knows a second tablet: Flashing log, Wilden Wing, 2 diamonds, feather."
-		""
-		"Players nearby get the &eFlight&r effect when jumping, and the ritual refreshes it as long as they stay nearby. Each time it costs source from the jars."
-	]
-	quest.48399F469D493447.quest_subtitle: "Fly as in creative mode, as long as the source lasts."
-	quest.48399F469D493447.title: "&aMake the Flight Tablet"
 	quest.484E378E6FC7D9F5.quest_desc: [
 		"{image:kronwerke:textures/quests/shots/start_here_v_claim.png width:224 height:126 align:center}"
 		"&eHow it works:&r &eM&r opens the FTB Chunks map, &eC&r the claim view. Dragging the left mouse button claims, &eShift&r and dragging loads permanently. Your team has &e500 claims&r and &e25 loaded chunks&r, together, not per head."
@@ -16765,6 +16770,15 @@
 	]
 	quest.493BA659596BA22E.quest_subtitle: "Mekanism Tools: 8,192 durability."
 	quest.493BA659596BA22E.title: "&5Build Refined Obsidian"
+	quest.494110B71B3E4EA3.quest_desc: [
+		"&6Dirty Dust&r into the &6Enrichment Chamber&r: one to one it becomes clean &6dust&r. Then into the smelter, ingots out."
+		""
+		"So the triple line is the double line with two machines in front: &ePurification Chamber, Crusher, Enrichment Chamber, smelter&r. Chamber and smelter from before stay where they are."
+		""
+		"&cCareful:&r raw ore now belongs in front of the Purification Chamber, not in the Enrichment Chamber any more. Otherwise you give away one ingot per ore."
+	]
+	quest.494110B71B3E4EA3.quest_subtitle: "Enrichment Chamber, then smelter, as before."
+	quest.494110B71B3E4EA3.title: "&7Clean the dust and smelt it"
 	quest.494A21B1D6812CA7.quest_desc: [
 		"Hold a rune in your hand and &eright click&r the spawner. Every rune is a blank Spawner Rune with four identical items around it:"
 		""
@@ -18000,7 +18014,7 @@
 	quest.4E6CFFE083CDDAAE.quest_desc: [
 		"Tin, a Chemical Tank, a flint and steel, bronze and an Advanced Control Circuit. It shoots burning &bhydrogen&r."
 		""
-		"Fill it like the jetpack in a Chemical Tank. One of its modes smelts what it hits."
+		"Fill it in the item slot of a Chemical Tank full of hydrogen. One of its modes smelts what it hits."
 	]
 	quest.4E6CFFE083CDDAAE.quest_subtitle: "Hydrogen as a weapon."
 	quest.4E6CFFE083CDDAAE.title: "&cBuild a Flamethrower"
@@ -18821,7 +18835,7 @@
 	quest.523E88118DC60B60.quest_desc: [
 		"Build up a stock of &e16 Source Gem blocks&r."
 		""
-		"Relays carry Source, rituals harvest and protect, turrets fire, a motor drives Create. &6Stage 3&r brings the Archmage's Spell Book, flight, Awakening and the robes. Continue in the &dArs Nouveau: Master&r chapter."
+		"Relays carry Source, rituals harvest and protect, turrets fire, a motor drives Create. &6Stage 3&r brings the Archmage's Spell Book, Awakening and the robes, &6stage 4&r the ritual of flight. Continue in the &dArs Nouveau: Master&r chapter."
 		""
 		"&eKronwerke:&r The magic pillar of stage 2 is Mana Pearls and Terrasteel from Botania. Bring your Source Gems to the engineers; they need them for every Blaze Burner."
 	]
@@ -19473,6 +19487,13 @@
 	]
 	quest.555DD9CA6B18F83F.quest_subtitle: "Fire and air make falling leaves."
 	quest.555DD9CA6B18F83F.title: "&6Make the Rune of Autumn"
+	quest.5560D57B59DE79D9.quest_desc: [
+		"In the water cauldron: a &6netherite ingot&r, &e2 Mahogany Logs&r, &e2 Bottles of Blood&r, &e2 wheat&r, a &6Mandrake Root&r."
+		""
+		"The fastest of the three. As an item it is fireproof like netherite. That does not protect you when flying through lava, the netherite tip is for that."
+	]
+	quest.5560D57B59DE79D9.quest_subtitle: "The fastest broom in the sky."
+	quest.5560D57B59DE79D9.title: "&2&lBuild a mahogany broom"
 	quest.55615F7EBE215146.quest_desc: [
 		"Once the Guardian is dead, the &5Chaos Crystal&r in the middle of the island can be mined. It gives &e5 Chaos Shards&r, the Guardian itself a Dragon Heart."
 		""
@@ -19613,6 +19634,13 @@
 	]
 	quest.5606FD87948917A9.quest_subtitle: "Ars Additions: checklist for boss fights."
 	quest.5606FD87948917A9.title: "&bFill the Heavy Charms"
+	quest.560F780D8C0F00B0.quest_desc: [
+		"Hexerei brews three brooms in the Mixing Cauldron: willow (slow, good for building), witch hazel and mahogany (the fastest). Each needs a brush, which wears down in flight."
+		""
+		"EvilCraft builds its broom from rod, brush and cap and flies it on blood. Both mods have been open since stage 2, their brooms come with the End. Chapter &2Flying Brooms&r."
+	]
+	quest.560F780D8C0F00B0.quest_subtitle: "Hexerei and EvilCraft: brush or blood."
+	quest.560F780D8C0F00B0.title: "&2Fly on a Broom"
 	quest.56155C1029AC1BDD.quest_desc: [
 		"At the table: a &6Nether brick&r."
 		""
@@ -19782,7 +19810,7 @@
 		""
 		"This chapter is the Mekanism ore ladder: one machine per quest, in the order you build them. Furnace, then Enrichment Chamber (2x), Purification Chamber (3x), Chemical Injection Chamber (4x), Chemical Dissolution Chamber (5x)."
 		""
-		"&eStages:&r 2x works right away. 3x unlocks with &6stage 3&r, 4x and 5x with &6stage 4&r. The quests for those stages are already here so you know what you are building towards, you can only tick them off then."
+		"&eStages:&r 2x works right away. 3x unlocks with &6stage 3&r: you build the separator, the pump and the pipes here already, the Purification Chamber and the triple line itself are in the chapter &5Mekanism: Advanced&r. 4x and 5x unlock with &6stage 4&r. Their quests are already here so you know what you are building towards, you can only tick them off then."
 		""
 		"Osmium, Metallurgic Infuser, circuits and steel: see the chapter &5Mekanism&r. This one is only about the line."
 	]
@@ -19976,6 +20004,13 @@
 	]
 	quest.5774E97440BA7A66.quest_subtitle: "Set up once, paste ten times."
 	quest.5774E97440BA7A66.title: "&3Copy settings with the Configuration Card"
+	quest.577687BC3F3B4301.quest_desc: [
+		"On Kronwerke flight comes with the End. That holds for everything that flies, whatever it is built from: elytra, jetpacks, the ritual of flight, and the brooms too."
+		""
+		"&2Hexerei&r and &cEvilCraft&r have been open since stage 2. So you have had the cauldron, the herbs, blood, Dark Sticks and the Blood Infuser for a long time. Only the brooms themselves and everything that belongs to a broom alone (brushes, tips, satchels, seat, whistle, stands) open now."
+	]
+	quest.577687BC3F3B4301.quest_subtitle: "Brooms fly, so they are stage 4."
+	quest.577687BC3F3B4301.title: "&2&lFly once the End is open"
 	quest.5782EFB8EC701E98.quest_desc: [
 		"{image:kronwerke:textures/quests/shots/aether_queen.png width:224 height:126 align:center}"
 		"Talk to the &6Valkyrie Queen&r with 10 Victory Medals in your bag and challenge her. She teleports through the hall, thrusts at you with the lance and sends &6Thunder Crystals&r that fly at you. Gummy Swets and a Healing Stone belong in the hotbar."
@@ -20212,13 +20247,6 @@
 	]
 	quest.5871F2C7F6FC9743.quest_subtitle: "Arrows that cast spells."
 	quest.5871F2C7F6FC9743.title: "&6Enchant a bow"
-	quest.58753FE55EDBEE1B.quest_desc: [
-		"In the water cauldron: a &6netherite ingot&r, &e2 Mahogany Logs&r, &e2 Bottles of Blood&r, &e2 wheat&r, a &6Mandrake Root&r."
-		""
-		"The fastest of the three. As an item it is fireproof like netherite. That does not protect you when flying through lava, the netherite tip is for that."
-	]
-	quest.58753FE55EDBEE1B.quest_subtitle: "The fastest broom in the sky."
-	quest.58753FE55EDBEE1B.title: "&2&lBuild a mahogany broom"
 	quest.587961BD31DD6602.quest_desc: [
 		"Dull Trinket into the apparatus. &e3 diamonds, 5 Source Gems&r make the &6Amulet of Mana Boost&r, &e2 diamonds, 2 gold ingots, 4 Source Gems&r the &6Amulet of Mana Regeneration&r."
 		""
@@ -20750,11 +20778,11 @@
 	quest.5A75B4AB0897E764.quest_desc: [
 		"Put a &6sapling&r with &6shears&r into the crafting table, that gives a &6dead bush&r. Infuse it with 800 mB into an &6Undead Sapling&r and plant it. The tree grows like any other."
 		""
-		"An &6Undead Log&r becomes 4 &6Undead Planks&r. A &6Dark Gem&r above two planks gives 4 &6Dark Sticks&r, the handle for the Vein Sword, Kineticator, brooms and Gemstone Torch."
+		"An &6Undead Log&r becomes 4 &6Undead Planks&r. A &6Dark Gem&r above two planks gives 4 &6Dark Sticks&r, the handle for the Vein Sword, Kineticator and Gemstone Torch, and in stage 4 for the broom too."
 		""
 		"&eTip:&r Small blood stains gather under the leaves of an Undead Tree over time. A Sanguinary Pedestal next to it drinks them by itself."
 	]
-	quest.5A75B4AB0897E764.quest_subtitle: "Dark Sticks for tools and brooms."
+	quest.5A75B4AB0897E764.quest_subtitle: "Dark Sticks for tools."
 	quest.5A75B4AB0897E764.title: "&4Grow an Undead Tree"
 	quest.5A8027BE844B0D12.quest_desc: [
 		"&5Pentacle:&r Abras' Conjure, 17x17: Kandar's circle plus &e16 red&r signs and &e4 Spirit Attuned Crystals&r."
@@ -20900,6 +20928,13 @@
 	]
 	quest.5B25DD50942C713A.quest_subtitle: "Steel, one ingot per minute."
 	quest.5B25DD50942C713A.title: "&8&lSmelt your first 16 steel ingots"
+	quest.5B278ABD77FFCBBD.quest_desc: [
+		"In the cauldron with &e1 000 mB&r of Thick Potion (water bottle plus glowstone dust): a &6Medium Satchel&r, dried &6Mandrake, Belladonna, Mugwort&r and &6Yellow Dock flowers&r, a &6Broom Brush&r and &e2 ender pearls&r."
+		""
+		"As big as the Medium Satchel. If the active brush breaks, the broom puts in the brush from the top left of the bag. On long flights you never fall from the sky again."
+	]
+	quest.5B278ABD77FFCBBD.quest_subtitle: "The brush changes itself."
+	quest.5B278ABD77FFCBBD.title: "&6Mix a Replacer Satchel"
 	quest.5B2F65D98288796A.quest_desc: [
 		"Trees from the market, fruit and nuts, the sawmill and crossbreeding. You buy the hybrids here at the Farming for Blockheads market."
 	]
@@ -21332,7 +21367,7 @@
 	quest.5D8EFD1DEB9BCA03.quest_subtitle: "A world of your own in a jar."
 	quest.5D8EFD1DEB9BCA03.title: "&5Build a Planarium"
 	quest.5D9581A486A0D250.quest_desc: [
-		"With the Steel Works these open even without a new book: the rituals &aFlight&r, &aAwakening&r, &aDisintegration&r, &aWarping&r and the two &aIslands&r, the &aAdjustable&r and the &aTimer Spell Turret&r, the robes of the &6Arcanist&r and the &6Battlemage&r."
+		"With the Steel Works these open even without a new book: the rituals &aAwakening&r, &aDisintegration&r, &aWarping&r and the two &aIslands&r, the &aAdjustable&r and the &aTimer Spell Turret&r, the robes of the &6Arcanist&r and the &6Battlemage&r."
 		""
 		"Plus Ars Additions' &aArcane Permanence&r (Cascading log, Nether Star, source gem, Earth Essence): loads the chunks around the brazier as long as source flows."
 	]
@@ -21936,7 +21971,7 @@
 	quest.605DFC279042734B.quest_subtitle: "Tiles, vases and shriekers that can call."
 	quest.605DFC279042734B.title: "&5&lFind an Ancient Temple"
 	quest.605F56D49F6FF418.quest_desc: [
-		"With the End come the elytra and with them the Create Jetpack, the Soul Elytra and the Wyvern flight module. Mekanism builds the MekaSuit, Just Dire Things the Eclipse armor, which flies."
+		"With the End comes flight: the elytra and with them the Create Jetpack, the Soul Elytra and the Wyvern flight module, plus the jetpacks of Mekanism and Oritech, Ars Nouveau's ritual of flight, the brooms of Hexerei and EvilCraft and Reliquary's Rending Gale. Mekanism builds the MekaSuit, Just Dire Things the Eclipse armor, which flies."
 		""
 		"The End metals of Silent Gear only lie in the ground now too."
 	]
@@ -22147,11 +22182,11 @@
 	quest.614A73700EB8ED76.quest_subtitle: "The Stone Works run by themselves."
 	quest.614A73700EB8ED76.title: "&6&lBuild the andesite factory"
 	quest.6152796C85ECCA39.quest_desc: [
-		"With the Nether come netherite, the Nether metals of Silent Gear and Just Dire Things, steel from Mekanism and terrasteel. And the first flight: the Mekanism Jetpack."
+		"With the Nether come netherite, the Nether metals of Silent Gear and Just Dire Things, steel from Mekanism and terrasteel. Flight only comes with the End in stage 4."
 		""
 		"From here on the entries are checkmarks. Tick off what you have, the reward is small, the overview is the goal."
 	]
-	quest.6152796C85ECCA39.quest_subtitle: "Netherite, Nether metals, the first jetpack."
+	quest.6152796C85ECCA39.quest_subtitle: "Netherite, Nether metals, steel and terrasteel."
 	quest.6152796C85ECCA39.title: "&6&lGear Up for Stage 2"
 	quest.6152D70576E31328.quest_desc: [
 		"&eRecipe:&r three &6black glass&r on top, in the middle iron ingot, &6furnace&r, iron ingot, three iron ingots at the bottom. The &6Oven&r only takes food, no ore, and cooks up to nine pieces at once: three inputs, nine cooking slots, three outputs."
@@ -22181,7 +22216,7 @@
 	quest.617C3AFAEF929D13.quest_desc: [
 		"Right click on the ripe &6Mugwort&r gives &6Mugwort Leaves&r and &6Mugwort Flowers&r."
 		""
-		"The leaves are in the normal broom brush, the flowers in the Enhanced Brush. Dried, both belong in the crow ankh."
+		"Dried, leaves and flowers belong in the crow ankh. In stage 4 the leaves go into the broom brush, the flowers into the Enhanced Brush."
 	]
 	quest.617C3AFAEF929D13.quest_subtitle: "Leaves and flowers."
 	quest.617C3AFAEF929D13.title: "&aHarvest Mugwort"
@@ -22778,7 +22813,7 @@
 	quest.63B98263B476A026.quest_desc: [
 		"Under swamps lie &6selenite geodes&r. Break the clusters off, then you get &6Selenite Shards&r."
 		""
-		"Selenite becomes a base for candles and is in the netherite tip for brooms."
+		"Selenite becomes a base for candles and later (stage 4) goes into the netherite tip for brooms."
 	]
 	quest.63B98263B476A026.quest_subtitle: "Crystals under the swamp."
 	quest.63B98263B476A026.title: "&6Break off selenite"
@@ -23060,6 +23095,14 @@
 	]
 	quest.65140A8B6C58771A.quest_subtitle: "Crafting Tweaks: compress and refill."
 	quest.65140A8B6C58771A.title: "&7Compress Ingots with One Key"
+	quest.652A070811ED81BA.quest_desc: [
+		"In the water cauldron (1 500 mB): your &6Broom Brush&r, &6Belladonna Flowers&r and &6Berries&r, &e2 Mandrake Roots&r, &6Mandrake&r, &6Mugwort&r and &6Yellow Dock Flowers&r."
+		"On the Drying Rack it dries in &e2 minutes&r."
+		""
+		"It lasts &e200&r instead of 100, so twice as long."
+	]
+	quest.652A070811ED81BA.quest_subtitle: "Twice as long in the air."
+	quest.652A070811ED81BA.title: "&6Tie an Enhanced Brush"
 	quest.6531D5799455DC28.quest_desc: [
 		"Four &6Soul Chains&r in the corners, four &6Soularium Ingots&r on the sides, a &6Nether quartz&r in the middle. Soul Chain: one Soularium, two Soularium nuggets, two quartz dust, gives two."
 		""
@@ -24304,15 +24347,6 @@
 	]
 	quest.6ABC6EFAB9C1B498.quest_subtitle: "Lasts longer, cuts faster."
 	quest.6ABC6EFAB9C1B498.title: "&7Forge an Iron Knife"
-	quest.6ABEC2189EAC7037.quest_desc: [
-		"A broom consists of three parts. &6Bare Rod&r: a Dark Stick on top and bottom, in the middle Crushed Dark Gem, Dark Stick, Crushed Dark Gem. &6Bare Brush&r: three Crushed Dark Gems over two Dark Sticks. &6Bare Cap&r: Crushed Dark Gem, Dark Gem, Crushed Dark Gem in a row."
-		""
-		"Refine each part with a material, for example rod with two planks, brush with three feathers, cap with two Dark Gems. The tooltip shows what the part gives the broom. Rod, brush and cap together in the crafting table give the &6Broom&r."
-		""
-		"Fill it with blood in the Blood Infuser, sit on it with right click and fly. Without blood it becomes very slow. Old brooms also lie in dungeon chests."
-	]
-	quest.6ABEC2189EAC7037.quest_subtitle: "Flying with blood in the tank."
-	quest.6ABEC2189EAC7037.title: "&cBuild a Broom"
 	quest.6ACA3F652BC2C991.quest_desc: [
 		"&aMystical Agriculture&r lets you grow resources: stone, dirt, wood, later ores and even monsters. Everything starts with &6Inferium Essence&r. You get it in three ways: from &6Inferium Ore&r, from mobs and from the field."
 		""
@@ -24642,21 +24676,13 @@
 	]
 	quest.6CAD20CEB435895A.quest_subtitle: "A tooth from the Thirst Walker."
 	quest.6CAD20CEB435895A.title: "&cBuild the Dagger of Hunger"
-	quest.6CB96BE277CE5B5E.quest_desc: [
-		"&6Moon dust:&r &e4 redstone&r and &e4 glowstone dust&r in the water cauldron make &e4 Moon Dust&r."
-		"&6Brush:&r Enhanced Brush, &e4 Moon Dust&r, &e2 Mandrake Roots&r, &6Mandrake Flowers&r in the water cauldron, then dry for 60 seconds."
-		""
-		"Like the Enhanced Brush it lasts &e200&r, but it makes the broom faster, most of all at full moon."
-	]
-	quest.6CB96BE277CE5B5E.quest_subtitle: "Faster, above all at full moon."
-	quest.6CB96BE277CE5B5E.title: "&9Tie a Moon Dust Brush"
 	quest.6CC239453158173D.quest_desc: [
 		"{image:kronwerke:textures/quests/shots/list_gear_mek_jetpack.png width:224 height:126 align:center}"
 		"On top steel, basic circuit, steel, in the middle tin, &6Basic Chemical Tank&r, tin, tin at the bottom. Fill with &bhydrogen&r from the Electrolytic Separator (water and power)."
 		""
 		"Holds 24,000 mB. Key for the mode: normal, hover, off. The &6Free Runners&r (2 circuits, 2 Infused Alloys, 2 Energy Tablets) catch fall damage and step up blocks."
 	]
-	quest.6CC239453158173D.quest_subtitle: "Mekanism: the pack's first flight."
+	quest.6CC239453158173D.quest_subtitle: "Mekanism: hydrogen in the chest slot."
 	quest.6CC239453158173D.title: "&bFly with the Jetpack"
 	quest.6CC5E60D27AA22FA.quest_desc: [
 		"Bow limbs from &ethree&r material, a rod and a &6cord&r into the grid. The cord blueprint is three Blueprint Paper next to three string."
@@ -24938,13 +24964,6 @@
 	]
 	quest.6DF888D56AB321F0.quest_subtitle: "An ender pearl bedded on brass."
 	quest.6DF888D56AB321F0.title: "&bInfuse Mana Pearls"
-	quest.6DFB61F79C3F3102.quest_desc: [
-		"A &6stone button&r at the top in the middle, &e3 mahogany planks&r to the right of it and below, &6bamboo&r at the bottom left. That is the &6Broom Whistle&r."
-		""
-		"Put whistle and broom together into the crafting grid, then it is bound. Right click calls the broom over when it is in range. Put into the crafting grid alone once more, it undoes the binding."
-	]
-	quest.6DFB61F79C3F3102.quest_subtitle: "The broom comes when you call."
-	quest.6DFB61F79C3F3102.title: "&6Carve a broom whistle"
 	quest.6DFD0126FEC2B19A.quest_desc: [
 		"Five ingots of one alloy laid out as a plus make &e24&r grinding balls. A ball goes into the SAG Mill's own slot."
 		""
@@ -25750,6 +25769,13 @@
 	]
 	quest.7201DEE5406460F3.quest_subtitle: "Light from here to there."
 	quest.7201DEE5406460F3.title: "Build a light tunnel"
+	quest.7208C07837C124B8.quest_desc: [
+		"In the water cauldron: &e6 leather&r, a &6string&r, a &6gold nugget&r. The &6Small Satchel&r gives a broom &e9 slots&r."
+		""
+		"&6Medium&r (Small Satchel, 6 leather, string) gives 18, &6Large&r (Small and Medium Satchel, 2 leather, 4 strings) gives 27. Pack spare brushes into it, without a brush no broom flies."
+	]
+	quest.7208C07837C124B8.quest_subtitle: "Luggage for the broom."
+	quest.7208C07837C124B8.title: "&6Sew a Small Satchel"
 	quest.72173DD90F34093A.quest_desc: [
 		"Bronze nuggets in the corners, tin on the sides, an HDPE Sheet in the middle, gives two."
 		""
@@ -25952,9 +25978,9 @@
 	quest.72A545400BC9E18B.quest_subtitle: "Without it no pipe extracts."
 	quest.72A545400BC9E18B.title: "&7Make a Wrench"
 	quest.72A7A5C8817A1244.quest_desc: [
-		"Everything with FE storage fills by itself on your body: Mekanism's &6Energy Tablet&r, &6Atomic Disassembler&r and &6Free Runners&r, the &6Wireless Terminal&r from AE2 in the hotbar, Oritech's &6Jetpack&r on your back."
+		"Everything with FE storage fills by itself on your body: Mekanism's &6Energy Tablet&r, &6Atomic Disassembler&r and &6Free Runners&r, the &6Wireless Terminal&r from AE2 in the hotbar, Oritech's &6Exo Chestplate&r that you wear."
 		""
-		"What takes no power does not get charged: the Mekanism Jetpack flies on hydrogen, Create backtanks on compressed air. Those stay at their filling station."
+		"What takes no power does not get charged: Mekanism's scuba tank holds oxygen, Create backtanks hold compressed air. Those stay at their filling station."
 		""
 		"An Energy Tablet in the hotbar is the simplest test: if its gauge rises, charging works."
 	]
@@ -26754,7 +26780,7 @@
 	quest.768C226660B1EF1E.quest_subtitle: "Ars Elemental: order for jewellery and charms."
 	quest.768C226660B1EF1E.title: "&6Sew a Trinkets Pouch"
 	quest.76A2A93DACC560B1.quest_desc: [
-		"With &6stage 3&r the big relics open: the &6Tome of Alkahestry&r doubles iron, gold, diamonds and much more for redstone charge. The &6Rending Gale&r (Bat Wings, Eye of the Storm from a charged creeper, Void Tear) lets you fly, push mobs away and throw lightning in the rain."
+		"With &6stage 3&r the big relics open: the &6Tome of Alkahestry&r doubles iron, gold, diamonds and much more for redstone charge. The &6Rending Gale&r (Bat Wings, Eye of the Storm from a charged creeper, Void Tear) lets you fly, push mobs away and throw lightning in the rain. Because it flies, it only opens with the End in &6stage 4&r."
 		""
 		"Plus the &6Emperor's Chalice&r as an endless water bucket, the &6Infernal Chalice&r, which stores lava and protects you from lava, and the &6Touchstone of Midas&r, which repairs gold tools with glowstone. All of them need a Void Tear, so put two aside already."
 	]
@@ -27427,14 +27453,6 @@
 	]
 	quest.7952E48CECDB3BEC.quest_subtitle: "The cauldron brews and soaks."
 	quest.7952E48CECDB3BEC.title: "&5Fill a potion into the cauldron"
-	quest.797562CE942E1CCD.quest_desc: [
-		"&6Infused Fabric Block:&r one &6Infused Fabric&r and &e7 wool&r in the water cauldron (250 mB), gives eight."
-		"&6Broom Seat:&r Small Satchel, &e2 strings&r, &e3 leather&r, &e2 Infused Fabric Blocks&r in the water cauldron (500 mB)."
-		""
-		"The seat goes into the satchel slot. A second player can get on and fly along. If you sit alone, you sit on it and look ahead."
-	]
-	quest.797562CE942E1CCD.quest_subtitle: "Flying as a pair."
-	quest.797562CE942E1CCD.title: "&6Build a broom seat"
 	quest.798C4551585C1E96.quest_desc: [
 		"&6Advanced Tier Installer:&r alloy in the corners, Advanced Control Circuits at the top and bottom, osmium left and right, a plank. Right click a basic factory."
 		""
@@ -27579,11 +27597,11 @@
 	quest.7A096582D8DC418E.quest_subtitle: "Ten obsidian and a spark. Stage 2."
 	quest.7A096582D8DC418E.title: "&cBuild a Nether Portal"
 	quest.7A0A6746756EA2D4.quest_desc: [
-		"Oritech opens in stage 3. The &6Jetpack&r flies with power or turbofuel, faster with turbofuel. The &6Exo armor&r: boots without fall damage, leggings with more speed, chest charges your power devices."
+		"Oritech opens in stage 3. The &6Exo armor&r: boots without fall damage, leggings with more speed, chest charges your power devices."
 		""
-		"&6Exo Jetpack&r and &6Jetpack Elytra&r combine both. Chapter &eOritech&r."
+		"Oritech's jetpacks fly, so they only come with stage 4. Chapter &eOritech&r."
 	]
-	quest.7A0A6746756EA2D4.quest_subtitle: "Oritech: jetpack with power or turbofuel."
+	quest.7A0A6746756EA2D4.quest_subtitle: "Oritech: night vision, speed, no fall damage."
 	quest.7A0A6746756EA2D4.title: "&ePut On the Exo Armor"
 	quest.7A0AD641B6612345.quest_desc: [
 		"Eight &6vegetable soups&r, eight &6beef stews&r and eight &6fried rice&r."
@@ -27696,7 +27714,7 @@
 	quest.7A5C573A21DF9229.quest_subtitle: "Small tables for ingredients."
 	quest.7A5C573A21DF9229.title: "&aBuild Arcane Pedestals"
 	quest.7A5F4B8283E4DEDC.quest_desc: [
-		"{image:kronwerke:textures/quests/shots/mekanism_ores_tripling.png width:224 height:126 align:center}"
+		"{image:kronwerke:textures/quests/shots/mekanism_advanced_tripling.png width:224 height:126 align:center}"
 		"Three kinds of line, all made from two &6Steel Ingots&r and one part in the middle, always eight at a time: &6Logistical Transporter&r with a circuit for items, &6Pressurized Tube&r with glass for gases, &6Mechanical Pipe&r with a bucket for fluids."
 		""
 		"&eWhat goes where:&r mechanical pipe from the pump to the Electrolytic Separator (water). Pressurized tube from the Electrolytic Separator to the Purification Chamber (oxygen). Transporters from the chest to Purification Chamber, Crusher, Enrichment Chamber, smelter and into the chest. Universal Cables to everything."
@@ -27704,6 +27722,8 @@
 		"&eThroughput of the basic tier:&r transporter 1 item per half second, pressurized tube 750 mB/t, mechanical pipe 250 mB/t. That is enough for single machines; factories will want the advanced tier later."
 		""
 		"&eTip:&r lines connect to everything suitable next to them. With the Configurator you colour transporters or set a side to &eNone&r, then two lines stay separate."
+		""
+		"&eOn in stage 3:&r the Purification Chamber, the Crusher and the running triple line are in the chapter &5Mekanism: Advanced&r."
 	]
 	quest.7A5F4B8283E4DEDC.quest_subtitle: "Transporters, pressurized tubes, mechanical pipes."
 	quest.7A5F4B8283E4DEDC.title: "&eLay the lines"
@@ -27754,6 +27774,15 @@
 	]
 	quest.7AA0054BCF710AF5.quest_subtitle: "Mekanism, Mechanical Pipe: 250 mB per tick, tank 32 buckets."
 	quest.7AA0054BCF710AF5.title: "Read: Mekanism Pipes and Tanks"
+	quest.7AA48872224F39FB.quest_desc: [
+		"Top left and right &6diamond dust&r, middle bronze, &6block of steel&r, bronze, bottom middle your &6jetpack&r. The hydrogen in the tank is kept."
+		""
+		"The jetpack sits in the chest slot, so you wear no armour with it. The &6Armored Jetpack&r brings &d8&r armour and &d2&r toughness, as much as a diamond chestplate."
+		""
+		"The Crusher makes diamond dust from a diamond."
+	]
+	quest.7AA48872224F39FB.quest_subtitle: "Flying without taking off the chestplate."
+	quest.7AA48872224F39FB.title: "&eArmour your jetpack"
 	quest.7AA8D39A5638B696.quest_desc: [
 		"&dHex&r (Abjuration Essence, fermented spider eye, 3 blaze rods, wither rose): more damage under poison, wither or fire, half healing and mana regeneration."
 		"&dWither&r (Abjuration Essence, 3 wither skeleton skulls): the wither effect."
@@ -28129,7 +28158,7 @@
 	quest.7CD7F18DC4EE3DD4.quest_desc: [
 		"&6Willow&r grows in swamps, &6Mahogany&r in the jungle and bamboo jungle, &6Witch Hazel&r in the birch forest. Fell 8 logs each of willow and mahogany."
 		""
-		"Each kind becomes a broom of its own. You need the planks for Altar, Coffer, crow flute and courier depots. Take saplings along."
+		"You need the planks for Altar, Coffer, crow flute and courier depots. In stage 4 each kind becomes a broom of its own. Take saplings along."
 	]
 	quest.7CD7F18DC4EE3DD4.quest_subtitle: "Willow, mahogany and witch hazel."
 	quest.7CD7F18DC4EE3DD4.title: "&2Fell witch wood"
@@ -28867,9 +28896,11 @@
 	task.14A68ED0467C04E0.title: "Cedar (Silver Fir + European Larch, 10 %)"
 	task.14B67842FE7C9242.title: "Read"
 	task.14C7BBA46D295445.title: "Find the Cursed Pyramid"
+	task.14E405E4DBA0B554.title: "A broom tip built"
 	task.14E5CC63E1F2DBD4.title: "Find the Frosted Prison"
 	task.14FAC82B655F3CF9.title: "Noted"
 	task.14FEFB987CECE295.title: "Got it"
+	task.150A00E7286EECFA.title: "Flew with the Oritech jetpack"
 	task.1517D79E47D187F5.title: "Noted"
 	task.151F2DC2D200AB08.title: "Connected to someone else's network"
 	task.15272547454BC9DB.title: "Hire a Stranghoul"
@@ -29005,6 +29036,7 @@
 	task.20B6BE5D1780EAD0.title: "Read"
 	task.20C14D2E8C3293FA.title: "Form an Industrial Squeezer"
 	task.20C7FE76AFC7BE49.title: "Sycamore Fig (Ash + Sugar Maple, 10 %)"
+	task.20DFAC4038F09623.title: "Iron dust from dirty dust"
 	task.20E1AD27199AB5BF.title: "Mandarin (Pomelo + Wild Cherry, 10 %)"
 	task.20E74B646F6E85B7.title: "Got it"
 	task.20EA966A08E71E62.title: "Read"
@@ -29074,7 +29106,6 @@
 	task.26498FD0322CB9F0.title: "Line laid"
 	task.264C5D7E493F954E.title: "String a wire"
 	task.2663054419BFFAC3.title: "Read"
-	task.2663E6496388CF6E.title: "Iron dust from dirty dust"
 	task.26675ABD876FCEB2.title: "Clove (Coffea + Teak, 10 %)"
 	task.266B501C944DD561.title: "Aquilaria (Teak + Ipe, 10 %)"
 	task.26BD280ED3D29033.title: "Got it"
@@ -29302,6 +29333,7 @@
 	task.3EC34A87DB37147E.title: "I am in the group"
 	task.3ED76283DF42EA6F.title: "Built a Wyvern piece"
 	task.3EE5908225241D98.title: "Cacao (Jungle + Cherry, 35 %)"
+	task.3EF6F76E167A17B9.title: "Flew on a broom"
 	task.3F5120C6EBB106F9.title: "Summoned a villager"
 	task.3F5A0E83E7BD19F1.title: "Read"
 	task.3F9721850BA4EAAA.title: "Mined a vein at once"
@@ -29376,7 +29408,6 @@
 	task.4B2784E06919FD55.title: "Got it"
 	task.4B281AC4A1FECDE9.title: "Read"
 	task.4B4B126798CA5062.title: "Made an animal sacrifice"
-	task.4B8CDCF0BD27E200.title: "A broom tip built"
 	task.4BA52826B5813CB3.title: "List done"
 	task.4BA707C38DA0CE90.title: "Found a temple"
 	task.4BAEFFF75D4D02EE.title: "Sour Cherry (White Willow + Cherry, 10 %)"
@@ -29741,6 +29772,7 @@
 	task.7C9F1D4F8FD84BDA.title: "Read"
 	task.7CA254212E5A0523.title: "Kill a ghast with a fireball"
 	task.7CC48C5C54E3CCA9.title: "Got it"
+	task.7CD44F314D9679A5.title: "Read"
 	task.7D1227E80B33AFFD.title: "Tried it"
 	task.7D16C332EC968B2F.title: "Read"
 	task.7D49967967630FFB.title: "Wenge (Balsa + Cocobolo, 10 %)"

@@ -737,3 +737,7 @@ The first version of the season. What it brings since 0.25.7:
 ## 1.0.2
 
 - Kronwerke Core 1.0.2: the event mode for the scavenger hunt on 18 December (a book for your clue and your piece of the riddle, a corner display with the way and your partner). It is only active on the event server. The game updates itself on the next join and asks once to be restarted.
+
+## 1.0.3
+
+- Kronwerke Core 1.0.3: the event can be run on the event server.

@@ -729,3 +729,8 @@ The first version of the season. What it brings since 0.25.7:
 - Simple Discord Link and CraterLib are gone: the link was never set up (the own bot serves the Discord) and wrote "Missing bot token" as an error at every start of every server; only it needed CraterLib.
 - The pack updates itself from here on: `kronwerke/updater/sync.jar` (started before the game looks for its mods by a small starter jar in `mods/`) brings a game folder to the version the server runs. The build writes `kronwerke/pack.json` (the version, for the game and the sync) and hangs `client-manifest.json` on every release: every file a client needs, where to fetch it and its hash (`tools/update/client_manifest.py`; the build asks every mod's address whether the file is there).
 - `docs/SERVER.md`: the memory setting and Java flags of a server (heap up to 24G that starts at 2G, ZGC with a soft maximum and a GC log) with the numbers measured on main, and the two Chunky properties for a pregeneration. Nothing in the pack's files changes with it; the values are set in the launcher.
+
+## 1.0.1 (in work)
+
+- ServerCore's emergency brakes go one step further: when the server is still behind 40 ms per tick with the mob caps at 40 percent and the spawning radius at 4 chunks, the spawning radius drops to 3 and then the mob caps to 20 percent. Simulation and view distance still never change.
+- Mimics of Artifacts do not tick at all unless a player is within 8 blocks (a ServerCore activation type of their own). World generation places hundreds of them in camps and they never despawn: on main 212 of them were in the ticking chunks around 30 test players, more than zombies. They lie still as chests until a player opens one, so nobody sees a difference.

@@ -39,6 +39,19 @@ dynamic:
       increment: 10
       interval: 15
 
+    # Only when the server is still behind with everything above at its floor.
+    - setting: 'CHUNK_TICK_DISTANCE'
+      max: 4
+      min: 3
+      increment: 1
+      interval: 15
+
+    - setting: 'MOBCAP_PERCENTAGE'
+      max: 40
+      min: 20
+      increment: 10
+      interval: 15
+
 breeding-cap:
   enabled: true
   villagers:
@@ -176,6 +189,17 @@ activation-range:
     extra-height-down: false
 
   custom-activation-types:
+    # Mimics of Artifacts lie in camps as chests and only act when a player opens one. World
+    # generation places hundreds of them and they never despawn; out of reach they do not tick at all.
+    - name: 'mimic'
+      activation-range: 8
+      tick-interval: -1
+      wakeup-interval: -1
+      extra-height-up: false
+      extra-height-down: false
+      entity-matcher:
+        - 'artifacts:mimic'
+
     - name: 'raider'
       activation-range: 48
       tick-interval: 20

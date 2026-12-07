@@ -1,7 +1,8 @@
-"""Hexerei in stage 2 (the whole mod opens with stage 2): the Book of Shadows, the four wild
-herbs one by one, the witch woods, the Mixing Cauldron with tallow, candles, blood, potions and
-the cauldron crafts, the drying rack, sage and the Pestle and Mortar, every potion a candle can
-carry (checklist), the brooms with all brushes and tips, crows and owls. Numbers come from the
+"""Hexerei in stage 2 (the mod opens with stage 2, but for its brooms): the Book of Shadows, the
+four wild herbs one by one, the witch woods, the Mixing Cauldron with tallow, candles, blood,
+potions and the cauldron crafts, the drying rack, sage and the Pestle and Mortar, every potion a
+candle can carry (checklist), crows and owls. The brooms with their brushes, tips and satchels
+fly, so they are stage 4 and stand in brooms.py. Numbers come from the
 recipe jsons, the Book of Shadows text and config/Hexerei-common.toml."""
 from ftbq import (chapter, quest, task_item, task_any, task_checkmark, reward_item, reward_table,
                   reward_xp, banner, img, item_texture)
@@ -21,7 +22,7 @@ quests = [
               "&6Buch&r in die Mitte, &e2 Leder&r oben und unten, links etwas Schmelzbares (&6Animal Fat&r, Kerze oder Honigwabe), rechts ein &6Sage Seed&r. Das ist das &6Book of Shadows&r.",
               "Sage Seeds findest du wie Weizensamen beim Abbauen von Gras.",
               "",
-              "&2Hexerei&r ist Hexenkunst zum Anfassen: Kräuter sammeln, trocknen, zerstoßen, im Kessel mischen, Kerzen ziehen und auf einem Besen davonfliegen. Die ganze Mod öffnet mit &6Stufe 2&r.",
+              "&2Hexerei&r ist Hexenkunst zum Anfassen: Kräuter sammeln, trocknen, zerstoßen, im Kessel mischen, Kerzen ziehen, Krähen zähmen. Die Mod öffnet mit &6Stufe 2&r. Nur ihre Besen warten: Fliegen kommt mit dem End in &6Stufe 4&r, sie stehen im Kapitel &2Fliegende Besen&r.",
               "",
               "Im Buch zeigt eine Taste über jedem Item das Rezept in EMI. Lesezeichen setzt du oben links.",
           ],
@@ -67,7 +68,7 @@ quests = [
           description=[
               "Unter Sümpfen liegen &6Selenit-Geoden&r. Brich die Cluster ab, dann bekommst du &6Selenite Shards&r.",
               "",
-              "Selenit wird Sockel für Kerzen und steckt in der Netherit-Spitze für Besen.",
+              "Selenit wird Sockel für Kerzen und steckt später (Stufe 4) in der Netherit-Spitze für Besen.",
           ],
           tasks=[task_item("hexerei:selenite_shard", 4)],
           rewards=[reward_xp(3)],
@@ -92,7 +93,7 @@ quests = [
           description=[
               "Rechtsklick auf die reife &6Mandrake&r gibt &6Mandrake Root&r und &6Mandrake Flowers&r.",
               "",
-              "Die Wurzel steckt in jeder Besenbürste, jedem Besen und dem Krähen-Amulett. Die Blüten brauchst du für die Enhanced und die Moon Dust Brush.",
+              "Die Wurzel steckt im Krähen-Amulett und später (Stufe 4) in jeder Besenbürste und jedem Besen. Die Blüten brauchst du dann für die Enhanced und die Moon Dust Brush.",
           ],
           tasks=[task_item("hexerei:mandrake_root", 8), task_item("hexerei:mandrake_flowers", 4)],
           rewards=[reward_item("minecraft:bone_meal", 8)],
@@ -114,7 +115,7 @@ quests = [
           description=[
               "Rechtsklick auf den reifen &6Mugwort&r gibt &6Mugwort Leaves&r und &6Mugwort Flowers&r.",
               "",
-              "Die Blätter stecken in der normalen Besenbürste, die Blüten in der Enhanced Brush. Getrocknet gehören beide ins Krähen-Ankh.",
+              "Getrocknet gehören Blätter und Blüten ins Krähen-Ankh. In Stufe 4 stecken die Blätter in der Besenbürste, die Blüten in der Enhanced Brush.",
           ],
           tasks=[task_item("hexerei:mugwort_leaves", 4), task_item("hexerei:mugwort_flowers", 2)],
           rewards=[reward_item("minecraft:bone_meal", 8)],
@@ -136,7 +137,7 @@ quests = [
           description=[
               "&6Willow&r wächst in Sümpfen, &6Mahogany&r im Dschungel und Bambusdschungel, &6Witch Hazel&r im Birkenwald. Fäll von Weide und Mahagoni je 8 Stämme.",
               "",
-              "Aus jeder Sorte wird ein eigener Besen. Die Planken brauchst du für Altar, Coffer, Krähenflöte und Kurier-Depots. Nimm Setzlinge mit.",
+              "Die Planken brauchst du für Altar, Coffer, Krähenflöte und Kurier-Depots. Aus jeder Sorte wird in Stufe 4 ein eigener Besen. Nimm Setzlinge mit.",
           ],
           tasks=[task_item("hexerei:willow_log", 8), task_item("hexerei:mahogany_log", 8)],
           rewards=[reward_item("minecraft:iron_axe", 1)],
@@ -219,7 +220,7 @@ quests = [
               "",
               pic("hexerei:blood_bottle"),
               "",
-              "Blut ist die Hauptzutat aller Besen. &cAchtung:&r Jeder Sprung kostet Leben, spring nicht halbtot hinein.",
+              "Blut steckt in Kerzen und Amuletten und ist in Stufe 4 die Hauptzutat aller Besen. &cAchtung:&r Jeder Sprung kostet Leben, spring nicht halbtot hinein.",
           ],
           tasks=[task_item("hexerei:blood_sigil", 1), task_item("hexerei:blood_bottle", 3)],
           rewards=[reward_item("minecraft:cooked_beef", 8), reward_xp(5)],
@@ -247,17 +248,6 @@ quests = [
           rewards=[reward_item("minecraft:gold_ingot", 3)],
           deps=["herb_jar"], icon="hexerei:coffer", optional=True),
 
-    quest("satchel", 4.7, 8.8, "&6Näh eine Small Satchel",
-          subtitle="Gepäck für den Besen.",
-          description=[
-              "Im Wasserkessel: &e6 Leder&r, ein &6Faden&r, ein &6Goldnugget&r. Die &6Small Satchel&r gibt einem Besen &e9 Plätze&r.",
-              "",
-              "&6Medium&r (Small Satchel, 6 Leder, Faden) gibt 18, &6Large&r (Small und Medium Satchel, 2 Leder, 4 Fäden) gibt 27. Pack Ersatzbürsten hinein, ohne Bürste fliegt kein Besen.",
-          ],
-          tasks=[task_item("hexerei:small_satchel", 1)],
-          rewards=[reward_item("minecraft:leather", 8)],
-          deps=["herb_jar"], icon="hexerei:small_satchel", optional=True),
-
     quest("witch_armor", 6.7, 8.8, "&5Näh das Hexenkostüm",
           subtitle="Hut, Robe und Stiefel.",
           description=[
@@ -276,7 +266,7 @@ quests = [
           description=[
               "Im beheizten Lavakessel: ein &6Diamant&r, &e6 Glas&r, ein &6Stein&r. Das ist die &6Crystal Ball&r.",
               "",
-              "Sie zeigt die Mondphase, tagsüber die Sonne. Praktisch für die Moon Dust Brush, die bei Vollmond am schnellsten fliegt.",
+              "Sie zeigt die Mondphase, tagsüber die Sonne. Praktisch in Stufe 4 für die Moon Dust Brush, die bei Vollmond am schnellsten fliegt.",
           ],
           tasks=[task_item("hexerei:crystal_ball", 1)],
           rewards=[reward_item("minecraft:glass", 16)],
@@ -429,89 +419,6 @@ quests = [
           rewards=[reward_item("minecraft:fermented_spider_eye", 2)],
           deps=["potion_brew"], icon="minecraft:fermented_spider_eye", optional=True),
 
-    # ---- Besen -----------------------------------------------------------------
-    quest("broom_brush", 0.5, 15.5, "&6Binde eine Besenbürste",
-          subtitle="Ohne Bürste kein Flug.",
-          description=[
-              "Im Wasserkessel: &e2 Mandrake Roots&r, &e4 Weizen&r, &6Mugwort Leaves&r, &6Yellow Dock Leaves&r ergeben eine &6Wet Broom Brush&r.",
-              "Auf dem Drying Rack trocknet sie in &e50 Sekunden&r zur &6Broom Brush&r.",
-              "",
-              "Jeder neue Besen hat schon eine Bürste. Sie hält &e100&r Haltbarkeit und nutzt sich beim Fliegen ab. Haltbarkeit und Reparatur lassen sich auf Bürsten verzaubern.",
-          ],
-          tasks=[task_item("hexerei:broom_brush", 2)],
-          rewards=[reward_item("minecraft:wheat", 16)],
-          deps=["cauldron"], icon="hexerei:broom_brush"),
-
-    quest("willow_broom", 2.8, 15.5, "&2&lFlieg mit einem Weidenbesen",
-          subtitle="Flieg!",
-          description=[
-              "Im Wasserkessel: &6Bottle of Blood&r, &e2 Willow Logs&r, &e2 Goldblöcke&r, &e2 Weizen&r, eine &6Mandrake Root&r.",
-              "",
-              "Setz den Besen ab wie ein Boot, Rechtsklick setzt dich darauf. Er ist der langsamste, gut zum Bauen. Schleichend Rechtsklick öffnet drei Plätze: Zubehör, Satchel, Bürste.",
-              "",
-              "&eTipp:&r Im &eSchwebemodus&r bleibt der Besen in der Luft, wenn du absteigst. Ohne ihn gleitet er mit dir zu Boden.",
-          ],
-          tasks=[task_item("hexerei:willow_broom", 1)],
-          rewards=[reward_table("s2_uncommon"), reward_xp(10)],
-          deps=["broom_brush", "blood"], icon="hexerei:willow_broom", size=2.0, shape="diamond"),
-
-    quest("enhanced_brush", 5.2, 14.6, "&6Binde eine Enhanced Brush",
-          subtitle="Doppelt so lange in der Luft.",
-          description=[
-              "Im Wasserkessel (1 500 mB): deine &6Broom Brush&r, &6Belladonna Flowers&r und &6Berries&r, &e2 Mandrake Roots&r, &6Mandrake&r-, &6Mugwort&r- und &6Yellow Dock Flowers&r.",
-              "Auf dem Drying Rack trocknet sie in &e2 Minuten&r.",
-              "",
-              "Sie hält &e200&r statt 100, also doppelt so lange.",
-          ],
-          tasks=[task_item("hexerei:herb_enhanced_broom_brush", 1)],
-          rewards=[reward_xp(5)],
-          deps=["willow_broom"], icon="hexerei:herb_enhanced_broom_brush", optional=True),
-
-    quest("moon_brush", 7.6, 13.9, "&9Binde eine Moon Dust Brush",
-          subtitle="Schneller, vor allem bei Vollmond.",
-          description=[
-              "&6Mondstaub:&r &e4 Redstone&r und &e4 Glowstonestaub&r im Wasserkessel ergeben &e4 Moon Dust&r.",
-              "&6Bürste:&r Enhanced Brush, &e4 Moon Dust&r, &e2 Mandrake Roots&r, &6Mandrake Flowers&r im Wasserkessel, dann 60 Sekunden trocknen.",
-              "",
-              "Sie hält wie die Enhanced Brush &e200&r, macht den Besen aber schneller, am meisten bei Vollmond.",
-          ],
-          tasks=[task_item("hexerei:moon_dust_brush", 1)],
-          rewards=[reward_item("minecraft:redstone", 16)],
-          deps=["enhanced_brush"], icon="hexerei:moon_dust_brush", optional=True),
-
-    quest("witch_hazel_broom", 5.2, 16.4, "&2Bau einen Zaubernussbesen",
-          subtitle="Der goldene Mittelweg.",
-          description=[
-              "Im Wasserkessel: ein &6Diamant&r, &e2 Witch Hazel Logs&r, &e2 Bottles of Blood&r, &e2 Weizen&r, eine &6Mandrake Root&r.",
-              "",
-              "Schneller als Weide, langsamer als Mahagoni, und ohne Netherit.",
-          ],
-          tasks=[task_item("hexerei:witch_hazel_broom", 1)],
-          rewards=[reward_item("minecraft:diamond", 1)],
-          deps=["willow_broom"], icon="hexerei:witch_hazel_broom", optional=True),
-
-    quest("mahogany_broom", 7.6, 15.5, "&2&lBau einen Mahagonibesen",
-          subtitle="Der schnellste Besen am Himmel.",
-          description=[
-              "Im Wasserkessel: ein &6Netheritbarren&r, &e2 Mahogany Logs&r, &e2 Bottles of Blood&r, &e2 Weizen&r, eine &6Mandrake Root&r.",
-              "",
-              "Der schnellste der drei. Als Item ist er feuerfest wie Netherit. Beim Fliegen durch Lava schützt dich das nicht, dafür gibt es die Netherit-Spitze.",
-          ],
-          tasks=[task_item("hexerei:mahogany_broom", 1)],
-          rewards=[reward_table("s2_rare"), reward_xp(10)],
-          deps=["willow_broom"], icon="hexerei:mahogany_broom", size=1.5, shape="diamond"),
-
-    quest("broom_tips", 9.8, 15.5, "&6Steck eine Spitze an den Besen",
-          subtitle="Durch Lava oder unter Wasser.",
-          description=[
-              "&6Netherite Tip:&r Selenit, &e3 Netheritbarren&r, &e4 Netheritschrott&r im beheizten Kessel mit &e2 Eimern Lava&r. Fliegt durch Lava und Feuer, &e200&r Haltbarkeit.",
-              "&6Waterproof Tip:&r Aquisitor, &e4 dunkler Prismarin&r, &e2 Prismarinscherben&r, Prismarin im Wasserkessel. Du bleibst unter Wasser sitzen, &e800&r Haltbarkeit.",
-              "Beide gehören in den Zubehörplatz.",
-          ],
-          tasks=[task_checkmark("Eine Besenspitze gebaut")],
-          rewards=[reward_item("minecraft:prismarine_shard", 8)],
-          deps=["mahogany_broom"], icon="hexerei:broom_netherite_tip", optional=True),
-
     # ---- Vertraute -------------------------------------------------------------
     quest("crow", 19, 7, "&8Zähm eine Krähe",
           subtitle="Klein, schwarz und hilfsbereit.",
@@ -553,15 +460,15 @@ quests = [
 
     # ---- Ziel ------------------------------------------------------------------
     quest("witch_house", 21, 8.8, "&2&lRichte ein Hexenhaus ein",
-          subtitle="Kerzen, Kräuter, ein Besen an der Tür.",
+          subtitle="Kerzen, Kräuter, eine Krähe auf dem Dach.",
           description=[
               "Halte &e16 Kerzen&r und &e4 getrocknete Salbeibündel&r bereit. Dann ist deine Hütte fertig: Kräuter am Rack, Kessel am Dampfen, Salbei gegen Monster, Krähen beim Aufräumen.",
               "",
-              "Hexerei hat keinen Platz im Stufenziel. Aber wer schnell fliegt, ist bei jedem Transport vorne, und Kerzen mit Regeneration oder Tempo helfen bei jeder Gemeinschaftsfarm.",
+              "Hexerei hat keinen Platz im Stufenziel. Aber Kerzen mit Regeneration oder Tempo helfen bei jeder Gemeinschaftsfarm, und mit dem End (Stufe 4) kommen die Besen dazu.",
           ],
           tasks=[task_item("hexerei:candle", 16), task_item("hexerei:dried_sage_bundle", 4)],
           rewards=[reward_table("s2_rare"), reward_xp(15)],
-          deps=["sage_plate", "broom_tips", "crow_amulet"], icon="hexerei:mixing_cauldron", size=2.5, shape="gear"),
+          deps=["sage_plate", "crow_amulet"], icon="hexerei:mixing_cauldron", size=2.5, shape="gear"),
 
     # ---- Neue Quests -------------------------------------------------------------
     quest("woodcutter", 6.5, 2.6, "&6Bau einen Woodcutter",
@@ -588,72 +495,17 @@ quests = [
           rewards=[reward_item("minecraft:painting", 2), reward_xp(3)],
           deps=["herb_belladonna", "dried_herbs"], icon="hexerei:book_of_colors", optional=True),
 
-    quest("large_satchel", 2.7, 8.8, "&6Näh eine Large Satchel",
-          subtitle="27 Plätze am Besen.",
-          description=[
-              "&6Medium Satchel:&r Small Satchel, &e6 Leder&r und ein &6Faden&r im Wasserkessel (500 mB). &6Large Satchel:&r Small und Medium Satchel, &e2 Leder&r, &e4 Fäden&r, ebenfalls Wasser.",
-              "",
-              "Die große Tasche gibt dem Besen &e27 Plätze&r. Sie kommt in den Satchel-Platz, also nur eine Tasche pro Besen.",
-          ],
-          tasks=[task_item("hexerei:large_satchel", 1)],
-          rewards=[reward_item("minecraft:leather", 8), reward_xp(4)],
-          deps=["satchel"], icon="hexerei:large_satchel", optional=True),
-
-    quest("replacer_satchel", 0.5, 16.6, "&6Misch eine Replacer Satchel",
-          subtitle="Die Bürste wechselt sich selbst.",
-          description=[
-              "Im Kessel mit &e1 000 mB&r Dickflüssigem Trank (Wasserflasche plus Glowstonestaub): eine &6Medium Satchel&r, getrocknete &6Mandrake-, Belladonna-, Mugwort-&r und &6Yellow-Dock-Blüten&r, eine &6Broom Brush&r und &e2 Enderperlen&r.",
-              "",
-              "So groß wie die Medium Satchel. Bricht die aktive Bürste, setzt der Besen die Bürste oben links aus der Tasche ein. Auf langen Flügen fällst du nie wieder vom Himmel.",
-          ],
-          tasks=[task_item("hexerei:replacer_satchel", 1)],
-          rewards=[reward_item("hexerei:broom_brush", 2), reward_xp(5)],
-          deps=["willow_broom", "dried_herbs"], icon="hexerei:replacer_satchel"),
-
-    quest("ender_satchel", 2.8, 16.6, "&5Misch eine Ender Satchel",
-          subtitle="Der Besen trägt deine Endertruhe.",
-          description=[
-              "Im beheizten Kessel mit &e500 mB Lava&r: eine &6Medium Satchel&r, &e6 Obsidian&r und ein &6Enderauge&r.",
-              "",
-              "Öffnest du das Besen-Inventar, öffnet sich deine Endertruhe. Was du unterwegs findest, liegt damit gleich sicher zu Hause.",
-          ],
-          tasks=[task_item("hexerei:ender_satchel", 1)],
-          rewards=[reward_item("minecraft:obsidian", 6), reward_xp(5)],
-          deps=["willow_broom"], icon="hexerei:ender_satchel", optional=True),
-
-    quest("broom_whistle", 9.8, 16.6, "&6Schnitz eine Besenpfeife",
-          subtitle="Der Besen kommt, wenn du rufst.",
-          description=[
-              "&6Steinknopf&r oben in der Mitte, &e3 Mahagoniplanken&r rechts davon und darunter, &6Bambus&r unten links. Das ist die &6Broom Whistle&r.",
-              "",
-              "Leg Pfeife und Besen zusammen ins Crafting-Feld, dann ist sie gebunden. Rechtsklick ruft den Besen herbei, wenn er in Reichweite ist. Noch einmal allein ins Crafting-Feld gelegt löst sie die Bindung.",
-          ],
-          tasks=[task_item("hexerei:broom_whistle", 1)],
-          rewards=[reward_item("minecraft:bamboo", 8), reward_xp(3)],
-          deps=["willow_broom"], icon="hexerei:broom_whistle", optional=True),
-
-    quest("broom_seat", 7.6, 16.6, "&6Bau einen Besensitz",
-          subtitle="Zu zweit fliegen.",
-          description=[
-              "&6Infused Fabric Block:&r eine &6Infused Fabric&r und &e7 Wolle&r im Wasserkessel (250 mB), gibt acht.",
-              "&6Broom Seat:&r Small Satchel, &e2 Fäden&r, &e3 Leder&r, &e2 Infused Fabric Blocks&r im Wasserkessel (500 mB).",
-              "",
-              "Der Sitz kommt in den Satchel-Platz. Ein zweiter Spieler kann aufsteigen und mitfliegen. Sitzt du allein, sitzt du darauf und schaust nach vorn.",
-          ],
-          tasks=[task_item("hexerei:broom_seat", 1)],
-          rewards=[reward_item("minecraft:white_wool", 8), reward_xp(4)],
-          deps=["willow_broom", "witch_armor"], icon="hexerei:broom_seat", optional=True),
-
     quest("entangled_coffer", 8.7, 7.0, "&5Verschränk zwei Coffers",
           subtitle="Zwei Truhen, ein Inhalt.",
           description=[
               "Im beheizten Kessel mit &e1 000 mB&r Trank der Schnelligkeit: eine &6Coffer&r, eine &6Echoscherbe&r, &e2 Enderaugen&r, &e4 Moon Dust&r. Heraus kommen &e2&r Entangled Coffers.",
+              "&6Moon Dust:&r &e4 Redstone&r und &e4 Glowstonestaub&r im Wasserkessel ergeben vier.",
               "",
               "Beide teilen sich ein Inventar, egal wo sie stehen. Eine in die Basis, eine an die Farm oder zum Nachbarn: Was du in die eine legst, liegt auch in der anderen.",
           ],
           tasks=[task_item("hexerei:entangled_coffer", 2)],
           rewards=[reward_item("minecraft:ender_pearl", 4), reward_table("s2_common"), reward_xp(8)],
-          deps=["coffer", "moon_brush"], icon="hexerei:entangled_coffer", optional=True),
+          deps=["coffer"], icon="hexerei:entangled_coffer", optional=True),
 
     quest("crow_ankh", 23, 7, "&6Weih ein Crow Ankh Amulet",
           subtitle="Ein Totem für deine Krähe.",
@@ -673,9 +525,8 @@ images = [
     banner("hexerei/kessel", "Der Mischkessel", 3.7, 3.6, height=0.9, colour="magic"),
     banner("hexerei/kraeuter", "Kräuterkunde", 14, 3.6, height=0.9, colour="nature"),
     banner("hexerei/kerzen", "Kerzentränke", 12.7, 10.2, height=0.8, colour="fire"),
-    banner("hexerei/besen", "Besen", 5.2, 12.6, height=0.9, colour="magic"),
     banner("hexerei/vertraute", "Vertraute", 20, 3.6, height=0.9, colour="magic"),
 ]
 
 chapter(C, "Hexerei", "hexerei:mixing_cauldron", "magic", quests, shape="circle", order=16, stage=2,
-        subtitle=["Stufe 2. Kräuter, Kessel, Kerzen und Besen."], images=images)
+        subtitle=["Stufe 2. Kräuter, Kessel, Kerzen und Vertraute."], images=images)

@@ -3,8 +3,9 @@ first dark power gem, hardened blood shards and the blood infusion core, the blo
 undead tree, spiked plates and the sanguinary pedestal as a blood farm, the promises of tenacity
 that unlock the higher infuser recipes, the purifier, dark blood bricks and the spirit furnace,
 vengeance spirits with ring, focus and box of eternal closure, the dark temple with its
-environmental accumulator, and the vein sword and the broom. Garmonbozia and everything made from
-it needs chorus fruit from the End and is only mentioned as stage 4."""
+environmental accumulator, and the vein sword. Garmonbozia and everything made from it needs
+chorus fruit from the End and is only mentioned as stage 4; the broom flies, so it is stage 4 too
+and stands in brooms.py."""
 from ftbq import (chapter, quest, task_item, task_checkmark, task_advancement, reward_item,
                   reward_table, reward_xp, banner, img, item_texture)
 
@@ -26,7 +27,7 @@ quests = [
               "",
               pic("evilcraft:dark_gem"),
               "",
-              "&eTipp:&r Nimm &6Glück&r mit. Nur mit Glück fallen zusätzlich &6Crushed Dark Gems&r, und die brauchst du für Ringe, Besen und die Box of Eternal Closure. Später zerkleinern auch der Foliot-Zerkleinerer von Occultism (Stufe 2) und der Squeezer (Stufe 3) Dark Gems zu dem Pulver.",
+              "&eTipp:&r Nimm &6Glück&r mit. Nur mit Glück fallen zusätzlich &6Crushed Dark Gems&r, und die brauchst du für Ringe, die Box of Eternal Closure und später (Stufe 4) den Besen. Später zerkleinern auch der Foliot-Zerkleinerer von Occultism (Stufe 2) und der Squeezer (Stufe 3) Dark Gems zu dem Pulver.",
           ],
           tasks=[task_item("evilcraft:dark_gem", 16)],
           rewards=[reward_item("evilcraft:dark_gem", 8), reward_table("s2_common")],
@@ -174,11 +175,11 @@ quests = [
           deps=["core"], icon="evilcraft:blood_infuser", size=2.0, shape="gear"),
 
     quest("undead_tree", 12.6, 5, "&4Züchte einen Undead Tree",
-          subtitle="Dark Sticks für Werkzeuge und Besen.",
+          subtitle="Dark Sticks für Werkzeuge.",
           description=[
               "Leg einen &6Setzling&r mit einer &6Schere&r in die Werkbank, das gibt einen &6Toten Busch&r. Infundiere ihn mit 800 mB zum &6Undead Sapling&r und pflanz ihn. Der Baum wächst wie jeder andere.",
               "",
-              "Ein &6Undead Log&r wird zu 4 &6Undead Planks&r. Ein &6Dark Gem&r über zwei Planken ergibt 4 &6Dark Sticks&r, der Stiel für Vein Sword, Kineticator, Besen und Gemstone Torch.",
+              "Ein &6Undead Log&r wird zu 4 &6Undead Planks&r. Ein &6Dark Gem&r über zwei Planken ergibt 4 &6Dark Sticks&r, der Stiel für Vein Sword, Kineticator und Gemstone Torch, in Stufe 4 auch für den Besen.",
               "",
               "&eTipp:&r Unter dem Laub eines Undead Tree sammeln sich mit der Zeit kleine Blutflecken. Ein Sanguinary Pedestal daneben trinkt sie von selbst.",
           ],
@@ -197,19 +198,6 @@ quests = [
           tasks=[task_item("evilcraft:vein_sword", 1)],
           rewards=[reward_item("evilcraft:dark_spike", 16), reward_xp(5)],
           deps=["undead_tree"], icon="evilcraft:vein_sword", optional=True),
-
-    quest("broom", 16, 6.2, "&cBau einen Besen",
-          subtitle="Fliegen mit Blut im Tank.",
-          description=[
-              "Ein Besen besteht aus drei Teilen. &6Bare Rod&r: ein Dark Stick oben und unten, in der Mitte Crushed Dark Gem, Dark Stick, Crushed Dark Gem. &6Bare Brush&r: drei Crushed Dark Gems über zwei Dark Sticks. &6Bare Cap&r: Crushed Dark Gem, Dark Gem, Crushed Dark Gem in einer Reihe.",
-              "",
-              "Veredle jedes Teil mit einem Material, zum Beispiel Rod mit zwei Brettern, Brush mit drei Federn, Cap mit zwei Dark Gems. Der Tooltip zeigt, was das Teil dem Besen gibt. Rod, Brush und Cap zusammen in der Werkbank ergeben den &6Broom&r.",
-              "",
-              "Füll ihn im Blood Infuser mit Blut, setz dich mit Rechtsklick drauf und flieg. Ohne Blut wird er sehr langsam. Alte Besen liegen auch in Verlieskisten.",
-          ],
-          tasks=[task_item("evilcraft:broom", 1)],
-          rewards=[reward_table("s2_common"), reward_xp(8)],
-          deps=["undead_tree"], icon="evilcraft:broom", optional=True),
 
     # ---- Blutfarm ----------------------------------------------------------------
     quest("spiked_plate", 0, 10, "&4Bau eine Spiked Plate",

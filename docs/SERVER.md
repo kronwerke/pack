@@ -49,6 +49,30 @@ A copy of `config/ftbchunks-world.snbt` in `world/serverconfig/ftbchunks-world.s
 | `voicechat-server.properties` | Recording off | Nobody records the voice chat, as the privacy page says. |
 | `kronwerke-common.toml` | `streamersManageOwnSlots = false` | Places are given through the Discord bot, which checks the Discord membership. |
 
+## Memory and Java flags
+
+Set per server in the launcher (console: Settings of the server, or `POST /api/servers/<name>/config`), never in the pack. Measured on main on 5 and 7 December 2026:
+
+| Setting | Value on main | Why |
+| --- | --- | --- |
+| `memory` | `24G` | The largest the heap may get. With 60 test players the heap in use was 16 to 17 GB and the committed heap went up to 21.5 GB. |
+| `memory.min` | `2G` | The heap starts small and grows with need. With all of `memory` from the start (the launcher's default) the whole heap is resident from the first minute: 40 GB of heap were 46 GB of memory with nobody online. |
+| `jvm.args` | `-XX:-UseG1GC -XX:+UseZGC -XX:+ZGenerational -XX:SoftMaxHeapSize=18G -XX:ZUncommitDelay=120 -Xlog:gc,gc+heap+exit:file=logs/gc.log:time,uptimemillis:filecount=5,filesize=20m` | ZGC keeps the heap below the soft maximum as long as it can and gives memory it has not used for two minutes back to the system. The GC log has one line per collection; the size after a major collection over the hours is how a leak shows. |
+
+Without `memory.min`, `-Xms2G` at the front of `jvm.args` does the same (the last `-Xms` wins), but the launcher's memory check then still counts the full heap.
+
+What that gives on main: 10 to 12 GB resident with nobody online (5.8 GB of it live objects, close to 3 GB of those are WorldEdit's block tables), 14 to 21 GB with one player flying around in creative, 22 to 27 GB with 60 test players. The Java process needs 3 to 6 GB on top of the heap it has committed.
+
+## Pregenerating a world
+
+Chunky, with two properties in the server's `jvm.args` for the time of the pregeneration:
+
+```
+-Dchunky.tickingLoadDuration=10 -Dchunky.maxWorkingCount=200
+```
+
+`tickingLoadDuration` lets every generated chunk tick for ten seconds (blocks only: no mobs spawn and nothing grows without a player near). Fresh terrain has water and lava that still has to flow and sand and gravel that still has to fall; without this that work waits for the first player who comes by and is done on the server thread then. In the load test, test players flying over terrain nobody had been near cost 18 percent of the server thread for this settling; the same flights over the same area two days later cost 5 percent. `maxWorkingCount` (default 50) keeps more chunks in flight; with both set, the pregeneration of main ran at 14 to 15 chunks a second instead of 12.
+
 ## The villagers' files
 
 Nothing of a villager is in the pack or in a mod. What a villager is made of lies in the server's own folder, `kronwerke/npc/<kind>/`:

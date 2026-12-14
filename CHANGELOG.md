@@ -746,3 +746,7 @@ The first version of the season. What it brings since 0.25.7:
 
 - Kronwerke Core 1.0.4: the winter hunt on 18 December now travels by train between its stations, with real landscape outside the windows, a voice chat group for every pair, a title font and a small version line in the menus.
 - The event stations, their puzzles and the lobby come with the pack as data (kubejs/data/kwevent). They only run on the event server.
+
+## 1.0.5
+
+- Kronwerke Core 1.0.5: players can join the event server directly, nothing of theirs goes to main from there, and the first-join books and packages of the mods are taken away in the event lobby.

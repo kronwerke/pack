@@ -785,3 +785,7 @@ The first version of the season. What it brings since 0.25.7:
 
 - Kronwerke Core 1.0.10: dimension titles stay off for the whole winter hunt, also after Traveler's Titles reloads its config, and the land seen from the train windows is lowered so no dirt wall stands in front of the glass.
 - Traveler's Titles: the train world `kronwerke:testworld` never shows a dimension title.
+
+## 1.0.14
+
+- Kronwerke Core 1.0.11: trees in the landscape outside the train windows are lowered as one piece, no floating crowns.

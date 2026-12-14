@@ -795,3 +795,7 @@ The first version of the season. What it brings since 0.25.7:
 - Winter hunt: new lobby in the train world, the "Gare de Minecraft" station turned into a Christmas station square in a snowy town (`kwevent:build/lobby`, 30 pieces under `kwevent:lobby2/`), with a big tree, a market and four cars at the platforms. The treasure and the fireworks of the finale moved there.
 - New train car for every car of the hunt: the "Materfer Unica" passenger car built from plain blocks (`kwevent:car`, track and undercarriage in `kwevent:car_base`).
 - Kronwerke Core 1.0.12: a light snowstorm at the stations and the lobby in the train world, door names under the roof of the new car.
+
+## 1.0.16
+
+- Kronwerke Core 1.0.13: commentator mode for the winter hunt (in spectator mode: arrow keys follow the next or previous player, overview of all groups, free camera) and test players driven by commands (`/kw play`).

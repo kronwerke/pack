@@ -809,3 +809,7 @@ The first version of the season. What it brings since 0.25.7:
 
 - Kronwerke Core 1.0.14: the commentator is off the other players' tab list while in spectator mode and is moved out of walls when leaving it.
 - Winter hunt, second pass on six stations, each with its own architecture and palette, buildings from Towns and Towers where they fit, real snow cover with drifts and cleared paths instead of loose snow plates, furnished rooms: the Swiss village square with the brick transformer tower (01), the mountain halt with two frozen gorges and guide huts (02), the toy maker's half timbered house (03), Grandma's red Swedish cottage (04), the railway post office of a mountain town (09) and the alpine farm with Grandma's chalet (10).
+
+## 1.0.19
+
+- Winter hunt, second pass on stations 05 and 06: Burg Kurbelstein, a snowy castle with wide passages, gate walls and furnished halls around the crank puzzle (05), and the mountain station Schneedorf with its town square, signal box and goods shed, the departure board in the ticket hall (06).

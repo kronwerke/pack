@@ -1,9 +1,9 @@
 {
   "pos": {
-    "dim": "kronwerke:testworld",
-    "x": 0.5,
-    "y": 80,
-    "z": 6.5
+    "dim": "minecraft:overworld",
+    "x": -62.5,
+    "y": 67,
+    "z": 175.5
   },
   "radius": 6.5,
   "pieces": [
@@ -47,12 +47,12 @@
   "reward": "minecraft:cake",
   "on_open": [
     "function kwevent:finale/fireworks",
-    "execute in kronwerke:testworld as @a[distance=0..] at @s run playsound minecraft:entity.firework_rocket.large_blast master @s ~ ~ ~ 1 1"
+    "execute in minecraft:overworld as @a[distance=0..] at @s run playsound minecraft:entity.firework_rocket.large_blast master @s ~ ~ ~ 1 1"
   ],
   "chest": {
-    "dim": "kronwerke:testworld",
-    "x": 0,
-    "y": 82,
-    "z": 6
+    "dim": "minecraft:overworld",
+    "x": -63,
+    "y": 67,
+    "z": 175
   }
 }

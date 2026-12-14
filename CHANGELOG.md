@@ -758,3 +758,7 @@ The first version of the season. What it brings since 0.25.7:
 ## 1.0.7
 
 - Winter hunt: the stations stand at their real places in the event world, with the landscape around them, instead of in boxes in an empty world. Departure board readable (nixie tubes standing), fireworks when the treasure opens.
+
+## 1.0.8
+
+- Winter hunt: the lobby is a snowed-in German railway station in the event world ("German Train Station - Mittelstadt" by Stubbs1 on PlanetMinecraft, vehicles by DreamWanderer, trees by The_funkuchen). The four boarding cars wait on track 1, the treasure chest and the fireworks are on the station square. `kwevent:lobby/build` places it once.

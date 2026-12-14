@@ -1,0 +1,357 @@
+{
+  "enabled": true,
+  "draft": "04_lichterkette",
+  "name": {
+    "de": "Die launische Lichterkette",
+    "en": "The moody string of lights"
+  },
+  "family": "try",
+  "difficulty": 3,
+  "minutes": 6,
+  "build": "kwevent:build/04",
+  "origin": {
+    "dim": "kronwerke:testworld",
+    "x": 800.0,
+    "y": 70.0,
+    "z": 150.0
+  },
+  "pos": {
+    "dim": "kronwerke:testworld",
+    "x": 816.0,
+    "y": 71.0,
+    "z": 166.0
+  },
+  "box": 16.0,
+  "car": {
+    "dim": "kronwerke:testworld",
+    "x": 816.0,
+    "y": 70.0,
+    "z": 185.0,
+    "facing": "east"
+  },
+  "spawns": {
+    "A": [
+      12.5,
+      1.0,
+      29.5,
+      180.0
+    ],
+    "B": [
+      20.5,
+      1.0,
+      29.5,
+      180.0
+    ],
+    "C": [
+      21.5,
+      1.0,
+      29.5,
+      180.0
+    ]
+  },
+  "take_back": [],
+  "riddles": [
+    {
+      "type": "all",
+      "conditions": [
+        {
+          "block": [
+            24,
+            2,
+            15
+          ],
+          "is": "minecraft:redstone_lamp",
+          "state": {
+            "lit": "{on1}"
+          }
+        },
+        {
+          "block": [
+            22,
+            4,
+            15
+          ],
+          "is": "minecraft:redstone_lamp",
+          "state": {
+            "lit": "{on2}"
+          }
+        },
+        {
+          "block": [
+            26,
+            4,
+            15
+          ],
+          "is": "minecraft:redstone_lamp",
+          "state": {
+            "lit": "{on3}"
+          }
+        },
+        {
+          "block": [
+            23,
+            6,
+            15
+          ],
+          "is": "minecraft:redstone_lamp",
+          "state": {
+            "lit": "{on4}"
+          }
+        },
+        {
+          "block": [
+            25,
+            6,
+            15
+          ],
+          "is": "minecraft:redstone_lamp",
+          "state": {
+            "lit": "{on5}"
+          }
+        },
+        {
+          "block": [
+            22,
+            8,
+            15
+          ],
+          "is": "minecraft:redstone_lamp",
+          "state": {
+            "lit": "{on6}"
+          }
+        },
+        {
+          "block": [
+            26,
+            8,
+            15
+          ],
+          "is": "minecraft:redstone_lamp",
+          "state": {
+            "lit": "{on7}"
+          }
+        },
+        {
+          "block": [
+            24,
+            11,
+            15
+          ],
+          "is": "minecraft:redstone_lamp",
+          "state": {
+            "lit": "{on8}"
+          }
+        }
+      ],
+      "hold": 20,
+      "pieces": [
+        {
+          "de": "Du stehst am Sicherungskasten der Lichterkette, acht Hebel. Oma wünscht sich heute genau diese Farben: {wish}. Die sollen leuchten, alle anderen bleiben aus. Keiner weiß mehr, welcher Hebel welche Lampen schaltet, manche schalten mehrere. Den Baum sieht nur dein Partner.",
+          "en": "You are at the fuse box of the string of lights, eight levers. Tonight Grandma wants exactly these colours: {wish}. They should shine, all others stay dark. Nobody remembers which lever switches which lamps, and some switch several. Only your partner can see the tree."
+        },
+        {
+          "de": "Du stehst vor dem großen Baum mit acht bunten Lichtern. Den Sicherungskasten hat dein Partner. Sag ihm genau, welche Farben an und aus gehen, wenn er einen Hebel umlegt. Welche Farben Oma sich wünscht, weiß nur er.",
+          "en": "You stand in front of the big tree with eight coloured lights. Your partner has the fuse box. Tell them exactly which colours go on and off when they flip a lever. Only they know which colours Grandma wants."
+        },
+        {
+          "de": "Du stehst mit am Baum. Du passt nur auf die oberen vier Lichter auf, dein Nachbar auf die unteren vier. Sagt beide an, was sich ändert.",
+          "en": "You stand at the tree too. You watch only the upper four lights, your neighbour the lower four. Both of you call out what changes."
+        }
+      ],
+      "hints": [
+        {
+          "de": "Probiert jeden Hebel einzeln: an, Farben ansagen, wieder aus. Schreibt mit, welcher Hebel welche Farben schaltet.",
+          "en": "Try each lever on its own: on, call the colours, off again. Note which lever switches which colours."
+        },
+        {
+          "de": "Ein Hebel taugt nur, wenn er keine verbotene Farbe anmacht. Nehmt nur solche Hebel, bis alle Wunschfarben leuchten.",
+          "en": "A lever is only useful if it lights no forbidden colour. Use only such levers until every wished colour shines."
+        }
+      ],
+      "solution": {
+        "de": "Hebel {levers} an, alle anderen aus.",
+        "en": "Levers {levers} on, all others off."
+      },
+      "variants": [
+        {
+          "vars": {
+            "g1": "minecraft:orange_stained_glass",
+            "g2": "minecraft:pink_stained_glass",
+            "g3": "minecraft:blue_stained_glass",
+            "g4": "minecraft:white_stained_glass",
+            "g5": "minecraft:red_stained_glass",
+            "g6": "minecraft:lime_stained_glass",
+            "g7": "minecraft:yellow_stained_glass",
+            "g8": "minecraft:purple_stained_glass",
+            "on1": "true",
+            "on2": "true",
+            "on3": "true",
+            "on4": "false",
+            "on5": "false",
+            "on6": "false",
+            "on7": "true",
+            "on8": "true",
+            "levers": "1 2 7"
+          },
+          "texts": {
+            "wish": {
+              "de": "Orange, Rosa, Blau, Gelb, Lila",
+              "en": "orange, pink, blue, yellow, purple"
+            },
+            "levers": "1 2 7"
+          },
+          "setup": "function kwevent:setup/04 {\"g1\":\"minecraft:orange_stained_glass\",\"g2\":\"minecraft:pink_stained_glass\",\"g3\":\"minecraft:blue_stained_glass\",\"g4\":\"minecraft:white_stained_glass\",\"g5\":\"minecraft:red_stained_glass\",\"g6\":\"minecraft:lime_stained_glass\",\"g7\":\"minecraft:yellow_stained_glass\",\"g8\":\"minecraft:purple_stained_glass\",\"on1\":\"true\",\"on2\":\"true\",\"on3\":\"true\",\"on4\":\"false\",\"on5\":\"false\",\"on6\":\"false\",\"on7\":\"true\",\"on8\":\"true\",\"levers\":\"1 2 7\"}"
+        },
+        {
+          "vars": {
+            "g1": "minecraft:lime_stained_glass",
+            "g2": "minecraft:blue_stained_glass",
+            "g3": "minecraft:pink_stained_glass",
+            "g4": "minecraft:yellow_stained_glass",
+            "g5": "minecraft:orange_stained_glass",
+            "g6": "minecraft:red_stained_glass",
+            "g7": "minecraft:white_stained_glass",
+            "g8": "minecraft:purple_stained_glass",
+            "on1": "false",
+            "on2": "true",
+            "on3": "true",
+            "on4": "false",
+            "on5": "true",
+            "on6": "true",
+            "on7": "true",
+            "on8": "false",
+            "levers": "2 5 8"
+          },
+          "texts": {
+            "wish": {
+              "de": "Blau, Rosa, Orange, Rot, Weiß",
+              "en": "blue, pink, orange, red, white"
+            },
+            "levers": "2 5 8"
+          },
+          "setup": "function kwevent:setup/04 {\"g1\":\"minecraft:lime_stained_glass\",\"g2\":\"minecraft:blue_stained_glass\",\"g3\":\"minecraft:pink_stained_glass\",\"g4\":\"minecraft:yellow_stained_glass\",\"g5\":\"minecraft:orange_stained_glass\",\"g6\":\"minecraft:red_stained_glass\",\"g7\":\"minecraft:white_stained_glass\",\"g8\":\"minecraft:purple_stained_glass\",\"on1\":\"false\",\"on2\":\"true\",\"on3\":\"true\",\"on4\":\"false\",\"on5\":\"true\",\"on6\":\"true\",\"on7\":\"true\",\"on8\":\"false\",\"levers\":\"2 5 8\"}"
+        },
+        {
+          "vars": {
+            "g1": "minecraft:pink_stained_glass",
+            "g2": "minecraft:white_stained_glass",
+            "g3": "minecraft:blue_stained_glass",
+            "g4": "minecraft:purple_stained_glass",
+            "g5": "minecraft:yellow_stained_glass",
+            "g6": "minecraft:red_stained_glass",
+            "g7": "minecraft:lime_stained_glass",
+            "g8": "minecraft:orange_stained_glass",
+            "on1": "false",
+            "on2": "false",
+            "on3": "true",
+            "on4": "true",
+            "on5": "true",
+            "on6": "false",
+            "on7": "true",
+            "on8": "true",
+            "levers": "3 4 7"
+          },
+          "texts": {
+            "wish": {
+              "de": "Blau, Lila, Gelb, Grün, Orange",
+              "en": "blue, purple, yellow, green, orange"
+            },
+            "levers": "3 4 7"
+          },
+          "setup": "function kwevent:setup/04 {\"g1\":\"minecraft:pink_stained_glass\",\"g2\":\"minecraft:white_stained_glass\",\"g3\":\"minecraft:blue_stained_glass\",\"g4\":\"minecraft:purple_stained_glass\",\"g5\":\"minecraft:yellow_stained_glass\",\"g6\":\"minecraft:red_stained_glass\",\"g7\":\"minecraft:lime_stained_glass\",\"g8\":\"minecraft:orange_stained_glass\",\"on1\":\"false\",\"on2\":\"false\",\"on3\":\"true\",\"on4\":\"true\",\"on5\":\"true\",\"on6\":\"false\",\"on7\":\"true\",\"on8\":\"true\",\"levers\":\"3 4 7\"}"
+        },
+        {
+          "vars": {
+            "g1": "minecraft:lime_stained_glass",
+            "g2": "minecraft:purple_stained_glass",
+            "g3": "minecraft:blue_stained_glass",
+            "g4": "minecraft:yellow_stained_glass",
+            "g5": "minecraft:pink_stained_glass",
+            "g6": "minecraft:white_stained_glass",
+            "g7": "minecraft:orange_stained_glass",
+            "g8": "minecraft:red_stained_glass",
+            "on1": "true",
+            "on2": "false",
+            "on3": "false",
+            "on4": "true",
+            "on5": "true",
+            "on6": "true",
+            "on7": "true",
+            "on8": "false",
+            "levers": "5 6 8"
+          },
+          "texts": {
+            "wish": {
+              "de": "Grün, Gelb, Rosa, Weiß, Orange",
+              "en": "green, yellow, pink, white, orange"
+            },
+            "levers": "5 6 8"
+          },
+          "setup": "function kwevent:setup/04 {\"g1\":\"minecraft:lime_stained_glass\",\"g2\":\"minecraft:purple_stained_glass\",\"g3\":\"minecraft:blue_stained_glass\",\"g4\":\"minecraft:yellow_stained_glass\",\"g5\":\"minecraft:pink_stained_glass\",\"g6\":\"minecraft:white_stained_glass\",\"g7\":\"minecraft:orange_stained_glass\",\"g8\":\"minecraft:red_stained_glass\",\"on1\":\"true\",\"on2\":\"false\",\"on3\":\"false\",\"on4\":\"true\",\"on5\":\"true\",\"on6\":\"true\",\"on7\":\"true\",\"on8\":\"false\",\"levers\":\"5 6 8\"}"
+        },
+        {
+          "vars": {
+            "g1": "minecraft:white_stained_glass",
+            "g2": "minecraft:blue_stained_glass",
+            "g3": "minecraft:lime_stained_glass",
+            "g4": "minecraft:purple_stained_glass",
+            "g5": "minecraft:pink_stained_glass",
+            "g6": "minecraft:yellow_stained_glass",
+            "g7": "minecraft:red_stained_glass",
+            "g8": "minecraft:orange_stained_glass",
+            "on1": "true",
+            "on2": "true",
+            "on3": "false",
+            "on4": "true",
+            "on5": "false",
+            "on6": "true",
+            "on7": "true",
+            "on8": "true",
+            "levers": "1 6 7"
+          },
+          "texts": {
+            "wish": {
+              "de": "Weiß, Blau, Lila, Gelb, Rot, Orange",
+              "en": "white, blue, purple, yellow, red, orange"
+            },
+            "levers": "1 6 7"
+          },
+          "setup": "function kwevent:setup/04 {\"g1\":\"minecraft:white_stained_glass\",\"g2\":\"minecraft:blue_stained_glass\",\"g3\":\"minecraft:lime_stained_glass\",\"g4\":\"minecraft:purple_stained_glass\",\"g5\":\"minecraft:pink_stained_glass\",\"g6\":\"minecraft:yellow_stained_glass\",\"g7\":\"minecraft:red_stained_glass\",\"g8\":\"minecraft:orange_stained_glass\",\"on1\":\"true\",\"on2\":\"true\",\"on3\":\"false\",\"on4\":\"true\",\"on5\":\"false\",\"on6\":\"true\",\"on7\":\"true\",\"on8\":\"true\",\"levers\":\"1 6 7\"}"
+        },
+        {
+          "vars": {
+            "g1": "minecraft:yellow_stained_glass",
+            "g2": "minecraft:purple_stained_glass",
+            "g3": "minecraft:lime_stained_glass",
+            "g4": "minecraft:pink_stained_glass",
+            "g5": "minecraft:orange_stained_glass",
+            "g6": "minecraft:red_stained_glass",
+            "g7": "minecraft:white_stained_glass",
+            "g8": "minecraft:blue_stained_glass",
+            "on1": "true",
+            "on2": "false",
+            "on3": "true",
+            "on4": "true",
+            "on5": "true",
+            "on6": "true",
+            "on7": "false",
+            "on8": "false",
+            "levers": "4 6"
+          },
+          "texts": {
+            "wish": {
+              "de": "Gelb, Grün, Rosa, Orange, Rot",
+              "en": "yellow, green, pink, orange, red"
+            },
+            "levers": "4 6"
+          },
+          "setup": "function kwevent:setup/04 {\"g1\":\"minecraft:yellow_stained_glass\",\"g2\":\"minecraft:purple_stained_glass\",\"g3\":\"minecraft:lime_stained_glass\",\"g4\":\"minecraft:pink_stained_glass\",\"g5\":\"minecraft:orange_stained_glass\",\"g6\":\"minecraft:red_stained_glass\",\"g7\":\"minecraft:white_stained_glass\",\"g8\":\"minecraft:blue_stained_glass\",\"on1\":\"true\",\"on2\":\"false\",\"on3\":\"true\",\"on4\":\"true\",\"on5\":\"true\",\"on6\":\"true\",\"on7\":\"false\",\"on8\":\"false\",\"levers\":\"4 6\"}"
+        }
+      ],
+      "reset": "function kwevent:reset/04",
+      "on_solve": [
+        "function kwevent:solve/04"
+      ]
+    }
+  ]
+}

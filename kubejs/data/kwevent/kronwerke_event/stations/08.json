@@ -1,0 +1,506 @@
+{
+  "enabled": true,
+  "draft": "08_tresor",
+  "name": {
+    "de": "Omas Tresor",
+    "en": "Grandma's safe"
+  },
+  "family": "look",
+  "difficulty": 2,
+  "minutes": 5,
+  "build": "kwevent:build/08",
+  "origin": {
+    "dim": "kronwerke:testworld",
+    "x": 800.0,
+    "y": 70.0,
+    "z": -150.0
+  },
+  "pos": {
+    "dim": "kronwerke:testworld",
+    "x": 816.0,
+    "y": 71.0,
+    "z": -134.0
+  },
+  "box": 16.0,
+  "car": {
+    "dim": "kronwerke:testworld",
+    "x": 816.0,
+    "y": 70.0,
+    "z": -115.0,
+    "facing": "east"
+  },
+  "spawns": {
+    "A": [
+      12.5,
+      1.0,
+      29.5,
+      180.0
+    ],
+    "B": [
+      20.5,
+      1.0,
+      29.5,
+      180.0
+    ],
+    "C": [
+      11.5,
+      1.0,
+      29.5,
+      180.0
+    ]
+  },
+  "take_back": [],
+  "riddles": [
+    {
+      "type": "all",
+      "conditions": [
+        {
+          "block": [
+            20,
+            1,
+            5
+          ],
+          "is": "minecraft:redstone_wire",
+          "state": {
+            "power": "{n1}"
+          }
+        },
+        {
+          "block": [
+            24,
+            1,
+            5
+          ],
+          "is": "minecraft:redstone_wire",
+          "state": {
+            "power": "{n2}"
+          }
+        },
+        {
+          "block": [
+            28,
+            1,
+            5
+          ],
+          "is": "minecraft:redstone_wire",
+          "state": {
+            "power": "{n3}"
+          }
+        }
+      ],
+      "hold": 20,
+      "pieces": [
+        {
+          "de": "Du stehst in Omas Stube. Oma zählt immer auf ihre Art: Nur warme, gelbe Laternen zählen, die blauen nicht. Bei Kerzen zählt jede Flamme, die brennt. Leere Blumentöpfe zählen nicht, nur Töpfe mit Tannenbäumchen. Und nur rote Strümpfe am Kamin zählen. Dein Partner steht am Tresor und weiß, was gezählt werden muss.",
+          "en": "You are in Grandma's living room. Grandma always counts her own way: only warm yellow lanterns count, not the blue ones. For candles every flame that burns counts. Empty flower pots do not count, only pots with a little fir. And only red stockings at the fireplace count. Your partner stands at the safe and knows what has to be counted."
+        },
+        {
+          "de": "Vor dir ist Omas Tresor mit drei Hebeln, über jedem ein Bild. Jeder Hebel muss so weit stehen, wie es Dinge seiner Sorte in Omas Stube gibt. Rechtsklick dreht ihn eine Stufe weiter, mit Schleichen eine zurück. Die leuchtende Spur auf dem Boden zeigt, wie weit er steht. Die Stube sieht nur dein Partner.",
+          "en": "In front of you is Grandma's safe with three levers, a picture above each. Each lever must stand at the number of things of its kind in Grandma's living room. Right click turns it one step up, sneak and right click one step down. The glowing line on the floor shows how far it stands. Only your partner can see the living room."
+        },
+        {
+          "de": "Du stehst mit in Omas Stube. Zählt beide und vergleicht, bevor ihr die Zahl nach drüben ruft. Zweimal zählen ist bei Oma Pflicht.",
+          "en": "You are in Grandma's living room too. Both of you count and compare before you call the number over. Counting twice is a must at Grandma's."
+        }
+      ],
+      "hints": [
+        {
+          "de": "Der Tresor sagt, was gezählt wird, die Stube hat die Dinge, und Oma hat Regeln. Erzählt euch zuerst die drei Bilder.",
+          "en": "The safe says what to count, the room has the things, and Grandma has rules. First tell each other the three pictures."
+        },
+        {
+          "de": "Bei den Kerzen zählt nicht der Halter, sondern jede brennende Flamme. Blaue Laternen, leere Töpfe und nicht rote Strümpfe zählen nicht.",
+          "en": "For candles do not count the holders, count every burning flame. Blue lanterns, empty pots and stockings that are not red do not count."
+        }
+      ],
+      "solution": {
+        "de": "{pic1} {n1}, {pic2} {n2}, {pic3} {n3}.",
+        "en": "{pic1} {n1}, {pic2} {n2}, {pic3} {n3}."
+      },
+      "variants": [
+        {
+          "vars": {
+            "l1": "minecraft:lantern[hanging=false]",
+            "l2": "minecraft:lantern[hanging=false]",
+            "l3": "minecraft:lantern[hanging=false]",
+            "l4": "minecraft:lantern[hanging=false]",
+            "l5": "minecraft:air",
+            "l6": "minecraft:lantern[hanging=false]",
+            "l7": "minecraft:lantern[hanging=false]",
+            "l8": "minecraft:lantern[hanging=false]",
+            "l9": "minecraft:soul_lantern[hanging=false]",
+            "l10": "minecraft:air",
+            "l11": "minecraft:soul_lantern[hanging=false]",
+            "l12": "minecraft:soul_lantern[hanging=false]",
+            "p1": "minecraft:air",
+            "p2": "minecraft:flower_pot",
+            "p3": "minecraft:air",
+            "p4": "minecraft:potted_spruce_sapling",
+            "p5": "minecraft:potted_spruce_sapling",
+            "p6": "minecraft:flower_pot",
+            "p7": "minecraft:air",
+            "p8": "minecraft:potted_spruce_sapling",
+            "p9": "minecraft:potted_spruce_sapling",
+            "p10": "minecraft:potted_spruce_sapling",
+            "c1": "minecraft:red_candle[candles=1,lit=true]",
+            "c2": "minecraft:red_candle[candles=1,lit=true]",
+            "c3": "minecraft:red_candle[candles=4,lit=true]",
+            "c4": "minecraft:red_candle[candles=2,lit=true]",
+            "c5": "minecraft:red_candle[candles=1,lit=false]",
+            "c6": "minecraft:red_candle[candles=2,lit=false]",
+            "c7": "minecraft:red_candle[candles=1,lit=true]",
+            "c8": "minecraft:air",
+            "f1": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:11546150}}},",
+            "f2": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:11546150}}},",
+            "f3": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:6192150}}},",
+            "f4": "",
+            "f5": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:6192150}}},",
+            "f6": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:6192150}}},",
+            "f7": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:11546150}}},",
+            "f8": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:11546150}}},",
+            "i1": "{id:\"minecraft:lantern\",count:1}",
+            "n1": "7",
+            "i2": "{id:\"minecraft:red_candle\",count:1}",
+            "n2": "9",
+            "i3": "{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:11546150}}}",
+            "n3": "4"
+          },
+          "texts": {
+            "pic1": {
+              "de": "Laterne",
+              "en": "lantern"
+            },
+            "pic2": {
+              "de": "Kerze",
+              "en": "candle"
+            },
+            "pic3": {
+              "de": "Strumpf",
+              "en": "stocking"
+            }
+          },
+          "setup": "function kwevent:setup/08 {\"l1\":\"minecraft:lantern[hanging=false]\",\"l2\":\"minecraft:lantern[hanging=false]\",\"l3\":\"minecraft:lantern[hanging=false]\",\"l4\":\"minecraft:lantern[hanging=false]\",\"l5\":\"minecraft:air\",\"l6\":\"minecraft:lantern[hanging=false]\",\"l7\":\"minecraft:lantern[hanging=false]\",\"l8\":\"minecraft:lantern[hanging=false]\",\"l9\":\"minecraft:soul_lantern[hanging=false]\",\"l10\":\"minecraft:air\",\"l11\":\"minecraft:soul_lantern[hanging=false]\",\"l12\":\"minecraft:soul_lantern[hanging=false]\",\"p1\":\"minecraft:air\",\"p2\":\"minecraft:flower_pot\",\"p3\":\"minecraft:air\",\"p4\":\"minecraft:potted_spruce_sapling\",\"p5\":\"minecraft:potted_spruce_sapling\",\"p6\":\"minecraft:flower_pot\",\"p7\":\"minecraft:air\",\"p8\":\"minecraft:potted_spruce_sapling\",\"p9\":\"minecraft:potted_spruce_sapling\",\"p10\":\"minecraft:potted_spruce_sapling\",\"c1\":\"minecraft:red_candle[candles=1,lit=true]\",\"c2\":\"minecraft:red_candle[candles=1,lit=true]\",\"c3\":\"minecraft:red_candle[candles=4,lit=true]\",\"c4\":\"minecraft:red_candle[candles=2,lit=true]\",\"c5\":\"minecraft:red_candle[candles=1,lit=false]\",\"c6\":\"minecraft:red_candle[candles=2,lit=false]\",\"c7\":\"minecraft:red_candle[candles=1,lit=true]\",\"c8\":\"minecraft:air\",\"f1\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:11546150}}},\",\"f2\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:11546150}}},\",\"f3\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:6192150}}},\",\"f4\":\"\",\"f5\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:6192150}}},\",\"f6\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:6192150}}},\",\"f7\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:11546150}}},\",\"f8\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:11546150}}},\",\"i1\":\"{id:\\\"minecraft:lantern\\\",count:1}\",\"n1\":7,\"i2\":\"{id:\\\"minecraft:red_candle\\\",count:1}\",\"n2\":9,\"i3\":\"{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:11546150}}}\",\"n3\":4}"
+        },
+        {
+          "vars": {
+            "l1": "minecraft:soul_lantern[hanging=false]",
+            "l2": "minecraft:soul_lantern[hanging=false]",
+            "l3": "minecraft:soul_lantern[hanging=false]",
+            "l4": "minecraft:air",
+            "l5": "minecraft:lantern[hanging=false]",
+            "l6": "minecraft:lantern[hanging=false]",
+            "l7": "minecraft:lantern[hanging=false]",
+            "l8": "minecraft:air",
+            "l9": "minecraft:lantern[hanging=false]",
+            "l10": "minecraft:soul_lantern[hanging=false]",
+            "l11": "minecraft:lantern[hanging=false]",
+            "l12": "minecraft:air",
+            "p1": "minecraft:potted_spruce_sapling",
+            "p2": "minecraft:flower_pot",
+            "p3": "minecraft:potted_spruce_sapling",
+            "p4": "minecraft:potted_spruce_sapling",
+            "p5": "minecraft:air",
+            "p6": "minecraft:flower_pot",
+            "p7": "minecraft:potted_spruce_sapling",
+            "p8": "minecraft:flower_pot",
+            "p9": "minecraft:potted_spruce_sapling",
+            "p10": "minecraft:potted_spruce_sapling",
+            "c1": "minecraft:red_candle[candles=1,lit=true]",
+            "c2": "minecraft:air",
+            "c3": "minecraft:red_candle[candles=1,lit=false]",
+            "c4": "minecraft:red_candle[candles=4,lit=true]",
+            "c5": "minecraft:red_candle[candles=4,lit=false]",
+            "c6": "minecraft:air",
+            "c7": "minecraft:red_candle[candles=2,lit=true]",
+            "c8": "minecraft:red_candle[candles=4,lit=true]",
+            "f1": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:11546150}}},",
+            "f2": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:16383998}}},",
+            "f3": "",
+            "f4": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:11546150}}},",
+            "f5": "",
+            "f6": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:6192150}}},",
+            "f7": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:11546150}}},",
+            "f8": "",
+            "i1": "{id:\"minecraft:spruce_sapling\",count:1}",
+            "n1": "6",
+            "i2": "{id:\"minecraft:lantern\",count:1}",
+            "n2": "5",
+            "i3": "{id:\"minecraft:red_candle\",count:1}",
+            "n3": "11"
+          },
+          "texts": {
+            "pic1": {
+              "de": "Tannenbäumchen",
+              "en": "little fir"
+            },
+            "pic2": {
+              "de": "Laterne",
+              "en": "lantern"
+            },
+            "pic3": {
+              "de": "Kerze",
+              "en": "candle"
+            }
+          },
+          "setup": "function kwevent:setup/08 {\"l1\":\"minecraft:soul_lantern[hanging=false]\",\"l2\":\"minecraft:soul_lantern[hanging=false]\",\"l3\":\"minecraft:soul_lantern[hanging=false]\",\"l4\":\"minecraft:air\",\"l5\":\"minecraft:lantern[hanging=false]\",\"l6\":\"minecraft:lantern[hanging=false]\",\"l7\":\"minecraft:lantern[hanging=false]\",\"l8\":\"minecraft:air\",\"l9\":\"minecraft:lantern[hanging=false]\",\"l10\":\"minecraft:soul_lantern[hanging=false]\",\"l11\":\"minecraft:lantern[hanging=false]\",\"l12\":\"minecraft:air\",\"p1\":\"minecraft:potted_spruce_sapling\",\"p2\":\"minecraft:flower_pot\",\"p3\":\"minecraft:potted_spruce_sapling\",\"p4\":\"minecraft:potted_spruce_sapling\",\"p5\":\"minecraft:air\",\"p6\":\"minecraft:flower_pot\",\"p7\":\"minecraft:potted_spruce_sapling\",\"p8\":\"minecraft:flower_pot\",\"p9\":\"minecraft:potted_spruce_sapling\",\"p10\":\"minecraft:potted_spruce_sapling\",\"c1\":\"minecraft:red_candle[candles=1,lit=true]\",\"c2\":\"minecraft:air\",\"c3\":\"minecraft:red_candle[candles=1,lit=false]\",\"c4\":\"minecraft:red_candle[candles=4,lit=true]\",\"c5\":\"minecraft:red_candle[candles=4,lit=false]\",\"c6\":\"minecraft:air\",\"c7\":\"minecraft:red_candle[candles=2,lit=true]\",\"c8\":\"minecraft:red_candle[candles=4,lit=true]\",\"f1\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:11546150}}},\",\"f2\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:16383998}}},\",\"f3\":\"\",\"f4\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:11546150}}},\",\"f5\":\"\",\"f6\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:6192150}}},\",\"f7\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:11546150}}},\",\"f8\":\"\",\"i1\":\"{id:\\\"minecraft:spruce_sapling\\\",count:1}\",\"n1\":6,\"i2\":\"{id:\\\"minecraft:lantern\\\",count:1}\",\"n2\":5,\"i3\":\"{id:\\\"minecraft:red_candle\\\",count:1}\",\"n3\":11}"
+        },
+        {
+          "vars": {
+            "l1": "minecraft:lantern[hanging=false]",
+            "l2": "minecraft:soul_lantern[hanging=false]",
+            "l3": "minecraft:air",
+            "l4": "minecraft:soul_lantern[hanging=false]",
+            "l5": "minecraft:lantern[hanging=false]",
+            "l6": "minecraft:lantern[hanging=false]",
+            "l7": "minecraft:air",
+            "l8": "minecraft:air",
+            "l9": "minecraft:soul_lantern[hanging=false]",
+            "l10": "minecraft:air",
+            "l11": "minecraft:soul_lantern[hanging=false]",
+            "l12": "minecraft:soul_lantern[hanging=false]",
+            "p1": "minecraft:potted_spruce_sapling",
+            "p2": "minecraft:potted_spruce_sapling",
+            "p3": "minecraft:potted_spruce_sapling",
+            "p4": "minecraft:potted_spruce_sapling",
+            "p5": "minecraft:potted_spruce_sapling",
+            "p6": "minecraft:potted_spruce_sapling",
+            "p7": "minecraft:flower_pot",
+            "p8": "minecraft:potted_spruce_sapling",
+            "p9": "minecraft:potted_spruce_sapling",
+            "p10": "minecraft:potted_spruce_sapling",
+            "c1": "minecraft:red_candle[candles=3,lit=true]",
+            "c2": "minecraft:air",
+            "c3": "minecraft:red_candle[candles=1,lit=true]",
+            "c4": "minecraft:air",
+            "c5": "minecraft:air",
+            "c6": "minecraft:red_candle[candles=4,lit=false]",
+            "c7": "minecraft:red_candle[candles=2,lit=true]",
+            "c8": "minecraft:red_candle[candles=4,lit=false]",
+            "f1": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:11546150}}},",
+            "f2": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:16383998}}},",
+            "f3": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:11546150}}},",
+            "f4": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:11546150}}},",
+            "f5": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:11546150}}},",
+            "f6": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:11546150}}},",
+            "f7": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:6192150}}},",
+            "f8": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:11546150}}},",
+            "i1": "{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:11546150}}}",
+            "n1": "6",
+            "i2": "{id:\"minecraft:spruce_sapling\",count:1}",
+            "n2": "9",
+            "i3": "{id:\"minecraft:lantern\",count:1}",
+            "n3": "3"
+          },
+          "texts": {
+            "pic1": {
+              "de": "Strumpf",
+              "en": "stocking"
+            },
+            "pic2": {
+              "de": "Tannenbäumchen",
+              "en": "little fir"
+            },
+            "pic3": {
+              "de": "Laterne",
+              "en": "lantern"
+            }
+          },
+          "setup": "function kwevent:setup/08 {\"l1\":\"minecraft:lantern[hanging=false]\",\"l2\":\"minecraft:soul_lantern[hanging=false]\",\"l3\":\"minecraft:air\",\"l4\":\"minecraft:soul_lantern[hanging=false]\",\"l5\":\"minecraft:lantern[hanging=false]\",\"l6\":\"minecraft:lantern[hanging=false]\",\"l7\":\"minecraft:air\",\"l8\":\"minecraft:air\",\"l9\":\"minecraft:soul_lantern[hanging=false]\",\"l10\":\"minecraft:air\",\"l11\":\"minecraft:soul_lantern[hanging=false]\",\"l12\":\"minecraft:soul_lantern[hanging=false]\",\"p1\":\"minecraft:potted_spruce_sapling\",\"p2\":\"minecraft:potted_spruce_sapling\",\"p3\":\"minecraft:potted_spruce_sapling\",\"p4\":\"minecraft:potted_spruce_sapling\",\"p5\":\"minecraft:potted_spruce_sapling\",\"p6\":\"minecraft:potted_spruce_sapling\",\"p7\":\"minecraft:flower_pot\",\"p8\":\"minecraft:potted_spruce_sapling\",\"p9\":\"minecraft:potted_spruce_sapling\",\"p10\":\"minecraft:potted_spruce_sapling\",\"c1\":\"minecraft:red_candle[candles=3,lit=true]\",\"c2\":\"minecraft:air\",\"c3\":\"minecraft:red_candle[candles=1,lit=true]\",\"c4\":\"minecraft:air\",\"c5\":\"minecraft:air\",\"c6\":\"minecraft:red_candle[candles=4,lit=false]\",\"c7\":\"minecraft:red_candle[candles=2,lit=true]\",\"c8\":\"minecraft:red_candle[candles=4,lit=false]\",\"f1\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:11546150}}},\",\"f2\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:16383998}}},\",\"f3\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:11546150}}},\",\"f4\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:11546150}}},\",\"f5\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:11546150}}},\",\"f6\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:11546150}}},\",\"f7\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:6192150}}},\",\"f8\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:11546150}}},\",\"i1\":\"{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:11546150}}}\",\"n1\":6,\"i2\":\"{id:\\\"minecraft:spruce_sapling\\\",count:1}\",\"n2\":9,\"i3\":\"{id:\\\"minecraft:lantern\\\",count:1}\",\"n3\":3}"
+        },
+        {
+          "vars": {
+            "l1": "minecraft:lantern[hanging=false]",
+            "l2": "minecraft:air",
+            "l3": "minecraft:lantern[hanging=false]",
+            "l4": "minecraft:air",
+            "l5": "minecraft:lantern[hanging=false]",
+            "l6": "minecraft:lantern[hanging=false]",
+            "l7": "minecraft:soul_lantern[hanging=false]",
+            "l8": "minecraft:lantern[hanging=false]",
+            "l9": "minecraft:lantern[hanging=false]",
+            "l10": "minecraft:soul_lantern[hanging=false]",
+            "l11": "minecraft:air",
+            "l12": "minecraft:air",
+            "p1": "minecraft:flower_pot",
+            "p2": "minecraft:potted_spruce_sapling",
+            "p3": "minecraft:potted_spruce_sapling",
+            "p4": "minecraft:potted_spruce_sapling",
+            "p5": "minecraft:potted_spruce_sapling",
+            "p6": "minecraft:flower_pot",
+            "p7": "minecraft:air",
+            "p8": "minecraft:flower_pot",
+            "p9": "minecraft:flower_pot",
+            "p10": "minecraft:air",
+            "c1": "minecraft:red_candle[candles=4,lit=true]",
+            "c2": "minecraft:air",
+            "c3": "minecraft:red_candle[candles=4,lit=false]",
+            "c4": "minecraft:air",
+            "c5": "minecraft:red_candle[candles=2,lit=true]",
+            "c6": "minecraft:red_candle[candles=4,lit=true]",
+            "c7": "minecraft:red_candle[candles=3,lit=false]",
+            "c8": "minecraft:red_candle[candles=3,lit=true]",
+            "f1": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:16383998}}},",
+            "f2": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:11546150}}},",
+            "f3": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:6192150}}},",
+            "f4": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:6192150}}},",
+            "f5": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:6192150}}},",
+            "f6": "",
+            "f7": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:6192150}}},",
+            "f8": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:11546150}}},",
+            "i1": "{id:\"minecraft:red_candle\",count:1}",
+            "n1": "13",
+            "i2": "{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:11546150}}}",
+            "n2": "2",
+            "i3": "{id:\"minecraft:spruce_sapling\",count:1}",
+            "n3": "4"
+          },
+          "texts": {
+            "pic1": {
+              "de": "Kerze",
+              "en": "candle"
+            },
+            "pic2": {
+              "de": "Strumpf",
+              "en": "stocking"
+            },
+            "pic3": {
+              "de": "Tannenbäumchen",
+              "en": "little fir"
+            }
+          },
+          "setup": "function kwevent:setup/08 {\"l1\":\"minecraft:lantern[hanging=false]\",\"l2\":\"minecraft:air\",\"l3\":\"minecraft:lantern[hanging=false]\",\"l4\":\"minecraft:air\",\"l5\":\"minecraft:lantern[hanging=false]\",\"l6\":\"minecraft:lantern[hanging=false]\",\"l7\":\"minecraft:soul_lantern[hanging=false]\",\"l8\":\"minecraft:lantern[hanging=false]\",\"l9\":\"minecraft:lantern[hanging=false]\",\"l10\":\"minecraft:soul_lantern[hanging=false]\",\"l11\":\"minecraft:air\",\"l12\":\"minecraft:air\",\"p1\":\"minecraft:flower_pot\",\"p2\":\"minecraft:potted_spruce_sapling\",\"p3\":\"minecraft:potted_spruce_sapling\",\"p4\":\"minecraft:potted_spruce_sapling\",\"p5\":\"minecraft:potted_spruce_sapling\",\"p6\":\"minecraft:flower_pot\",\"p7\":\"minecraft:air\",\"p8\":\"minecraft:flower_pot\",\"p9\":\"minecraft:flower_pot\",\"p10\":\"minecraft:air\",\"c1\":\"minecraft:red_candle[candles=4,lit=true]\",\"c2\":\"minecraft:air\",\"c3\":\"minecraft:red_candle[candles=4,lit=false]\",\"c4\":\"minecraft:air\",\"c5\":\"minecraft:red_candle[candles=2,lit=true]\",\"c6\":\"minecraft:red_candle[candles=4,lit=true]\",\"c7\":\"minecraft:red_candle[candles=3,lit=false]\",\"c8\":\"minecraft:red_candle[candles=3,lit=true]\",\"f1\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:16383998}}},\",\"f2\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:11546150}}},\",\"f3\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:6192150}}},\",\"f4\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:6192150}}},\",\"f5\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:6192150}}},\",\"f6\":\"\",\"f7\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:6192150}}},\",\"f8\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:11546150}}},\",\"i1\":\"{id:\\\"minecraft:red_candle\\\",count:1}\",\"n1\":13,\"i2\":\"{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:11546150}}}\",\"n2\":2,\"i3\":\"{id:\\\"minecraft:spruce_sapling\\\",count:1}\",\"n3\":4}"
+        },
+        {
+          "vars": {
+            "l1": "minecraft:lantern[hanging=false]",
+            "l2": "minecraft:lantern[hanging=false]",
+            "l3": "minecraft:lantern[hanging=false]",
+            "l4": "minecraft:lantern[hanging=false]",
+            "l5": "minecraft:lantern[hanging=false]",
+            "l6": "minecraft:lantern[hanging=false]",
+            "l7": "minecraft:lantern[hanging=false]",
+            "l8": "minecraft:lantern[hanging=false]",
+            "l9": "minecraft:lantern[hanging=false]",
+            "l10": "minecraft:lantern[hanging=false]",
+            "l11": "minecraft:soul_lantern[hanging=false]",
+            "l12": "minecraft:soul_lantern[hanging=false]",
+            "p1": "minecraft:air",
+            "p2": "minecraft:potted_spruce_sapling",
+            "p3": "minecraft:potted_spruce_sapling",
+            "p4": "minecraft:potted_spruce_sapling",
+            "p5": "minecraft:air",
+            "p6": "minecraft:flower_pot",
+            "p7": "minecraft:potted_spruce_sapling",
+            "p8": "minecraft:flower_pot",
+            "p9": "minecraft:potted_spruce_sapling",
+            "p10": "minecraft:flower_pot",
+            "c1": "minecraft:red_candle[candles=4,lit=true]",
+            "c2": "minecraft:red_candle[candles=1,lit=false]",
+            "c3": "minecraft:red_candle[candles=3,lit=true]",
+            "c4": "minecraft:red_candle[candles=1,lit=true]",
+            "c5": "minecraft:air",
+            "c6": "minecraft:air",
+            "c7": "minecraft:air",
+            "c8": "minecraft:red_candle[candles=3,lit=false]",
+            "f1": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:11546150}}},",
+            "f2": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:11546150}}},",
+            "f3": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:11546150}}},",
+            "f4": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:11546150}}},",
+            "f5": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:11546150}}},",
+            "f6": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:6192150}}},",
+            "f7": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:11546150}}},",
+            "f8": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:11546150}}},",
+            "i1": "{id:\"minecraft:lantern\",count:1}",
+            "n1": "10",
+            "i2": "{id:\"minecraft:spruce_sapling\",count:1}",
+            "n2": "5",
+            "i3": "{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:11546150}}}",
+            "n3": "7"
+          },
+          "texts": {
+            "pic1": {
+              "de": "Laterne",
+              "en": "lantern"
+            },
+            "pic2": {
+              "de": "Tannenbäumchen",
+              "en": "little fir"
+            },
+            "pic3": {
+              "de": "Strumpf",
+              "en": "stocking"
+            }
+          },
+          "setup": "function kwevent:setup/08 {\"l1\":\"minecraft:lantern[hanging=false]\",\"l2\":\"minecraft:lantern[hanging=false]\",\"l3\":\"minecraft:lantern[hanging=false]\",\"l4\":\"minecraft:lantern[hanging=false]\",\"l5\":\"minecraft:lantern[hanging=false]\",\"l6\":\"minecraft:lantern[hanging=false]\",\"l7\":\"minecraft:lantern[hanging=false]\",\"l8\":\"minecraft:lantern[hanging=false]\",\"l9\":\"minecraft:lantern[hanging=false]\",\"l10\":\"minecraft:lantern[hanging=false]\",\"l11\":\"minecraft:soul_lantern[hanging=false]\",\"l12\":\"minecraft:soul_lantern[hanging=false]\",\"p1\":\"minecraft:air\",\"p2\":\"minecraft:potted_spruce_sapling\",\"p3\":\"minecraft:potted_spruce_sapling\",\"p4\":\"minecraft:potted_spruce_sapling\",\"p5\":\"minecraft:air\",\"p6\":\"minecraft:flower_pot\",\"p7\":\"minecraft:potted_spruce_sapling\",\"p8\":\"minecraft:flower_pot\",\"p9\":\"minecraft:potted_spruce_sapling\",\"p10\":\"minecraft:flower_pot\",\"c1\":\"minecraft:red_candle[candles=4,lit=true]\",\"c2\":\"minecraft:red_candle[candles=1,lit=false]\",\"c3\":\"minecraft:red_candle[candles=3,lit=true]\",\"c4\":\"minecraft:red_candle[candles=1,lit=true]\",\"c5\":\"minecraft:air\",\"c6\":\"minecraft:air\",\"c7\":\"minecraft:air\",\"c8\":\"minecraft:red_candle[candles=3,lit=false]\",\"f1\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:11546150}}},\",\"f2\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:11546150}}},\",\"f3\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:11546150}}},\",\"f4\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:11546150}}},\",\"f5\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:11546150}}},\",\"f6\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:6192150}}},\",\"f7\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:11546150}}},\",\"f8\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:11546150}}},\",\"i1\":\"{id:\\\"minecraft:lantern\\\",count:1}\",\"n1\":10,\"i2\":\"{id:\\\"minecraft:spruce_sapling\\\",count:1}\",\"n2\":5,\"i3\":\"{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:11546150}}}\",\"n3\":7}"
+        },
+        {
+          "vars": {
+            "l1": "minecraft:soul_lantern[hanging=false]",
+            "l2": "minecraft:soul_lantern[hanging=false]",
+            "l3": "minecraft:air",
+            "l4": "minecraft:lantern[hanging=false]",
+            "l5": "minecraft:lantern[hanging=false]",
+            "l6": "minecraft:lantern[hanging=false]",
+            "l7": "minecraft:lantern[hanging=false]",
+            "l8": "minecraft:lantern[hanging=false]",
+            "l9": "minecraft:lantern[hanging=false]",
+            "l10": "minecraft:lantern[hanging=false]",
+            "l11": "minecraft:lantern[hanging=false]",
+            "l12": "minecraft:soul_lantern[hanging=false]",
+            "p1": "minecraft:potted_spruce_sapling",
+            "p2": "minecraft:air",
+            "p3": "minecraft:potted_spruce_sapling",
+            "p4": "minecraft:flower_pot",
+            "p5": "minecraft:potted_spruce_sapling",
+            "p6": "minecraft:potted_spruce_sapling",
+            "p7": "minecraft:potted_spruce_sapling",
+            "p8": "minecraft:potted_spruce_sapling",
+            "p9": "minecraft:potted_spruce_sapling",
+            "p10": "minecraft:flower_pot",
+            "c1": "minecraft:red_candle[candles=3,lit=true]",
+            "c2": "minecraft:red_candle[candles=1,lit=false]",
+            "c3": "minecraft:red_candle[candles=1,lit=true]",
+            "c4": "minecraft:red_candle[candles=2,lit=false]",
+            "c5": "minecraft:air",
+            "c6": "minecraft:air",
+            "c7": "minecraft:red_candle[candles=1,lit=true]",
+            "c8": "minecraft:air",
+            "f1": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:16383998}}},",
+            "f2": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:11546150}}},",
+            "f3": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:11546150}}},",
+            "f4": "",
+            "f5": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:11546150}}},",
+            "f6": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:11546150}}},",
+            "f7": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:11546150}}},",
+            "f8": "Item:{id:\"minecraft:leather_boots\",count:1,components:{\"minecraft:dyed_color\":{rgb:6192150}}},",
+            "i1": "{id:\"minecraft:red_candle\",count:1}",
+            "n1": "5",
+            "i2": "{id:\"minecraft:lantern\",count:1}",
+            "n2": "8",
+            "i3": "{id:\"minecraft:spruce_sapling\",count:1}",
+            "n3": "7"
+          },
+          "texts": {
+            "pic1": {
+              "de": "Kerze",
+              "en": "candle"
+            },
+            "pic2": {
+              "de": "Laterne",
+              "en": "lantern"
+            },
+            "pic3": {
+              "de": "Tannenbäumchen",
+              "en": "little fir"
+            }
+          },
+          "setup": "function kwevent:setup/08 {\"l1\":\"minecraft:soul_lantern[hanging=false]\",\"l2\":\"minecraft:soul_lantern[hanging=false]\",\"l3\":\"minecraft:air\",\"l4\":\"minecraft:lantern[hanging=false]\",\"l5\":\"minecraft:lantern[hanging=false]\",\"l6\":\"minecraft:lantern[hanging=false]\",\"l7\":\"minecraft:lantern[hanging=false]\",\"l8\":\"minecraft:lantern[hanging=false]\",\"l9\":\"minecraft:lantern[hanging=false]\",\"l10\":\"minecraft:lantern[hanging=false]\",\"l11\":\"minecraft:lantern[hanging=false]\",\"l12\":\"minecraft:soul_lantern[hanging=false]\",\"p1\":\"minecraft:potted_spruce_sapling\",\"p2\":\"minecraft:air\",\"p3\":\"minecraft:potted_spruce_sapling\",\"p4\":\"minecraft:flower_pot\",\"p5\":\"minecraft:potted_spruce_sapling\",\"p6\":\"minecraft:potted_spruce_sapling\",\"p7\":\"minecraft:potted_spruce_sapling\",\"p8\":\"minecraft:potted_spruce_sapling\",\"p9\":\"minecraft:potted_spruce_sapling\",\"p10\":\"minecraft:flower_pot\",\"c1\":\"minecraft:red_candle[candles=3,lit=true]\",\"c2\":\"minecraft:red_candle[candles=1,lit=false]\",\"c3\":\"minecraft:red_candle[candles=1,lit=true]\",\"c4\":\"minecraft:red_candle[candles=2,lit=false]\",\"c5\":\"minecraft:air\",\"c6\":\"minecraft:air\",\"c7\":\"minecraft:red_candle[candles=1,lit=true]\",\"c8\":\"minecraft:air\",\"f1\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:16383998}}},\",\"f2\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:11546150}}},\",\"f3\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:11546150}}},\",\"f4\":\"\",\"f5\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:11546150}}},\",\"f6\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:11546150}}},\",\"f7\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:11546150}}},\",\"f8\":\"Item:{id:\\\"minecraft:leather_boots\\\",count:1,components:{\\\"minecraft:dyed_color\\\":{rgb:6192150}}},\",\"i1\":\"{id:\\\"minecraft:red_candle\\\",count:1}\",\"n1\":5,\"i2\":\"{id:\\\"minecraft:lantern\\\",count:1}\",\"n2\":8,\"i3\":\"{id:\\\"minecraft:spruce_sapling\\\",count:1}\",\"n3\":7}"
+        }
+      ],
+      "reset": "function kwevent:reset/08",
+      "on_solve": [
+        "function kwevent:solve/08"
+      ]
+    }
+  ]
+}

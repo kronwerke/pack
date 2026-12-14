@@ -1,0 +1,334 @@
+{
+  "enabled": false,
+  "draft": "17_moehrendieb",
+  "name": {
+    "de": "Wer hat die Möhre geklaut?",
+    "en": "Who stole the carrot?"
+  },
+  "family": "talk",
+  "difficulty": 2,
+  "minutes": 5,
+  "build": "kwevent:build/17",
+  "origin": {
+    "dim": "kronwerke:testworld",
+    "x": 500.0,
+    "y": 70.0,
+    "z": 450.0
+  },
+  "pos": {
+    "dim": "kronwerke:testworld",
+    "x": 516.0,
+    "y": 71.0,
+    "z": 466.0
+  },
+  "box": 16.0,
+  "car": {
+    "dim": "kronwerke:testworld",
+    "x": 516.0,
+    "y": 70.0,
+    "z": 485.0,
+    "facing": "east"
+  },
+  "spawns": {
+    "A": [
+      12.5,
+      1.0,
+      29.5,
+      180.0
+    ],
+    "B": [
+      20.5,
+      1.0,
+      29.5,
+      180.0
+    ],
+    "C": [
+      11.5,
+      1.0,
+      29.5,
+      180.0
+    ]
+  },
+  "take_back": [],
+  "riddles": [
+    {
+      "type": "answer",
+      "answers": [
+        "{culprit}",
+        "nummer{culprit}",
+        "nr{culprit}",
+        "number{culprit}"
+      ],
+      "hold": 0,
+      "pieces": [
+        {
+          "de": "Skandal im Dorf: Jemand hat dem Schneemann die Möhrennase geklaut! Zehn Verdächtige stehen in der Reihe. Deine Zeugin, Frau Holle, sagt: \"{zeugeA}\" Dein Partner hat einen zweiten Zeugen. Tippt die Nummer des Diebs ein.",
+          "en": "Scandal in the village: someone stole the snowman's carrot nose! Ten suspects stand in the lineup. Your witness, Mother Frost, says: \"{zeugeA}\" Your partner has a second witness. Type the number of the thief."
+        },
+        {
+          "de": "Skandal im Dorf: Jemand hat dem Schneemann die Möhrennase geklaut! Zehn Verdächtige stehen in der Reihe. Dein Zeuge, der alte Rabe, sagt: \"{zeugeB}\" Dein Partner hat eine zweite Zeugin. Tippt die Nummer des Diebs ein.",
+          "en": "Scandal in the village: someone stole the snowman's carrot nose! Ten suspects stand in the lineup. Your witness, the old raven, says: \"{zeugeB}\" Your partner has a second witness. Type the number of the thief."
+        },
+        {
+          "de": "Du bist der Kommissar. Hör dir beide Zeugen an und streich laut, wer es nicht gewesen sein kann.",
+          "en": "You are the inspector. Listen to both witnesses and say out loud who cannot have done it."
+        }
+      ],
+      "hints": [
+        {
+          "de": "Jeder Zeuge passt auf mehrere. Lest euch die Aussagen vor und streicht gemeinsam.",
+          "en": "Each witness fits several. Read the statements to each other and cross out together."
+        },
+        {
+          "de": "Achtet auf Schal, leuchtenden Kopf und Hut. Am Ende bleibt genau einer übrig.",
+          "en": "Look at scarf, glowing head and hat. In the end exactly one is left."
+        }
+      ],
+      "solution": {
+        "de": "Der Dieb ist Nummer {culprit}.",
+        "en": "The thief is number {culprit}."
+      },
+      "variants": [
+        {
+          "vars": {
+            "s1": "minecraft:green_wool",
+            "h1": "minecraft:jack_o_lantern[facing=east]",
+            "t1": "minecraft:black_carpet",
+            "s2": "minecraft:green_wool",
+            "h2": "minecraft:carved_pumpkin[facing=east]",
+            "t2": "minecraft:black_carpet",
+            "s3": "minecraft:red_wool",
+            "h3": "minecraft:jack_o_lantern[facing=east]",
+            "t3": "minecraft:air",
+            "s4": "minecraft:red_wool",
+            "h4": "minecraft:jack_o_lantern[facing=east]",
+            "t4": "minecraft:red_carpet",
+            "s5": "minecraft:blue_wool",
+            "h5": "minecraft:jack_o_lantern[facing=east]",
+            "t5": "minecraft:air",
+            "s6": "minecraft:snow_block",
+            "h6": "minecraft:jack_o_lantern[facing=east]",
+            "t6": "minecraft:red_carpet",
+            "s7": "minecraft:green_wool",
+            "h7": "minecraft:jack_o_lantern[facing=east]",
+            "t7": "minecraft:red_carpet",
+            "s8": "minecraft:red_wool",
+            "h8": "minecraft:carved_pumpkin[facing=east]",
+            "t8": "minecraft:red_carpet",
+            "s9": "minecraft:snow_block",
+            "h9": "minecraft:jack_o_lantern[facing=east]",
+            "t9": "minecraft:air",
+            "s10": "minecraft:green_wool",
+            "h10": "minecraft:carved_pumpkin[facing=east]",
+            "t10": "minecraft:red_carpet",
+            "culprit": "1"
+          },
+          "texts": {
+            "zeugeA": {
+              "de": "Er hatte einen grünen Schal.",
+              "en": "He had a green scarf."
+            },
+            "zeugeB": {
+              "de": "Sein Kopf hat geleuchtet, und eine rote Mütze trug er nicht.",
+              "en": "His head was glowing, and he did not wear a red cap."
+            },
+            "culprit": "1"
+          },
+          "setup": "function kwevent:setup/17 {\"s1\":\"minecraft:green_wool\",\"h1\":\"minecraft:jack_o_lantern[facing=east]\",\"t1\":\"minecraft:black_carpet\",\"s2\":\"minecraft:green_wool\",\"h2\":\"minecraft:carved_pumpkin[facing=east]\",\"t2\":\"minecraft:black_carpet\",\"s3\":\"minecraft:red_wool\",\"h3\":\"minecraft:jack_o_lantern[facing=east]\",\"t3\":\"minecraft:air\",\"s4\":\"minecraft:red_wool\",\"h4\":\"minecraft:jack_o_lantern[facing=east]\",\"t4\":\"minecraft:red_carpet\",\"s5\":\"minecraft:blue_wool\",\"h5\":\"minecraft:jack_o_lantern[facing=east]\",\"t5\":\"minecraft:air\",\"s6\":\"minecraft:snow_block\",\"h6\":\"minecraft:jack_o_lantern[facing=east]\",\"t6\":\"minecraft:red_carpet\",\"s7\":\"minecraft:green_wool\",\"h7\":\"minecraft:jack_o_lantern[facing=east]\",\"t7\":\"minecraft:red_carpet\",\"s8\":\"minecraft:red_wool\",\"h8\":\"minecraft:carved_pumpkin[facing=east]\",\"t8\":\"minecraft:red_carpet\",\"s9\":\"minecraft:snow_block\",\"h9\":\"minecraft:jack_o_lantern[facing=east]\",\"t9\":\"minecraft:air\",\"s10\":\"minecraft:green_wool\",\"h10\":\"minecraft:carved_pumpkin[facing=east]\",\"t10\":\"minecraft:red_carpet\",\"culprit\":1}"
+        },
+        {
+          "vars": {
+            "s1": "minecraft:green_wool",
+            "h1": "minecraft:jack_o_lantern[facing=east]",
+            "t1": "minecraft:red_carpet",
+            "s2": "minecraft:green_wool",
+            "h2": "minecraft:carved_pumpkin[facing=east]",
+            "t2": "minecraft:air",
+            "s3": "minecraft:green_wool",
+            "h3": "minecraft:jack_o_lantern[facing=east]",
+            "t3": "minecraft:air",
+            "s4": "minecraft:blue_wool",
+            "h4": "minecraft:jack_o_lantern[facing=east]",
+            "t4": "minecraft:red_carpet",
+            "s5": "minecraft:red_wool",
+            "h5": "minecraft:jack_o_lantern[facing=east]",
+            "t5": "minecraft:black_carpet",
+            "s6": "minecraft:snow_block",
+            "h6": "minecraft:carved_pumpkin[facing=east]",
+            "t6": "minecraft:red_carpet",
+            "s7": "minecraft:snow_block",
+            "h7": "minecraft:carved_pumpkin[facing=east]",
+            "t7": "minecraft:black_carpet",
+            "s8": "minecraft:red_wool",
+            "h8": "minecraft:jack_o_lantern[facing=east]",
+            "t8": "minecraft:air",
+            "s9": "minecraft:snow_block",
+            "h9": "minecraft:jack_o_lantern[facing=east]",
+            "t9": "minecraft:red_carpet",
+            "s10": "minecraft:red_wool",
+            "h10": "minecraft:carved_pumpkin[facing=east]",
+            "t10": "minecraft:black_carpet",
+            "culprit": "8"
+          },
+          "texts": {
+            "zeugeA": {
+              "de": "Sein Kopf hat geleuchtet, einen schwarzen Hut hatte er nicht.",
+              "en": "His head was glowing, he had no black hat."
+            },
+            "zeugeB": {
+              "de": "Er hatte einen roten Schal.",
+              "en": "He had a red scarf."
+            },
+            "culprit": "8"
+          },
+          "setup": "function kwevent:setup/17 {\"s1\":\"minecraft:green_wool\",\"h1\":\"minecraft:jack_o_lantern[facing=east]\",\"t1\":\"minecraft:red_carpet\",\"s2\":\"minecraft:green_wool\",\"h2\":\"minecraft:carved_pumpkin[facing=east]\",\"t2\":\"minecraft:air\",\"s3\":\"minecraft:green_wool\",\"h3\":\"minecraft:jack_o_lantern[facing=east]\",\"t3\":\"minecraft:air\",\"s4\":\"minecraft:blue_wool\",\"h4\":\"minecraft:jack_o_lantern[facing=east]\",\"t4\":\"minecraft:red_carpet\",\"s5\":\"minecraft:red_wool\",\"h5\":\"minecraft:jack_o_lantern[facing=east]\",\"t5\":\"minecraft:black_carpet\",\"s6\":\"minecraft:snow_block\",\"h6\":\"minecraft:carved_pumpkin[facing=east]\",\"t6\":\"minecraft:red_carpet\",\"s7\":\"minecraft:snow_block\",\"h7\":\"minecraft:carved_pumpkin[facing=east]\",\"t7\":\"minecraft:black_carpet\",\"s8\":\"minecraft:red_wool\",\"h8\":\"minecraft:jack_o_lantern[facing=east]\",\"t8\":\"minecraft:air\",\"s9\":\"minecraft:snow_block\",\"h9\":\"minecraft:jack_o_lantern[facing=east]\",\"t9\":\"minecraft:red_carpet\",\"s10\":\"minecraft:red_wool\",\"h10\":\"minecraft:carved_pumpkin[facing=east]\",\"t10\":\"minecraft:black_carpet\",\"culprit\":8}"
+        },
+        {
+          "vars": {
+            "s1": "minecraft:snow_block",
+            "h1": "minecraft:jack_o_lantern[facing=east]",
+            "t1": "minecraft:black_carpet",
+            "s2": "minecraft:red_wool",
+            "h2": "minecraft:jack_o_lantern[facing=east]",
+            "t2": "minecraft:red_carpet",
+            "s3": "minecraft:snow_block",
+            "h3": "minecraft:jack_o_lantern[facing=east]",
+            "t3": "minecraft:air",
+            "s4": "minecraft:snow_block",
+            "h4": "minecraft:carved_pumpkin[facing=east]",
+            "t4": "minecraft:black_carpet",
+            "s5": "minecraft:red_wool",
+            "h5": "minecraft:carved_pumpkin[facing=east]",
+            "t5": "minecraft:red_carpet",
+            "s6": "minecraft:red_wool",
+            "h6": "minecraft:carved_pumpkin[facing=east]",
+            "t6": "minecraft:black_carpet",
+            "s7": "minecraft:snow_block",
+            "h7": "minecraft:carved_pumpkin[facing=east]",
+            "t7": "minecraft:red_carpet",
+            "s8": "minecraft:blue_wool",
+            "h8": "minecraft:carved_pumpkin[facing=east]",
+            "t8": "minecraft:red_carpet",
+            "s9": "minecraft:blue_wool",
+            "h9": "minecraft:jack_o_lantern[facing=east]",
+            "t9": "minecraft:red_carpet",
+            "s10": "minecraft:blue_wool",
+            "h10": "minecraft:jack_o_lantern[facing=east]",
+            "t10": "minecraft:air",
+            "culprit": "7"
+          },
+          "texts": {
+            "zeugeA": {
+              "de": "Er trug eine rote Mütze.",
+              "en": "He wore a red cap."
+            },
+            "zeugeB": {
+              "de": "Er hatte keinen Schal.",
+              "en": "He had no scarf."
+            },
+            "culprit": "7"
+          },
+          "setup": "function kwevent:setup/17 {\"s1\":\"minecraft:snow_block\",\"h1\":\"minecraft:jack_o_lantern[facing=east]\",\"t1\":\"minecraft:black_carpet\",\"s2\":\"minecraft:red_wool\",\"h2\":\"minecraft:jack_o_lantern[facing=east]\",\"t2\":\"minecraft:red_carpet\",\"s3\":\"minecraft:snow_block\",\"h3\":\"minecraft:jack_o_lantern[facing=east]\",\"t3\":\"minecraft:air\",\"s4\":\"minecraft:snow_block\",\"h4\":\"minecraft:carved_pumpkin[facing=east]\",\"t4\":\"minecraft:black_carpet\",\"s5\":\"minecraft:red_wool\",\"h5\":\"minecraft:carved_pumpkin[facing=east]\",\"t5\":\"minecraft:red_carpet\",\"s6\":\"minecraft:red_wool\",\"h6\":\"minecraft:carved_pumpkin[facing=east]\",\"t6\":\"minecraft:black_carpet\",\"s7\":\"minecraft:snow_block\",\"h7\":\"minecraft:carved_pumpkin[facing=east]\",\"t7\":\"minecraft:red_carpet\",\"s8\":\"minecraft:blue_wool\",\"h8\":\"minecraft:carved_pumpkin[facing=east]\",\"t8\":\"minecraft:red_carpet\",\"s9\":\"minecraft:blue_wool\",\"h9\":\"minecraft:jack_o_lantern[facing=east]\",\"t9\":\"minecraft:red_carpet\",\"s10\":\"minecraft:blue_wool\",\"h10\":\"minecraft:jack_o_lantern[facing=east]\",\"t10\":\"minecraft:air\",\"culprit\":7}"
+        },
+        {
+          "vars": {
+            "s1": "minecraft:red_wool",
+            "h1": "minecraft:carved_pumpkin[facing=east]",
+            "t1": "minecraft:air",
+            "s2": "minecraft:green_wool",
+            "h2": "minecraft:carved_pumpkin[facing=east]",
+            "t2": "minecraft:air",
+            "s3": "minecraft:blue_wool",
+            "h3": "minecraft:carved_pumpkin[facing=east]",
+            "t3": "minecraft:red_carpet",
+            "s4": "minecraft:red_wool",
+            "h4": "minecraft:carved_pumpkin[facing=east]",
+            "t4": "minecraft:red_carpet",
+            "s5": "minecraft:red_wool",
+            "h5": "minecraft:carved_pumpkin[facing=east]",
+            "t5": "minecraft:black_carpet",
+            "s6": "minecraft:green_wool",
+            "h6": "minecraft:jack_o_lantern[facing=east]",
+            "t6": "minecraft:red_carpet",
+            "s7": "minecraft:snow_block",
+            "h7": "minecraft:carved_pumpkin[facing=east]",
+            "t7": "minecraft:black_carpet",
+            "s8": "minecraft:blue_wool",
+            "h8": "minecraft:jack_o_lantern[facing=east]",
+            "t8": "minecraft:red_carpet",
+            "s9": "minecraft:blue_wool",
+            "h9": "minecraft:carved_pumpkin[facing=east]",
+            "t9": "minecraft:air",
+            "s10": "minecraft:blue_wool",
+            "h10": "minecraft:jack_o_lantern[facing=east]",
+            "t10": "minecraft:black_carpet",
+            "culprit": "3"
+          },
+          "texts": {
+            "zeugeA": {
+              "de": "Sein Kopf war dunkel, und er hatte etwas auf dem Kopf.",
+              "en": "His head was dark, and he had something on his head."
+            },
+            "zeugeB": {
+              "de": "Er trug einen Schal, aber keinen roten.",
+              "en": "He wore a scarf, but not a red one."
+            },
+            "culprit": "3"
+          },
+          "setup": "function kwevent:setup/17 {\"s1\":\"minecraft:red_wool\",\"h1\":\"minecraft:carved_pumpkin[facing=east]\",\"t1\":\"minecraft:air\",\"s2\":\"minecraft:green_wool\",\"h2\":\"minecraft:carved_pumpkin[facing=east]\",\"t2\":\"minecraft:air\",\"s3\":\"minecraft:blue_wool\",\"h3\":\"minecraft:carved_pumpkin[facing=east]\",\"t3\":\"minecraft:red_carpet\",\"s4\":\"minecraft:red_wool\",\"h4\":\"minecraft:carved_pumpkin[facing=east]\",\"t4\":\"minecraft:red_carpet\",\"s5\":\"minecraft:red_wool\",\"h5\":\"minecraft:carved_pumpkin[facing=east]\",\"t5\":\"minecraft:black_carpet\",\"s6\":\"minecraft:green_wool\",\"h6\":\"minecraft:jack_o_lantern[facing=east]\",\"t6\":\"minecraft:red_carpet\",\"s7\":\"minecraft:snow_block\",\"h7\":\"minecraft:carved_pumpkin[facing=east]\",\"t7\":\"minecraft:black_carpet\",\"s8\":\"minecraft:blue_wool\",\"h8\":\"minecraft:jack_o_lantern[facing=east]\",\"t8\":\"minecraft:red_carpet\",\"s9\":\"minecraft:blue_wool\",\"h9\":\"minecraft:carved_pumpkin[facing=east]\",\"t9\":\"minecraft:air\",\"s10\":\"minecraft:blue_wool\",\"h10\":\"minecraft:jack_o_lantern[facing=east]\",\"t10\":\"minecraft:black_carpet\",\"culprit\":3}"
+        },
+        {
+          "vars": {
+            "s1": "minecraft:blue_wool",
+            "h1": "minecraft:carved_pumpkin[facing=east]",
+            "t1": "minecraft:black_carpet",
+            "s2": "minecraft:snow_block",
+            "h2": "minecraft:carved_pumpkin[facing=east]",
+            "t2": "minecraft:black_carpet",
+            "s3": "minecraft:red_wool",
+            "h3": "minecraft:carved_pumpkin[facing=east]",
+            "t3": "minecraft:red_carpet",
+            "s4": "minecraft:snow_block",
+            "h4": "minecraft:jack_o_lantern[facing=east]",
+            "t4": "minecraft:red_carpet",
+            "s5": "minecraft:green_wool",
+            "h5": "minecraft:carved_pumpkin[facing=east]",
+            "t5": "minecraft:air",
+            "s6": "minecraft:red_wool",
+            "h6": "minecraft:jack_o_lantern[facing=east]",
+            "t6": "minecraft:black_carpet",
+            "s7": "minecraft:red_wool",
+            "h7": "minecraft:carved_pumpkin[facing=east]",
+            "t7": "minecraft:black_carpet",
+            "s8": "minecraft:blue_wool",
+            "h8": "minecraft:jack_o_lantern[facing=east]",
+            "t8": "minecraft:black_carpet",
+            "s9": "minecraft:red_wool",
+            "h9": "minecraft:jack_o_lantern[facing=east]",
+            "t9": "minecraft:air",
+            "s10": "minecraft:green_wool",
+            "h10": "minecraft:carved_pumpkin[facing=east]",
+            "t10": "minecraft:black_carpet",
+            "culprit": "4"
+          },
+          "texts": {
+            "zeugeA": {
+              "de": "Sein Schal war nicht rot und nicht blau, oder er hatte gar keinen.",
+              "en": "His scarf was not red and not blue, or he had none at all."
+            },
+            "zeugeB": {
+              "de": "Sein Kopf hat geleuchtet, und er hatte etwas auf dem Kopf.",
+              "en": "His head was glowing, and he had something on his head."
+            },
+            "culprit": "4"
+          },
+          "setup": "function kwevent:setup/17 {\"s1\":\"minecraft:blue_wool\",\"h1\":\"minecraft:carved_pumpkin[facing=east]\",\"t1\":\"minecraft:black_carpet\",\"s2\":\"minecraft:snow_block\",\"h2\":\"minecraft:carved_pumpkin[facing=east]\",\"t2\":\"minecraft:black_carpet\",\"s3\":\"minecraft:red_wool\",\"h3\":\"minecraft:carved_pumpkin[facing=east]\",\"t3\":\"minecraft:red_carpet\",\"s4\":\"minecraft:snow_block\",\"h4\":\"minecraft:jack_o_lantern[facing=east]\",\"t4\":\"minecraft:red_carpet\",\"s5\":\"minecraft:green_wool\",\"h5\":\"minecraft:carved_pumpkin[facing=east]\",\"t5\":\"minecraft:air\",\"s6\":\"minecraft:red_wool\",\"h6\":\"minecraft:jack_o_lantern[facing=east]\",\"t6\":\"minecraft:black_carpet\",\"s7\":\"minecraft:red_wool\",\"h7\":\"minecraft:carved_pumpkin[facing=east]\",\"t7\":\"minecraft:black_carpet\",\"s8\":\"minecraft:blue_wool\",\"h8\":\"minecraft:jack_o_lantern[facing=east]\",\"t8\":\"minecraft:black_carpet\",\"s9\":\"minecraft:red_wool\",\"h9\":\"minecraft:jack_o_lantern[facing=east]\",\"t9\":\"minecraft:air\",\"s10\":\"minecraft:green_wool\",\"h10\":\"minecraft:carved_pumpkin[facing=east]\",\"t10\":\"minecraft:black_carpet\",\"culprit\":4}"
+        }
+      ],
+      "reset": "function kwevent:reset/17",
+      "on_solve": [
+        "function kwevent:solve/17"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+# setup 14: macro, call as: execute positioned <origin> run function kwevent:setup/14 {<variant args>}
+function kwevent:reset/14
+# setup 14: the twelve slots on both sides (A at x, B at 31 - x), all levers off
+$setblock ~4 ~2 ~6 $(a1)
+$setblock ~27 ~2 ~6 $(b1)
+$setblock ~6 ~2 ~6 $(a2)
+$setblock ~25 ~2 ~6 $(b2)
+$setblock ~10 ~2 ~6 $(a3)
+$setblock ~21 ~2 ~6 $(b3)
+$setblock ~12 ~2 ~6 $(a4)
+$setblock ~19 ~2 ~6 $(b4)
+$setblock ~5 ~3 ~4 $(a5)
+$setblock ~26 ~3 ~4 $(b5)
+$setblock ~8 ~3 ~11 $(a6)
+$setblock ~23 ~3 ~11 $(b6)
+$setblock ~4 ~1 ~16 $(a7)
+$setblock ~27 ~1 ~16 $(b7)
+$setblock ~6 ~1 ~16 $(a8)
+$setblock ~25 ~1 ~16 $(b8)
+$setblock ~10 ~2 ~16 $(a9)
+$setblock ~21 ~2 ~16 $(b9)
+$setblock ~12 ~2 ~19 $(a10)
+$setblock ~19 ~2 ~19 $(b10)
+$setblock ~6 ~1 ~24 $(a11)
+$setblock ~25 ~1 ~24 $(b11)
+$setblock ~10 ~1 ~24 $(a12)
+$setblock ~21 ~1 ~24 $(b12)
+fill ~30 ~2 ~6 ~30 ~2 ~28 minecraft:lever[face=wall,facing=west,powered=false] replace minecraft:lever

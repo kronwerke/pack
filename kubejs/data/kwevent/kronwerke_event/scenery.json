@@ -1,0 +1,98 @@
+{
+  "strip1": {
+    "kind": "snowy_forest",
+    "min": [
+      0,
+      64,
+      1000
+    ],
+    "size": [
+      160,
+      40,
+      24
+    ],
+    "axis": "x",
+    "train_eye_y": 73,
+    "dim": "kronwerke:testworld"
+  },
+  "strip2": {
+    "kind": "river_valley",
+    "min": [
+      300,
+      64,
+      1000
+    ],
+    "size": [
+      24,
+      38,
+      160
+    ],
+    "axis": "z",
+    "train_eye_y": 75,
+    "dim": "kronwerke:testworld"
+  },
+  "strip3": {
+    "kind": "mountain_ridge",
+    "min": [
+      0,
+      64,
+      1060
+    ],
+    "size": [
+      160,
+      40,
+      24
+    ],
+    "axis": "x",
+    "train_eye_y": 77,
+    "dim": "kronwerke:testworld"
+  },
+  "strip4": {
+    "kind": "village",
+    "min": [
+      360,
+      64,
+      1000
+    ],
+    "size": [
+      24,
+      38,
+      160
+    ],
+    "axis": "z",
+    "train_eye_y": 72,
+    "dim": "kronwerke:testworld"
+  },
+  "strip5": {
+    "kind": "plains_lake",
+    "min": [
+      0,
+      64,
+      1120
+    ],
+    "size": [
+      160,
+      16,
+      24
+    ],
+    "axis": "x",
+    "train_eye_y": 79,
+    "dim": "kronwerke:testworld"
+  },
+  "strip6": {
+    "kind": "colourful_forest",
+    "min": [
+      0,
+      64,
+      1180
+    ],
+    "size": [
+      160,
+      31,
+      24
+    ],
+    "axis": "x",
+    "train_eye_y": 79,
+    "dim": "kronwerke:testworld"
+  }
+}

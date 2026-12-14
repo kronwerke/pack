@@ -1,0 +1,26 @@
+# reset 06: all tubes show --
+data merge block ~19 ~7 ~6 {RawCustomText:'"--"',CustomText:'"--"',CustomTextIndex:0}
+data merge block ~21 ~7 ~6 {RawCustomText:'"--"',CustomText:'"--"',CustomTextIndex:0}
+data merge block ~23 ~7 ~6 {RawCustomText:'"--"',CustomText:'"--"',CustomTextIndex:0}
+data merge block ~26 ~7 ~6 {RawCustomText:'"--"',CustomText:'"--"',CustomTextIndex:0}
+data merge block ~19 ~6 ~6 {RawCustomText:'"--"',CustomText:'"--"',CustomTextIndex:0}
+data merge block ~21 ~6 ~6 {RawCustomText:'"--"',CustomText:'"--"',CustomTextIndex:0}
+data merge block ~23 ~6 ~6 {RawCustomText:'"--"',CustomText:'"--"',CustomTextIndex:0}
+data merge block ~26 ~6 ~6 {RawCustomText:'"--"',CustomText:'"--"',CustomTextIndex:0}
+data merge block ~19 ~5 ~6 {RawCustomText:'"--"',CustomText:'"--"',CustomTextIndex:0}
+data merge block ~21 ~5 ~6 {RawCustomText:'"--"',CustomText:'"--"',CustomTextIndex:0}
+data merge block ~23 ~5 ~6 {RawCustomText:'"--"',CustomText:'"--"',CustomTextIndex:0}
+data merge block ~26 ~5 ~6 {RawCustomText:'"--"',CustomText:'"--"',CustomTextIndex:0}
+data merge block ~19 ~4 ~6 {RawCustomText:'"--"',CustomText:'"--"',CustomTextIndex:0}
+data merge block ~21 ~4 ~6 {RawCustomText:'"--"',CustomText:'"--"',CustomTextIndex:0}
+data merge block ~23 ~4 ~6 {RawCustomText:'"--"',CustomText:'"--"',CustomTextIndex:0}
+data merge block ~26 ~4 ~6 {RawCustomText:'"--"',CustomText:'"--"',CustomTextIndex:0}
+data merge block ~19 ~3 ~6 {RawCustomText:'"--"',CustomText:'"--"',CustomTextIndex:0}
+data merge block ~21 ~3 ~6 {RawCustomText:'"--"',CustomText:'"--"',CustomTextIndex:0}
+data merge block ~23 ~3 ~6 {RawCustomText:'"--"',CustomText:'"--"',CustomTextIndex:0}
+data merge block ~26 ~3 ~6 {RawCustomText:'"--"',CustomText:'"--"',CustomTextIndex:0}
+data merge block ~19 ~2 ~6 {RawCustomText:'"--"',CustomText:'"--"',CustomTextIndex:0}
+data merge block ~21 ~2 ~6 {RawCustomText:'"--"',CustomText:'"--"',CustomTextIndex:0}
+data merge block ~23 ~2 ~6 {RawCustomText:'"--"',CustomText:'"--"',CustomTextIndex:0}
+data merge block ~26 ~2 ~6 {RawCustomText:'"--"',CustomText:'"--"',CustomTextIndex:0}
+fill ~16 ~1 ~31 ~16 ~2 ~31 minecraft:bricks

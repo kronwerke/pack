@@ -1,0 +1,384 @@
+{
+  "enabled": true,
+  "draft": "03_glockenspiel",
+  "name": {
+    "de": "Das schiefe Glockenspiel",
+    "en": "The wonky glockenspiel"
+  },
+  "family": "ear",
+  "difficulty": 3,
+  "minutes": 6,
+  "build": "kwevent:build/03",
+  "origin": {
+    "dim": "kronwerke:testworld",
+    "x": 200.0,
+    "y": 70.0,
+    "z": 150.0
+  },
+  "pos": {
+    "dim": "kronwerke:testworld",
+    "x": 216.0,
+    "y": 71.0,
+    "z": 166.0
+  },
+  "box": 16.0,
+  "car": {
+    "dim": "kronwerke:testworld",
+    "x": 216.0,
+    "y": 70.0,
+    "z": 185.0,
+    "facing": "east"
+  },
+  "spawns": {
+    "A": [
+      12.5,
+      1.0,
+      29.5,
+      180.0
+    ],
+    "B": [
+      20.5,
+      1.0,
+      29.5,
+      180.0
+    ],
+    "C": [
+      11.5,
+      1.0,
+      29.5,
+      180.0
+    ]
+  },
+  "take_back": [],
+  "riddles": [
+    {
+      "type": "answer",
+      "answers": [
+        "{word}"
+      ],
+      "hold": 0,
+      "pieces": [
+        {
+          "de": "Vor dir hängt ein altes Glockenspiel mit acht Tasten, über jeder Taste ein Bild. Dein Partner kann eine Spieluhr aufziehen, die eine kurze Melodie spielt. Finde für jeden Ton der Melodie die Taste, die genau so klingt, und sag deinem Partner die Bilder in der richtigen Reihenfolge.",
+          "en": "In front of you hangs an old glockenspiel with eight keys, a picture above each key. Your partner can wind up a music box that plays a short tune. For every note of the tune, find the key that sounds exactly the same, and tell your partner the pictures in the right order."
+        },
+        {
+          "de": "Neben dir steht eine Spieluhr. Drück den Knopf, dann spielt sie eine kurze Melodie, so oft du willst. Dein Partner hat ein Glockenspiel mit Bildern auf den Tasten. Dein Zettel sagt, welcher Buchstabe zu welchem Bild gehört: {decoder}. Die Töne der Melodie ergeben der Reihe nach ein Wort. Tippt es ein.",
+          "en": "Next to you is a music box. Press the button and it plays a short tune, as often as you like. Your partner has a glockenspiel with pictures on its keys. Your note says which letter belongs to which picture: {decoder}. The notes of the tune, in order, spell a word. Type it in."
+        },
+        {
+          "de": "Du stehst mit am Glockenspiel. Teilt euch die Arbeit: du probierst die unteren vier Tasten, dein Nachbar die oberen vier. Wer den Ton zuerst findet, ruft das Bild.",
+          "en": "You stand at the glockenspiel too. Split the work: you try the lower four keys, your neighbour the upper four. Whoever finds the note first calls out the picture."
+        }
+      ],
+      "hints": [
+        {
+          "de": "Jede Taste ist ein anderes Instrument: Kuhglocke, Glocke, Xylophon, Banjo und mehr. Hört zuerst auf das Instrument, dann auf hoch oder tief.",
+          "en": "Every key is a different instrument: cow bell, bell, xylophone, banjo and more. Listen for the instrument first, then for high or low."
+        },
+        {
+          "de": "Geht Ton für Ton vor. Der erste Ton ist {first_inst}, das ist die Taste mit {first_icon}. Ein Bild darf auch zweimal vorkommen.",
+          "en": "Go note by note. The first note is {first_inst}, that is the key with {first_icon}. A picture may come up twice."
+        }
+      ],
+      "solution": {
+        "de": "Das Wort ist {word}.",
+        "en": "The word is {word}."
+      },
+      "variants": [
+        {
+          "vars": {
+            "word": "FROST",
+            "i1": "banjo",
+            "n1": "10",
+            "b1": "minecraft:hay_block",
+            "m1": "minecraft:air",
+            "i2": "cow_bell",
+            "n2": "12",
+            "b2": "minecraft:soul_sand",
+            "m2": "minecraft:air",
+            "i3": "chime",
+            "n3": "12",
+            "b3": "minecraft:packed_ice",
+            "m3": "minecraft:air",
+            "i4": "pling",
+            "n4": "14",
+            "b4": "minecraft:glowstone",
+            "m4": "minecraft:air",
+            "i5": "didgeridoo",
+            "n5": "4",
+            "b5": "minecraft:pumpkin",
+            "m5": "minecraft:air",
+            "i6": "harp",
+            "n6": "0",
+            "b6": "minecraft:dirt",
+            "m6": "minecraft:white_wool",
+            "i7": "harp",
+            "n7": "0",
+            "b7": "minecraft:dirt",
+            "m7": "minecraft:white_wool"
+          },
+          "texts": {
+            "decoder": {
+              "de": "Schneeball O, Glocke A, Karotte F, Keks E, Stern S, Tannenbäumchen N, Milch R, Kürbis T",
+              "en": "snowball O, bell A, carrot F, cookie E, star S, little fir N, milk R, pumpkin T"
+            },
+            "first_inst": {
+              "de": "das Banjo",
+              "en": "the banjo"
+            },
+            "first_icon": {
+              "de": "der Karotte",
+              "en": "the carrot"
+            }
+          },
+          "setup": "function kwevent:setup/03 {\"word\":\"FROST\",\"i1\":\"banjo\",\"n1\":10,\"b1\":\"minecraft:hay_block\",\"m1\":\"minecraft:air\",\"i2\":\"cow_bell\",\"n2\":12,\"b2\":\"minecraft:soul_sand\",\"m2\":\"minecraft:air\",\"i3\":\"chime\",\"n3\":12,\"b3\":\"minecraft:packed_ice\",\"m3\":\"minecraft:air\",\"i4\":\"pling\",\"n4\":14,\"b4\":\"minecraft:glowstone\",\"m4\":\"minecraft:air\",\"i5\":\"didgeridoo\",\"n5\":4,\"b5\":\"minecraft:pumpkin\",\"m5\":\"minecraft:air\",\"i6\":\"harp\",\"n6\":0,\"b6\":\"minecraft:dirt\",\"m6\":\"minecraft:white_wool\",\"i7\":\"harp\",\"n7\":0,\"b7\":\"minecraft:dirt\",\"m7\":\"minecraft:white_wool\"}"
+        },
+        {
+          "vars": {
+            "word": "WINTER",
+            "i1": "bass",
+            "n1": "8",
+            "b1": "minecraft:oak_planks",
+            "m1": "minecraft:air",
+            "i2": "bell",
+            "n2": "6",
+            "b2": "minecraft:gold_block",
+            "m2": "minecraft:air",
+            "i3": "xylophone",
+            "n3": "18",
+            "b3": "minecraft:bone_block",
+            "m3": "minecraft:air",
+            "i4": "didgeridoo",
+            "n4": "4",
+            "b4": "minecraft:pumpkin",
+            "m4": "minecraft:air",
+            "i5": "chime",
+            "n5": "12",
+            "b5": "minecraft:packed_ice",
+            "m5": "minecraft:air",
+            "i6": "banjo",
+            "n6": "10",
+            "b6": "minecraft:hay_block",
+            "m6": "minecraft:air",
+            "i7": "harp",
+            "n7": "0",
+            "b7": "minecraft:dirt",
+            "m7": "minecraft:white_wool"
+          },
+          "texts": {
+            "decoder": {
+              "de": "Schneeball E, Glocke I, Karotte R, Keks N, Stern O, Tannenbäumchen W, Milch S, Kürbis T",
+              "en": "snowball E, bell I, carrot R, cookie N, star O, little fir W, milk S, pumpkin T"
+            },
+            "first_inst": {
+              "de": "der Bass",
+              "en": "the bass"
+            },
+            "first_icon": {
+              "de": "dem Tannenbäumchen",
+              "en": "the little fir"
+            }
+          },
+          "setup": "function kwevent:setup/03 {\"word\":\"WINTER\",\"i1\":\"bass\",\"n1\":8,\"b1\":\"minecraft:oak_planks\",\"m1\":\"minecraft:air\",\"i2\":\"bell\",\"n2\":6,\"b2\":\"minecraft:gold_block\",\"m2\":\"minecraft:air\",\"i3\":\"xylophone\",\"n3\":18,\"b3\":\"minecraft:bone_block\",\"m3\":\"minecraft:air\",\"i4\":\"didgeridoo\",\"n4\":4,\"b4\":\"minecraft:pumpkin\",\"m4\":\"minecraft:air\",\"i5\":\"chime\",\"n5\":12,\"b5\":\"minecraft:packed_ice\",\"m5\":\"minecraft:air\",\"i6\":\"banjo\",\"n6\":10,\"b6\":\"minecraft:hay_block\",\"m6\":\"minecraft:air\",\"i7\":\"harp\",\"n7\":0,\"b7\":\"minecraft:dirt\",\"m7\":\"minecraft:white_wool\"}"
+        },
+        {
+          "vars": {
+            "word": "SAUNA",
+            "i1": "cow_bell",
+            "n1": "12",
+            "b1": "minecraft:soul_sand",
+            "m1": "minecraft:air",
+            "i2": "pling",
+            "n2": "14",
+            "b2": "minecraft:glowstone",
+            "m2": "minecraft:air",
+            "i3": "bell",
+            "n3": "6",
+            "b3": "minecraft:gold_block",
+            "m3": "minecraft:air",
+            "i4": "xylophone",
+            "n4": "18",
+            "b4": "minecraft:bone_block",
+            "m4": "minecraft:air",
+            "i5": "pling",
+            "n5": "14",
+            "b5": "minecraft:glowstone",
+            "m5": "minecraft:air",
+            "i6": "harp",
+            "n6": "0",
+            "b6": "minecraft:dirt",
+            "m6": "minecraft:white_wool",
+            "i7": "harp",
+            "n7": "0",
+            "b7": "minecraft:dirt",
+            "m7": "minecraft:white_wool"
+          },
+          "texts": {
+            "decoder": {
+              "de": "Schneeball E, Glocke U, Karotte R, Keks N, Stern A, Tannenbäumchen T, Milch S, Kürbis O",
+              "en": "snowball E, bell U, carrot R, cookie N, star A, little fir T, milk S, pumpkin O"
+            },
+            "first_inst": {
+              "de": "die Kuhglocke",
+              "en": "the cow bell"
+            },
+            "first_icon": {
+              "de": "der Milch",
+              "en": "the milk"
+            }
+          },
+          "setup": "function kwevent:setup/03 {\"word\":\"SAUNA\",\"i1\":\"cow_bell\",\"n1\":12,\"b1\":\"minecraft:soul_sand\",\"m1\":\"minecraft:air\",\"i2\":\"pling\",\"n2\":14,\"b2\":\"minecraft:glowstone\",\"m2\":\"minecraft:air\",\"i3\":\"bell\",\"n3\":6,\"b3\":\"minecraft:gold_block\",\"m3\":\"minecraft:air\",\"i4\":\"xylophone\",\"n4\":18,\"b4\":\"minecraft:bone_block\",\"m4\":\"minecraft:air\",\"i5\":\"pling\",\"n5\":14,\"b5\":\"minecraft:glowstone\",\"m5\":\"minecraft:air\",\"i6\":\"harp\",\"n6\":0,\"b6\":\"minecraft:dirt\",\"m6\":\"minecraft:white_wool\",\"i7\":\"harp\",\"n7\":0,\"b7\":\"minecraft:dirt\",\"m7\":\"minecraft:white_wool\"}"
+        },
+        {
+          "vars": {
+            "word": "ADVENT",
+            "i1": "chime",
+            "n1": "12",
+            "b1": "minecraft:packed_ice",
+            "m1": "minecraft:air",
+            "i2": "didgeridoo",
+            "n2": "4",
+            "b2": "minecraft:pumpkin",
+            "m2": "minecraft:air",
+            "i3": "banjo",
+            "n3": "10",
+            "b3": "minecraft:hay_block",
+            "m3": "minecraft:air",
+            "i4": "bass",
+            "n4": "8",
+            "b4": "minecraft:oak_planks",
+            "m4": "minecraft:air",
+            "i5": "bell",
+            "n5": "6",
+            "b5": "minecraft:gold_block",
+            "m5": "minecraft:air",
+            "i6": "xylophone",
+            "n6": "18",
+            "b6": "minecraft:bone_block",
+            "m6": "minecraft:air",
+            "i7": "harp",
+            "n7": "0",
+            "b7": "minecraft:dirt",
+            "m7": "minecraft:white_wool"
+          },
+          "texts": {
+            "decoder": {
+              "de": "Schneeball A, Glocke N, Karotte V, Keks T, Stern I, Tannenbäumchen E, Milch R, Kürbis D",
+              "en": "snowball A, bell N, carrot V, cookie T, star I, little fir E, milk R, pumpkin D"
+            },
+            "first_inst": {
+              "de": "das Glockenspiel",
+              "en": "the chime"
+            },
+            "first_icon": {
+              "de": "dem Schneeball",
+              "en": "the snowball"
+            }
+          },
+          "setup": "function kwevent:setup/03 {\"word\":\"ADVENT\",\"i1\":\"chime\",\"n1\":12,\"b1\":\"minecraft:packed_ice\",\"m1\":\"minecraft:air\",\"i2\":\"didgeridoo\",\"n2\":4,\"b2\":\"minecraft:pumpkin\",\"m2\":\"minecraft:air\",\"i3\":\"banjo\",\"n3\":10,\"b3\":\"minecraft:hay_block\",\"m3\":\"minecraft:air\",\"i4\":\"bass\",\"n4\":8,\"b4\":\"minecraft:oak_planks\",\"m4\":\"minecraft:air\",\"i5\":\"bell\",\"n5\":6,\"b5\":\"minecraft:gold_block\",\"m5\":\"minecraft:air\",\"i6\":\"xylophone\",\"n6\":18,\"b6\":\"minecraft:bone_block\",\"m6\":\"minecraft:air\",\"i7\":\"harp\",\"n7\":0,\"b7\":\"minecraft:dirt\",\"m7\":\"minecraft:white_wool\"}"
+        },
+        {
+          "vars": {
+            "word": "STOLLEN",
+            "i1": "xylophone",
+            "n1": "18",
+            "b1": "minecraft:bone_block",
+            "m1": "minecraft:air",
+            "i2": "pling",
+            "n2": "14",
+            "b2": "minecraft:glowstone",
+            "m2": "minecraft:air",
+            "i3": "cow_bell",
+            "n3": "12",
+            "b3": "minecraft:soul_sand",
+            "m3": "minecraft:air",
+            "i4": "bell",
+            "n4": "6",
+            "b4": "minecraft:gold_block",
+            "m4": "minecraft:air",
+            "i5": "bell",
+            "n5": "6",
+            "b5": "minecraft:gold_block",
+            "m5": "minecraft:air",
+            "i6": "chime",
+            "n6": "12",
+            "b6": "minecraft:packed_ice",
+            "m6": "minecraft:air",
+            "i7": "bass",
+            "n7": "8",
+            "b7": "minecraft:oak_planks",
+            "m7": "minecraft:air"
+          },
+          "texts": {
+            "decoder": {
+              "de": "Schneeball E, Glocke L, Karotte A, Keks S, Stern T, Tannenbäumchen N, Milch O, Kürbis R",
+              "en": "snowball E, bell L, carrot A, cookie S, star T, little fir N, milk O, pumpkin R"
+            },
+            "first_inst": {
+              "de": "das Xylophon",
+              "en": "the xylophone"
+            },
+            "first_icon": {
+              "de": "dem Keks",
+              "en": "the cookie"
+            }
+          },
+          "setup": "function kwevent:setup/03 {\"word\":\"STOLLEN\",\"i1\":\"xylophone\",\"n1\":18,\"b1\":\"minecraft:bone_block\",\"m1\":\"minecraft:air\",\"i2\":\"pling\",\"n2\":14,\"b2\":\"minecraft:glowstone\",\"m2\":\"minecraft:air\",\"i3\":\"cow_bell\",\"n3\":12,\"b3\":\"minecraft:soul_sand\",\"m3\":\"minecraft:air\",\"i4\":\"bell\",\"n4\":6,\"b4\":\"minecraft:gold_block\",\"m4\":\"minecraft:air\",\"i5\":\"bell\",\"n5\":6,\"b5\":\"minecraft:gold_block\",\"m5\":\"minecraft:air\",\"i6\":\"chime\",\"n6\":12,\"b6\":\"minecraft:packed_ice\",\"m6\":\"minecraft:air\",\"i7\":\"bass\",\"n7\":8,\"b7\":\"minecraft:oak_planks\",\"m7\":\"minecraft:air\"}"
+        },
+        {
+          "vars": {
+            "word": "WINTER",
+            "i1": "pling",
+            "n1": "14",
+            "b1": "minecraft:glowstone",
+            "m1": "minecraft:air",
+            "i2": "didgeridoo",
+            "n2": "4",
+            "b2": "minecraft:pumpkin",
+            "m2": "minecraft:air",
+            "i3": "chime",
+            "n3": "12",
+            "b3": "minecraft:packed_ice",
+            "m3": "minecraft:air",
+            "i4": "banjo",
+            "n4": "10",
+            "b4": "minecraft:hay_block",
+            "m4": "minecraft:air",
+            "i5": "cow_bell",
+            "n5": "12",
+            "b5": "minecraft:soul_sand",
+            "m5": "minecraft:air",
+            "i6": "xylophone",
+            "n6": "18",
+            "b6": "minecraft:bone_block",
+            "m6": "minecraft:air",
+            "i7": "harp",
+            "n7": "0",
+            "b7": "minecraft:dirt",
+            "m7": "minecraft:white_wool"
+          },
+          "texts": {
+            "decoder": {
+              "de": "Schneeball N, Glocke S, Karotte T, Keks R, Stern W, Tannenbäumchen A, Milch E, Kürbis I",
+              "en": "snowball N, bell S, carrot T, cookie R, star W, little fir A, milk E, pumpkin I"
+            },
+            "first_inst": {
+              "de": "das Pling",
+              "en": "the pling"
+            },
+            "first_icon": {
+              "de": "dem Stern",
+              "en": "the star"
+            }
+          },
+          "setup": "function kwevent:setup/03 {\"word\":\"WINTER\",\"i1\":\"pling\",\"n1\":14,\"b1\":\"minecraft:glowstone\",\"m1\":\"minecraft:air\",\"i2\":\"didgeridoo\",\"n2\":4,\"b2\":\"minecraft:pumpkin\",\"m2\":\"minecraft:air\",\"i3\":\"chime\",\"n3\":12,\"b3\":\"minecraft:packed_ice\",\"m3\":\"minecraft:air\",\"i4\":\"banjo\",\"n4\":10,\"b4\":\"minecraft:hay_block\",\"m4\":\"minecraft:air\",\"i5\":\"cow_bell\",\"n5\":12,\"b5\":\"minecraft:soul_sand\",\"m5\":\"minecraft:air\",\"i6\":\"xylophone\",\"n6\":18,\"b6\":\"minecraft:bone_block\",\"m6\":\"minecraft:air\",\"i7\":\"harp\",\"n7\":0,\"b7\":\"minecraft:dirt\",\"m7\":\"minecraft:white_wool\"}"
+        }
+      ],
+      "reset": "function kwevent:reset/03",
+      "on_solve": [
+        "function kwevent:solve/03"
+      ]
+    }
+  ]
+}

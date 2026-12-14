@@ -1,0 +1,342 @@
+{
+  "enabled": true,
+  "draft": "13_gletscherspalte",
+  "name": {
+    "de": "Die Gletscherspalte",
+    "en": "The glacier crevasse"
+  },
+  "family": "move",
+  "difficulty": 3,
+  "minutes": 6,
+  "build": "kwevent:build/13",
+  "origin": {
+    "dim": "kronwerke:testworld",
+    "x": 1400.0,
+    "y": 70.0,
+    "z": 150.0
+  },
+  "pos": {
+    "dim": "kronwerke:testworld",
+    "x": 1416.0,
+    "y": 71.0,
+    "z": 166.0
+  },
+  "box": 16.0,
+  "car": {
+    "dim": "kronwerke:testworld",
+    "x": 1416.0,
+    "y": 70.0,
+    "z": 185.0,
+    "facing": "east"
+  },
+  "spawns": {
+    "A": [
+      12.5,
+      1.0,
+      29.5,
+      180.0
+    ],
+    "B": [
+      20.5,
+      1.0,
+      29.5,
+      180.0
+    ],
+    "C": [
+      11.5,
+      1.0,
+      29.5,
+      180.0
+    ]
+  },
+  "take_back": [
+    "minecraft:snowball"
+  ],
+  "riddles": [
+    {
+      "type": "all",
+      "conditions": [
+        {
+          "player": "A",
+          "area": [
+            [
+              5,
+              5,
+              3
+            ],
+            [
+              11,
+              8,
+              9
+            ]
+          ]
+        },
+        {
+          "player": "B",
+          "area": [
+            [
+              20,
+              5,
+              3
+            ],
+            [
+              26,
+              8,
+              9
+            ]
+          ]
+        }
+      ],
+      "hold": 20,
+      "pieces": [
+        {
+          "de": "Vor dir liegt eine Gletscherspalte, daneben hinter Glas die Bahn deines Partners. An zwei Stellen kommst du nur weiter, wenn er dir hilft: Er klappt deine Brücke zu, und er schießt dich mit der Feder hoch. Dafür hilfst du ihm an denselben Stellen. Stell dich auf die Feder, ruf \"jetzt\", dann schießt sie dich nach oben. Lauf dann nach vorn auf den Felsen. Achtung: falsche Hebel und Knöpfe werfen Schneebälle.",
+          "en": "In front of you is a glacier crevasse, and next to it behind glass your partner's lane. At two spots you only get on if they help: they close your bridge, and they launch you with the spring. In return you help them at the same spots. Stand on the spring, shout \"now\", and it shoots you up. Then walk forward onto the rock. Careful: wrong levers and buttons throw snowballs."
+        },
+        {
+          "de": "Vor dir liegt eine Gletscherspalte, daneben hinter Glas die Bahn deines Partners. An zwei Stellen kommst du nur weiter, wenn er dir hilft: Er klappt deine Brücke zu, und er schießt dich mit der Feder hoch. Dafür hilfst du ihm an denselben Stellen. Stell dich auf die Feder, ruf \"jetzt\", dann schießt sie dich nach oben. Lauf dann nach vorn auf den Felsen. Achtung: falsche Hebel und Knöpfe werfen Schneebälle.",
+          "en": "In front of you is a glacier crevasse, and next to it behind glass your partner's lane. At two spots you only get on if they help: they close your bridge, and they launch you with the spring. In return you help them at the same spots. Stand on the spring, shout \"now\", and it shoots you up. Then walk forward onto the rock. Careful: wrong levers and buttons throw snowballs."
+        },
+        {
+          "de": "Ihr seid zu dritt. Du bist der Lotse auf der Bahn von {partner}: Lauf mit, achte auf die Farben an Brücke und Feder und ruf sie nach drüben. Wenn beide oben sind, seid ihr fertig.",
+          "en": "There are three of you. You are the pilot on {partner}'s lane: walk along, watch the colours at bridge and spring and call them over. When both are on top, you are done."
+        }
+      ],
+      "hints": [
+        {
+          "de": "Die Hebel und Knöpfe auf deiner Bahn helfen deinem Partner, nicht dir. Neben deiner Brücke und deiner Feder steht eine Farbe: die gehört zum Schalter drüben.",
+          "en": "The levers and buttons on your lane help your partner, not you. Next to your bridge and your spring is a colour: it belongs to the switch over there."
+        },
+        {
+          "de": "Erst den Hebel für die Brücke, dann einer stellt sich auf die Feder und der andere drückt den Knopf genau auf \"jetzt\". Danach umgekehrt.",
+          "en": "First the lever for the bridge, then one stands on the spring and the other presses the button exactly on \"now\". Then the other way round."
+        }
+      ],
+      "solution": {
+        "de": "A legt den Hebel {colA_lever} um und drückt den Knopf {colA_button}. B legt den Hebel {colB_lever} um und drückt den Knopf {colB_button}.",
+        "en": "A flips the {colA_lever} lever and presses the {colA_button} button. B flips the {colB_lever} lever and presses the {colB_button} button."
+      },
+      "variants": [
+        {
+          "vars": {
+            "lA1": "minecraft:red_wool",
+            "kA1": "minecraft:yellow_wool",
+            "lB1": "minecraft:blue_wool",
+            "kB1": "minecraft:lime_wool",
+            "lA2": "minecraft:lime_wool",
+            "kA2": "minecraft:white_wool",
+            "lB2": "minecraft:red_wool",
+            "kB2": "minecraft:orange_wool",
+            "lA3": "minecraft:blue_wool",
+            "kA3": "minecraft:orange_wool",
+            "lB3": "minecraft:yellow_wool",
+            "kB3": "minecraft:white_wool",
+            "bridgeA": "minecraft:yellow_wool",
+            "bridgeB": "minecraft:lime_wool",
+            "springA": "minecraft:orange_wool",
+            "springB": "minecraft:yellow_wool",
+            "la": "7",
+            "ka": "5",
+            "lb": "22",
+            "kb": "24"
+          },
+          "texts": {
+            "colA_lever": {
+              "de": "mit dem hellgrünen Pfosten",
+              "en": "light green"
+            },
+            "colA_button": {
+              "de": "mit dem gelben Pfosten",
+              "en": "yellow"
+            },
+            "colB_lever": {
+              "de": "mit dem gelben Pfosten",
+              "en": "yellow"
+            },
+            "colB_button": {
+              "de": "mit dem orangen Pfosten",
+              "en": "orange"
+            }
+          },
+          "setup": "function kwevent:setup/13 {\"lA1\":\"minecraft:red_wool\",\"kA1\":\"minecraft:yellow_wool\",\"lB1\":\"minecraft:blue_wool\",\"kB1\":\"minecraft:lime_wool\",\"lA2\":\"minecraft:lime_wool\",\"kA2\":\"minecraft:white_wool\",\"lB2\":\"minecraft:red_wool\",\"kB2\":\"minecraft:orange_wool\",\"lA3\":\"minecraft:blue_wool\",\"kA3\":\"minecraft:orange_wool\",\"lB3\":\"minecraft:yellow_wool\",\"kB3\":\"minecraft:white_wool\",\"bridgeA\":\"minecraft:yellow_wool\",\"bridgeB\":\"minecraft:lime_wool\",\"springA\":\"minecraft:orange_wool\",\"springB\":\"minecraft:yellow_wool\",\"la\":7,\"ka\":5,\"lb\":22,\"kb\":24}"
+        },
+        {
+          "vars": {
+            "lA1": "minecraft:white_wool",
+            "kA1": "minecraft:blue_wool",
+            "lB1": "minecraft:lime_wool",
+            "kB1": "minecraft:red_wool",
+            "lA2": "minecraft:orange_wool",
+            "kA2": "minecraft:lime_wool",
+            "lB2": "minecraft:yellow_wool",
+            "kB2": "minecraft:blue_wool",
+            "lA3": "minecraft:red_wool",
+            "kA3": "minecraft:yellow_wool",
+            "lB3": "minecraft:white_wool",
+            "kB3": "minecraft:orange_wool",
+            "bridgeA": "minecraft:lime_wool",
+            "bridgeB": "minecraft:white_wool",
+            "springA": "minecraft:orange_wool",
+            "springB": "minecraft:yellow_wool",
+            "la": "5",
+            "ka": "9",
+            "lb": "26",
+            "kb": "22"
+          },
+          "texts": {
+            "colA_lever": {
+              "de": "mit dem weißen Pfosten",
+              "en": "white"
+            },
+            "colA_button": {
+              "de": "mit dem gelben Pfosten",
+              "en": "yellow"
+            },
+            "colB_lever": {
+              "de": "mit dem hellgrünen Pfosten",
+              "en": "light green"
+            },
+            "colB_button": {
+              "de": "mit dem orangen Pfosten",
+              "en": "orange"
+            }
+          },
+          "setup": "function kwevent:setup/13 {\"lA1\":\"minecraft:white_wool\",\"kA1\":\"minecraft:blue_wool\",\"lB1\":\"minecraft:lime_wool\",\"kB1\":\"minecraft:red_wool\",\"lA2\":\"minecraft:orange_wool\",\"kA2\":\"minecraft:lime_wool\",\"lB2\":\"minecraft:yellow_wool\",\"kB2\":\"minecraft:blue_wool\",\"lA3\":\"minecraft:red_wool\",\"kA3\":\"minecraft:yellow_wool\",\"lB3\":\"minecraft:white_wool\",\"kB3\":\"minecraft:orange_wool\",\"bridgeA\":\"minecraft:lime_wool\",\"bridgeB\":\"minecraft:white_wool\",\"springA\":\"minecraft:orange_wool\",\"springB\":\"minecraft:yellow_wool\",\"la\":5,\"ka\":9,\"lb\":26,\"kb\":22}"
+        },
+        {
+          "vars": {
+            "lA1": "minecraft:yellow_wool",
+            "kA1": "minecraft:red_wool",
+            "lB1": "minecraft:orange_wool",
+            "kB1": "minecraft:yellow_wool",
+            "lA2": "minecraft:blue_wool",
+            "kA2": "minecraft:orange_wool",
+            "lB2": "minecraft:white_wool",
+            "kB2": "minecraft:lime_wool",
+            "lA3": "minecraft:lime_wool",
+            "kA3": "minecraft:white_wool",
+            "lB3": "minecraft:blue_wool",
+            "kB3": "minecraft:red_wool",
+            "bridgeA": "minecraft:white_wool",
+            "bridgeB": "minecraft:lime_wool",
+            "springA": "minecraft:yellow_wool",
+            "springB": "minecraft:orange_wool",
+            "la": "9",
+            "ka": "7",
+            "lb": "24",
+            "kb": "26"
+          },
+          "texts": {
+            "colA_lever": {
+              "de": "mit dem hellgrünen Pfosten",
+              "en": "light green"
+            },
+            "colA_button": {
+              "de": "mit dem orangen Pfosten",
+              "en": "orange"
+            },
+            "colB_lever": {
+              "de": "mit dem weißen Pfosten",
+              "en": "white"
+            },
+            "colB_button": {
+              "de": "mit dem gelben Pfosten",
+              "en": "yellow"
+            }
+          },
+          "setup": "function kwevent:setup/13 {\"lA1\":\"minecraft:yellow_wool\",\"kA1\":\"minecraft:red_wool\",\"lB1\":\"minecraft:orange_wool\",\"kB1\":\"minecraft:yellow_wool\",\"lA2\":\"minecraft:blue_wool\",\"kA2\":\"minecraft:orange_wool\",\"lB2\":\"minecraft:white_wool\",\"kB2\":\"minecraft:lime_wool\",\"lA3\":\"minecraft:lime_wool\",\"kA3\":\"minecraft:white_wool\",\"lB3\":\"minecraft:blue_wool\",\"kB3\":\"minecraft:red_wool\",\"bridgeA\":\"minecraft:white_wool\",\"bridgeB\":\"minecraft:lime_wool\",\"springA\":\"minecraft:yellow_wool\",\"springB\":\"minecraft:orange_wool\",\"la\":9,\"ka\":7,\"lb\":24,\"kb\":26}"
+        },
+        {
+          "vars": {
+            "lA1": "minecraft:orange_wool",
+            "kA1": "minecraft:lime_wool",
+            "lB1": "minecraft:red_wool",
+            "kB1": "minecraft:white_wool",
+            "lA2": "minecraft:yellow_wool",
+            "kA2": "minecraft:red_wool",
+            "lB2": "minecraft:blue_wool",
+            "kB2": "minecraft:yellow_wool",
+            "lA3": "minecraft:white_wool",
+            "kA3": "minecraft:blue_wool",
+            "lB3": "minecraft:lime_wool",
+            "kB3": "minecraft:orange_wool",
+            "bridgeA": "minecraft:lime_wool",
+            "bridgeB": "minecraft:yellow_wool",
+            "springA": "minecraft:yellow_wool",
+            "springB": "minecraft:lime_wool",
+            "la": "7",
+            "ka": "5",
+            "lb": "22",
+            "kb": "24"
+          },
+          "texts": {
+            "colA_lever": {
+              "de": "mit dem gelben Pfosten",
+              "en": "yellow"
+            },
+            "colA_button": {
+              "de": "mit dem hellgrünen Pfosten",
+              "en": "light green"
+            },
+            "colB_lever": {
+              "de": "mit dem hellgrünen Pfosten",
+              "en": "light green"
+            },
+            "colB_button": {
+              "de": "mit dem gelben Pfosten",
+              "en": "yellow"
+            }
+          },
+          "setup": "function kwevent:setup/13 {\"lA1\":\"minecraft:orange_wool\",\"kA1\":\"minecraft:lime_wool\",\"lB1\":\"minecraft:red_wool\",\"kB1\":\"minecraft:white_wool\",\"lA2\":\"minecraft:yellow_wool\",\"kA2\":\"minecraft:red_wool\",\"lB2\":\"minecraft:blue_wool\",\"kB2\":\"minecraft:yellow_wool\",\"lA3\":\"minecraft:white_wool\",\"kA3\":\"minecraft:blue_wool\",\"lB3\":\"minecraft:lime_wool\",\"kB3\":\"minecraft:orange_wool\",\"bridgeA\":\"minecraft:lime_wool\",\"bridgeB\":\"minecraft:yellow_wool\",\"springA\":\"minecraft:yellow_wool\",\"springB\":\"minecraft:lime_wool\",\"la\":7,\"ka\":5,\"lb\":22,\"kb\":24}"
+        },
+        {
+          "vars": {
+            "lA1": "minecraft:blue_wool",
+            "kA1": "minecraft:orange_wool",
+            "lB1": "minecraft:yellow_wool",
+            "kB1": "minecraft:blue_wool",
+            "lA2": "minecraft:white_wool",
+            "kA2": "minecraft:blue_wool",
+            "lB2": "minecraft:lime_wool",
+            "kB2": "minecraft:white_wool",
+            "lA3": "minecraft:yellow_wool",
+            "kA3": "minecraft:lime_wool",
+            "lB3": "minecraft:red_wool",
+            "kB3": "minecraft:orange_wool",
+            "bridgeA": "minecraft:lime_wool",
+            "bridgeB": "minecraft:blue_wool",
+            "springA": "minecraft:orange_wool",
+            "springB": "minecraft:blue_wool",
+            "la": "5",
+            "ka": "7",
+            "lb": "24",
+            "kb": "22"
+          },
+          "texts": {
+            "colA_lever": {
+              "de": "mit dem blauen Pfosten",
+              "en": "blue"
+            },
+            "colA_button": {
+              "de": "mit dem blauen Pfosten",
+              "en": "blue"
+            },
+            "colB_lever": {
+              "de": "mit dem hellgrünen Pfosten",
+              "en": "light green"
+            },
+            "colB_button": {
+              "de": "mit dem orangen Pfosten",
+              "en": "orange"
+            }
+          },
+          "setup": "function kwevent:setup/13 {\"lA1\":\"minecraft:blue_wool\",\"kA1\":\"minecraft:orange_wool\",\"lB1\":\"minecraft:yellow_wool\",\"kB1\":\"minecraft:blue_wool\",\"lA2\":\"minecraft:white_wool\",\"kA2\":\"minecraft:blue_wool\",\"lB2\":\"minecraft:lime_wool\",\"kB2\":\"minecraft:white_wool\",\"lA3\":\"minecraft:yellow_wool\",\"kA3\":\"minecraft:lime_wool\",\"lB3\":\"minecraft:red_wool\",\"kB3\":\"minecraft:orange_wool\",\"bridgeA\":\"minecraft:lime_wool\",\"bridgeB\":\"minecraft:blue_wool\",\"springA\":\"minecraft:orange_wool\",\"springB\":\"minecraft:blue_wool\",\"la\":5,\"ka\":7,\"lb\":24,\"kb\":22}"
+        }
+      ],
+      "reset": "function kwevent:reset/13",
+      "on_solve": [
+        "function kwevent:solve/13"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "enabled": true,
+  "draft": "06_abfahrtstafel",
+  "name": {
+    "de": "Die Abfahrtstafel",
+    "en": "The departure board"
+  },
+  "family": "talk",
+  "difficulty": 3,
+  "minutes": 6,
+  "build": "kwevent:build/06",
+  "origin": {
+    "dim": "kronwerke:testworld",
+    "x": 200.0,
+    "y": 70.0,
+    "z": -450.0
+  },
+  "pos": {
+    "dim": "kronwerke:testworld",
+    "x": 216.0,
+    "y": 71.0,
+    "z": -434.0
+  },
+  "box": 16.0,
+  "car": {
+    "dim": "kronwerke:testworld",
+    "x": 216.0,
+    "y": 70.0,
+    "z": -415.0,
+    "facing": "east"
+  },
+  "spawns": {
+    "A": [
+      12.5,
+      1.0,
+      29.5,
+      180.0
+    ],
+    "B": [
+      20.5,
+      1.0,
+      29.5,
+      180.0
+    ],
+    "C": [
+      21.5,
+      1.0,
+      29.5,
+      180.0
+    ]
+  },
+  "take_back": [],
+  "riddles": [
+    {
+      "type": "answer",
+      "answers": [
+        "{answer}"
+      ],
+      "hold": 0,
+      "pieces": [
+        {
+          "de": "Deine Fahrkarte ist halb erfroren, lesbar ist noch: Ziel {ziel}. Wir sind um {zeit} am Bahnhof, frühere Züge sind weg. {wunsch} Wir nehmen den nächsten Zug, den wir noch schaffen. Die Anzeigetafel sieht nur dein Partner. Tippt die Abfahrtszeit ein, die wirklich gilt.",
+          "en": "Your ticket is half frozen, you can still read: destination {ziel}. We reach the station at {zeit}, earlier trains are gone. {wunsch} We take the next train we can still catch. Only your partner can see the departure board. Type the departure time that really counts."
+        },
+        {
+          "de": "Du stehst in der Bahnhofshalle. Die leuchtenden Röhren sind die Anzeigetafel, einfach ablesen: Ziel, Stunde, Minute, Gleis. Die Abkürzungen: NP Nordpol, SD Schneedorf, EK Eiskirchen, TB Tannenbach, RH Rentierhausen, KW Kronwerke. Am Schalter hängt ein Zettel vom Bahnhofsvorsteher: {notiz} Wohin ihr wollt, weiß dein Partner.",
+          "en": "You stand in the station hall. The glowing tubes are the departure board, just read them: destination, hour, minute, platform. The codes: NP North Pole, SD Snowville, EK Icechurch, TB Firbrook, RH Reindeerhome, KW Kronwerke. A note from the station master hangs at the counter: {notiz} Your partner knows where you want to go."
+        },
+        {
+          "de": "Du stehst mit in der Halle. Lies deinem Partner drüben die Tafel Zeile für Zeile vor, dein Nachbar kümmert sich um den Zettel vom Bahnhofsvorsteher.",
+          "en": "You stand in the hall too. Read the board to the partner on the other side, row by row; your neighbour takes care of the station master's note."
+        }
+      ],
+      "hints": [
+        {
+          "de": "Einer weiß, wohin und wann, der andere sieht die Tafel und kennt die Störungen. Sucht zuerst alle Züge zum richtigen Ziel.",
+          "en": "One of you knows where and when, the other sees the board and knows the disruptions. First find all trains to the right destination."
+        },
+        {
+          "de": "Streicht Züge, die zu früh fahren oder die der Zettel streicht. Eine Verspätung kann die Reihenfolge ändern.",
+          "en": "Cross out trains that leave too early or that the note cancels. A delay can change the order."
+        }
+      ],
+      "solution": {
+        "de": "Der Zug fährt um {hh}:{mm}. Tippt {answer}.",
+        "en": "The train leaves at {hh}:{mm}. Type {answer}."
+      },
+      "variants": [
+        {
+          "vars": {
+            "r1c": "NP",
+            "r1h": "19",
+            "r1m": "12",
+            "r1g": "2",
+            "r2c": "SD",
+            "r2h": "19",
+            "r2m": "20",
+            "r2g": "1",
+            "r3c": "NP",
+            "r3h": "19",
+            "r3m": "35",
+            "r3g": "4",
+            "r4c": "EK",
+            "r4h": "19",
+            "r4m": "41",
+            "r4g": "3",
+            "r5c": "NP",
+            "r5h": "19",
+            "r5m": "52",
+            "r5g": "6",
+            "r6c": "TB",
+            "r6h": "20",
+            "r6m": "05",
+            "r6g": "2"
+          },
+          "texts": {
+            "ziel": {
+              "de": "Nordpol",
+              "en": "North Pole"
+            },
+            "zeit": "19:15",
+            "wunsch": {
+              "de": "",
+              "en": ""
+            },
+            "notiz": {
+              "de": "Gleis 4 fällt heute aus.",
+              "en": "Platform 4 is cancelled today."
+            },
+            "answer": "1952",
+            "hh": "19",
+            "mm": "52"
+          },
+          "setup": "function kwevent:setup/06 {\"r1c\":\"NP\",\"r1h\":\"19\",\"r1m\":\"12\",\"r1g\":\"2\",\"r2c\":\"SD\",\"r2h\":\"19\",\"r2m\":\"20\",\"r2g\":\"1\",\"r3c\":\"NP\",\"r3h\":\"19\",\"r3m\":\"35\",\"r3g\":\"4\",\"r4c\":\"EK\",\"r4h\":\"19\",\"r4m\":\"41\",\"r4g\":\"3\",\"r5c\":\"NP\",\"r5h\":\"19\",\"r5m\":\"52\",\"r5g\":\"6\",\"r6c\":\"TB\",\"r6h\":\"20\",\"r6m\":\"05\",\"r6g\":\"2\"}"
+        },
+        {
+          "vars": {
+            "r1c": "RH",
+            "r1h": "18",
+            "r1m": "48",
+            "r1g": "1",
+            "r2c": "KW",
+            "r2h": "18",
+            "r2m": "55",
+            "r2g": "3",
+            "r3c": "RH",
+            "r3h": "19",
+            "r3m": "06",
+            "r3g": "5",
+            "r4c": "SD",
+            "r4h": "19",
+            "r4m": "10",
+            "r4g": "2",
+            "r5c": "RH",
+            "r5h": "19",
+            "r5m": "24",
+            "r5g": "2",
+            "r6c": "EK",
+            "r6h": "19",
+            "r6m": "30",
+            "r6g": "4"
+          },
+          "texts": {
+            "ziel": {
+              "de": "Rentierhausen",
+              "en": "Reindeerhome"
+            },
+            "zeit": "18:50",
+            "wunsch": {
+              "de": "",
+              "en": ""
+            },
+            "notiz": {
+              "de": "Gleis 5 ist zugeschneit, dort fährt nichts.",
+              "en": "Platform 5 is snowed in, nothing leaves there."
+            },
+            "answer": "1924",
+            "hh": "19",
+            "mm": "24"
+          },
+          "setup": "function kwevent:setup/06 {\"r1c\":\"RH\",\"r1h\":\"18\",\"r1m\":\"48\",\"r1g\":\"1\",\"r2c\":\"KW\",\"r2h\":\"18\",\"r2m\":\"55\",\"r2g\":\"3\",\"r3c\":\"RH\",\"r3h\":\"19\",\"r3m\":\"06\",\"r3g\":\"5\",\"r4c\":\"SD\",\"r4h\":\"19\",\"r4m\":\"10\",\"r4g\":\"2\",\"r5c\":\"RH\",\"r5h\":\"19\",\"r5m\":\"24\",\"r5g\":\"2\",\"r6c\":\"EK\",\"r6h\":\"19\",\"r6m\":\"30\",\"r6g\":\"4\"}"
+        },
+        {
+          "vars": {
+            "r1c": "EK",
+            "r1h": "20",
+            "r1m": "02",
+            "r1g": "3",
+            "r2c": "TB",
+            "r2h": "20",
+            "r2m": "09",
+            "r2g": "1",
+            "r3c": "EK",
+            "r3h": "20",
+            "r3m": "17",
+            "r3g": "6",
+            "r4c": "NP",
+            "r4h": "20",
+            "r4m": "21",
+            "r4g": "2",
+            "r5c": "EK",
+            "r5h": "20",
+            "r5m": "33",
+            "r5g": "4",
+            "r6c": "RH",
+            "r6h": "20",
+            "r6m": "40",
+            "r6g": "5"
+          },
+          "texts": {
+            "ziel": {
+              "de": "Eiskirchen",
+              "en": "Icechurch"
+            },
+            "zeit": "20:05",
+            "wunsch": {
+              "de": "Opa schafft keine Treppen, nur Gleis 1 bis 4 haben einen Aufzug.",
+              "en": "Grandpa cannot do stairs, only platforms 1 to 4 have a lift."
+            },
+            "notiz": {
+              "de": "Alle Züge auf Gleis 4 fahren heute 10 Minuten später.",
+              "en": "All trains on platform 4 leave 10 minutes late today."
+            },
+            "answer": "2043",
+            "hh": "20",
+            "mm": "43"
+          },
+          "setup": "function kwevent:setup/06 {\"r1c\":\"EK\",\"r1h\":\"20\",\"r1m\":\"02\",\"r1g\":\"3\",\"r2c\":\"TB\",\"r2h\":\"20\",\"r2m\":\"09\",\"r2g\":\"1\",\"r3c\":\"EK\",\"r3h\":\"20\",\"r3m\":\"17\",\"r3g\":\"6\",\"r4c\":\"NP\",\"r4h\":\"20\",\"r4m\":\"21\",\"r4g\":\"2\",\"r5c\":\"EK\",\"r5h\":\"20\",\"r5m\":\"33\",\"r5g\":\"4\",\"r6c\":\"RH\",\"r6h\":\"20\",\"r6m\":\"40\",\"r6g\":\"5\"}"
+        },
+        {
+          "vars": {
+            "r1c": "SD",
+            "r1h": "17",
+            "r1m": "58",
+            "r1g": "2",
+            "r2c": "TB",
+            "r2h": "18",
+            "r2m": "04",
+            "r2g": "3",
+            "r3c": "TB",
+            "r3h": "18",
+            "r3m": "16",
+            "r3g": "1",
+            "r4c": "EK",
+            "r4h": "18",
+            "r4m": "22",
+            "r4g": "4",
+            "r5c": "TB",
+            "r5h": "18",
+            "r5m": "29",
+            "r5g": "6",
+            "r6c": "NP",
+            "r6h": "18",
+            "r6m": "45",
+            "r6g": "2"
+          },
+          "texts": {
+            "ziel": {
+              "de": "Tannenbach",
+              "en": "Firbrook"
+            },
+            "zeit": "18:10",
+            "wunsch": {
+              "de": "",
+              "en": ""
+            },
+            "notiz": {
+              "de": "Gleis 1 ist gesperrt, dort fährt nichts.",
+              "en": "Platform 1 is closed, nothing leaves there."
+            },
+            "answer": "1829",
+            "hh": "18",
+            "mm": "29"
+          },
+          "setup": "function kwevent:setup/06 {\"r1c\":\"SD\",\"r1h\":\"17\",\"r1m\":\"58\",\"r1g\":\"2\",\"r2c\":\"TB\",\"r2h\":\"18\",\"r2m\":\"04\",\"r2g\":\"3\",\"r3c\":\"TB\",\"r3h\":\"18\",\"r3m\":\"16\",\"r3g\":\"1\",\"r4c\":\"EK\",\"r4h\":\"18\",\"r4m\":\"22\",\"r4g\":\"4\",\"r5c\":\"TB\",\"r5h\":\"18\",\"r5m\":\"29\",\"r5g\":\"6\",\"r6c\":\"NP\",\"r6h\":\"18\",\"r6m\":\"45\",\"r6g\":\"2\"}"
+        },
+        {
+          "vars": {
+            "r1c": "SD",
+            "r1h": "21",
+            "r1m": "03",
+            "r1g": "2",
+            "r2c": "NP",
+            "r2h": "21",
+            "r2m": "07",
+            "r2g": "1",
+            "r3c": "SD",
+            "r3h": "21",
+            "r3m": "14",
+            "r3g": "3",
+            "r4c": "RH",
+            "r4h": "21",
+            "r4m": "18",
+            "r4g": "5",
+            "r5c": "SD",
+            "r5h": "21",
+            "r5m": "26",
+            "r5g": "4",
+            "r6c": "SD",
+            "r6h": "21",
+            "r6m": "45",
+            "r6g": "2"
+          },
+          "texts": {
+            "ziel": {
+              "de": "Schneedorf",
+              "en": "Snowville"
+            },
+            "zeit": "21:05",
+            "wunsch": {
+              "de": "Wir haben Schlitten dabei, die passen nur in Züge auf geraden Gleisen.",
+              "en": "We have sledges with us, they only fit on trains at even platforms."
+            },
+            "notiz": {
+              "de": "Auf Gleis 4 fährt heute nur ein Bus.",
+              "en": "Only a bus leaves from platform 4 today."
+            },
+            "answer": "2145",
+            "hh": "21",
+            "mm": "45"
+          },
+          "setup": "function kwevent:setup/06 {\"r1c\":\"SD\",\"r1h\":\"21\",\"r1m\":\"03\",\"r1g\":\"2\",\"r2c\":\"NP\",\"r2h\":\"21\",\"r2m\":\"07\",\"r2g\":\"1\",\"r3c\":\"SD\",\"r3h\":\"21\",\"r3m\":\"14\",\"r3g\":\"3\",\"r4c\":\"RH\",\"r4h\":\"21\",\"r4m\":\"18\",\"r4g\":\"5\",\"r5c\":\"SD\",\"r5h\":\"21\",\"r5m\":\"26\",\"r5g\":\"4\",\"r6c\":\"SD\",\"r6h\":\"21\",\"r6m\":\"45\",\"r6g\":\"2\"}"
+        },
+        {
+          "vars": {
+            "r1c": "KW",
+            "r1h": "22",
+            "r1m": "10",
+            "r1g": "3",
+            "r2c": "TB",
+            "r2h": "22",
+            "r2m": "12",
+            "r2g": "2",
+            "r3c": "KW",
+            "r3h": "22",
+            "r3m": "20",
+            "r3g": "5",
+            "r4c": "KW",
+            "r4h": "22",
+            "r4m": "31",
+            "r4g": "1",
+            "r5c": "EK",
+            "r5h": "22",
+            "r5m": "38",
+            "r5g": "6",
+            "r6c": "KW",
+            "r6h": "22",
+            "r6m": "50",
+            "r6g": "2"
+          },
+          "texts": {
+            "ziel": {
+              "de": "Kronwerke",
+              "en": "Kronwerke"
+            },
+            "zeit": "22:15",
+            "wunsch": {
+              "de": "",
+              "en": ""
+            },
+            "notiz": {
+              "de": "Alle Züge auf Gleis 5 fahren heute 15 Minuten später.",
+              "en": "All trains on platform 5 leave 15 minutes late today."
+            },
+            "answer": "2231",
+            "hh": "22",
+            "mm": "31"
+          },
+          "setup": "function kwevent:setup/06 {\"r1c\":\"KW\",\"r1h\":\"22\",\"r1m\":\"10\",\"r1g\":\"3\",\"r2c\":\"TB\",\"r2h\":\"22\",\"r2m\":\"12\",\"r2g\":\"2\",\"r3c\":\"KW\",\"r3h\":\"22\",\"r3m\":\"20\",\"r3g\":\"5\",\"r4c\":\"KW\",\"r4h\":\"22\",\"r4m\":\"31\",\"r4g\":\"1\",\"r5c\":\"EK\",\"r5h\":\"22\",\"r5m\":\"38\",\"r5g\":\"6\",\"r6c\":\"KW\",\"r6h\":\"22\",\"r6m\":\"50\",\"r6g\":\"2\"}"
+        }
+      ],
+      "reset": "function kwevent:reset/06",
+      "on_solve": [
+        "function kwevent:solve/06"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "enabled": true,
+  "draft": "16_rangierbahnhof",
+  "name": {
+    "de": "Der Rangierbahnhof",
+    "en": "The switch yard"
+  },
+  "family": "try",
+  "difficulty": 3,
+  "minutes": 6,
+  "build": "kwevent:build/16",
+  "origin": {
+    "dim": "kronwerke:testworld",
+    "x": 1100.0,
+    "y": 70.0,
+    "z": 150.0
+  },
+  "pos": {
+    "dim": "kronwerke:testworld",
+    "x": 1116.0,
+    "y": 71.0,
+    "z": 166.0
+  },
+  "box": 16.0,
+  "car": {
+    "dim": "kronwerke:testworld",
+    "x": 1116.0,
+    "y": 70.0,
+    "z": 185.0,
+    "facing": "east"
+  },
+  "spawns": {
+    "A": [
+      20.5,
+      1.0,
+      29.5,
+      180.0
+    ],
+    "B": [
+      12.5,
+      1.0,
+      29.5,
+      180.0
+    ],
+    "C": [
+      19.5,
+      1.0,
+      28.5,
+      180.0
+    ]
+  },
+  "take_back": [
+    "minecraft:minecart"
+  ],
+  "riddles": [
+    {
+      "type": "all",
+      "conditions": [
+        {
+          "block": [
+            "{endX}",
+            1,
+            4
+          ],
+          "is": "minecraft:detector_rail",
+          "state": {
+            "powered": "true"
+          }
+        },
+        {
+          "player": "A|C",
+          "area": [
+            [
+              "{endX1}",
+              1,
+              3
+            ],
+            [
+              "{endX2}",
+              3,
+              6
+            ]
+          ]
+        }
+      ],
+      "hold": 20,
+      "pieces": [
+        {
+          "de": "Deine Fahrkarte: einmal nach {ziel}, bitte. Setz dich in den Wagen und drück den Knopf Abfahrt. Die Strecke führt durch dunkle Tunnel mit drei Weichen, an jeder hängt eine bunte Laterne. Die Weichen stellt dein Partner im Stellwerk. Erzähl ihm nach jeder Fahrt, wo du gelandet bist und wo es an welcher Laterne langging. Neuen Wagen gibt es am Knopf.",
+          "en": "Your ticket: one to {ziel}, please. Sit in the cart and press the Abfahrt button. The line runs through dark tunnels with three switches, a coloured lantern hangs at each. Your partner sets the switches in the signal box. After every ride tell them where you ended up and which way you went at which lantern. The button gives you a new cart."
+        },
+        {
+          "de": "Du sitzt im Stellwerk. Die drei Hebel stellen drei Weichen, jeder Hebel hat eine Farbe. Die Gleise siehst du von hier nicht. Dein Partner fährt los und erzählt dir, wo er ankommt. Stellt die Weichen so, dass er an seinem Ziel ankommt.",
+          "en": "You sit in the signal box. The three levers set three switches, each lever has a colour. You cannot see the tracks from here. Your partner rides off and tells you where they arrive. Set the switches so they arrive at their destination."
+        },
+        {
+          "de": "Du fährst mit! Nimm den zweiten Wagen und fahrt nacheinander. Achte auf die Laternen und sag sie deinem Partner im Stellwerk.",
+          "en": "You ride too! Take the second cart, ride one after the other. Watch the lanterns and tell your partner in the signal box."
+        }
+      ],
+      "hints": [
+        {
+          "de": "Jeder Hebel gehört zu der Laterne mit seiner Farbe. Merkt euch nach jeder Fahrt: an welcher Laterne links oder rechts.",
+          "en": "Each lever belongs to the lantern of its colour. After every ride note: left or right at which lantern."
+        },
+        {
+          "de": "Hebel an heißt links, Hebel aus heißt rechts, in Fahrtrichtung. Die erste Weiche entscheidet, ob ihr nach Westen oder Osten fahrt.",
+          "en": "Lever on means left, lever off means right, in the direction of travel. The first switch decides whether you go west or east."
+        }
+      ],
+      "solution": {
+        "de": "Stellwerk: {sol}. Dann nach {ziel} fahren.",
+        "en": "Signal box: {sol}. Then ride to {ziel}."
+      },
+      "variants": [
+        {
+          "vars": {
+            "cW1": "minecraft:red_wool",
+            "cW2": "minecraft:lime_wool",
+            "cW3": "minecraft:blue_wool",
+            "nameE1": "Nordpol",
+            "nameE2": "Eisberg",
+            "nameE3": "Lebkuchenstadt",
+            "nameE4": "Tannenhain",
+            "nameE1en": "North Pole",
+            "nameE2en": "Iceberg",
+            "nameE3en": "Gingerbread Town",
+            "nameE4en": "Fir Grove",
+            "endX": "20",
+            "endX1": "18",
+            "endX2": "22"
+          },
+          "texts": {
+            "ziel": {
+              "de": "Lebkuchenstadt",
+              "en": "Gingerbread Town"
+            },
+            "sol": {
+              "de": "rot aus, blau an",
+              "en": "red off, blue on"
+            }
+          },
+          "setup": "function kwevent:setup/16 {\"cW1\":\"minecraft:red_wool\",\"cW2\":\"minecraft:lime_wool\",\"cW3\":\"minecraft:blue_wool\",\"nameE1\":\"Nordpol\",\"nameE2\":\"Eisberg\",\"nameE3\":\"Lebkuchenstadt\",\"nameE4\":\"Tannenhain\",\"nameE1en\":\"North Pole\",\"nameE2en\":\"Iceberg\",\"nameE3en\":\"Gingerbread Town\",\"nameE4en\":\"Fir Grove\",\"endX\":20,\"endX1\":18,\"endX2\":22}"
+        },
+        {
+          "vars": {
+            "cW1": "minecraft:yellow_wool",
+            "cW2": "minecraft:red_wool",
+            "cW3": "minecraft:white_wool",
+            "nameE1": "Tannenhain",
+            "nameE2": "Lebkuchenstadt",
+            "nameE3": "Nordpol",
+            "nameE4": "Eisberg",
+            "nameE1en": "Fir Grove",
+            "nameE2en": "Gingerbread Town",
+            "nameE3en": "North Pole",
+            "nameE4en": "Iceberg",
+            "endX": "3",
+            "endX1": "1",
+            "endX2": "5"
+          },
+          "texts": {
+            "ziel": {
+              "de": "Tannenhain",
+              "en": "Fir Grove"
+            },
+            "sol": {
+              "de": "gelb an, rot an",
+              "en": "yellow on, red on"
+            }
+          },
+          "setup": "function kwevent:setup/16 {\"cW1\":\"minecraft:yellow_wool\",\"cW2\":\"minecraft:red_wool\",\"cW3\":\"minecraft:white_wool\",\"nameE1\":\"Tannenhain\",\"nameE2\":\"Lebkuchenstadt\",\"nameE3\":\"Nordpol\",\"nameE4\":\"Eisberg\",\"nameE1en\":\"Fir Grove\",\"nameE2en\":\"Gingerbread Town\",\"nameE3en\":\"North Pole\",\"nameE4en\":\"Iceberg\",\"endX\":3,\"endX1\":1,\"endX2\":5}"
+        },
+        {
+          "vars": {
+            "cW1": "minecraft:blue_wool",
+            "cW2": "minecraft:orange_wool",
+            "cW3": "minecraft:lime_wool",
+            "nameE1": "Eisberg",
+            "nameE2": "Nordpol",
+            "nameE3": "Tannenhain",
+            "nameE4": "Lebkuchenstadt",
+            "nameE1en": "Iceberg",
+            "nameE2en": "North Pole",
+            "nameE3en": "Fir Grove",
+            "nameE4en": "Gingerbread Town",
+            "endX": "12",
+            "endX1": "10",
+            "endX2": "14"
+          },
+          "texts": {
+            "ziel": {
+              "de": "Nordpol",
+              "en": "North Pole"
+            },
+            "sol": {
+              "de": "blau an, orange aus",
+              "en": "blue on, orange off"
+            }
+          },
+          "setup": "function kwevent:setup/16 {\"cW1\":\"minecraft:blue_wool\",\"cW2\":\"minecraft:orange_wool\",\"cW3\":\"minecraft:lime_wool\",\"nameE1\":\"Eisberg\",\"nameE2\":\"Nordpol\",\"nameE3\":\"Tannenhain\",\"nameE4\":\"Lebkuchenstadt\",\"nameE1en\":\"Iceberg\",\"nameE2en\":\"North Pole\",\"nameE3en\":\"Fir Grove\",\"nameE4en\":\"Gingerbread Town\",\"endX\":12,\"endX1\":10,\"endX2\":14}"
+        },
+        {
+          "vars": {
+            "cW1": "minecraft:white_wool",
+            "cW2": "minecraft:blue_wool",
+            "cW3": "minecraft:red_wool",
+            "nameE1": "Lebkuchenstadt",
+            "nameE2": "Tannenhain",
+            "nameE3": "Eisberg",
+            "nameE4": "Nordpol",
+            "nameE1en": "Gingerbread Town",
+            "nameE2en": "Fir Grove",
+            "nameE3en": "Iceberg",
+            "nameE4en": "North Pole",
+            "endX": "28",
+            "endX1": "26",
+            "endX2": "30"
+          },
+          "texts": {
+            "ziel": {
+              "de": "Nordpol",
+              "en": "North Pole"
+            },
+            "sol": {
+              "de": "weiß aus, rot aus",
+              "en": "white off, red off"
+            }
+          },
+          "setup": "function kwevent:setup/16 {\"cW1\":\"minecraft:white_wool\",\"cW2\":\"minecraft:blue_wool\",\"cW3\":\"minecraft:red_wool\",\"nameE1\":\"Lebkuchenstadt\",\"nameE2\":\"Tannenhain\",\"nameE3\":\"Eisberg\",\"nameE4\":\"Nordpol\",\"nameE1en\":\"Gingerbread Town\",\"nameE2en\":\"Fir Grove\",\"nameE3en\":\"Iceberg\",\"nameE4en\":\"North Pole\",\"endX\":28,\"endX1\":26,\"endX2\":30}"
+        },
+        {
+          "vars": {
+            "cW1": "minecraft:orange_wool",
+            "cW2": "minecraft:white_wool",
+            "cW3": "minecraft:yellow_wool",
+            "nameE1": "Tannenhain",
+            "nameE2": "Nordpol",
+            "nameE3": "Lebkuchenstadt",
+            "nameE4": "Eisberg",
+            "nameE1en": "Fir Grove",
+            "nameE2en": "North Pole",
+            "nameE3en": "Gingerbread Town",
+            "nameE4en": "Iceberg",
+            "endX": "28",
+            "endX1": "26",
+            "endX2": "30"
+          },
+          "texts": {
+            "ziel": {
+              "de": "Eisberg",
+              "en": "Iceberg"
+            },
+            "sol": {
+              "de": "orange aus, gelb aus",
+              "en": "orange off, yellow off"
+            }
+          },
+          "setup": "function kwevent:setup/16 {\"cW1\":\"minecraft:orange_wool\",\"cW2\":\"minecraft:white_wool\",\"cW3\":\"minecraft:yellow_wool\",\"nameE1\":\"Tannenhain\",\"nameE2\":\"Nordpol\",\"nameE3\":\"Lebkuchenstadt\",\"nameE4\":\"Eisberg\",\"nameE1en\":\"Fir Grove\",\"nameE2en\":\"North Pole\",\"nameE3en\":\"Gingerbread Town\",\"nameE4en\":\"Iceberg\",\"endX\":28,\"endX1\":26,\"endX2\":30}"
+        },
+        {
+          "vars": {
+            "cW1": "minecraft:lime_wool",
+            "cW2": "minecraft:yellow_wool",
+            "cW3": "minecraft:orange_wool",
+            "nameE1": "Eisberg",
+            "nameE2": "Lebkuchenstadt",
+            "nameE3": "Nordpol",
+            "nameE4": "Tannenhain",
+            "nameE1en": "Iceberg",
+            "nameE2en": "Gingerbread Town",
+            "nameE3en": "North Pole",
+            "nameE4en": "Fir Grove",
+            "endX": "12",
+            "endX1": "10",
+            "endX2": "14"
+          },
+          "texts": {
+            "ziel": {
+              "de": "Lebkuchenstadt",
+              "en": "Gingerbread Town"
+            },
+            "sol": {
+              "de": "hellgrün an, gelb aus",
+              "en": "light green on, yellow off"
+            }
+          },
+          "setup": "function kwevent:setup/16 {\"cW1\":\"minecraft:lime_wool\",\"cW2\":\"minecraft:yellow_wool\",\"cW3\":\"minecraft:orange_wool\",\"nameE1\":\"Eisberg\",\"nameE2\":\"Lebkuchenstadt\",\"nameE3\":\"Nordpol\",\"nameE4\":\"Tannenhain\",\"nameE1en\":\"Iceberg\",\"nameE2en\":\"Gingerbread Town\",\"nameE3en\":\"North Pole\",\"nameE4en\":\"Fir Grove\",\"endX\":12,\"endX1\":10,\"endX2\":14}"
+        }
+      ],
+      "reset": "function kwevent:reset/16",
+      "on_solve": [
+        "function kwevent:solve/16"
+      ]
+    }
+  ]
+}

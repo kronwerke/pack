@@ -1,0 +1,259 @@
+{
+  "enabled": true,
+  "draft": "10_kakao",
+  "name": {
+    "de": "Was Warmes für den Schneemann",
+    "en": "Something warm for the snowman"
+  },
+  "family": "talk",
+  "difficulty": 3,
+  "minutes": 6,
+  "build": "kwevent:build/10",
+  "origin": {
+    "dim": "kronwerke:testworld",
+    "x": 500.0,
+    "y": 70.0,
+    "z": -450.0
+  },
+  "pos": {
+    "dim": "kronwerke:testworld",
+    "x": 516.0,
+    "y": 71.0,
+    "z": -434.0
+  },
+  "box": 16.0,
+  "car": {
+    "dim": "kronwerke:testworld",
+    "x": 516.0,
+    "y": 70.0,
+    "z": -415.0,
+    "facing": "east"
+  },
+  "spawns": {
+    "A": [
+      12.5,
+      1.0,
+      29.5,
+      180.0
+    ],
+    "B": [
+      20.5,
+      1.0,
+      29.5,
+      180.0
+    ],
+    "C": [
+      21.5,
+      1.0,
+      29.5,
+      180.0
+    ]
+  },
+  "take_back": [
+    "farmersdelight:apple_cider",
+    "farmersdelight:cabbage",
+    "farmersdelight:hot_cocoa",
+    "farmersdelight:milk_bottle",
+    "farmersdelight:pumpkin_slice",
+    "farmersdelight:pumpkin_soup",
+    "farmersdelight:vegetable_soup",
+    "minecraft:apple",
+    "minecraft:beetroot",
+    "minecraft:beetroot_soup",
+    "minecraft:bowl",
+    "minecraft:carrot",
+    "minecraft:cocoa_beans",
+    "minecraft:cod",
+    "minecraft:egg",
+    "minecraft:glow_berries",
+    "minecraft:honey_bottle",
+    "minecraft:milk_bucket",
+    "minecraft:porkchop",
+    "minecraft:potato",
+    "minecraft:pumpkin_pie",
+    "minecraft:sugar",
+    "minecraft:sweet_berries",
+    "minecraft:wheat"
+  ],
+  "riddles": [
+    {
+      "type": "all",
+      "conditions": [
+        {
+          "container": [
+            8,
+            2,
+            12
+          ],
+          "item": "{meal}",
+          "count": 1
+        }
+      ],
+      "hold": 10,
+      "pieces": [
+        {
+          "de": "Es klopft! Draußen steht {gast} und friert: \"{wunsch}\" Du hast den Kochtopf über dem Feuer. Rechtsklick öffnet den Topf. Leg die Zutaten in die sechs Felder, das Feuer darunter kocht, nach ein paar Sekunden ist es fertig. Die Rezepte und die Vorratskammer hat dein Partner. Was er dir schickt, landet in der Kiste an der Durchreiche.",
+          "en": "Knock knock! Outside stands {gast}, freezing: \"{wunsch}\" You have the cooking pot over the fire. Right click opens the pot. Put the ingredients into the six slots, the fire below cooks, after a few seconds it is ready. Your partner has the recipes and the pantry. What they send lands in the chest at the hatch."
+        },
+        {
+          "de": "Du bist in Omas Vorratskammer. Omas Rezeptkarten: Heiße Schokolade: 1 Milchflasche, 1 Zucker, 2 Kakaobohnen. Apfelwein: 2 Äpfel, 1 Zucker. Gemüsesuppe: 1 Karotte, 1 Kartoffel, 1 Rote Bete, 1 Weißkohl. Kürbissuppe: 1 Kürbisscheibe, 1 Weißkohl, 1 rohes Schweinefleisch, 1 Milchflasche. Suppe aus Roter Bete: 3 Rote Bete. Was der Gast will, weiß dein Partner. Leg die Zutaten in den Trichter an der Durchreiche.",
+          "en": "You are in Grandma's pantry. Grandma's recipe cards: Hot cocoa: 1 milk bottle, 1 sugar, 2 cocoa beans. Apple cider: 2 apples, 1 sugar. Vegetable soup: 1 carrot, 1 potato, 1 beetroot, 1 cabbage. Pumpkin soup: 1 pumpkin slice, 1 cabbage, 1 raw porkchop, 1 milk bottle. Beetroot soup: 3 beetroots. Your partner knows what the guest wants. Put the ingredients into the hopper at the hatch."
+        },
+        {
+          "de": "Du hilfst in der Vorratskammer. Durchsucht die Fässer zu zweit, einer liest die Rezepte vor, der andere sammelt.",
+          "en": "You help in the pantry. Search the barrels together, one reads the recipes, the other collects."
+        }
+      ],
+      "hints": [
+        {
+          "de": "Der Gast sagt nur, wie es schmecken soll. Geht die Rezeptkarten zusammen durch: süß oder herzhaft, mit Milch oder ohne, mit Fleisch oder ohne.",
+          "en": "The guest only says how it should taste. Go through the recipe cards together: sweet or savoury, with milk or without, with meat or without."
+        },
+        {
+          "de": "Der Gast will {gericht}. Eine Milchflasche ist kein Milcheimer.",
+          "en": "The guest wants {gericht}. A milk bottle is not a milk bucket."
+        }
+      ],
+      "solution": {
+        "de": "Kocht {gericht}: {zutaten}.",
+        "en": "Cook {gericht}: {zutaten}."
+      },
+      "variants": [
+        {
+          "vars": {
+            "meal": "farmersdelight:hot_cocoa",
+            "gast_de": "Schneemann",
+            "gast_en": "Snowman"
+          },
+          "texts": {
+            "gast": {
+              "de": "Schneemann",
+              "en": "Snowman"
+            },
+            "wunsch": {
+              "de": "Ich will etwas Süßes. Und ich liebe Milch.",
+              "en": "I want something sweet. And I love milk."
+            },
+            "gericht": {
+              "de": "Heiße Schokolade",
+              "en": "hot cocoa"
+            },
+            "zutaten": {
+              "de": "1 Milchflasche, 1 Zucker, 2 Kakaobohnen",
+              "en": "1 milk bottle, 1 sugar, 2 cocoa beans"
+            }
+          },
+          "setup": "function kwevent:setup/10 {\"meal\":\"farmersdelight:hot_cocoa\",\"gast_de\":\"Schneemann\",\"gast_en\":\"Snowman\"}"
+        },
+        {
+          "vars": {
+            "meal": "farmersdelight:apple_cider",
+            "gast_de": "Rentier",
+            "gast_en": "Reindeer"
+          },
+          "texts": {
+            "gast": {
+              "de": "Rentier",
+              "en": "Reindeer"
+            },
+            "wunsch": {
+              "de": "Ich will etwas Süßes, aber Milch vertrage ich nicht.",
+              "en": "I want something sweet, but I cannot have milk."
+            },
+            "gericht": {
+              "de": "Apfelwein",
+              "en": "apple cider"
+            },
+            "zutaten": {
+              "de": "2 Äpfel, 1 Zucker",
+              "en": "2 apples, 1 sugar"
+            }
+          },
+          "setup": "function kwevent:setup/10 {\"meal\":\"farmersdelight:apple_cider\",\"gast_de\":\"Rentier\",\"gast_en\":\"Reindeer\"}"
+        },
+        {
+          "vars": {
+            "meal": "farmersdelight:vegetable_soup",
+            "gast_de": "Weihnachtsmann",
+            "gast_en": "Santa"
+          },
+          "texts": {
+            "gast": {
+              "de": "Weihnachtsmann",
+              "en": "Santa"
+            },
+            "wunsch": {
+              "de": "Nichts Süßes, kein Fleisch, aber mindestens drei verschiedene Zutaten.",
+              "en": "Nothing sweet, no meat, but at least three different ingredients."
+            },
+            "gericht": {
+              "de": "Gemüsesuppe",
+              "en": "vegetable soup"
+            },
+            "zutaten": {
+              "de": "1 Karotte, 1 Kartoffel, 1 Rote Bete, 1 Weißkohl",
+              "en": "1 carrot, 1 potato, 1 beetroot, 1 cabbage"
+            }
+          },
+          "setup": "function kwevent:setup/10 {\"meal\":\"farmersdelight:vegetable_soup\",\"gast_de\":\"Weihnachtsmann\",\"gast_en\":\"Santa\"}"
+        },
+        {
+          "vars": {
+            "meal": "farmersdelight:pumpkin_soup",
+            "gast_de": "Pinguin",
+            "gast_en": "Penguin"
+          },
+          "texts": {
+            "gast": {
+              "de": "Pinguin",
+              "en": "Penguin"
+            },
+            "wunsch": {
+              "de": "Etwas Herzhaftes, und Milch muss drin sein.",
+              "en": "Something savoury, and it must have milk in it."
+            },
+            "gericht": {
+              "de": "Kürbissuppe",
+              "en": "pumpkin soup"
+            },
+            "zutaten": {
+              "de": "1 Kürbisscheibe, 1 Weißkohl, 1 rohes Schweinefleisch, 1 Milchflasche",
+              "en": "1 pumpkin slice, 1 cabbage, 1 raw porkchop, 1 milk bottle"
+            }
+          },
+          "setup": "function kwevent:setup/10 {\"meal\":\"farmersdelight:pumpkin_soup\",\"gast_de\":\"Pinguin\",\"gast_en\":\"Penguin\"}"
+        },
+        {
+          "vars": {
+            "meal": "minecraft:beetroot_soup",
+            "gast_de": "Schneeeule",
+            "gast_en": "Snowy owl"
+          },
+          "texts": {
+            "gast": {
+              "de": "Schneeeule",
+              "en": "Snowy owl"
+            },
+            "wunsch": {
+              "de": "Etwas ganz Einfaches: nur eine Sorte Zutat, und nichts Süßes.",
+              "en": "Something very simple: only one kind of ingredient, and nothing sweet."
+            },
+            "gericht": {
+              "de": "Suppe aus Roter Bete",
+              "en": "beetroot soup"
+            },
+            "zutaten": {
+              "de": "3 Rote Bete",
+              "en": "3 beetroots"
+            }
+          },
+          "setup": "function kwevent:setup/10 {\"meal\":\"minecraft:beetroot_soup\",\"gast_de\":\"Schneeeule\",\"gast_en\":\"Snowy owl\"}"
+        }
+      ],
+      "reset": "function kwevent:reset/10",
+      "on_solve": [
+        "function kwevent:solve/10"
+      ]
+    }
+  ]
+}

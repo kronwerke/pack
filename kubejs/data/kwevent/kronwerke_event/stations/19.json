@@ -1,0 +1,202 @@
+{
+  "enabled": false,
+  "draft": "19_eisstock",
+  "name": {
+    "de": "Eisstockschießen",
+    "en": "Ice stock sport"
+  },
+  "family": "move",
+  "difficulty": 2,
+  "minutes": 5,
+  "build": "kwevent:build/19",
+  "origin": {
+    "dim": "kronwerke:testworld",
+    "x": 1100.0,
+    "y": 70.0,
+    "z": 450.0
+  },
+  "pos": {
+    "dim": "kronwerke:testworld",
+    "x": 1116.0,
+    "y": 71.0,
+    "z": 466.0
+  },
+  "box": 16.0,
+  "car": {
+    "dim": "kronwerke:testworld",
+    "x": 1116.0,
+    "y": 70.0,
+    "z": 485.0,
+    "facing": "east"
+  },
+  "spawns": {
+    "A": [
+      13.5,
+      1.0,
+      29.5,
+      180.0
+    ],
+    "B": [
+      21.5,
+      1.0,
+      29.5,
+      180.0
+    ],
+    "C": [
+      14.5,
+      1.0,
+      29.5,
+      180.0
+    ]
+  },
+  "take_back": [
+    "minecraft:cobblestone"
+  ],
+  "riddles": [
+    {
+      "type": "all",
+      "conditions": [
+        {
+          "entity_item": "minecraft:cobblestone",
+          "area": [
+            [
+              "{tx}",
+              1,
+              "{tz}"
+            ],
+            [
+              "{tx2}",
+              2,
+              "{tz2}"
+            ]
+          ]
+        }
+      ],
+      "hold": 40,
+      "pieces": [
+        {
+          "de": "Eisstockschießen! In der Kiste liegen 16 Eisstöcke. Wirf sie mit der Taste zum Fallenlassen (Q) über das Eis. Sie rutschen unter der Schneewand durch auf ein Feld, das du nicht siehst. Irgendwo dort ist die Daube, das Ziel. Dein Partner sitzt auf dem Turm und sagt dir, wie du zielen musst. Ein Stein muss im Ziel liegen bleiben.",
+          "en": "Ice stock sport! The chest holds 16 ice stocks. Throw them over the ice with the drop key (Q). They slide under the snow wall onto a field you cannot see. Somewhere there is the target. Your partner sits on the tower and tells you how to aim. One stone has to come to rest in the target."
+        },
+        {
+          "de": "Du bist Schiedsrichter auf dem Turm. Unter dir liegt das Eisfeld. Das Ziel ist das Feld aus klarem Eis, drei mal drei Blöcke groß. Dein Partner wirft hinter der Schneewand und sieht nichts. Sag ihm nach jedem Wurf: weiter links oder rechts, fester oder sanfter. Ein Stein muss im Ziel liegen bleiben.",
+          "en": "You are the judge on the tower. Below you lies the ice field. The target is the patch of clear ice, three by three blocks. Your partner throws from behind the snow wall and sees nothing. After every throw tell them: more left or right, harder or softer. One stone has to stay in the target."
+        },
+        {
+          "de": "Du wirfst mit. Wechselt euch ab, dann lernt ihr schneller, wie weit ein Stein rutscht.",
+          "en": "You throw too. Take turns; you will learn faster how far a stone slides."
+        }
+      ],
+      "hints": [
+        {
+          "de": "Weiter nach unten schauen heißt kürzer werfen. Gerade nach vorn schauen heißt am weitesten. Ändert immer nur eine Sache.",
+          "en": "Looking further down throws shorter. Looking straight ahead throws furthest. Change only one thing at a time."
+        },
+        {
+          "de": "Das Ziel liegt {spot}. Stell dich passend an den Rand der Hütte, dann stimmt links und rechts schon fast.",
+          "en": "The target is {spot}. Stand at the matching side of the hut, then left and right are almost right."
+        }
+      ],
+      "solution": {
+        "de": "Zielt {spot}, so lange, bis ein Stein im klaren Eis liegen bleibt.",
+        "en": "Aim {spot} until a stone rests on the clear ice."
+      },
+      "variants": [
+        {
+          "vars": {
+            "tx": "12",
+            "tz": "8",
+            "tx2": "14",
+            "tz2": "10"
+          },
+          "texts": {
+            "spot": {
+              "de": "ganz links, weit hinten",
+              "en": "far left, far"
+            }
+          },
+          "setup": "function kwevent:setup/19 {\"tx\":12,\"tz\":8,\"tx2\":14,\"tz2\":10}"
+        },
+        {
+          "vars": {
+            "tx": "16",
+            "tz": "6",
+            "tx2": "18",
+            "tz2": "8"
+          },
+          "texts": {
+            "spot": {
+              "de": "ganz rechts, ganz hinten",
+              "en": "far right, farthest"
+            }
+          },
+          "setup": "function kwevent:setup/19 {\"tx\":16,\"tz\":6,\"tx2\":18,\"tz2\":8}"
+        },
+        {
+          "vars": {
+            "tx": "14",
+            "tz": "14",
+            "tx2": "16",
+            "tz2": "16"
+          },
+          "texts": {
+            "spot": {
+              "de": "Mitte, Mitte",
+              "en": "middle, middle"
+            }
+          },
+          "setup": "function kwevent:setup/19 {\"tx\":14,\"tz\":14,\"tx2\":16,\"tz2\":16}"
+        },
+        {
+          "vars": {
+            "tx": "12",
+            "tz": "18",
+            "tx2": "14",
+            "tz2": "20"
+          },
+          "texts": {
+            "spot": {
+              "de": "ganz links, kurz hinter der Wand",
+              "en": "far left, just past the wall"
+            }
+          },
+          "setup": "function kwevent:setup/19 {\"tx\":12,\"tz\":18,\"tx2\":14,\"tz2\":20}"
+        },
+        {
+          "vars": {
+            "tx": "16",
+            "tz": "11",
+            "tx2": "18",
+            "tz2": "13"
+          },
+          "texts": {
+            "spot": {
+              "de": "rechts, weit",
+              "en": "right, far"
+            }
+          },
+          "setup": "function kwevent:setup/19 {\"tx\":16,\"tz\":11,\"tx2\":18,\"tz2\":13}"
+        },
+        {
+          "vars": {
+            "tx": "13",
+            "tz": "20",
+            "tx2": "15",
+            "tz2": "22"
+          },
+          "texts": {
+            "spot": {
+              "de": "links der Mitte, gleich hinter der Wand",
+              "en": "left of centre, right past the wall"
+            }
+          },
+          "setup": "function kwevent:setup/19 {\"tx\":13,\"tz\":20,\"tx2\":15,\"tz2\":22}"
+        }
+      ],
+      "reset": "function kwevent:reset/19",
+      "on_solve": [
+        "function kwevent:solve/19"
+      ]
+    }
+  ]
+}

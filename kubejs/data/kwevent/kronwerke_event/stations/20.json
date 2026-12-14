@@ -1,0 +1,192 @@
+{
+  "enabled": false,
+  "draft": "20_wappen",
+  "name": {
+    "de": "Das Wappenschloss",
+    "en": "The coat of arms lock"
+  },
+  "family": "talk",
+  "difficulty": 3,
+  "minutes": 5,
+  "build": "kwevent:build/20",
+  "origin": {
+    "dim": "kronwerke:testworld",
+    "x": 500.0,
+    "y": 70.0,
+    "z": 150.0
+  },
+  "pos": {
+    "dim": "kronwerke:testworld",
+    "x": 516.0,
+    "y": 71.0,
+    "z": 166.0
+  },
+  "box": 16.0,
+  "car": {
+    "dim": "kronwerke:testworld",
+    "x": 516.0,
+    "y": 70.0,
+    "z": 185.0,
+    "facing": "east"
+  },
+  "spawns": {
+    "A": [
+      12.5,
+      1.0,
+      29.5,
+      180.0
+    ],
+    "B": [
+      20.5,
+      1.0,
+      29.5,
+      180.0
+    ],
+    "C": [
+      21.5,
+      1.0,
+      29.5,
+      180.0
+    ]
+  },
+  "take_back": [],
+  "riddles": [
+    {
+      "type": "answer",
+      "answers": [
+        "{answer}"
+      ],
+      "hold": 0,
+      "pieces": [
+        {
+          "de": "Das Schlosstor ist zugefroren. Darauf hängen vier Wappen, unter jedem ein Buchstabe. Beschreib deinem Partner die Wappen ganz genau: Grundfarbe, Zeichen, Farbe vom Zeichen. Er weiß, in welcher Reihenfolge die Buchstaben eingetippt werden.",
+          "en": "The castle gate is frozen shut. Four coats of arms hang on it, a letter under each. Describe the arms to your partner exactly: background colour, sign, colour of the sign. They know in which order the letters must be typed."
+        },
+        {
+          "de": "Vor dir hängen fünf Säulen mit Wappen. Nur in einer Säule sind alle vier Wappen deines Partners. Such diese Säule. Dann tippt die Buchstaben in der Reihenfolge ein, in der die Wappen in der Säule von oben nach unten hängen.",
+          "en": "In front of you hang five columns of coats of arms. Only one column holds all four of your partner's arms. Find that column. Then type the letters in the order the arms hang in that column, from top to bottom."
+        },
+        {
+          "de": "Du stehst mit an den Säulen. Nimm die rechten zwei Säulen, dein Nachbar die linken drei.",
+          "en": "You stand at the columns too. Take the two columns on the right, your neighbour the three on the left."
+        }
+      ],
+      "hints": [
+        {
+          "de": "Manche Wappen hängen in mehreren Säulen. Nur eine Säule hat alle vier.",
+          "en": "Some arms hang in several columns. Only one column has all four."
+        },
+        {
+          "de": "Es ist Säule {col}, von links gezählt. Jetzt nur noch die Reihenfolge von oben nach unten.",
+          "en": "It is column {col}, counted from the left. Now only the order from top to bottom."
+        }
+      ],
+      "solution": {
+        "de": "Tippt {answer}.",
+        "en": "Type {answer}."
+      },
+      "variants": [
+        {
+          "vars": {
+            "w1": "minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:half_horizontal_bottom\",color:\"green\"}]}",
+            "w2": "minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:cross\",color:\"blue\"}]}",
+            "w3": "minecraft:yellow_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:flower\",color:\"red\"}]}",
+            "w4": "minecraft:green_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:triangle_top\",color:\"white\"}]}",
+            "l1": "S",
+            "l2": "T",
+            "l3": "E",
+            "l4": "R",
+            "answer": "TESR",
+            "col": "1"
+          },
+          "texts": {},
+          "setup": "function kwevent:setup/20 {\"w1\":\"minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:half_horizontal_bottom\\\",color:\\\"green\\\"}]}\",\"w2\":\"minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:cross\\\",color:\\\"blue\\\"}]}\",\"w3\":\"minecraft:yellow_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:flower\\\",color:\\\"red\\\"}]}\",\"w4\":\"minecraft:green_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:triangle_top\\\",color:\\\"white\\\"}]}\",\"l1\":\"S\",\"l2\":\"T\",\"l3\":\"E\",\"l4\":\"R\",\"answer\":\"TESR\",\"col\":1}"
+        },
+        {
+          "vars": {
+            "w1": "minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:rhombus\",color:\"red\"}]}",
+            "w2": "minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:stripe_downleft\",color:\"blue\"}]}",
+            "w3": "minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:half_horizontal\",color:\"green\"}]}",
+            "w4": "minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:border\",color:\"red\"}]}",
+            "l1": "N",
+            "l2": "E",
+            "l3": "I",
+            "l4": "S",
+            "answer": "ISEN",
+            "col": "2"
+          },
+          "texts": {},
+          "setup": "function kwevent:setup/20 {\"w1\":\"minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:rhombus\\\",color:\\\"red\\\"}]}\",\"w2\":\"minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:stripe_downleft\\\",color:\\\"blue\\\"}]}\",\"w3\":\"minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:half_horizontal\\\",color:\\\"green\\\"}]}\",\"w4\":\"minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:border\\\",color:\\\"red\\\"}]}\",\"l1\":\"N\",\"l2\":\"E\",\"l3\":\"I\",\"l4\":\"S\",\"answer\":\"ISEN\",\"col\":2}"
+        },
+        {
+          "vars": {
+            "w1": "minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:stripe_downright\",color:\"blue\"}]}",
+            "w2": "minecraft:red_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:border\",color:\"white\"}]}",
+            "w3": "minecraft:blue_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:circle\",color:\"white\"}]}",
+            "w4": "minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:rhombus\",color:\"red\"}]}",
+            "l1": "F",
+            "l2": "O",
+            "l3": "R",
+            "l4": "K",
+            "answer": "ORKF",
+            "col": "3"
+          },
+          "texts": {},
+          "setup": "function kwevent:setup/20 {\"w1\":\"minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:stripe_downright\\\",color:\\\"blue\\\"}]}\",\"w2\":\"minecraft:red_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:border\\\",color:\\\"white\\\"}]}\",\"w3\":\"minecraft:blue_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:circle\\\",color:\\\"white\\\"}]}\",\"w4\":\"minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:rhombus\\\",color:\\\"red\\\"}]}\",\"l1\":\"F\",\"l2\":\"O\",\"l3\":\"R\",\"l4\":\"K\",\"answer\":\"ORKF\",\"col\":3}"
+        },
+        {
+          "vars": {
+            "w1": "minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:border\",color:\"red\"}]}",
+            "w2": "minecraft:red_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:flower\",color:\"yellow\"}]}",
+            "w3": "minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:stripe_downleft\",color:\"blue\"}]}",
+            "w4": "minecraft:green_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:triangle_top\",color:\"white\"}]}",
+            "l1": "L",
+            "l2": "U",
+            "l3": "A",
+            "l4": "M",
+            "answer": "MAUL",
+            "col": "4"
+          },
+          "texts": {},
+          "setup": "function kwevent:setup/20 {\"w1\":\"minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:border\\\",color:\\\"red\\\"}]}\",\"w2\":\"minecraft:red_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:flower\\\",color:\\\"yellow\\\"}]}\",\"w3\":\"minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:stripe_downleft\\\",color:\\\"blue\\\"}]}\",\"w4\":\"minecraft:green_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:triangle_top\\\",color:\\\"white\\\"}]}\",\"l1\":\"L\",\"l2\":\"U\",\"l3\":\"A\",\"l4\":\"M\",\"answer\":\"MAUL\",\"col\":4}"
+        },
+        {
+          "vars": {
+            "w1": "minecraft:red_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:straight_cross\",color:\"white\"}]}",
+            "w2": "minecraft:yellow_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:creeper\",color:\"black\"}]}",
+            "w3": "minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:circle\",color:\"blue\"}]}",
+            "w4": "minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:half_horizontal_bottom\",color:\"green\"}]}",
+            "l1": "E",
+            "l2": "N",
+            "l3": "O",
+            "l4": "T",
+            "answer": "NTOE",
+            "col": "5"
+          },
+          "texts": {},
+          "setup": "function kwevent:setup/20 {\"w1\":\"minecraft:red_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:straight_cross\\\",color:\\\"white\\\"}]}\",\"w2\":\"minecraft:yellow_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:creeper\\\",color:\\\"black\\\"}]}\",\"w3\":\"minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:circle\\\",color:\\\"blue\\\"}]}\",\"w4\":\"minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:half_horizontal_bottom\\\",color:\\\"green\\\"}]}\",\"l1\":\"E\",\"l2\":\"N\",\"l3\":\"O\",\"l4\":\"T\",\"answer\":\"NTOE\",\"col\":5}"
+        },
+        {
+          "vars": {
+            "w1": "minecraft:blue_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:circle\",color:\"white\"}]}",
+            "w2": "minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:straight_cross\",color:\"red\"}]}",
+            "w3": "minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:half_horizontal_bottom\",color:\"green\"}]}",
+            "w4": "minecraft:yellow_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:flower\",color:\"red\"}]}",
+            "l1": "A",
+            "l2": "B",
+            "l3": "C",
+            "l4": "D",
+            "answer": "ADBC",
+            "col": "1"
+          },
+          "texts": {},
+          "setup": "function kwevent:setup/20 {\"w1\":\"minecraft:blue_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:circle\\\",color:\\\"white\\\"}]}\",\"w2\":\"minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:straight_cross\\\",color:\\\"red\\\"}]}\",\"w3\":\"minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:half_horizontal_bottom\\\",color:\\\"green\\\"}]}\",\"w4\":\"minecraft:yellow_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:flower\\\",color:\\\"red\\\"}]}\",\"l1\":\"A\",\"l2\":\"B\",\"l3\":\"C\",\"l4\":\"D\",\"answer\":\"ADBC\",\"col\":1}"
+        }
+      ],
+      "reset": "function kwevent:reset/20",
+      "on_solve": [
+        "function kwevent:solve/20"
+      ]
+    }
+  ]
+}

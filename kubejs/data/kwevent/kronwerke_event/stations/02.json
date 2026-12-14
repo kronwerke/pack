@@ -1,0 +1,219 @@
+{
+  "enabled": true,
+  "draft": "02_eisbruecke",
+  "name": {
+    "de": "Die unsichtbare Eisbrücke",
+    "en": "The invisible ice bridge"
+  },
+  "family": "move",
+  "difficulty": 2,
+  "minutes": 6,
+  "build": "kwevent:build/02",
+  "origin": {
+    "dim": "kronwerke:testworld",
+    "x": 1100.0,
+    "y": 70.0,
+    "z": -450.0
+  },
+  "pos": {
+    "dim": "kronwerke:testworld",
+    "x": 1116.0,
+    "y": 71.0,
+    "z": -434.0
+  },
+  "box": 16.0,
+  "car": {
+    "dim": "kronwerke:testworld",
+    "x": 1116.0,
+    "y": 78.0,
+    "z": -415.0,
+    "facing": "east"
+  },
+  "spawns": {
+    "A": [
+      12.5,
+      9.0,
+      29.5,
+      180.0
+    ],
+    "B": [
+      20.5,
+      9.0,
+      29.5,
+      180.0
+    ],
+    "C": [
+      11.5,
+      9.0,
+      29.5,
+      180.0
+    ]
+  },
+  "take_back": [],
+  "riddles": [
+    {
+      "type": "all",
+      "conditions": [
+        {
+          "block": [
+            12,
+            4,
+            4
+          ],
+          "is": "minecraft:lever",
+          "state": {
+            "powered": "true"
+          }
+        },
+        {
+          "block": [
+            20,
+            4,
+            4
+          ],
+          "is": "minecraft:lever",
+          "state": {
+            "powered": "true"
+          }
+        }
+      ],
+      "hold": 10,
+      "pieces": [
+        {
+          "de": "Vor dir liegt ein zugefrorener Weiher mit einer unsichtbaren Brücke. Den Plan deiner Brücke hat dein Partner auf seinem Turm, er sieht dich durch die Glaswand. Lass dich Feld für Feld lotsen und leg am Ende den Hebel um. Dann tauscht ihr: Auf deinem Turm liegt der Plan für die Brücke deines Partners. Wer ins Wasser plumpst, schwimmt zur Leiter und fängt neu an.",
+          "en": "In front of you is a frozen pond with an invisible bridge. Your partner has the plan of your bridge on their tower and can see you through the glass. Let them guide you square by square and flip the lever at the end. Then you swap: the plan of your partner's bridge lies on your tower. Whoever splashes into the water swims to the ladder and starts again."
+        },
+        {
+          "de": "Vor dir liegt ein zugefrorener Weiher mit einer unsichtbaren Brücke. Den Plan deiner Brücke hat dein Partner auf seinem Turm, er sieht dich durch die Glaswand. Lass dich Feld für Feld lotsen und leg am Ende den Hebel um. Dann tauscht ihr: Auf deinem Turm liegt der Plan für die Brücke deines Partners. Wer ins Wasser plumpst, schwimmt zur Leiter und fängt neu an.",
+          "en": "In front of you is a frozen pond with an invisible bridge. Your partner has the plan of your bridge on their tower and can see you through the glass. Let them guide you square by square and flip the lever at the end. Then you swap: the plan of your partner's bridge lies on your tower. Whoever splashes into the water swims to the ladder and starts again."
+        },
+        {
+          "de": "Ihr seid zu dritt, also hast du den besten Job: Du bist Lotse. Stell dich auf einen der beiden Türme und hilf beim Ansagen. Wenn beide Hebel umgelegt sind, seid ihr fertig.",
+          "en": "There are three of you, so you get the best job: you are a pilot. Stand on one of the two towers and help call the squares. When both levers are flipped, you are done."
+        }
+      ],
+      "hints": [
+        {
+          "de": "Der Plan auf deinem Turm ist nicht deiner, sondern der deines Partners. Einer läuft, einer sagt an.",
+          "en": "The plan on your tower is not yours, it is your partner's. One walks, one calls."
+        },
+        {
+          "de": "Sagt Felder an statt links und rechts, zum Beispiel: Gelb, Reihe 11. Die Farben stehen am Ufer, die Zahlen an der Wand, und der Plan liegt so wie der Weiher.",
+          "en": "Call squares instead of left and right, for example: yellow, row 11. Colours are on the bank, numbers on the wall, and the plan lies the same way as the pond."
+        }
+      ],
+      "solution": {
+        "de": "Weg A: {routeA}. Weg B: {routeB}. Immer geradeaus zwischen zwei Ecken.",
+        "en": "Path A: {routeA}. Path B: {routeB}. Always straight between two corners."
+      },
+      "variants": [
+        {
+          "vars": {
+            "la": "l1",
+            "lb": "l3"
+          },
+          "texts": {
+            "routeA": {
+              "de": "Gelb 12, Gelb 11, Rot 11, Rot 9, Grün 9, Grün 7, Blau 7, Blau 5, Orange 5, Orange 3, Grün 3, Grün 1",
+              "en": "yellow 12, yellow 11, red 11, red 9, green 9, green 7, blue 7, blue 5, orange 5, orange 3, green 3, green 1"
+            },
+            "routeB": {
+              "de": "Hellblau 12, Hellblau 9, Gelb 9, Gelb 7, Lila 7, Lila 5, Grün 5, Grün 3, Rot 3, Rot 1",
+              "en": "light blue 12, light blue 9, yellow 9, yellow 7, purple 7, purple 5, green 5, green 3, red 3, red 1"
+            }
+          },
+          "setup": "function kwevent:setup/02 {\"la\":\"l1\",\"lb\":\"l3\"}"
+        },
+        {
+          "vars": {
+            "la": "l2",
+            "lb": "l4"
+          },
+          "texts": {
+            "routeA": {
+              "de": "Blau 12, Blau 11, Gelb 11, Gelb 9, Hellblau 9, Hellblau 7, Orange 7, Orange 5, Grün 5, Grün 3, Blau 3, Blau 1",
+              "en": "blue 12, blue 11, yellow 11, yellow 9, light blue 9, light blue 7, orange 7, orange 5, green 5, green 3, blue 3, blue 1"
+            },
+            "routeB": {
+              "de": "Lila 12, Lila 11, Hellblau 11, Hellblau 9, Rot 9, Rot 5, Grün 5, Grün 7, Blau 7, Blau 3, Gelb 3, Gelb 1",
+              "en": "purple 12, purple 11, light blue 11, light blue 9, red 9, red 5, green 5, green 7, blue 7, blue 3, yellow 3, yellow 1"
+            }
+          },
+          "setup": "function kwevent:setup/02 {\"la\":\"l2\",\"lb\":\"l4\"}"
+        },
+        {
+          "vars": {
+            "la": "l3",
+            "lb": "l2"
+          },
+          "texts": {
+            "routeA": {
+              "de": "Hellblau 12, Hellblau 9, Gelb 9, Gelb 7, Lila 7, Lila 5, Grün 5, Grün 3, Rot 3, Rot 1",
+              "en": "light blue 12, light blue 9, yellow 9, yellow 7, purple 7, purple 5, green 5, green 3, red 3, red 1"
+            },
+            "routeB": {
+              "de": "Blau 12, Blau 11, Gelb 11, Gelb 9, Hellblau 9, Hellblau 7, Orange 7, Orange 5, Grün 5, Grün 3, Blau 3, Blau 1",
+              "en": "blue 12, blue 11, yellow 11, yellow 9, light blue 9, light blue 7, orange 7, orange 5, green 5, green 3, blue 3, blue 1"
+            }
+          },
+          "setup": "function kwevent:setup/02 {\"la\":\"l3\",\"lb\":\"l2\"}"
+        },
+        {
+          "vars": {
+            "la": "l4",
+            "lb": "l1"
+          },
+          "texts": {
+            "routeA": {
+              "de": "Lila 12, Lila 11, Hellblau 11, Hellblau 9, Rot 9, Rot 5, Grün 5, Grün 7, Blau 7, Blau 3, Gelb 3, Gelb 1",
+              "en": "purple 12, purple 11, light blue 11, light blue 9, red 9, red 5, green 5, green 7, blue 7, blue 3, yellow 3, yellow 1"
+            },
+            "routeB": {
+              "de": "Gelb 12, Gelb 11, Rot 11, Rot 9, Grün 9, Grün 7, Blau 7, Blau 5, Orange 5, Orange 3, Grün 3, Grün 1",
+              "en": "yellow 12, yellow 11, red 11, red 9, green 9, green 7, blue 7, blue 5, orange 5, orange 3, green 3, green 1"
+            }
+          },
+          "setup": "function kwevent:setup/02 {\"la\":\"l4\",\"lb\":\"l1\"}"
+        },
+        {
+          "vars": {
+            "la": "l2",
+            "lb": "l1"
+          },
+          "texts": {
+            "routeA": {
+              "de": "Blau 12, Blau 11, Gelb 11, Gelb 9, Hellblau 9, Hellblau 7, Orange 7, Orange 5, Grün 5, Grün 3, Blau 3, Blau 1",
+              "en": "blue 12, blue 11, yellow 11, yellow 9, light blue 9, light blue 7, orange 7, orange 5, green 5, green 3, blue 3, blue 1"
+            },
+            "routeB": {
+              "de": "Gelb 12, Gelb 11, Rot 11, Rot 9, Grün 9, Grün 7, Blau 7, Blau 5, Orange 5, Orange 3, Grün 3, Grün 1",
+              "en": "yellow 12, yellow 11, red 11, red 9, green 9, green 7, blue 7, blue 5, orange 5, orange 3, green 3, green 1"
+            }
+          },
+          "setup": "function kwevent:setup/02 {\"la\":\"l2\",\"lb\":\"l1\"}"
+        },
+        {
+          "vars": {
+            "la": "l3",
+            "lb": "l4"
+          },
+          "texts": {
+            "routeA": {
+              "de": "Hellblau 12, Hellblau 9, Gelb 9, Gelb 7, Lila 7, Lila 5, Grün 5, Grün 3, Rot 3, Rot 1",
+              "en": "light blue 12, light blue 9, yellow 9, yellow 7, purple 7, purple 5, green 5, green 3, red 3, red 1"
+            },
+            "routeB": {
+              "de": "Lila 12, Lila 11, Hellblau 11, Hellblau 9, Rot 9, Rot 5, Grün 5, Grün 7, Blau 7, Blau 3, Gelb 3, Gelb 1",
+              "en": "purple 12, purple 11, light blue 11, light blue 9, red 9, red 5, green 5, green 7, blue 7, blue 3, yellow 3, yellow 1"
+            }
+          },
+          "setup": "function kwevent:setup/02 {\"la\":\"l3\",\"lb\":\"l4\"}"
+        }
+      ],
+      "reset": "function kwevent:reset/02",
+      "on_solve": [
+        "function kwevent:solve/02"
+      ]
+    }
+  ]
+}

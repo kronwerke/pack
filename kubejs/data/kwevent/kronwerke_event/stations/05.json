@@ -1,0 +1,370 @@
+{
+  "enabled": true,
+  "draft": "05_kurbeltore",
+  "name": {
+    "de": "Die Kurbeltore",
+    "en": "The crank gates"
+  },
+  "family": "move",
+  "difficulty": 2,
+  "minutes": 5,
+  "build": "kwevent:build/05",
+  "origin": {
+    "dim": "kronwerke:testworld",
+    "x": 200.0,
+    "y": 70.0,
+    "z": -150.0
+  },
+  "pos": {
+    "dim": "kronwerke:testworld",
+    "x": 216.0,
+    "y": 71.0,
+    "z": -134.0
+  },
+  "box": 16.0,
+  "car": {
+    "dim": "kronwerke:testworld",
+    "x": 216.0,
+    "y": 70.0,
+    "z": -115.0,
+    "facing": "east"
+  },
+  "spawns": {
+    "A": [
+      12.5,
+      1.0,
+      29.5,
+      180.0
+    ],
+    "B": [
+      20.5,
+      1.0,
+      29.5,
+      180.0
+    ],
+    "C": [
+      21.5,
+      1.0,
+      29.5,
+      180.0
+    ]
+  },
+  "take_back": [],
+  "riddles": [
+    {
+      "type": "all",
+      "conditions": [
+        {
+          "player": "A|C",
+          "area": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              14,
+              3,
+              4
+            ]
+          ]
+        },
+        {
+          "player": "B|C",
+          "area": [
+            [
+              18,
+              1,
+              1
+            ],
+            [
+              30,
+              3,
+              4
+            ]
+          ]
+        }
+      ],
+      "hold": 20,
+      "pieces": [
+        {
+          "de": "Vor dir liegt ein schmaler Gang mit drei Eisentoren, über jedem Tor hängt ein Banner. Die Tore öffnen nur, solange dein Partner drüben die passende Kurbel dreht. Beschreib ihm das Banner ganz genau und ruf, wann er drehen soll. Am Ende des Gangs stehen deine eigenen Kurbeln: Dann holst du deinen Partner durch seinen Gang. Halte Rechtsklick auf der Kurbel gedrückt, dann dreht sie sich.",
+          "en": "In front of you is a narrow corridor with three iron gates, a banner above each. A gate opens only while your partner turns the matching crank on the other side. Describe the banner exactly and call out when to turn. At the end of the corridor are your own cranks: then you bring your partner through their corridor. Hold right click on a crank to turn it."
+        },
+        {
+          "de": "Vor dir stehen Kurbeln, hinter jeder hängt ein Banner. Jede Kurbel öffnet ein Tor im Gang deines Partners, aber nur, solange du drehst. Halte Rechtsklick auf der Kurbel gedrückt, dann dreht sie sich. Lässt du los, geht das Tor wieder zu. Danach bist du dran: dein Gang beginnt gleich neben dir.",
+          "en": "In front of you are cranks, a banner behind each one. Each crank opens a gate in your partner's corridor, but only while you turn it. Hold right click on a crank to turn it. Let go and the gate closes again. Then it is your turn: your corridor starts right next to you."
+        },
+        {
+          "de": "Du startest bei den Kurbeln. Ihr könnt zu zweit kurbeln, dann geht es schneller: Einer hält das Tor auf, der andere hat schon die nächste Kurbel in der Hand. Am Ende lauft ihr beide durch den zweiten Gang.",
+          "en": "You start at the cranks. Two of you can crank, which is faster: one holds the gate open while the other already grabs the next crank. At the end you both walk through the second corridor."
+        }
+      ],
+      "hints": [
+        {
+          "de": "Die Banner über den Toren gibt es auch hinter den Kurbeln drüben. Beschreibt Farbe, Grundfarbe und Zeichen. Eine Kurbel ist eine Attrappe.",
+          "en": "The banners above the gates also hang behind the cranks on the other side. Describe colour, background and sign. One crank is a dummy."
+        },
+        {
+          "de": "X und Plus sehen sich ähnlich, genauso weiß auf blau und blau auf weiß. Erst wer am Ende des Gangs ankommt, findet dort die Kurbeln für den anderen.",
+          "en": "X and plus look alike, and so do white on blue and blue on white. Only who reaches the end of the corridor finds the cranks for the other one there."
+        }
+      ],
+      "solution": {
+        "de": "Gang A: Kurbeln mit {solA}, in dieser Reihenfolge. Gang B: Kurbeln mit {solB}.",
+        "en": "Corridor A: cranks with {solA}, in this order. Corridor B: cranks with {solB}."
+      },
+      "variants": [
+        {
+          "vars": {
+            "ca1": "create:hand_crank[facing=up]",
+            "wa1": "minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:stripe_middle\",color:\"red\"}]}",
+            "cb1": "create:hand_crank[facing=up]",
+            "wb1": "minecraft:red_wall_banner[facing=north]{patterns:[{pattern:\"minecraft:flower\",color:\"white\"}]}",
+            "ca2": "create:hand_crank[facing=up]",
+            "wa2": "minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:flower\",color:\"red\"}]}",
+            "cb2": "create:hand_crank[facing=up]",
+            "wb2": "minecraft:white_wall_banner[facing=north]{patterns:[{pattern:\"minecraft:cross\",color:\"blue\"}]}",
+            "ca3": "create:hand_crank[facing=up]",
+            "wa3": "minecraft:blue_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:cross\",color:\"white\"}]}",
+            "cb3": "create:hand_crank[facing=up]",
+            "wb3": "minecraft:white_wall_banner[facing=north]{patterns:[{pattern:\"minecraft:straight_cross\",color:\"blue\"}]}",
+            "ca4": "create:hand_crank[facing=up]",
+            "wa4": "minecraft:blue_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:straight_cross\",color:\"white\"}]}",
+            "cb4": "create:hand_crank[facing=up]",
+            "wb4": "minecraft:white_wall_banner[facing=north]{patterns:[{pattern:\"minecraft:stripe_center\",color:\"red\"}]}",
+            "ca5": "minecraft:spruce_slab[type=bottom]",
+            "wa5": "minecraft:air",
+            "cb5": "minecraft:spruce_slab[type=bottom]",
+            "wb5": "minecraft:air",
+            "ca6": "minecraft:spruce_slab[type=bottom]",
+            "wa6": "minecraft:air",
+            "cb6": "minecraft:spruce_slab[type=bottom]",
+            "wb6": "minecraft:air",
+            "ca7": "minecraft:spruce_slab[type=bottom]",
+            "wa7": "minecraft:air",
+            "cb7": "minecraft:spruce_slab[type=bottom]",
+            "wb7": "minecraft:air",
+            "ga1": "minecraft:white_wall_banner[facing=east]{patterns:[{pattern:\"minecraft:cross\",color:\"blue\"}]}",
+            "gb1": "minecraft:blue_wall_banner[facing=west]{patterns:[{pattern:\"minecraft:cross\",color:\"white\"}]}",
+            "ga2": "minecraft:white_wall_banner[facing=east]{patterns:[{pattern:\"minecraft:stripe_center\",color:\"red\"}]}",
+            "gb2": "minecraft:white_wall_banner[facing=west]{patterns:[{pattern:\"minecraft:stripe_middle\",color:\"red\"}]}",
+            "ga3": "minecraft:red_wall_banner[facing=east]{patterns:[{pattern:\"minecraft:flower\",color:\"white\"}]}",
+            "gb3": "minecraft:white_wall_banner[facing=west]{patterns:[{pattern:\"minecraft:flower\",color:\"red\"}]}"
+          },
+          "texts": {
+            "solA": {
+              "de": "weiß mit blauem X, weiß mit rotem Strich senkrecht, rot mit weißer Blume",
+              "en": "white with blue X, white, red vertical line, red with white flower"
+            },
+            "solB": {
+              "de": "blau mit weißem X, weiß mit rotem Strich waagerecht, weiß mit roter Blume",
+              "en": "blue with white X, white, red horizontal line, white with red flower"
+            }
+          },
+          "setup": "function kwevent:setup/05 {\"ca1\":\"create:hand_crank[facing=up]\",\"wa1\":\"minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:stripe_middle\\\",color:\\\"red\\\"}]}\",\"cb1\":\"create:hand_crank[facing=up]\",\"wb1\":\"minecraft:red_wall_banner[facing=north]{patterns:[{pattern:\\\"minecraft:flower\\\",color:\\\"white\\\"}]}\",\"ca2\":\"create:hand_crank[facing=up]\",\"wa2\":\"minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:flower\\\",color:\\\"red\\\"}]}\",\"cb2\":\"create:hand_crank[facing=up]\",\"wb2\":\"minecraft:white_wall_banner[facing=north]{patterns:[{pattern:\\\"minecraft:cross\\\",color:\\\"blue\\\"}]}\",\"ca3\":\"create:hand_crank[facing=up]\",\"wa3\":\"minecraft:blue_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:cross\\\",color:\\\"white\\\"}]}\",\"cb3\":\"create:hand_crank[facing=up]\",\"wb3\":\"minecraft:white_wall_banner[facing=north]{patterns:[{pattern:\\\"minecraft:straight_cross\\\",color:\\\"blue\\\"}]}\",\"ca4\":\"create:hand_crank[facing=up]\",\"wa4\":\"minecraft:blue_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:straight_cross\\\",color:\\\"white\\\"}]}\",\"cb4\":\"create:hand_crank[facing=up]\",\"wb4\":\"minecraft:white_wall_banner[facing=north]{patterns:[{pattern:\\\"minecraft:stripe_center\\\",color:\\\"red\\\"}]}\",\"ca5\":\"minecraft:spruce_slab[type=bottom]\",\"wa5\":\"minecraft:air\",\"cb5\":\"minecraft:spruce_slab[type=bottom]\",\"wb5\":\"minecraft:air\",\"ca6\":\"minecraft:spruce_slab[type=bottom]\",\"wa6\":\"minecraft:air\",\"cb6\":\"minecraft:spruce_slab[type=bottom]\",\"wb6\":\"minecraft:air\",\"ca7\":\"minecraft:spruce_slab[type=bottom]\",\"wa7\":\"minecraft:air\",\"cb7\":\"minecraft:spruce_slab[type=bottom]\",\"wb7\":\"minecraft:air\",\"ga1\":\"minecraft:white_wall_banner[facing=east]{patterns:[{pattern:\\\"minecraft:cross\\\",color:\\\"blue\\\"}]}\",\"gb1\":\"minecraft:blue_wall_banner[facing=west]{patterns:[{pattern:\\\"minecraft:cross\\\",color:\\\"white\\\"}]}\",\"ga2\":\"minecraft:white_wall_banner[facing=east]{patterns:[{pattern:\\\"minecraft:stripe_center\\\",color:\\\"red\\\"}]}\",\"gb2\":\"minecraft:white_wall_banner[facing=west]{patterns:[{pattern:\\\"minecraft:stripe_middle\\\",color:\\\"red\\\"}]}\",\"ga3\":\"minecraft:red_wall_banner[facing=east]{patterns:[{pattern:\\\"minecraft:flower\\\",color:\\\"white\\\"}]}\",\"gb3\":\"minecraft:white_wall_banner[facing=west]{patterns:[{pattern:\\\"minecraft:flower\\\",color:\\\"red\\\"}]}\"}"
+        },
+        {
+          "vars": {
+            "ca1": "minecraft:spruce_slab[type=bottom]",
+            "wa1": "minecraft:air",
+            "cb1": "minecraft:spruce_slab[type=bottom]",
+            "wb1": "minecraft:air",
+            "ca2": "minecraft:spruce_slab[type=bottom]",
+            "wa2": "minecraft:air",
+            "cb2": "minecraft:spruce_slab[type=bottom]",
+            "wb2": "minecraft:air",
+            "ca3": "minecraft:spruce_slab[type=bottom]",
+            "wa3": "minecraft:air",
+            "cb3": "create:hand_crank[facing=up]",
+            "wb3": "minecraft:white_wall_banner[facing=north]{patterns:[{pattern:\"minecraft:cross\",color:\"blue\"}]}",
+            "ca4": "create:hand_crank[facing=up]",
+            "wa4": "minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:stripe_middle\",color:\"red\"}]}",
+            "cb4": "minecraft:spruce_slab[type=bottom]",
+            "wb4": "minecraft:air",
+            "ca5": "create:hand_crank[facing=up]",
+            "wa5": "minecraft:blue_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:straight_cross\",color:\"white\"}]}",
+            "cb5": "create:hand_crank[facing=up]",
+            "wb5": "minecraft:blue_wall_banner[facing=north]{patterns:[{pattern:\"minecraft:cross\",color:\"white\"}]}",
+            "ca6": "create:hand_crank[facing=up]",
+            "wa6": "minecraft:red_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:flower\",color:\"white\"}]}",
+            "cb6": "create:hand_crank[facing=up]",
+            "wb6": "minecraft:white_wall_banner[facing=north]{patterns:[{pattern:\"minecraft:straight_cross\",color:\"blue\"}]}",
+            "ca7": "create:hand_crank[facing=up]",
+            "wa7": "minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:stripe_center\",color:\"red\"}]}",
+            "cb7": "create:hand_crank[facing=up]",
+            "wb7": "minecraft:white_wall_banner[facing=north]{patterns:[{pattern:\"minecraft:flower\",color:\"red\"}]}",
+            "ga1": "minecraft:white_wall_banner[facing=east]{patterns:[{pattern:\"minecraft:straight_cross\",color:\"blue\"}]}",
+            "gb1": "minecraft:white_wall_banner[facing=west]{patterns:[{pattern:\"minecraft:stripe_center\",color:\"red\"}]}",
+            "ga2": "minecraft:white_wall_banner[facing=east]{patterns:[{pattern:\"minecraft:flower\",color:\"red\"}]}",
+            "gb2": "minecraft:blue_wall_banner[facing=west]{patterns:[{pattern:\"minecraft:straight_cross\",color:\"white\"}]}",
+            "ga3": "minecraft:blue_wall_banner[facing=east]{patterns:[{pattern:\"minecraft:cross\",color:\"white\"}]}",
+            "gb3": "minecraft:red_wall_banner[facing=west]{patterns:[{pattern:\"minecraft:flower\",color:\"white\"}]}"
+          },
+          "texts": {
+            "solA": {
+              "de": "weiß mit blauem Plus, weiß mit roter Blume, blau mit weißem X",
+              "en": "white with blue plus, white with red flower, blue with white X"
+            },
+            "solB": {
+              "de": "weiß mit rotem Strich senkrecht, blau mit weißem Plus, rot mit weißer Blume",
+              "en": "white, red vertical line, blue with white plus, red with white flower"
+            }
+          },
+          "setup": "function kwevent:setup/05 {\"ca1\":\"minecraft:spruce_slab[type=bottom]\",\"wa1\":\"minecraft:air\",\"cb1\":\"minecraft:spruce_slab[type=bottom]\",\"wb1\":\"minecraft:air\",\"ca2\":\"minecraft:spruce_slab[type=bottom]\",\"wa2\":\"minecraft:air\",\"cb2\":\"minecraft:spruce_slab[type=bottom]\",\"wb2\":\"minecraft:air\",\"ca3\":\"minecraft:spruce_slab[type=bottom]\",\"wa3\":\"minecraft:air\",\"cb3\":\"create:hand_crank[facing=up]\",\"wb3\":\"minecraft:white_wall_banner[facing=north]{patterns:[{pattern:\\\"minecraft:cross\\\",color:\\\"blue\\\"}]}\",\"ca4\":\"create:hand_crank[facing=up]\",\"wa4\":\"minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:stripe_middle\\\",color:\\\"red\\\"}]}\",\"cb4\":\"minecraft:spruce_slab[type=bottom]\",\"wb4\":\"minecraft:air\",\"ca5\":\"create:hand_crank[facing=up]\",\"wa5\":\"minecraft:blue_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:straight_cross\\\",color:\\\"white\\\"}]}\",\"cb5\":\"create:hand_crank[facing=up]\",\"wb5\":\"minecraft:blue_wall_banner[facing=north]{patterns:[{pattern:\\\"minecraft:cross\\\",color:\\\"white\\\"}]}\",\"ca6\":\"create:hand_crank[facing=up]\",\"wa6\":\"minecraft:red_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:flower\\\",color:\\\"white\\\"}]}\",\"cb6\":\"create:hand_crank[facing=up]\",\"wb6\":\"minecraft:white_wall_banner[facing=north]{patterns:[{pattern:\\\"minecraft:straight_cross\\\",color:\\\"blue\\\"}]}\",\"ca7\":\"create:hand_crank[facing=up]\",\"wa7\":\"minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:stripe_center\\\",color:\\\"red\\\"}]}\",\"cb7\":\"create:hand_crank[facing=up]\",\"wb7\":\"minecraft:white_wall_banner[facing=north]{patterns:[{pattern:\\\"minecraft:flower\\\",color:\\\"red\\\"}]}\",\"ga1\":\"minecraft:white_wall_banner[facing=east]{patterns:[{pattern:\\\"minecraft:straight_cross\\\",color:\\\"blue\\\"}]}\",\"gb1\":\"minecraft:white_wall_banner[facing=west]{patterns:[{pattern:\\\"minecraft:stripe_center\\\",color:\\\"red\\\"}]}\",\"ga2\":\"minecraft:white_wall_banner[facing=east]{patterns:[{pattern:\\\"minecraft:flower\\\",color:\\\"red\\\"}]}\",\"gb2\":\"minecraft:blue_wall_banner[facing=west]{patterns:[{pattern:\\\"minecraft:straight_cross\\\",color:\\\"white\\\"}]}\",\"ga3\":\"minecraft:blue_wall_banner[facing=east]{patterns:[{pattern:\\\"minecraft:cross\\\",color:\\\"white\\\"}]}\",\"gb3\":\"minecraft:red_wall_banner[facing=west]{patterns:[{pattern:\\\"minecraft:flower\\\",color:\\\"white\\\"}]}\"}"
+        },
+        {
+          "vars": {
+            "ca1": "minecraft:spruce_slab[type=bottom]",
+            "wa1": "minecraft:air",
+            "cb1": "minecraft:spruce_slab[type=bottom]",
+            "wb1": "minecraft:air",
+            "ca2": "create:hand_crank[facing=up]",
+            "wa2": "minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:stripe_center\",color:\"red\"}]}",
+            "cb2": "create:hand_crank[facing=up]",
+            "wb2": "minecraft:white_wall_banner[facing=north]{patterns:[{pattern:\"minecraft:stripe_middle\",color:\"red\"}]}",
+            "ca3": "create:hand_crank[facing=up]",
+            "wa3": "minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:flower\",color:\"red\"}]}",
+            "cb3": "create:hand_crank[facing=up]",
+            "wb3": "minecraft:blue_wall_banner[facing=north]{patterns:[{pattern:\"minecraft:cross\",color:\"white\"}]}",
+            "ca4": "create:hand_crank[facing=up]",
+            "wa4": "minecraft:red_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:flower\",color:\"white\"}]}",
+            "cb4": "minecraft:spruce_slab[type=bottom]",
+            "wb4": "minecraft:air",
+            "ca5": "create:hand_crank[facing=up]",
+            "wa5": "minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:straight_cross\",color:\"blue\"}]}",
+            "cb5": "create:hand_crank[facing=up]",
+            "wb5": "minecraft:blue_wall_banner[facing=north]{patterns:[{pattern:\"minecraft:straight_cross\",color:\"white\"}]}",
+            "ca6": "minecraft:spruce_slab[type=bottom]",
+            "wa6": "minecraft:air",
+            "cb6": "minecraft:spruce_slab[type=bottom]",
+            "wb6": "minecraft:air",
+            "ca7": "minecraft:spruce_slab[type=bottom]",
+            "wa7": "minecraft:air",
+            "cb7": "create:hand_crank[facing=up]",
+            "wb7": "minecraft:white_wall_banner[facing=north]{patterns:[{pattern:\"minecraft:cross\",color:\"blue\"}]}",
+            "ga1": "minecraft:white_wall_banner[facing=east]{patterns:[{pattern:\"minecraft:stripe_middle\",color:\"red\"}]}",
+            "gb1": "minecraft:white_wall_banner[facing=west]{patterns:[{pattern:\"minecraft:flower\",color:\"red\"}]}",
+            "ga2": "minecraft:white_wall_banner[facing=east]{patterns:[{pattern:\"minecraft:cross\",color:\"blue\"}]}",
+            "gb2": "minecraft:white_wall_banner[facing=west]{patterns:[{pattern:\"minecraft:straight_cross\",color:\"blue\"}]}",
+            "ga3": "minecraft:blue_wall_banner[facing=east]{patterns:[{pattern:\"minecraft:straight_cross\",color:\"white\"}]}",
+            "gb3": "minecraft:white_wall_banner[facing=west]{patterns:[{pattern:\"minecraft:stripe_center\",color:\"red\"}]}"
+          },
+          "texts": {
+            "solA": {
+              "de": "weiß mit rotem Strich waagerecht, weiß mit blauem X, blau mit weißem Plus",
+              "en": "white, red horizontal line, white with blue X, blue with white plus"
+            },
+            "solB": {
+              "de": "weiß mit roter Blume, weiß mit blauem Plus, weiß mit rotem Strich senkrecht",
+              "en": "white with red flower, white with blue plus, white, red vertical line"
+            }
+          },
+          "setup": "function kwevent:setup/05 {\"ca1\":\"minecraft:spruce_slab[type=bottom]\",\"wa1\":\"minecraft:air\",\"cb1\":\"minecraft:spruce_slab[type=bottom]\",\"wb1\":\"minecraft:air\",\"ca2\":\"create:hand_crank[facing=up]\",\"wa2\":\"minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:stripe_center\\\",color:\\\"red\\\"}]}\",\"cb2\":\"create:hand_crank[facing=up]\",\"wb2\":\"minecraft:white_wall_banner[facing=north]{patterns:[{pattern:\\\"minecraft:stripe_middle\\\",color:\\\"red\\\"}]}\",\"ca3\":\"create:hand_crank[facing=up]\",\"wa3\":\"minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:flower\\\",color:\\\"red\\\"}]}\",\"cb3\":\"create:hand_crank[facing=up]\",\"wb3\":\"minecraft:blue_wall_banner[facing=north]{patterns:[{pattern:\\\"minecraft:cross\\\",color:\\\"white\\\"}]}\",\"ca4\":\"create:hand_crank[facing=up]\",\"wa4\":\"minecraft:red_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:flower\\\",color:\\\"white\\\"}]}\",\"cb4\":\"minecraft:spruce_slab[type=bottom]\",\"wb4\":\"minecraft:air\",\"ca5\":\"create:hand_crank[facing=up]\",\"wa5\":\"minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:straight_cross\\\",color:\\\"blue\\\"}]}\",\"cb5\":\"create:hand_crank[facing=up]\",\"wb5\":\"minecraft:blue_wall_banner[facing=north]{patterns:[{pattern:\\\"minecraft:straight_cross\\\",color:\\\"white\\\"}]}\",\"ca6\":\"minecraft:spruce_slab[type=bottom]\",\"wa6\":\"minecraft:air\",\"cb6\":\"minecraft:spruce_slab[type=bottom]\",\"wb6\":\"minecraft:air\",\"ca7\":\"minecraft:spruce_slab[type=bottom]\",\"wa7\":\"minecraft:air\",\"cb7\":\"create:hand_crank[facing=up]\",\"wb7\":\"minecraft:white_wall_banner[facing=north]{patterns:[{pattern:\\\"minecraft:cross\\\",color:\\\"blue\\\"}]}\",\"ga1\":\"minecraft:white_wall_banner[facing=east]{patterns:[{pattern:\\\"minecraft:stripe_middle\\\",color:\\\"red\\\"}]}\",\"gb1\":\"minecraft:white_wall_banner[facing=west]{patterns:[{pattern:\\\"minecraft:flower\\\",color:\\\"red\\\"}]}\",\"ga2\":\"minecraft:white_wall_banner[facing=east]{patterns:[{pattern:\\\"minecraft:cross\\\",color:\\\"blue\\\"}]}\",\"gb2\":\"minecraft:white_wall_banner[facing=west]{patterns:[{pattern:\\\"minecraft:straight_cross\\\",color:\\\"blue\\\"}]}\",\"ga3\":\"minecraft:blue_wall_banner[facing=east]{patterns:[{pattern:\\\"minecraft:straight_cross\\\",color:\\\"white\\\"}]}\",\"gb3\":\"minecraft:white_wall_banner[facing=west]{patterns:[{pattern:\\\"minecraft:stripe_center\\\",color:\\\"red\\\"}]}\"}"
+        },
+        {
+          "vars": {
+            "ca1": "create:hand_crank[facing=up]",
+            "wa1": "minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:flower\",color:\"red\"}]}",
+            "cb1": "create:hand_crank[facing=up]",
+            "wb1": "minecraft:white_wall_banner[facing=north]{patterns:[{pattern:\"minecraft:straight_cross\",color:\"blue\"}]}",
+            "ca2": "minecraft:spruce_slab[type=bottom]",
+            "wa2": "minecraft:air",
+            "cb2": "minecraft:spruce_slab[type=bottom]",
+            "wb2": "minecraft:air",
+            "ca3": "minecraft:spruce_slab[type=bottom]",
+            "wa3": "minecraft:air",
+            "cb3": "create:hand_crank[facing=up]",
+            "wb3": "minecraft:blue_wall_banner[facing=north]{patterns:[{pattern:\"minecraft:straight_cross\",color:\"white\"}]}",
+            "ca4": "create:hand_crank[facing=up]",
+            "wa4": "minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:stripe_center\",color:\"red\"}]}",
+            "cb4": "create:hand_crank[facing=up]",
+            "wb4": "minecraft:blue_wall_banner[facing=north]{patterns:[{pattern:\"minecraft:cross\",color:\"white\"}]}",
+            "ca5": "minecraft:spruce_slab[type=bottom]",
+            "wa5": "minecraft:air",
+            "cb5": "minecraft:spruce_slab[type=bottom]",
+            "wb5": "minecraft:air",
+            "ca6": "create:hand_crank[facing=up]",
+            "wa6": "minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:stripe_middle\",color:\"red\"}]}",
+            "cb6": "create:hand_crank[facing=up]",
+            "wb6": "minecraft:red_wall_banner[facing=north]{patterns:[{pattern:\"minecraft:flower\",color:\"white\"}]}",
+            "ca7": "create:hand_crank[facing=up]",
+            "wa7": "minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:cross\",color:\"blue\"}]}",
+            "cb7": "minecraft:spruce_slab[type=bottom]",
+            "wb7": "minecraft:air",
+            "ga1": "minecraft:red_wall_banner[facing=east]{patterns:[{pattern:\"minecraft:flower\",color:\"white\"}]}",
+            "gb1": "minecraft:white_wall_banner[facing=west]{patterns:[{pattern:\"minecraft:cross\",color:\"blue\"}]}",
+            "ga2": "minecraft:blue_wall_banner[facing=east]{patterns:[{pattern:\"minecraft:cross\",color:\"white\"}]}",
+            "gb2": "minecraft:white_wall_banner[facing=west]{patterns:[{pattern:\"minecraft:flower\",color:\"red\"}]}",
+            "ga3": "minecraft:white_wall_banner[facing=east]{patterns:[{pattern:\"minecraft:straight_cross\",color:\"blue\"}]}",
+            "gb3": "minecraft:white_wall_banner[facing=west]{patterns:[{pattern:\"minecraft:stripe_middle\",color:\"red\"}]}"
+          },
+          "texts": {
+            "solA": {
+              "de": "rot mit weißer Blume, blau mit weißem X, weiß mit blauem Plus",
+              "en": "red with white flower, blue with white X, white with blue plus"
+            },
+            "solB": {
+              "de": "weiß mit blauem X, weiß mit roter Blume, weiß mit rotem Strich waagerecht",
+              "en": "white with blue X, white with red flower, white, red horizontal line"
+            }
+          },
+          "setup": "function kwevent:setup/05 {\"ca1\":\"create:hand_crank[facing=up]\",\"wa1\":\"minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:flower\\\",color:\\\"red\\\"}]}\",\"cb1\":\"create:hand_crank[facing=up]\",\"wb1\":\"minecraft:white_wall_banner[facing=north]{patterns:[{pattern:\\\"minecraft:straight_cross\\\",color:\\\"blue\\\"}]}\",\"ca2\":\"minecraft:spruce_slab[type=bottom]\",\"wa2\":\"minecraft:air\",\"cb2\":\"minecraft:spruce_slab[type=bottom]\",\"wb2\":\"minecraft:air\",\"ca3\":\"minecraft:spruce_slab[type=bottom]\",\"wa3\":\"minecraft:air\",\"cb3\":\"create:hand_crank[facing=up]\",\"wb3\":\"minecraft:blue_wall_banner[facing=north]{patterns:[{pattern:\\\"minecraft:straight_cross\\\",color:\\\"white\\\"}]}\",\"ca4\":\"create:hand_crank[facing=up]\",\"wa4\":\"minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:stripe_center\\\",color:\\\"red\\\"}]}\",\"cb4\":\"create:hand_crank[facing=up]\",\"wb4\":\"minecraft:blue_wall_banner[facing=north]{patterns:[{pattern:\\\"minecraft:cross\\\",color:\\\"white\\\"}]}\",\"ca5\":\"minecraft:spruce_slab[type=bottom]\",\"wa5\":\"minecraft:air\",\"cb5\":\"minecraft:spruce_slab[type=bottom]\",\"wb5\":\"minecraft:air\",\"ca6\":\"create:hand_crank[facing=up]\",\"wa6\":\"minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:stripe_middle\\\",color:\\\"red\\\"}]}\",\"cb6\":\"create:hand_crank[facing=up]\",\"wb6\":\"minecraft:red_wall_banner[facing=north]{patterns:[{pattern:\\\"minecraft:flower\\\",color:\\\"white\\\"}]}\",\"ca7\":\"create:hand_crank[facing=up]\",\"wa7\":\"minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:cross\\\",color:\\\"blue\\\"}]}\",\"cb7\":\"minecraft:spruce_slab[type=bottom]\",\"wb7\":\"minecraft:air\",\"ga1\":\"minecraft:red_wall_banner[facing=east]{patterns:[{pattern:\\\"minecraft:flower\\\",color:\\\"white\\\"}]}\",\"gb1\":\"minecraft:white_wall_banner[facing=west]{patterns:[{pattern:\\\"minecraft:cross\\\",color:\\\"blue\\\"}]}\",\"ga2\":\"minecraft:blue_wall_banner[facing=east]{patterns:[{pattern:\\\"minecraft:cross\\\",color:\\\"white\\\"}]}\",\"gb2\":\"minecraft:white_wall_banner[facing=west]{patterns:[{pattern:\\\"minecraft:flower\\\",color:\\\"red\\\"}]}\",\"ga3\":\"minecraft:white_wall_banner[facing=east]{patterns:[{pattern:\\\"minecraft:straight_cross\\\",color:\\\"blue\\\"}]}\",\"gb3\":\"minecraft:white_wall_banner[facing=west]{patterns:[{pattern:\\\"minecraft:stripe_middle\\\",color:\\\"red\\\"}]}\"}"
+        },
+        {
+          "vars": {
+            "ca1": "minecraft:spruce_slab[type=bottom]",
+            "wa1": "minecraft:air",
+            "cb1": "minecraft:spruce_slab[type=bottom]",
+            "wb1": "minecraft:air",
+            "ca2": "minecraft:spruce_slab[type=bottom]",
+            "wa2": "minecraft:air",
+            "cb2": "create:hand_crank[facing=up]",
+            "wb2": "minecraft:blue_wall_banner[facing=north]{patterns:[{pattern:\"minecraft:straight_cross\",color:\"white\"}]}",
+            "ca3": "create:hand_crank[facing=up]",
+            "wa3": "minecraft:red_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:flower\",color:\"white\"}]}",
+            "cb3": "create:hand_crank[facing=up]",
+            "wb3": "minecraft:blue_wall_banner[facing=north]{patterns:[{pattern:\"minecraft:cross\",color:\"white\"}]}",
+            "ca4": "create:hand_crank[facing=up]",
+            "wa4": "minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:straight_cross\",color:\"blue\"}]}",
+            "cb4": "create:hand_crank[facing=up]",
+            "wb4": "minecraft:white_wall_banner[facing=north]{patterns:[{pattern:\"minecraft:stripe_middle\",color:\"red\"}]}",
+            "ca5": "create:hand_crank[facing=up]",
+            "wa5": "minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:stripe_center\",color:\"red\"}]}",
+            "cb5": "create:hand_crank[facing=up]",
+            "wb5": "minecraft:white_wall_banner[facing=north]{patterns:[{pattern:\"minecraft:flower\",color:\"red\"}]}",
+            "ca6": "create:hand_crank[facing=up]",
+            "wa6": "minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:cross\",color:\"blue\"}]}",
+            "cb6": "minecraft:spruce_slab[type=bottom]",
+            "wb6": "minecraft:air",
+            "ca7": "minecraft:spruce_slab[type=bottom]",
+            "wa7": "minecraft:air",
+            "cb7": "minecraft:spruce_slab[type=bottom]",
+            "wb7": "minecraft:air",
+            "ga1": "minecraft:blue_wall_banner[facing=east]{patterns:[{pattern:\"minecraft:straight_cross\",color:\"white\"}]}",
+            "gb1": "minecraft:red_wall_banner[facing=west]{patterns:[{pattern:\"minecraft:flower\",color:\"white\"}]}",
+            "ga2": "minecraft:white_wall_banner[facing=east]{patterns:[{pattern:\"minecraft:stripe_middle\",color:\"red\"}]}",
+            "gb2": "minecraft:white_wall_banner[facing=west]{patterns:[{pattern:\"minecraft:stripe_center\",color:\"red\"}]}",
+            "ga3": "minecraft:white_wall_banner[facing=east]{patterns:[{pattern:\"minecraft:flower\",color:\"red\"}]}",
+            "gb3": "minecraft:white_wall_banner[facing=west]{patterns:[{pattern:\"minecraft:cross\",color:\"blue\"}]}"
+          },
+          "texts": {
+            "solA": {
+              "de": "blau mit weißem Plus, weiß mit rotem Strich waagerecht, weiß mit roter Blume",
+              "en": "blue with white plus, white, red horizontal line, white with red flower"
+            },
+            "solB": {
+              "de": "rot mit weißer Blume, weiß mit rotem Strich senkrecht, weiß mit blauem X",
+              "en": "red with white flower, white, red vertical line, white with blue X"
+            }
+          },
+          "setup": "function kwevent:setup/05 {\"ca1\":\"minecraft:spruce_slab[type=bottom]\",\"wa1\":\"minecraft:air\",\"cb1\":\"minecraft:spruce_slab[type=bottom]\",\"wb1\":\"minecraft:air\",\"ca2\":\"minecraft:spruce_slab[type=bottom]\",\"wa2\":\"minecraft:air\",\"cb2\":\"create:hand_crank[facing=up]\",\"wb2\":\"minecraft:blue_wall_banner[facing=north]{patterns:[{pattern:\\\"minecraft:straight_cross\\\",color:\\\"white\\\"}]}\",\"ca3\":\"create:hand_crank[facing=up]\",\"wa3\":\"minecraft:red_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:flower\\\",color:\\\"white\\\"}]}\",\"cb3\":\"create:hand_crank[facing=up]\",\"wb3\":\"minecraft:blue_wall_banner[facing=north]{patterns:[{pattern:\\\"minecraft:cross\\\",color:\\\"white\\\"}]}\",\"ca4\":\"create:hand_crank[facing=up]\",\"wa4\":\"minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:straight_cross\\\",color:\\\"blue\\\"}]}\",\"cb4\":\"create:hand_crank[facing=up]\",\"wb4\":\"minecraft:white_wall_banner[facing=north]{patterns:[{pattern:\\\"minecraft:stripe_middle\\\",color:\\\"red\\\"}]}\",\"ca5\":\"create:hand_crank[facing=up]\",\"wa5\":\"minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:stripe_center\\\",color:\\\"red\\\"}]}\",\"cb5\":\"create:hand_crank[facing=up]\",\"wb5\":\"minecraft:white_wall_banner[facing=north]{patterns:[{pattern:\\\"minecraft:flower\\\",color:\\\"red\\\"}]}\",\"ca6\":\"create:hand_crank[facing=up]\",\"wa6\":\"minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\\\"minecraft:cross\\\",color:\\\"blue\\\"}]}\",\"cb6\":\"minecraft:spruce_slab[type=bottom]\",\"wb6\":\"minecraft:air\",\"ca7\":\"minecraft:spruce_slab[type=bottom]\",\"wa7\":\"minecraft:air\",\"cb7\":\"minecraft:spruce_slab[type=bottom]\",\"wb7\":\"minecraft:air\",\"ga1\":\"minecraft:blue_wall_banner[facing=east]{patterns:[{pattern:\\\"minecraft:straight_cross\\\",color:\\\"white\\\"}]}\",\"gb1\":\"minecraft:red_wall_banner[facing=west]{patterns:[{pattern:\\\"minecraft:flower\\\",color:\\\"white\\\"}]}\",\"ga2\":\"minecraft:white_wall_banner[facing=east]{patterns:[{pattern:\\\"minecraft:stripe_middle\\\",color:\\\"red\\\"}]}\",\"gb2\":\"minecraft:white_wall_banner[facing=west]{patterns:[{pattern:\\\"minecraft:stripe_center\\\",color:\\\"red\\\"}]}\",\"ga3\":\"minecraft:white_wall_banner[facing=east]{patterns:[{pattern:\\\"minecraft:flower\\\",color:\\\"red\\\"}]}\",\"gb3\":\"minecraft:white_wall_banner[facing=west]{patterns:[{pattern:\\\"minecraft:cross\\\",color:\\\"blue\\\"}]}\"}"
+        }
+      ],
+      "reset": "function kwevent:reset/05",
+      "on_solve": [
+        "function kwevent:solve/05"
+      ]
+    }
+  ]
+}

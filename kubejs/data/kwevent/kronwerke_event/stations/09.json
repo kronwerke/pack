@@ -1,0 +1,455 @@
+{
+  "enabled": true,
+  "draft": "09_wichtelpost",
+  "name": {
+    "de": "Wichtelpost",
+    "en": "Secret Santa post"
+  },
+  "family": "try",
+  "difficulty": 2,
+  "minutes": 6,
+  "build": "kwevent:build/09",
+  "origin": {
+    "dim": "kronwerke:testworld",
+    "x": 800.0,
+    "y": 70.0,
+    "z": -450.0
+  },
+  "pos": {
+    "dim": "kronwerke:testworld",
+    "x": 816.0,
+    "y": 71.0,
+    "z": -434.0
+  },
+  "box": 16.0,
+  "car": {
+    "dim": "kronwerke:testworld",
+    "x": 816.0,
+    "y": 70.0,
+    "z": -415.0,
+    "facing": "east"
+  },
+  "spawns": {
+    "A": [
+      12.5,
+      1.0,
+      29.5,
+      180.0
+    ],
+    "B": [
+      20.5,
+      1.0,
+      29.5,
+      180.0
+    ],
+    "C": [
+      21.5,
+      1.0,
+      29.5,
+      180.0
+    ]
+  },
+  "take_back": [
+    "minecraft:amethyst_shard",
+    "minecraft:beetroot",
+    "minecraft:bell",
+    "minecraft:birch_sapling",
+    "minecraft:book",
+    "minecraft:bread",
+    "minecraft:carrot",
+    "minecraft:clock",
+    "minecraft:compass",
+    "minecraft:cookie",
+    "minecraft:diamond",
+    "minecraft:firework_rocket",
+    "minecraft:fishing_rod",
+    "minecraft:goat_horn",
+    "minecraft:gold_ingot",
+    "minecraft:golden_carrot",
+    "minecraft:gunpowder",
+    "minecraft:honey_bottle",
+    "minecraft:honeycomb",
+    "minecraft:ice",
+    "minecraft:leather_boots",
+    "minecraft:leather_chestplate",
+    "minecraft:leather_helmet",
+    "minecraft:map",
+    "minecraft:milk_bucket",
+    "minecraft:nether_star",
+    "minecraft:note_block",
+    "minecraft:oak_sapling",
+    "minecraft:pumpkin_pie",
+    "minecraft:red_carpet",
+    "minecraft:red_wool",
+    "minecraft:snow_block",
+    "minecraft:snowball",
+    "minecraft:spruce_sapling",
+    "minecraft:stick",
+    "minecraft:string",
+    "minecraft:sugar",
+    "minecraft:water_bucket",
+    "minecraft:white_wool",
+    "minecraft:writable_book",
+    "minecraft:written_book"
+  ],
+  "riddles": [
+    {
+      "type": "all",
+      "conditions": [
+        {
+          "container": [
+            16,
+            1,
+            16
+          ],
+          "item": "{w1}",
+          "count": 1
+        },
+        {
+          "container": [
+            16,
+            1,
+            16
+          ],
+          "item": "{w2}",
+          "count": 1
+        },
+        {
+          "container": [
+            16,
+            1,
+            16
+          ],
+          "item": "{w3}",
+          "count": 1
+        },
+        {
+          "container": [
+            16,
+            1,
+            16
+          ],
+          "item": "{w4}",
+          "count": 1
+        }
+      ],
+      "hold": 10,
+      "pieces": [
+        {
+          "de": "Die Wichtelpost ist da! Du hast zwei Wunschzettel: {r1} {r2} Aber die Wünsche liegen in den Geschenken deines Partners, drüben hinter dem Glas. In deinen Geschenken liegen dafür seine. Die Geschenke öffnest du mit Rechtsklick wie eine Truhe. Erzählt euch, was drin ist, und werft die vier richtigen Sachen in den Briefkasten in der Glaswand.",
+          "en": "The Secret Santa post is here! You have two wish notes: {r1} {r2} But the wished things are in your partner's presents, over there behind the glass. Your presents hold their wishes instead. Open a present with right click, like a chest. Tell each other what is inside and drop the four right things into the post box in the glass wall."
+        },
+        {
+          "de": "Die Wichtelpost ist da! Du hast zwei Wunschzettel: {r3} {r4} Aber die Wünsche liegen in den Geschenken deines Partners, drüben hinter dem Glas. In deinen Geschenken liegen dafür seine. Die Geschenke öffnest du mit Rechtsklick wie eine Truhe. Erzählt euch, was drin ist, und werft die vier richtigen Sachen in den Briefkasten in der Glaswand.",
+          "en": "The Secret Santa post is here! You have two wish notes: {r3} {r4} But the wished things are in your partner's presents, over there behind the glass. Your presents hold their wishes instead. Open a present with right click, like a chest. Tell each other what is inside and drop the four right things into the post box in the glass wall."
+        },
+        {
+          "de": "Du hilfst beim Auspacken. Öffne die Geschenke auf deiner Seite und lies laut vor, was drin ist. Der Briefkasten hat nur fünf Fächer, also nichts Falsches hineinwerfen.",
+          "en": "You help unpack. Open the presents on your side and read out what is inside. The post box has only five slots, so do not drop anything wrong into it."
+        }
+      ],
+      "hints": [
+        {
+          "de": "Eure Wünsche liegen beim anderen. Packt alles aus und lest euch gegenseitig vor, was in jedem Geschenk ist.",
+          "en": "Your wishes are with the other one. Unpack everything and read each other what is in each present."
+        },
+        {
+          "de": "Achtet auf die Kleinigkeiten in den Wünschen: aus Leder oder Gold, leer oder beschrieben, Wolle oder Teppich. Nur vier Sachen gehören in den Briefkasten.",
+          "en": "Watch the small words in the wishes: leather or gold, empty or written, wool or carpet. Only four things go into the post box."
+        }
+      ],
+      "solution": {
+        "de": "In den Briefkasten gehören {w1de}, {w2de}, {w3de} und {w4de}.",
+        "en": "Into the post box go {w1en}, {w2en}, {w3en} and {w4en}."
+      },
+      "variants": [
+        {
+          "vars": {
+            "a1": "id:\"minecraft:bread\"",
+            "a2": "id:\"minecraft:compass\"",
+            "a3": "id:\"minecraft:map\"",
+            "a4": "id:\"minecraft:cookie\"",
+            "a5": "id:\"minecraft:clock\"",
+            "a6": "id:\"minecraft:pumpkin_pie\"",
+            "b1": "id:\"minecraft:snowball\"",
+            "b2": "id:\"minecraft:leather_boots\"",
+            "b3": "id:\"minecraft:firework_rocket\"",
+            "b4": "id:\"minecraft:gunpowder\"",
+            "b5": "id:\"minecraft:leather_helmet\"",
+            "b6": "id:\"minecraft:leather_chestplate\"",
+            "w1": "minecraft:leather_helmet",
+            "w2": "minecraft:firework_rocket",
+            "w3": "minecraft:cookie",
+            "w4": "minecraft:compass"
+          },
+          "texts": {
+            "r1": {
+              "de": "Opa friert an den Ohren und wünscht sich eine Mütze aus Leder.",
+              "en": "Grandpa's ears are cold, he wishes for a leather cap."
+            },
+            "r2": {
+              "de": "Die kleine Lotte will etwas, das am Himmel knallt und funkelt.",
+              "en": "Little Lotte wants something that bangs and sparkles in the sky."
+            },
+            "r3": {
+              "de": "Tante Gerda will etwas Süßes, Rundes mit Schokostückchen.",
+              "en": "Aunt Gerda wants something sweet and round with chocolate chips."
+            },
+            "r4": {
+              "de": "Onkel Paul verläuft sich immer. Er wünscht sich etwas mit einer roten Nadel.",
+              "en": "Uncle Paul always gets lost. He wishes for something with a red needle."
+            },
+            "w1de": "die Lederkappe",
+            "w1en": "the leather cap",
+            "w2de": "die Feuerwerksrakete",
+            "w2en": "the firework rocket",
+            "w3de": "den Keks",
+            "w3en": "the cookie",
+            "w4de": "den Kompass",
+            "w4en": "the compass"
+          },
+          "setup": "function kwevent:setup/09 {\"a1\":\"id:\\\"minecraft:bread\\\"\",\"a2\":\"id:\\\"minecraft:compass\\\"\",\"a3\":\"id:\\\"minecraft:map\\\"\",\"a4\":\"id:\\\"minecraft:cookie\\\"\",\"a5\":\"id:\\\"minecraft:clock\\\"\",\"a6\":\"id:\\\"minecraft:pumpkin_pie\\\"\",\"b1\":\"id:\\\"minecraft:snowball\\\"\",\"b2\":\"id:\\\"minecraft:leather_boots\\\"\",\"b3\":\"id:\\\"minecraft:firework_rocket\\\"\",\"b4\":\"id:\\\"minecraft:gunpowder\\\"\",\"b5\":\"id:\\\"minecraft:leather_helmet\\\"\",\"b6\":\"id:\\\"minecraft:leather_chestplate\\\"\",\"w1\":\"minecraft:leather_helmet\",\"w2\":\"minecraft:firework_rocket\",\"w3\":\"minecraft:cookie\",\"w4\":\"minecraft:compass\"}"
+        },
+        {
+          "vars": {
+            "a1": "id:\"minecraft:water_bucket\"",
+            "a2": "id:\"minecraft:written_book\",components:{\"minecraft:written_book_content\":{title:\"Wintermärchen\",author:\"Oma\",pages:['\"Es war einmal ein Schneemann...\"']}}",
+            "a3": "id:\"minecraft:honey_bottle\"",
+            "a4": "id:\"minecraft:book\"",
+            "a5": "id:\"minecraft:milk_bucket\"",
+            "a6": "id:\"minecraft:writable_book\"",
+            "b1": "id:\"minecraft:golden_carrot\"",
+            "b2": "id:\"minecraft:bell\"",
+            "b3": "id:\"minecraft:note_block\"",
+            "b4": "id:\"minecraft:carrot\"",
+            "b5": "id:\"minecraft:beetroot\"",
+            "b6": "id:\"minecraft:goat_horn\"",
+            "w1": "minecraft:bell",
+            "w2": "minecraft:carrot",
+            "w3": "minecraft:written_book",
+            "w4": "minecraft:milk_bucket"
+          },
+          "texts": {
+            "r1": {
+              "de": "Oma will etwas für die Haustür, das laut klingelt.",
+              "en": "Grandma wants something for the front door that rings loudly."
+            },
+            "r2": {
+              "de": "Der Schneemann braucht eine Nase, ganz normal, nicht aus Gold.",
+              "en": "The snowman needs a nose, a plain one, not made of gold."
+            },
+            "r3": {
+              "de": "Opa liest gern, aber nur Bücher, in die schon jemand eine Geschichte geschrieben hat.",
+              "en": "Grandpa loves reading, but only books that already have a story written in them."
+            },
+            "r4": {
+              "de": "Die Katze will etwas Weißes zu trinken, und zwar einen ganzen Eimer.",
+              "en": "The cat wants something white to drink, a whole bucket of it."
+            },
+            "w1de": "die Glocke",
+            "w1en": "the bell",
+            "w2de": "die Karotte",
+            "w2en": "the carrot",
+            "w3de": "das beschriebene Buch",
+            "w3en": "the written book",
+            "w4de": "den Milcheimer",
+            "w4en": "the milk bucket"
+          },
+          "setup": "function kwevent:setup/09 {\"a1\":\"id:\\\"minecraft:water_bucket\\\"\",\"a2\":\"id:\\\"minecraft:written_book\\\",components:{\\\"minecraft:written_book_content\\\":{title:\\\"Wintermärchen\\\",author:\\\"Oma\\\",pages:['\\\"Es war einmal ein Schneemann...\\\"']}}\",\"a3\":\"id:\\\"minecraft:honey_bottle\\\"\",\"a4\":\"id:\\\"minecraft:book\\\"\",\"a5\":\"id:\\\"minecraft:milk_bucket\\\"\",\"a6\":\"id:\\\"minecraft:writable_book\\\"\",\"b1\":\"id:\\\"minecraft:golden_carrot\\\"\",\"b2\":\"id:\\\"minecraft:bell\\\"\",\"b3\":\"id:\\\"minecraft:note_block\\\"\",\"b4\":\"id:\\\"minecraft:carrot\\\"\",\"b5\":\"id:\\\"minecraft:beetroot\\\"\",\"b6\":\"id:\\\"minecraft:goat_horn\\\"\",\"w1\":\"minecraft:bell\",\"w2\":\"minecraft:carrot\",\"w3\":\"minecraft:written_book\",\"w4\":\"minecraft:milk_bucket\"}"
+        },
+        {
+          "vars": {
+            "a1": "id:\"minecraft:red_carpet\"",
+            "a2": "id:\"minecraft:snow_block\"",
+            "a3": "id:\"minecraft:snowball\"",
+            "a4": "id:\"minecraft:white_wool\"",
+            "a5": "id:\"minecraft:ice\"",
+            "a6": "id:\"minecraft:red_wool\"",
+            "b1": "id:\"minecraft:diamond\"",
+            "b2": "id:\"minecraft:spruce_sapling\"",
+            "b3": "id:\"minecraft:birch_sapling\"",
+            "b4": "id:\"minecraft:amethyst_shard\"",
+            "b5": "id:\"minecraft:oak_sapling\"",
+            "b6": "id:\"minecraft:nether_star\"",
+            "w1": "minecraft:spruce_sapling",
+            "w2": "minecraft:nether_star",
+            "w3": "minecraft:snowball",
+            "w4": "minecraft:red_wool"
+          },
+          "texts": {
+            "r1": {
+              "de": "Papa will ein kleines Bäumchen, das auch im Winter grün bleibt.",
+              "en": "Dad wants a little tree that stays green in winter."
+            },
+            "r2": {
+              "de": "Für die Spitze vom Baum fehlt noch ein Stern.",
+              "en": "The top of the tree still needs a star."
+            },
+            "r3": {
+              "de": "Die Zwillinge wollen eine Schneeballschlacht, aber nur ein Stück zum Werfen.",
+              "en": "The twins want a snowball fight, just one piece to throw."
+            },
+            "r4": {
+              "de": "Oma strickt Socken, sie braucht rote Wolle, keinen Teppich.",
+              "en": "Grandma knits socks, she needs red wool, not a carpet."
+            },
+            "w1de": "den Fichtensetzling",
+            "w1en": "the spruce sapling",
+            "w2de": "den Netherstern",
+            "w2en": "the nether star",
+            "w3de": "den Schneeball",
+            "w3en": "the snowball",
+            "w4de": "die rote Wolle",
+            "w4en": "the red wool"
+          },
+          "setup": "function kwevent:setup/09 {\"a1\":\"id:\\\"minecraft:red_carpet\\\"\",\"a2\":\"id:\\\"minecraft:snow_block\\\"\",\"a3\":\"id:\\\"minecraft:snowball\\\"\",\"a4\":\"id:\\\"minecraft:white_wool\\\"\",\"a5\":\"id:\\\"minecraft:ice\\\"\",\"a6\":\"id:\\\"minecraft:red_wool\\\"\",\"b1\":\"id:\\\"minecraft:diamond\\\"\",\"b2\":\"id:\\\"minecraft:spruce_sapling\\\"\",\"b3\":\"id:\\\"minecraft:birch_sapling\\\"\",\"b4\":\"id:\\\"minecraft:amethyst_shard\\\"\",\"b5\":\"id:\\\"minecraft:oak_sapling\\\"\",\"b6\":\"id:\\\"minecraft:nether_star\\\"\",\"w1\":\"minecraft:spruce_sapling\",\"w2\":\"minecraft:nether_star\",\"w3\":\"minecraft:snowball\",\"w4\":\"minecraft:red_wool\"}"
+        },
+        {
+          "vars": {
+            "a1": "id:\"minecraft:gold_ingot\"",
+            "a2": "id:\"minecraft:goat_horn\"",
+            "a3": "id:\"minecraft:bell\"",
+            "a4": "id:\"minecraft:clock\"",
+            "a5": "id:\"minecraft:compass\"",
+            "a6": "id:\"minecraft:note_block\"",
+            "b1": "id:\"minecraft:stick\"",
+            "b2": "id:\"minecraft:honeycomb\"",
+            "b3": "id:\"minecraft:fishing_rod\"",
+            "b4": "id:\"minecraft:sugar\"",
+            "b5": "id:\"minecraft:honey_bottle\"",
+            "b6": "id:\"minecraft:string\"",
+            "w1": "minecraft:fishing_rod",
+            "w2": "minecraft:honey_bottle",
+            "w3": "minecraft:clock",
+            "w4": "minecraft:goat_horn"
+          },
+          "texts": {
+            "r1": {
+              "de": "Onkel Paul will am Eisloch fischen.",
+              "en": "Uncle Paul wants to fish at the ice hole."
+            },
+            "r2": {
+              "de": "Oma hat Halsweh und will etwas Süßes von den Bienen, in einer Flasche.",
+              "en": "Grandma has a sore throat and wants something sweet from the bees, in a bottle."
+            },
+            "r3": {
+              "de": "Opa will etwas Goldenes, das die Zeit zeigt.",
+              "en": "Grandpa wants something golden that shows the time."
+            },
+            "r4": {
+              "de": "Der kleine Max will ein Horn zum Tröten.",
+              "en": "Little Max wants a horn to toot."
+            },
+            "w1de": "die Angel",
+            "w1en": "the fishing rod",
+            "w2de": "die Honigflasche",
+            "w2en": "the honey bottle",
+            "w3de": "die Uhr",
+            "w3en": "the clock",
+            "w4de": "das Ziegenhorn",
+            "w4en": "the goat horn"
+          },
+          "setup": "function kwevent:setup/09 {\"a1\":\"id:\\\"minecraft:gold_ingot\\\"\",\"a2\":\"id:\\\"minecraft:goat_horn\\\"\",\"a3\":\"id:\\\"minecraft:bell\\\"\",\"a4\":\"id:\\\"minecraft:clock\\\"\",\"a5\":\"id:\\\"minecraft:compass\\\"\",\"a6\":\"id:\\\"minecraft:note_block\\\"\",\"b1\":\"id:\\\"minecraft:stick\\\"\",\"b2\":\"id:\\\"minecraft:honeycomb\\\"\",\"b3\":\"id:\\\"minecraft:fishing_rod\\\"\",\"b4\":\"id:\\\"minecraft:sugar\\\"\",\"b5\":\"id:\\\"minecraft:honey_bottle\\\"\",\"b6\":\"id:\\\"minecraft:string\\\"\",\"w1\":\"minecraft:fishing_rod\",\"w2\":\"minecraft:honey_bottle\",\"w3\":\"minecraft:clock\",\"w4\":\"minecraft:goat_horn\"}"
+        },
+        {
+          "vars": {
+            "a1": "id:\"minecraft:cookie\"",
+            "a2": "id:\"minecraft:pumpkin_pie\"",
+            "a3": "id:\"minecraft:clock\"",
+            "a4": "id:\"minecraft:compass\"",
+            "a5": "id:\"minecraft:map\"",
+            "a6": "id:\"minecraft:bread\"",
+            "b1": "id:\"minecraft:leather_chestplate\"",
+            "b2": "id:\"minecraft:leather_helmet\"",
+            "b3": "id:\"minecraft:snowball\"",
+            "b4": "id:\"minecraft:leather_boots\"",
+            "b5": "id:\"minecraft:gunpowder\"",
+            "b6": "id:\"minecraft:firework_rocket\"",
+            "w1": "minecraft:leather_helmet",
+            "w2": "minecraft:firework_rocket",
+            "w3": "minecraft:cookie",
+            "w4": "minecraft:compass"
+          },
+          "texts": {
+            "r1": {
+              "de": "Opa friert an den Ohren und wünscht sich eine Mütze aus Leder.",
+              "en": "Grandpa's ears are cold, he wishes for a leather cap."
+            },
+            "r2": {
+              "de": "Die kleine Lotte will etwas, das am Himmel knallt und funkelt.",
+              "en": "Little Lotte wants something that bangs and sparkles in the sky."
+            },
+            "r3": {
+              "de": "Tante Gerda will etwas Süßes, Rundes mit Schokostückchen.",
+              "en": "Aunt Gerda wants something sweet and round with chocolate chips."
+            },
+            "r4": {
+              "de": "Onkel Paul verläuft sich immer. Er wünscht sich etwas mit einer roten Nadel.",
+              "en": "Uncle Paul always gets lost. He wishes for something with a red needle."
+            },
+            "w1de": "die Lederkappe",
+            "w1en": "the leather cap",
+            "w2de": "die Feuerwerksrakete",
+            "w2en": "the firework rocket",
+            "w3de": "den Keks",
+            "w3en": "the cookie",
+            "w4de": "den Kompass",
+            "w4en": "the compass"
+          },
+          "setup": "function kwevent:setup/09 {\"a1\":\"id:\\\"minecraft:cookie\\\"\",\"a2\":\"id:\\\"minecraft:pumpkin_pie\\\"\",\"a3\":\"id:\\\"minecraft:clock\\\"\",\"a4\":\"id:\\\"minecraft:compass\\\"\",\"a5\":\"id:\\\"minecraft:map\\\"\",\"a6\":\"id:\\\"minecraft:bread\\\"\",\"b1\":\"id:\\\"minecraft:leather_chestplate\\\"\",\"b2\":\"id:\\\"minecraft:leather_helmet\\\"\",\"b3\":\"id:\\\"minecraft:snowball\\\"\",\"b4\":\"id:\\\"minecraft:leather_boots\\\"\",\"b5\":\"id:\\\"minecraft:gunpowder\\\"\",\"b6\":\"id:\\\"minecraft:firework_rocket\\\"\",\"w1\":\"minecraft:leather_helmet\",\"w2\":\"minecraft:firework_rocket\",\"w3\":\"minecraft:cookie\",\"w4\":\"minecraft:compass\"}"
+        },
+        {
+          "vars": {
+            "a1": "id:\"minecraft:snowball\"",
+            "a2": "id:\"minecraft:ice\"",
+            "a3": "id:\"minecraft:red_wool\"",
+            "a4": "id:\"minecraft:red_carpet\"",
+            "a5": "id:\"minecraft:white_wool\"",
+            "a6": "id:\"minecraft:snow_block\"",
+            "b1": "id:\"minecraft:oak_sapling\"",
+            "b2": "id:\"minecraft:nether_star\"",
+            "b3": "id:\"minecraft:diamond\"",
+            "b4": "id:\"minecraft:spruce_sapling\"",
+            "b5": "id:\"minecraft:amethyst_shard\"",
+            "b6": "id:\"minecraft:birch_sapling\"",
+            "w1": "minecraft:spruce_sapling",
+            "w2": "minecraft:nether_star",
+            "w3": "minecraft:snowball",
+            "w4": "minecraft:red_wool"
+          },
+          "texts": {
+            "r1": {
+              "de": "Papa will ein kleines Bäumchen, das auch im Winter grün bleibt.",
+              "en": "Dad wants a little tree that stays green in winter."
+            },
+            "r2": {
+              "de": "Für die Spitze vom Baum fehlt noch ein Stern.",
+              "en": "The top of the tree still needs a star."
+            },
+            "r3": {
+              "de": "Die Zwillinge wollen eine Schneeballschlacht, aber nur ein Stück zum Werfen.",
+              "en": "The twins want a snowball fight, just one piece to throw."
+            },
+            "r4": {
+              "de": "Oma strickt Socken, sie braucht rote Wolle, keinen Teppich.",
+              "en": "Grandma knits socks, she needs red wool, not a carpet."
+            },
+            "w1de": "den Fichtensetzling",
+            "w1en": "the spruce sapling",
+            "w2de": "den Netherstern",
+            "w2en": "the nether star",
+            "w3de": "den Schneeball",
+            "w3en": "the snowball",
+            "w4de": "die rote Wolle",
+            "w4en": "the red wool"
+          },
+          "setup": "function kwevent:setup/09 {\"a1\":\"id:\\\"minecraft:snowball\\\"\",\"a2\":\"id:\\\"minecraft:ice\\\"\",\"a3\":\"id:\\\"minecraft:red_wool\\\"\",\"a4\":\"id:\\\"minecraft:red_carpet\\\"\",\"a5\":\"id:\\\"minecraft:white_wool\\\"\",\"a6\":\"id:\\\"minecraft:snow_block\\\"\",\"b1\":\"id:\\\"minecraft:oak_sapling\\\"\",\"b2\":\"id:\\\"minecraft:nether_star\\\"\",\"b3\":\"id:\\\"minecraft:diamond\\\"\",\"b4\":\"id:\\\"minecraft:spruce_sapling\\\"\",\"b5\":\"id:\\\"minecraft:amethyst_shard\\\"\",\"b6\":\"id:\\\"minecraft:birch_sapling\\\"\",\"w1\":\"minecraft:spruce_sapling\",\"w2\":\"minecraft:nether_star\",\"w3\":\"minecraft:snowball\",\"w4\":\"minecraft:red_wool\"}"
+        }
+      ],
+      "reset": "function kwevent:reset/09",
+      "on_solve": [
+        "function kwevent:solve/09"
+      ]
+    }
+  ]
+}

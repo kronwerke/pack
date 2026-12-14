@@ -1,0 +1,509 @@
+{
+  "enabled": true,
+  "draft": "14_wintermarkt",
+  "name": {
+    "de": "Fehler auf dem Wintermarkt",
+    "en": "Spot the difference at the winter market"
+  },
+  "family": "look",
+  "difficulty": 3,
+  "minutes": 7,
+  "build": "kwevent:build/14",
+  "origin": {
+    "dim": "kronwerke:testworld",
+    "x": 1400.0,
+    "y": 70.0,
+    "z": -150.0
+  },
+  "pos": {
+    "dim": "kronwerke:testworld",
+    "x": 1416.0,
+    "y": 71.0,
+    "z": -134.0
+  },
+  "box": 16.0,
+  "car": {
+    "dim": "kronwerke:testworld",
+    "x": 1416.0,
+    "y": 70.0,
+    "z": -115.0,
+    "facing": "east"
+  },
+  "spawns": {
+    "A": [
+      12.5,
+      1.0,
+      29.5,
+      180.0
+    ],
+    "B": [
+      20.5,
+      1.0,
+      29.5,
+      180.0
+    ],
+    "C": [
+      11.5,
+      1.0,
+      29.5,
+      180.0
+    ]
+  },
+  "take_back": [],
+  "riddles": [
+    {
+      "type": "all",
+      "conditions": [
+        {
+          "block": [
+            30,
+            2,
+            6
+          ],
+          "is": "minecraft:lever",
+          "state": {
+            "powered": "{d1}"
+          }
+        },
+        {
+          "block": [
+            30,
+            2,
+            8
+          ],
+          "is": "minecraft:lever",
+          "state": {
+            "powered": "{d2}"
+          }
+        },
+        {
+          "block": [
+            30,
+            2,
+            10
+          ],
+          "is": "minecraft:lever",
+          "state": {
+            "powered": "{d3}"
+          }
+        },
+        {
+          "block": [
+            30,
+            2,
+            12
+          ],
+          "is": "minecraft:lever",
+          "state": {
+            "powered": "{d4}"
+          }
+        },
+        {
+          "block": [
+            30,
+            2,
+            14
+          ],
+          "is": "minecraft:lever",
+          "state": {
+            "powered": "{d5}"
+          }
+        },
+        {
+          "block": [
+            30,
+            2,
+            16
+          ],
+          "is": "minecraft:lever",
+          "state": {
+            "powered": "{d6}"
+          }
+        },
+        {
+          "block": [
+            30,
+            2,
+            18
+          ],
+          "is": "minecraft:lever",
+          "state": {
+            "powered": "{d7}"
+          }
+        },
+        {
+          "block": [
+            30,
+            2,
+            20
+          ],
+          "is": "minecraft:lever",
+          "state": {
+            "powered": "{d8}"
+          }
+        },
+        {
+          "block": [
+            30,
+            2,
+            22
+          ],
+          "is": "minecraft:lever",
+          "state": {
+            "powered": "{d9}"
+          }
+        },
+        {
+          "block": [
+            30,
+            2,
+            24
+          ],
+          "is": "minecraft:lever",
+          "state": {
+            "powered": "{d10}"
+          }
+        },
+        {
+          "block": [
+            30,
+            2,
+            26
+          ],
+          "is": "minecraft:lever",
+          "state": {
+            "powered": "{d11}"
+          }
+        },
+        {
+          "block": [
+            30,
+            2,
+            28
+          ],
+          "is": "minecraft:lever",
+          "state": {
+            "powered": "{d12}"
+          }
+        }
+      ],
+      "hold": 20,
+      "pieces": [
+        {
+          "de": "Willkommen auf dem Wintermarkt! Drüben hinter der Wand steht der gleiche Markt noch einmal, nur spiegelverkehrt. Fünf Dinge sind dort anders als bei dir. Beschreib deinem Partner jeden Stand ganz genau, er hat die Tafel mit den Hebeln zum Melden.",
+          "en": "Welcome to the winter market! Behind the wall stands the same market again, only mirrored. Five things there are different from yours. Describe every stall to your partner in detail; they have the board with the levers to report them."
+        },
+        {
+          "de": "Willkommen auf dem Wintermarkt! Hinter der Wand steht der gleiche Markt noch einmal, spiegelverkehrt. Fünf Dinge sind dort anders als bei dir. An der Wand hängen zwölf Hebel, einer für jede Stelle, an der sich etwas unterscheiden kann. Leg genau die fünf Hebel um, wo die Märkte verschieden sind. Vorsicht: Manches sieht auf beiden Seiten seltsam aus.",
+          "en": "Welcome to the winter market! Behind the wall stands the same market again, mirrored. Five things there are different from yours. On the wall hang twelve levers, one for every spot where something can differ (signs in German, top to bottom: lantern stall 1, candles stall 1, pot stall 2, cake stall 2, banner stall 1, snowman head, crate stall 3, carpet stall 3, bell stall 4, mulled wine price, fire, log pile). Flip exactly the five levers where the markets differ. Careful: some things look odd on both sides."
+        },
+        {
+          "de": "Du bist mit auf dem Markt. Teilt euch die Stände: du beschreibst die hinteren Stände und das Feuer, dein Nachbar die vorderen.",
+          "en": "You are at the market too. Split the stalls: you describe the back stalls and the fire, your neighbour the front ones."
+        }
+      ],
+      "hints": [
+        {
+          "de": "Geht die zwölf Stellen von der Hebeltafel der Reihe nach durch und vergleicht jede einzeln: Farbe, Anzahl, Text.",
+          "en": "Go through the twelve spots on the lever board in order and compare each one: colour, number, text."
+        },
+        {
+          "de": "Zählt Kerzen, lest die Preise, schaut auf die Farbe von Feuer, Laterne und Banner, und ob der Schneemann leuchtet. Es sind genau fünf.",
+          "en": "Count candles, read the prices, check the colour of fire, lantern and banner, and whether the snowman glows. There are exactly five."
+        }
+      ],
+      "solution": {
+        "de": "Die Unterschiede sind: {Dnames}. Genau diese fünf Hebel an.",
+        "en": "The differences are: {Dnames}. Exactly these five levers on."
+      },
+      "variants": [
+        {
+          "vars": {
+            "a1": "minecraft:lantern[hanging=false]",
+            "b1": "minecraft:lantern[hanging=false]",
+            "d1": "false",
+            "a2": "minecraft:red_candle[candles=3,lit=true]",
+            "b2": "minecraft:red_candle[candles=3,lit=true]",
+            "d2": "false",
+            "a3": "minecraft:potted_fern",
+            "b3": "minecraft:potted_spruce_sapling",
+            "d3": "true",
+            "a4": "minecraft:cake",
+            "b4": "minecraft:cake",
+            "d4": "false",
+            "a5": "minecraft:red_wall_banner[facing=south]",
+            "b5": "minecraft:blue_wall_banner[facing=south]",
+            "d5": "true",
+            "a6": "minecraft:carved_pumpkin[facing=south]",
+            "b6": "minecraft:carved_pumpkin[facing=south]",
+            "d6": "false",
+            "a7": "minecraft:chest[facing=south,type=single]",
+            "b7": "minecraft:barrel[facing=up,open=false]",
+            "d7": "true",
+            "a8": "minecraft:white_carpet",
+            "b8": "minecraft:light_gray_carpet",
+            "d8": "true",
+            "a9": "minecraft:air",
+            "b9": "minecraft:air",
+            "d9": "false",
+            "a10": "minecraft:spruce_wall_sign[facing=south]{front_text:{messages:['\"Glühwein\"','\"3 Taler\"','\"\"','\"\"']},back_text:{messages:['\"Glühwein\"','\"3 Taler\"','\"\"','\"\"']},is_waxed:1b}",
+            "b10": "minecraft:spruce_wall_sign[facing=south]{front_text:{messages:['\"Glühwein\"','\"3 Taler\"','\"\"','\"\"']},back_text:{messages:['\"Glühwein\"','\"3 Taler\"','\"\"','\"\"']},is_waxed:1b}",
+            "d10": "false",
+            "a11": "minecraft:campfire[lit=true,facing=south]",
+            "b11": "minecraft:soul_campfire[lit=true,facing=south]",
+            "d11": "true",
+            "a12": "minecraft:spruce_log[axis=y]",
+            "b12": "minecraft:spruce_log[axis=y]",
+            "d12": "false"
+          },
+          "texts": {
+            "Dnames": {
+              "de": "Topf Stand 2, Banner Stand 1, Kiste Stand 3, Teppich Stand 3, Feuer",
+              "en": "pot stall 2, banner stall 1, crate stall 3, carpet stall 3, fire"
+            }
+          },
+          "setup": "function kwevent:setup/14 {\"a1\":\"minecraft:lantern[hanging=false]\",\"b1\":\"minecraft:lantern[hanging=false]\",\"d1\":\"false\",\"a2\":\"minecraft:red_candle[candles=3,lit=true]\",\"b2\":\"minecraft:red_candle[candles=3,lit=true]\",\"d2\":\"false\",\"a3\":\"minecraft:potted_fern\",\"b3\":\"minecraft:potted_spruce_sapling\",\"d3\":\"true\",\"a4\":\"minecraft:cake\",\"b4\":\"minecraft:cake\",\"d4\":\"false\",\"a5\":\"minecraft:red_wall_banner[facing=south]\",\"b5\":\"minecraft:blue_wall_banner[facing=south]\",\"d5\":\"true\",\"a6\":\"minecraft:carved_pumpkin[facing=south]\",\"b6\":\"minecraft:carved_pumpkin[facing=south]\",\"d6\":\"false\",\"a7\":\"minecraft:chest[facing=south,type=single]\",\"b7\":\"minecraft:barrel[facing=up,open=false]\",\"d7\":\"true\",\"a8\":\"minecraft:white_carpet\",\"b8\":\"minecraft:light_gray_carpet\",\"d8\":\"true\",\"a9\":\"minecraft:air\",\"b9\":\"minecraft:air\",\"d9\":\"false\",\"a10\":\"minecraft:spruce_wall_sign[facing=south]{front_text:{messages:['\\\"Glühwein\\\"','\\\"3 Taler\\\"','\\\"\\\"','\\\"\\\"']},back_text:{messages:['\\\"Glühwein\\\"','\\\"3 Taler\\\"','\\\"\\\"','\\\"\\\"']},is_waxed:1b}\",\"b10\":\"minecraft:spruce_wall_sign[facing=south]{front_text:{messages:['\\\"Glühwein\\\"','\\\"3 Taler\\\"','\\\"\\\"','\\\"\\\"']},back_text:{messages:['\\\"Glühwein\\\"','\\\"3 Taler\\\"','\\\"\\\"','\\\"\\\"']},is_waxed:1b}\",\"d10\":\"false\",\"a11\":\"minecraft:campfire[lit=true,facing=south]\",\"b11\":\"minecraft:soul_campfire[lit=true,facing=south]\",\"d11\":\"true\",\"a12\":\"minecraft:spruce_log[axis=y]\",\"b12\":\"minecraft:spruce_log[axis=y]\",\"d12\":\"false\"}"
+        },
+        {
+          "vars": {
+            "a1": "minecraft:soul_lantern[hanging=false]",
+            "b1": "minecraft:lantern[hanging=false]",
+            "d1": "true",
+            "a2": "minecraft:red_candle[candles=3,lit=true]",
+            "b2": "minecraft:red_candle[candles=3,lit=true]",
+            "d2": "false",
+            "a3": "minecraft:potted_spruce_sapling",
+            "b3": "minecraft:potted_spruce_sapling",
+            "d3": "false",
+            "a4": "minecraft:cake",
+            "b4": "minecraft:cake",
+            "d4": "false",
+            "a5": "minecraft:red_wall_banner[facing=south]",
+            "b5": "minecraft:red_wall_banner[facing=south]",
+            "d5": "false",
+            "a6": "minecraft:carved_pumpkin[facing=south]",
+            "b6": "minecraft:carved_pumpkin[facing=south]",
+            "d6": "false",
+            "a7": "minecraft:chest[facing=south,type=single]",
+            "b7": "minecraft:barrel[facing=up,open=false]",
+            "d7": "true",
+            "a8": "minecraft:white_carpet",
+            "b8": "minecraft:light_gray_carpet",
+            "d8": "true",
+            "a9": "minecraft:bell[attachment=floor,facing=south]",
+            "b9": "minecraft:bell[attachment=floor,facing=south]",
+            "d9": "false",
+            "a10": "minecraft:spruce_wall_sign[facing=south]{front_text:{messages:['\"Glühwein\"','\"4 Taler\"','\"\"','\"\"']},back_text:{messages:['\"Glühwein\"','\"4 Taler\"','\"\"','\"\"']},is_waxed:1b}",
+            "b10": "minecraft:spruce_wall_sign[facing=south]{front_text:{messages:['\"Glühwein\"','\"3 Taler\"','\"\"','\"\"']},back_text:{messages:['\"Glühwein\"','\"3 Taler\"','\"\"','\"\"']},is_waxed:1b}",
+            "d10": "true",
+            "a11": "minecraft:campfire[lit=true,facing=south]",
+            "b11": "minecraft:campfire[lit=true,facing=south]",
+            "d11": "false",
+            "a12": "minecraft:spruce_log[axis=y]",
+            "b12": "minecraft:oak_log[axis=y]",
+            "d12": "true"
+          },
+          "texts": {
+            "Dnames": {
+              "de": "Laterne Stand 1, Kiste Stand 3, Teppich Stand 3, Preis Glühwein, Holzstapel",
+              "en": "lantern stall 1, crate stall 3, carpet stall 3, mulled wine price, log pile"
+            }
+          },
+          "setup": "function kwevent:setup/14 {\"a1\":\"minecraft:soul_lantern[hanging=false]\",\"b1\":\"minecraft:lantern[hanging=false]\",\"d1\":\"true\",\"a2\":\"minecraft:red_candle[candles=3,lit=true]\",\"b2\":\"minecraft:red_candle[candles=3,lit=true]\",\"d2\":\"false\",\"a3\":\"minecraft:potted_spruce_sapling\",\"b3\":\"minecraft:potted_spruce_sapling\",\"d3\":\"false\",\"a4\":\"minecraft:cake\",\"b4\":\"minecraft:cake\",\"d4\":\"false\",\"a5\":\"minecraft:red_wall_banner[facing=south]\",\"b5\":\"minecraft:red_wall_banner[facing=south]\",\"d5\":\"false\",\"a6\":\"minecraft:carved_pumpkin[facing=south]\",\"b6\":\"minecraft:carved_pumpkin[facing=south]\",\"d6\":\"false\",\"a7\":\"minecraft:chest[facing=south,type=single]\",\"b7\":\"minecraft:barrel[facing=up,open=false]\",\"d7\":\"true\",\"a8\":\"minecraft:white_carpet\",\"b8\":\"minecraft:light_gray_carpet\",\"d8\":\"true\",\"a9\":\"minecraft:bell[attachment=floor,facing=south]\",\"b9\":\"minecraft:bell[attachment=floor,facing=south]\",\"d9\":\"false\",\"a10\":\"minecraft:spruce_wall_sign[facing=south]{front_text:{messages:['\\\"Glühwein\\\"','\\\"4 Taler\\\"','\\\"\\\"','\\\"\\\"']},back_text:{messages:['\\\"Glühwein\\\"','\\\"4 Taler\\\"','\\\"\\\"','\\\"\\\"']},is_waxed:1b}\",\"b10\":\"minecraft:spruce_wall_sign[facing=south]{front_text:{messages:['\\\"Glühwein\\\"','\\\"3 Taler\\\"','\\\"\\\"','\\\"\\\"']},back_text:{messages:['\\\"Glühwein\\\"','\\\"3 Taler\\\"','\\\"\\\"','\\\"\\\"']},is_waxed:1b}\",\"d10\":\"true\",\"a11\":\"minecraft:campfire[lit=true,facing=south]\",\"b11\":\"minecraft:campfire[lit=true,facing=south]\",\"d11\":\"false\",\"a12\":\"minecraft:spruce_log[axis=y]\",\"b12\":\"minecraft:oak_log[axis=y]\",\"d12\":\"true\"}"
+        },
+        {
+          "vars": {
+            "a1": "minecraft:lantern[hanging=false]",
+            "b1": "minecraft:soul_lantern[hanging=false]",
+            "d1": "true",
+            "a2": "minecraft:red_candle[candles=3,lit=true]",
+            "b2": "minecraft:red_candle[candles=3,lit=true]",
+            "d2": "false",
+            "a3": "minecraft:potted_spruce_sapling",
+            "b3": "minecraft:potted_fern",
+            "d3": "true",
+            "a4": "minecraft:cake",
+            "b4": "minecraft:white_candle_cake[lit=true]",
+            "d4": "true",
+            "a5": "minecraft:blue_wall_banner[facing=south]",
+            "b5": "minecraft:blue_wall_banner[facing=south]",
+            "d5": "false",
+            "a6": "minecraft:carved_pumpkin[facing=south]",
+            "b6": "minecraft:carved_pumpkin[facing=south]",
+            "d6": "false",
+            "a7": "minecraft:chest[facing=south,type=single]",
+            "b7": "minecraft:chest[facing=south,type=single]",
+            "d7": "false",
+            "a8": "minecraft:light_gray_carpet",
+            "b8": "minecraft:white_carpet",
+            "d8": "true",
+            "a9": "minecraft:bell[attachment=floor,facing=south]",
+            "b9": "minecraft:bell[attachment=floor,facing=south]",
+            "d9": "false",
+            "a10": "minecraft:spruce_wall_sign[facing=south]{front_text:{messages:['\"Glühwein\"','\"3 Taler\"','\"\"','\"\"']},back_text:{messages:['\"Glühwein\"','\"3 Taler\"','\"\"','\"\"']},is_waxed:1b}",
+            "b10": "minecraft:spruce_wall_sign[facing=south]{front_text:{messages:['\"Glühwein\"','\"3 Taler\"','\"\"','\"\"']},back_text:{messages:['\"Glühwein\"','\"3 Taler\"','\"\"','\"\"']},is_waxed:1b}",
+            "d10": "false",
+            "a11": "minecraft:soul_campfire[lit=true,facing=south]",
+            "b11": "minecraft:campfire[lit=true,facing=south]",
+            "d11": "true",
+            "a12": "minecraft:oak_log[axis=y]",
+            "b12": "minecraft:oak_log[axis=y]",
+            "d12": "false"
+          },
+          "texts": {
+            "Dnames": {
+              "de": "Laterne Stand 1, Topf Stand 2, Kuchen Stand 2, Teppich Stand 3, Feuer",
+              "en": "lantern stall 1, pot stall 2, cake stall 2, carpet stall 3, fire"
+            }
+          },
+          "setup": "function kwevent:setup/14 {\"a1\":\"minecraft:lantern[hanging=false]\",\"b1\":\"minecraft:soul_lantern[hanging=false]\",\"d1\":\"true\",\"a2\":\"minecraft:red_candle[candles=3,lit=true]\",\"b2\":\"minecraft:red_candle[candles=3,lit=true]\",\"d2\":\"false\",\"a3\":\"minecraft:potted_spruce_sapling\",\"b3\":\"minecraft:potted_fern\",\"d3\":\"true\",\"a4\":\"minecraft:cake\",\"b4\":\"minecraft:white_candle_cake[lit=true]\",\"d4\":\"true\",\"a5\":\"minecraft:blue_wall_banner[facing=south]\",\"b5\":\"minecraft:blue_wall_banner[facing=south]\",\"d5\":\"false\",\"a6\":\"minecraft:carved_pumpkin[facing=south]\",\"b6\":\"minecraft:carved_pumpkin[facing=south]\",\"d6\":\"false\",\"a7\":\"minecraft:chest[facing=south,type=single]\",\"b7\":\"minecraft:chest[facing=south,type=single]\",\"d7\":\"false\",\"a8\":\"minecraft:light_gray_carpet\",\"b8\":\"minecraft:white_carpet\",\"d8\":\"true\",\"a9\":\"minecraft:bell[attachment=floor,facing=south]\",\"b9\":\"minecraft:bell[attachment=floor,facing=south]\",\"d9\":\"false\",\"a10\":\"minecraft:spruce_wall_sign[facing=south]{front_text:{messages:['\\\"Glühwein\\\"','\\\"3 Taler\\\"','\\\"\\\"','\\\"\\\"']},back_text:{messages:['\\\"Glühwein\\\"','\\\"3 Taler\\\"','\\\"\\\"','\\\"\\\"']},is_waxed:1b}\",\"b10\":\"minecraft:spruce_wall_sign[facing=south]{front_text:{messages:['\\\"Glühwein\\\"','\\\"3 Taler\\\"','\\\"\\\"','\\\"\\\"']},back_text:{messages:['\\\"Glühwein\\\"','\\\"3 Taler\\\"','\\\"\\\"','\\\"\\\"']},is_waxed:1b}\",\"d10\":\"false\",\"a11\":\"minecraft:soul_campfire[lit=true,facing=south]\",\"b11\":\"minecraft:campfire[lit=true,facing=south]\",\"d11\":\"true\",\"a12\":\"minecraft:oak_log[axis=y]\",\"b12\":\"minecraft:oak_log[axis=y]\",\"d12\":\"false\"}"
+        },
+        {
+          "vars": {
+            "a1": "minecraft:lantern[hanging=false]",
+            "b1": "minecraft:lantern[hanging=false]",
+            "d1": "false",
+            "a2": "minecraft:red_candle[candles=2,lit=true]",
+            "b2": "minecraft:red_candle[candles=2,lit=true]",
+            "d2": "false",
+            "a3": "minecraft:potted_spruce_sapling",
+            "b3": "minecraft:potted_spruce_sapling",
+            "d3": "false",
+            "a4": "minecraft:cake",
+            "b4": "minecraft:cake",
+            "d4": "false",
+            "a5": "minecraft:red_wall_banner[facing=south]",
+            "b5": "minecraft:red_wall_banner[facing=south]",
+            "d5": "false",
+            "a6": "minecraft:carved_pumpkin[facing=south]",
+            "b6": "minecraft:jack_o_lantern[facing=south]",
+            "d6": "true",
+            "a7": "minecraft:barrel[facing=up,open=false]",
+            "b7": "minecraft:chest[facing=south,type=single]",
+            "d7": "true",
+            "a8": "minecraft:white_carpet",
+            "b8": "minecraft:light_gray_carpet",
+            "d8": "true",
+            "a9": "minecraft:bell[attachment=floor,facing=south]",
+            "b9": "minecraft:air",
+            "d9": "true",
+            "a10": "minecraft:spruce_wall_sign[facing=south]{front_text:{messages:['\"Glühwein\"','\"3 Taler\"','\"\"','\"\"']},back_text:{messages:['\"Glühwein\"','\"3 Taler\"','\"\"','\"\"']},is_waxed:1b}",
+            "b10": "minecraft:spruce_wall_sign[facing=south]{front_text:{messages:['\"Glühwein\"','\"3 Taler\"','\"\"','\"\"']},back_text:{messages:['\"Glühwein\"','\"3 Taler\"','\"\"','\"\"']},is_waxed:1b}",
+            "d10": "false",
+            "a11": "minecraft:soul_campfire[lit=true,facing=south]",
+            "b11": "minecraft:campfire[lit=true,facing=south]",
+            "d11": "true",
+            "a12": "minecraft:spruce_log[axis=y]",
+            "b12": "minecraft:spruce_log[axis=y]",
+            "d12": "false"
+          },
+          "texts": {
+            "Dnames": {
+              "de": "Schneemann Kopf, Kiste Stand 3, Teppich Stand 3, Glocke Stand 4, Feuer",
+              "en": "snowman head, crate stall 3, carpet stall 3, bell stall 4, fire"
+            }
+          },
+          "setup": "function kwevent:setup/14 {\"a1\":\"minecraft:lantern[hanging=false]\",\"b1\":\"minecraft:lantern[hanging=false]\",\"d1\":\"false\",\"a2\":\"minecraft:red_candle[candles=2,lit=true]\",\"b2\":\"minecraft:red_candle[candles=2,lit=true]\",\"d2\":\"false\",\"a3\":\"minecraft:potted_spruce_sapling\",\"b3\":\"minecraft:potted_spruce_sapling\",\"d3\":\"false\",\"a4\":\"minecraft:cake\",\"b4\":\"minecraft:cake\",\"d4\":\"false\",\"a5\":\"minecraft:red_wall_banner[facing=south]\",\"b5\":\"minecraft:red_wall_banner[facing=south]\",\"d5\":\"false\",\"a6\":\"minecraft:carved_pumpkin[facing=south]\",\"b6\":\"minecraft:jack_o_lantern[facing=south]\",\"d6\":\"true\",\"a7\":\"minecraft:barrel[facing=up,open=false]\",\"b7\":\"minecraft:chest[facing=south,type=single]\",\"d7\":\"true\",\"a8\":\"minecraft:white_carpet\",\"b8\":\"minecraft:light_gray_carpet\",\"d8\":\"true\",\"a9\":\"minecraft:bell[attachment=floor,facing=south]\",\"b9\":\"minecraft:air\",\"d9\":\"true\",\"a10\":\"minecraft:spruce_wall_sign[facing=south]{front_text:{messages:['\\\"Glühwein\\\"','\\\"3 Taler\\\"','\\\"\\\"','\\\"\\\"']},back_text:{messages:['\\\"Glühwein\\\"','\\\"3 Taler\\\"','\\\"\\\"','\\\"\\\"']},is_waxed:1b}\",\"b10\":\"minecraft:spruce_wall_sign[facing=south]{front_text:{messages:['\\\"Glühwein\\\"','\\\"3 Taler\\\"','\\\"\\\"','\\\"\\\"']},back_text:{messages:['\\\"Glühwein\\\"','\\\"3 Taler\\\"','\\\"\\\"','\\\"\\\"']},is_waxed:1b}\",\"d10\":\"false\",\"a11\":\"minecraft:soul_campfire[lit=true,facing=south]\",\"b11\":\"minecraft:campfire[lit=true,facing=south]\",\"d11\":\"true\",\"a12\":\"minecraft:spruce_log[axis=y]\",\"b12\":\"minecraft:spruce_log[axis=y]\",\"d12\":\"false\"}"
+        },
+        {
+          "vars": {
+            "a1": "minecraft:lantern[hanging=false]",
+            "b1": "minecraft:lantern[hanging=false]",
+            "d1": "false",
+            "a2": "minecraft:red_candle[candles=3,lit=true]",
+            "b2": "minecraft:red_candle[candles=3,lit=true]",
+            "d2": "false",
+            "a3": "minecraft:potted_fern",
+            "b3": "minecraft:potted_fern",
+            "d3": "false",
+            "a4": "minecraft:white_candle_cake[lit=true]",
+            "b4": "minecraft:cake",
+            "d4": "true",
+            "a5": "minecraft:red_wall_banner[facing=south]",
+            "b5": "minecraft:blue_wall_banner[facing=south]",
+            "d5": "true",
+            "a6": "minecraft:carved_pumpkin[facing=south]",
+            "b6": "minecraft:jack_o_lantern[facing=south]",
+            "d6": "true",
+            "a7": "minecraft:chest[facing=south,type=single]",
+            "b7": "minecraft:chest[facing=south,type=single]",
+            "d7": "false",
+            "a8": "minecraft:white_carpet",
+            "b8": "minecraft:white_carpet",
+            "d8": "false",
+            "a9": "minecraft:bell[attachment=floor,facing=south]",
+            "b9": "minecraft:bell[attachment=floor,facing=south]",
+            "d9": "false",
+            "a10": "minecraft:spruce_wall_sign[facing=south]{front_text:{messages:['\"Glühwein\"','\"4 Taler\"','\"\"','\"\"']},back_text:{messages:['\"Glühwein\"','\"4 Taler\"','\"\"','\"\"']},is_waxed:1b}",
+            "b10": "minecraft:spruce_wall_sign[facing=south]{front_text:{messages:['\"Glühwein\"','\"3 Taler\"','\"\"','\"\"']},back_text:{messages:['\"Glühwein\"','\"3 Taler\"','\"\"','\"\"']},is_waxed:1b}",
+            "d10": "true",
+            "a11": "minecraft:campfire[lit=true,facing=south]",
+            "b11": "minecraft:campfire[lit=true,facing=south]",
+            "d11": "false",
+            "a12": "minecraft:spruce_log[axis=y]",
+            "b12": "minecraft:oak_log[axis=y]",
+            "d12": "true"
+          },
+          "texts": {
+            "Dnames": {
+              "de": "Kuchen Stand 2, Banner Stand 1, Schneemann Kopf, Preis Glühwein, Holzstapel",
+              "en": "cake stall 2, banner stall 1, snowman head, mulled wine price, log pile"
+            }
+          },
+          "setup": "function kwevent:setup/14 {\"a1\":\"minecraft:lantern[hanging=false]\",\"b1\":\"minecraft:lantern[hanging=false]\",\"d1\":\"false\",\"a2\":\"minecraft:red_candle[candles=3,lit=true]\",\"b2\":\"minecraft:red_candle[candles=3,lit=true]\",\"d2\":\"false\",\"a3\":\"minecraft:potted_fern\",\"b3\":\"minecraft:potted_fern\",\"d3\":\"false\",\"a4\":\"minecraft:white_candle_cake[lit=true]\",\"b4\":\"minecraft:cake\",\"d4\":\"true\",\"a5\":\"minecraft:red_wall_banner[facing=south]\",\"b5\":\"minecraft:blue_wall_banner[facing=south]\",\"d5\":\"true\",\"a6\":\"minecraft:carved_pumpkin[facing=south]\",\"b6\":\"minecraft:jack_o_lantern[facing=south]\",\"d6\":\"true\",\"a7\":\"minecraft:chest[facing=south,type=single]\",\"b7\":\"minecraft:chest[facing=south,type=single]\",\"d7\":\"false\",\"a8\":\"minecraft:white_carpet\",\"b8\":\"minecraft:white_carpet\",\"d8\":\"false\",\"a9\":\"minecraft:bell[attachment=floor,facing=south]\",\"b9\":\"minecraft:bell[attachment=floor,facing=south]\",\"d9\":\"false\",\"a10\":\"minecraft:spruce_wall_sign[facing=south]{front_text:{messages:['\\\"Glühwein\\\"','\\\"4 Taler\\\"','\\\"\\\"','\\\"\\\"']},back_text:{messages:['\\\"Glühwein\\\"','\\\"4 Taler\\\"','\\\"\\\"','\\\"\\\"']},is_waxed:1b}\",\"b10\":\"minecraft:spruce_wall_sign[facing=south]{front_text:{messages:['\\\"Glühwein\\\"','\\\"3 Taler\\\"','\\\"\\\"','\\\"\\\"']},back_text:{messages:['\\\"Glühwein\\\"','\\\"3 Taler\\\"','\\\"\\\"','\\\"\\\"']},is_waxed:1b}\",\"d10\":\"true\",\"a11\":\"minecraft:campfire[lit=true,facing=south]\",\"b11\":\"minecraft:campfire[lit=true,facing=south]\",\"d11\":\"false\",\"a12\":\"minecraft:spruce_log[axis=y]\",\"b12\":\"minecraft:oak_log[axis=y]\",\"d12\":\"true\"}"
+        },
+        {
+          "vars": {
+            "a1": "minecraft:soul_lantern[hanging=false]",
+            "b1": "minecraft:lantern[hanging=false]",
+            "d1": "true",
+            "a2": "minecraft:red_candle[candles=3,lit=true]",
+            "b2": "minecraft:red_candle[candles=3,lit=true]",
+            "d2": "false",
+            "a3": "minecraft:potted_spruce_sapling",
+            "b3": "minecraft:potted_spruce_sapling",
+            "d3": "false",
+            "a4": "minecraft:cake",
+            "b4": "minecraft:cake",
+            "d4": "false",
+            "a5": "minecraft:red_wall_banner[facing=south]",
+            "b5": "minecraft:red_wall_banner[facing=south]",
+            "d5": "false",
+            "a6": "minecraft:jack_o_lantern[facing=south]",
+            "b6": "minecraft:carved_pumpkin[facing=south]",
+            "d6": "true",
+            "a7": "minecraft:chest[facing=south,type=single]",
+            "b7": "minecraft:chest[facing=south,type=single]",
+            "d7": "false",
+            "a8": "minecraft:light_gray_carpet",
+            "b8": "minecraft:white_carpet",
+            "d8": "true",
+            "a9": "minecraft:air",
+            "b9": "minecraft:air",
+            "d9": "false",
+            "a10": "minecraft:spruce_wall_sign[facing=south]{front_text:{messages:['\"Glühwein\"','\"3 Taler\"','\"\"','\"\"']},back_text:{messages:['\"Glühwein\"','\"3 Taler\"','\"\"','\"\"']},is_waxed:1b}",
+            "b10": "minecraft:spruce_wall_sign[facing=south]{front_text:{messages:['\"Glühwein\"','\"4 Taler\"','\"\"','\"\"']},back_text:{messages:['\"Glühwein\"','\"4 Taler\"','\"\"','\"\"']},is_waxed:1b}",
+            "d10": "true",
+            "a11": "minecraft:campfire[lit=true,facing=south]",
+            "b11": "minecraft:campfire[lit=true,facing=south]",
+            "d11": "false",
+            "a12": "minecraft:oak_log[axis=y]",
+            "b12": "minecraft:spruce_log[axis=y]",
+            "d12": "true"
+          },
+          "texts": {
+            "Dnames": {
+              "de": "Laterne Stand 1, Schneemann Kopf, Teppich Stand 3, Preis Glühwein, Holzstapel",
+              "en": "lantern stall 1, snowman head, carpet stall 3, mulled wine price, log pile"
+            }
+          },
+          "setup": "function kwevent:setup/14 {\"a1\":\"minecraft:soul_lantern[hanging=false]\",\"b1\":\"minecraft:lantern[hanging=false]\",\"d1\":\"true\",\"a2\":\"minecraft:red_candle[candles=3,lit=true]\",\"b2\":\"minecraft:red_candle[candles=3,lit=true]\",\"d2\":\"false\",\"a3\":\"minecraft:potted_spruce_sapling\",\"b3\":\"minecraft:potted_spruce_sapling\",\"d3\":\"false\",\"a4\":\"minecraft:cake\",\"b4\":\"minecraft:cake\",\"d4\":\"false\",\"a5\":\"minecraft:red_wall_banner[facing=south]\",\"b5\":\"minecraft:red_wall_banner[facing=south]\",\"d5\":\"false\",\"a6\":\"minecraft:jack_o_lantern[facing=south]\",\"b6\":\"minecraft:carved_pumpkin[facing=south]\",\"d6\":\"true\",\"a7\":\"minecraft:chest[facing=south,type=single]\",\"b7\":\"minecraft:chest[facing=south,type=single]\",\"d7\":\"false\",\"a8\":\"minecraft:light_gray_carpet\",\"b8\":\"minecraft:white_carpet\",\"d8\":\"true\",\"a9\":\"minecraft:air\",\"b9\":\"minecraft:air\",\"d9\":\"false\",\"a10\":\"minecraft:spruce_wall_sign[facing=south]{front_text:{messages:['\\\"Glühwein\\\"','\\\"3 Taler\\\"','\\\"\\\"','\\\"\\\"']},back_text:{messages:['\\\"Glühwein\\\"','\\\"3 Taler\\\"','\\\"\\\"','\\\"\\\"']},is_waxed:1b}\",\"b10\":\"minecraft:spruce_wall_sign[facing=south]{front_text:{messages:['\\\"Glühwein\\\"','\\\"4 Taler\\\"','\\\"\\\"','\\\"\\\"']},back_text:{messages:['\\\"Glühwein\\\"','\\\"4 Taler\\\"','\\\"\\\"','\\\"\\\"']},is_waxed:1b}\",\"d10\":\"true\",\"a11\":\"minecraft:campfire[lit=true,facing=south]\",\"b11\":\"minecraft:campfire[lit=true,facing=south]\",\"d11\":\"false\",\"a12\":\"minecraft:oak_log[axis=y]\",\"b12\":\"minecraft:spruce_log[axis=y]\",\"d12\":\"true\"}"
+        }
+      ],
+      "reset": "function kwevent:reset/14",
+      "on_solve": [
+        "function kwevent:solve/14"
+      ]
+    }
+  ]
+}

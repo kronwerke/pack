@@ -1,0 +1,448 @@
+{
+  "enabled": true,
+  "draft": "15_schneeballschlacht",
+  "name": {
+    "de": "Die Schneeballschlacht",
+    "en": "The snowball fight"
+  },
+  "family": "move",
+  "difficulty": 2,
+  "minutes": 5,
+  "build": "kwevent:build/15",
+  "origin": {
+    "dim": "kronwerke:testworld",
+    "x": 200.0,
+    "y": 70.0,
+    "z": 450.0
+  },
+  "pos": {
+    "dim": "kronwerke:testworld",
+    "x": 216.0,
+    "y": 71.0,
+    "z": 466.0
+  },
+  "box": 16.0,
+  "car": {
+    "dim": "kronwerke:testworld",
+    "x": 216.0,
+    "y": 70.0,
+    "z": 485.0,
+    "facing": "east"
+  },
+  "spawns": {
+    "A": [
+      12.5,
+      1.0,
+      29.5,
+      180.0
+    ],
+    "B": [
+      20.5,
+      1.0,
+      29.5,
+      180.0
+    ],
+    "C": [
+      21.5,
+      1.0,
+      29.5,
+      180.0
+    ]
+  },
+  "take_back": [
+    "minecraft:snowball"
+  ],
+  "riddles": [
+    {
+      "type": "all",
+      "conditions": [
+        {
+          "block": [
+            1,
+            6,
+            16
+          ],
+          "is": "minecraft:waxed_copper_bulb",
+          "state": {
+            "lit": "{t1}"
+          }
+        },
+        {
+          "block": [
+            1,
+            6,
+            14
+          ],
+          "is": "minecraft:waxed_copper_bulb",
+          "state": {
+            "lit": "{t2}"
+          }
+        },
+        {
+          "block": [
+            1,
+            6,
+            12
+          ],
+          "is": "minecraft:waxed_copper_bulb",
+          "state": {
+            "lit": "{t3}"
+          }
+        },
+        {
+          "block": [
+            1,
+            4,
+            16
+          ],
+          "is": "minecraft:waxed_copper_bulb",
+          "state": {
+            "lit": "{t4}"
+          }
+        },
+        {
+          "block": [
+            1,
+            4,
+            14
+          ],
+          "is": "minecraft:waxed_copper_bulb",
+          "state": {
+            "lit": "{t5}"
+          }
+        },
+        {
+          "block": [
+            1,
+            4,
+            12
+          ],
+          "is": "minecraft:waxed_copper_bulb",
+          "state": {
+            "lit": "{t6}"
+          }
+        },
+        {
+          "block": [
+            1,
+            2,
+            16
+          ],
+          "is": "minecraft:waxed_copper_bulb",
+          "state": {
+            "lit": "{t7}"
+          }
+        },
+        {
+          "block": [
+            1,
+            2,
+            14
+          ],
+          "is": "minecraft:waxed_copper_bulb",
+          "state": {
+            "lit": "{t8}"
+          }
+        },
+        {
+          "block": [
+            1,
+            2,
+            12
+          ],
+          "is": "minecraft:waxed_copper_bulb",
+          "state": {
+            "lit": "{t9}"
+          }
+        }
+      ],
+      "hold": 40,
+      "pieces": [
+        {
+          "de": "Vor dir hängt ein Sternbild aus neun Kupferlampen. So soll es leuchten: {bild}. Dein Partner wirft drüben Schneebälle auf Zielscheiben, und jeder Treffer schaltet eine deiner Lampen um, an oder aus. Welche Scheibe welche Lampe schaltet, weiß keiner. Sag ihm nach jedem Treffer, was passiert ist.",
+          "en": "In front of you hangs a star picture of nine copper lamps. This is how it should shine: {bild}. Over there your partner throws snowballs at targets, and every hit switches one of your lamps, on or off. Nobody knows which target switches which lamp. After every hit tell them what happened."
+        },
+        {
+          "de": "Schneeballschlacht! In der Kiste liegen Schneebälle, vor dir neun Zielscheiben mit bunten Farben darunter. Jeder Treffer schaltet bei deinem Partner eine Lampe um. Er weiß, wie die Lampen am Ende leuchten sollen. Wirf, sag die Farbe, und hör auf ihn. Noch ein Treffer auf dieselbe Scheibe schaltet die Lampe wieder zurück.",
+          "en": "Snowball fight! The chest holds snowballs, in front of you are nine targets with colours below them. Every hit switches a lamp on your partner's side. They know how the lamps should shine in the end. Throw, say the colour, and listen to them. Hitting the same target again switches that lamp back."
+        },
+        {
+          "de": "Du wirfst mit! Sprecht euch ab, wer welche Scheiben übernimmt, damit nicht zwei auf dieselbe werfen.",
+          "en": "You throw too! Agree who takes which targets, so two of you do not hit the same one."
+        }
+      ],
+      "hints": [
+        {
+          "de": "Findet zuerst heraus, welche Scheibe welche Lampe schaltet: ein Treffer, dann ansagen, was sich geändert hat.",
+          "en": "First find out which target switches which lamp: one hit, then say what changed."
+        },
+        {
+          "de": "Jede Scheibe gehört zu genau einer Lampe. Trefft nur die Scheiben, deren Lampe falsch steht, und jede nur einmal.",
+          "en": "Each target belongs to exactly one lamp. Only hit the targets whose lamp is wrong, and each only once."
+        }
+      ],
+      "solution": {
+        "de": "Je einmal treffen: {hit}.",
+        "en": "Hit once each: {hit}."
+      },
+      "variants": [
+        {
+          "vars": {
+            "b1": "false",
+            "b2": "false",
+            "b3": "false",
+            "b4": "false",
+            "b5": "false",
+            "b6": "true",
+            "b7": "true",
+            "b8": "false",
+            "b9": "false",
+            "l1": "minecraft:white_wool",
+            "l2": "minecraft:black_wool",
+            "l3": "minecraft:light_blue_wool",
+            "l4": "minecraft:orange_wool",
+            "l5": "minecraft:magenta_wool",
+            "l6": "minecraft:red_wool",
+            "l7": "minecraft:blue_wool",
+            "l8": "minecraft:lime_wool",
+            "l9": "minecraft:yellow_wool",
+            "t1": "false",
+            "t2": "true",
+            "t3": "false",
+            "t4": "true",
+            "t5": "true",
+            "t6": "true",
+            "t7": "false",
+            "t8": "true",
+            "t9": "false"
+          },
+          "texts": {
+            "bild": {
+              "de": "Stern (.X. / XXX / .X.)",
+              "en": "star (.X. / XXX / .X.)"
+            },
+            "hit": {
+              "de": "weiß, orange, rot, blau, hellgrün",
+              "en": "white, orange, red, blue, light green"
+            }
+          },
+          "setup": "function kwevent:setup/15 {\"b1\":\"false\",\"b2\":\"false\",\"b3\":\"false\",\"b4\":\"false\",\"b5\":\"false\",\"b6\":\"true\",\"b7\":\"true\",\"b8\":\"false\",\"b9\":\"false\",\"l1\":\"minecraft:white_wool\",\"l2\":\"minecraft:black_wool\",\"l3\":\"minecraft:light_blue_wool\",\"l4\":\"minecraft:orange_wool\",\"l5\":\"minecraft:magenta_wool\",\"l6\":\"minecraft:red_wool\",\"l7\":\"minecraft:blue_wool\",\"l8\":\"minecraft:lime_wool\",\"l9\":\"minecraft:yellow_wool\",\"t1\":\"false\",\"t2\":\"true\",\"t3\":\"false\",\"t4\":\"true\",\"t5\":\"true\",\"t6\":\"true\",\"t7\":\"false\",\"t8\":\"true\",\"t9\":\"false\"}"
+        },
+        {
+          "vars": {
+            "b1": "true",
+            "b2": "false",
+            "b3": "false",
+            "b4": "true",
+            "b5": "false",
+            "b6": "false",
+            "b7": "false",
+            "b8": "true",
+            "b9": "false",
+            "l1": "minecraft:yellow_wool",
+            "l2": "minecraft:blue_wool",
+            "l3": "minecraft:red_wool",
+            "l4": "minecraft:black_wool",
+            "l5": "minecraft:orange_wool",
+            "l6": "minecraft:light_blue_wool",
+            "l7": "minecraft:lime_wool",
+            "l8": "minecraft:magenta_wool",
+            "l9": "minecraft:white_wool",
+            "t1": "true",
+            "t2": "false",
+            "t3": "true",
+            "t4": "false",
+            "t5": "true",
+            "t6": "false",
+            "t7": "true",
+            "t8": "false",
+            "t9": "true"
+          },
+          "texts": {
+            "bild": {
+              "de": "X (X.X / .X. / X.X)",
+              "en": "X (X.X / .X. / X.X)"
+            },
+            "hit": {
+              "de": "gelb, blau, schwarz, orange, hellblau, pink",
+              "en": "yellow, blue, black, orange, light blue, pink"
+            }
+          },
+          "setup": "function kwevent:setup/15 {\"b1\":\"true\",\"b2\":\"false\",\"b3\":\"false\",\"b4\":\"true\",\"b5\":\"false\",\"b6\":\"false\",\"b7\":\"false\",\"b8\":\"true\",\"b9\":\"false\",\"l1\":\"minecraft:yellow_wool\",\"l2\":\"minecraft:blue_wool\",\"l3\":\"minecraft:red_wool\",\"l4\":\"minecraft:black_wool\",\"l5\":\"minecraft:orange_wool\",\"l6\":\"minecraft:light_blue_wool\",\"l7\":\"minecraft:lime_wool\",\"l8\":\"minecraft:magenta_wool\",\"l9\":\"minecraft:white_wool\",\"t1\":\"true\",\"t2\":\"false\",\"t3\":\"true\",\"t4\":\"false\",\"t5\":\"true\",\"t6\":\"false\",\"t7\":\"true\",\"t8\":\"false\",\"t9\":\"true\"}"
+        },
+        {
+          "vars": {
+            "b1": "true",
+            "b2": "false",
+            "b3": "false",
+            "b4": "false",
+            "b5": "true",
+            "b6": "false",
+            "b7": "false",
+            "b8": "false",
+            "b9": "false",
+            "l1": "minecraft:orange_wool",
+            "l2": "minecraft:blue_wool",
+            "l3": "minecraft:light_blue_wool",
+            "l4": "minecraft:yellow_wool",
+            "l5": "minecraft:red_wool",
+            "l6": "minecraft:white_wool",
+            "l7": "minecraft:lime_wool",
+            "l8": "minecraft:magenta_wool",
+            "l9": "minecraft:black_wool",
+            "t1": "false",
+            "t2": "true",
+            "t3": "false",
+            "t4": "true",
+            "t5": "true",
+            "t6": "true",
+            "t7": "true",
+            "t8": "true",
+            "t9": "true"
+          },
+          "texts": {
+            "bild": {
+              "de": "Tanne (.X. / XXX / XXX)",
+              "en": "fir (.X. / XXX / XXX)"
+            },
+            "hit": {
+              "de": "blau, hellblau, gelb, weiß, hellgrün, pink, schwarz",
+              "en": "blue, light blue, yellow, white, light green, pink, black"
+            }
+          },
+          "setup": "function kwevent:setup/15 {\"b1\":\"true\",\"b2\":\"false\",\"b3\":\"false\",\"b4\":\"false\",\"b5\":\"true\",\"b6\":\"false\",\"b7\":\"false\",\"b8\":\"false\",\"b9\":\"false\",\"l1\":\"minecraft:orange_wool\",\"l2\":\"minecraft:blue_wool\",\"l3\":\"minecraft:light_blue_wool\",\"l4\":\"minecraft:yellow_wool\",\"l5\":\"minecraft:red_wool\",\"l6\":\"minecraft:white_wool\",\"l7\":\"minecraft:lime_wool\",\"l8\":\"minecraft:magenta_wool\",\"l9\":\"minecraft:black_wool\",\"t1\":\"false\",\"t2\":\"true\",\"t3\":\"false\",\"t4\":\"true\",\"t5\":\"true\",\"t6\":\"true\",\"t7\":\"true\",\"t8\":\"true\",\"t9\":\"true\"}"
+        },
+        {
+          "vars": {
+            "b1": "false",
+            "b2": "true",
+            "b3": "false",
+            "b4": "false",
+            "b5": "false",
+            "b6": "true",
+            "b7": "true",
+            "b8": "false",
+            "b9": "false",
+            "l1": "minecraft:magenta_wool",
+            "l2": "minecraft:light_blue_wool",
+            "l3": "minecraft:yellow_wool",
+            "l4": "minecraft:lime_wool",
+            "l5": "minecraft:black_wool",
+            "l6": "minecraft:white_wool",
+            "l7": "minecraft:orange_wool",
+            "l8": "minecraft:blue_wool",
+            "l9": "minecraft:red_wool",
+            "t1": "true",
+            "t2": "true",
+            "t3": "true",
+            "t4": "true",
+            "t5": "false",
+            "t6": "true",
+            "t7": "true",
+            "t8": "true",
+            "t9": "true"
+          },
+          "texts": {
+            "bild": {
+              "de": "Rahmen (XXX / X.X / XXX)",
+              "en": "frame (XXX / X.X / XXX)"
+            },
+            "hit": {
+              "de": "hellblau, gelb, schwarz, weiß, blau",
+              "en": "light blue, yellow, black, white, blue"
+            }
+          },
+          "setup": "function kwevent:setup/15 {\"b1\":\"false\",\"b2\":\"true\",\"b3\":\"false\",\"b4\":\"false\",\"b5\":\"false\",\"b6\":\"true\",\"b7\":\"true\",\"b8\":\"false\",\"b9\":\"false\",\"l1\":\"minecraft:magenta_wool\",\"l2\":\"minecraft:light_blue_wool\",\"l3\":\"minecraft:yellow_wool\",\"l4\":\"minecraft:lime_wool\",\"l5\":\"minecraft:black_wool\",\"l6\":\"minecraft:white_wool\",\"l7\":\"minecraft:orange_wool\",\"l8\":\"minecraft:blue_wool\",\"l9\":\"minecraft:red_wool\",\"t1\":\"true\",\"t2\":\"true\",\"t3\":\"true\",\"t4\":\"true\",\"t5\":\"false\",\"t6\":\"true\",\"t7\":\"true\",\"t8\":\"true\",\"t9\":\"true\"}"
+        },
+        {
+          "vars": {
+            "b1": "true",
+            "b2": "true",
+            "b3": "false",
+            "b4": "false",
+            "b5": "false",
+            "b6": "false",
+            "b7": "false",
+            "b8": "false",
+            "b9": "false",
+            "l1": "minecraft:red_wool",
+            "l2": "minecraft:yellow_wool",
+            "l3": "minecraft:magenta_wool",
+            "l4": "minecraft:blue_wool",
+            "l5": "minecraft:black_wool",
+            "l6": "minecraft:light_blue_wool",
+            "l7": "minecraft:orange_wool",
+            "l8": "minecraft:lime_wool",
+            "l9": "minecraft:white_wool",
+            "t1": "true",
+            "t2": "false",
+            "t3": "false",
+            "t4": "true",
+            "t5": "true",
+            "t6": "false",
+            "t7": "true",
+            "t8": "true",
+            "t9": "true"
+          },
+          "texts": {
+            "bild": {
+              "de": "Treppe (X.. / XX. / XXX)",
+              "en": "stairs (X.. / XX. / XXX)"
+            },
+            "hit": {
+              "de": "rot, gelb, blau, hellblau, orange, hellgrün",
+              "en": "red, yellow, blue, light blue, orange, light green"
+            }
+          },
+          "setup": "function kwevent:setup/15 {\"b1\":\"true\",\"b2\":\"true\",\"b3\":\"false\",\"b4\":\"false\",\"b5\":\"false\",\"b6\":\"false\",\"b7\":\"false\",\"b8\":\"false\",\"b9\":\"false\",\"l1\":\"minecraft:red_wool\",\"l2\":\"minecraft:yellow_wool\",\"l3\":\"minecraft:magenta_wool\",\"l4\":\"minecraft:blue_wool\",\"l5\":\"minecraft:black_wool\",\"l6\":\"minecraft:light_blue_wool\",\"l7\":\"minecraft:orange_wool\",\"l8\":\"minecraft:lime_wool\",\"l9\":\"minecraft:white_wool\",\"t1\":\"true\",\"t2\":\"false\",\"t3\":\"false\",\"t4\":\"true\",\"t5\":\"true\",\"t6\":\"false\",\"t7\":\"true\",\"t8\":\"true\",\"t9\":\"true\"}"
+        },
+        {
+          "vars": {
+            "b1": "false",
+            "b2": "true",
+            "b3": "false",
+            "b4": "false",
+            "b5": "true",
+            "b6": "false",
+            "b7": "false",
+            "b8": "false",
+            "b9": "false",
+            "l1": "minecraft:magenta_wool",
+            "l2": "minecraft:red_wool",
+            "l3": "minecraft:light_blue_wool",
+            "l4": "minecraft:black_wool",
+            "l5": "minecraft:lime_wool",
+            "l6": "minecraft:yellow_wool",
+            "l7": "minecraft:white_wool",
+            "l8": "minecraft:blue_wool",
+            "l9": "minecraft:orange_wool",
+            "t1": "true",
+            "t2": "false",
+            "t3": "true",
+            "t4": "false",
+            "t5": "false",
+            "t6": "false",
+            "t7": "true",
+            "t8": "false",
+            "t9": "true"
+          },
+          "texts": {
+            "bild": {
+              "de": "Ecken (X.X / ... / X.X)",
+              "en": "corners (X.X / ... / X.X)"
+            },
+            "hit": {
+              "de": "pink, rot, hellblau, schwarz, hellgrün, weiß",
+              "en": "pink, red, light blue, black, light green, white"
+            }
+          },
+          "setup": "function kwevent:setup/15 {\"b1\":\"false\",\"b2\":\"true\",\"b3\":\"false\",\"b4\":\"false\",\"b5\":\"true\",\"b6\":\"false\",\"b7\":\"false\",\"b8\":\"false\",\"b9\":\"false\",\"l1\":\"minecraft:magenta_wool\",\"l2\":\"minecraft:red_wool\",\"l3\":\"minecraft:light_blue_wool\",\"l4\":\"minecraft:black_wool\",\"l5\":\"minecraft:lime_wool\",\"l6\":\"minecraft:yellow_wool\",\"l7\":\"minecraft:white_wool\",\"l8\":\"minecraft:blue_wool\",\"l9\":\"minecraft:orange_wool\",\"t1\":\"true\",\"t2\":\"false\",\"t3\":\"true\",\"t4\":\"false\",\"t5\":\"false\",\"t6\":\"false\",\"t7\":\"true\",\"t8\":\"false\",\"t9\":\"true\"}"
+        }
+      ],
+      "reset": "function kwevent:reset/15",
+      "on_solve": [
+        "function kwevent:solve/15"
+      ]
+    }
+  ]
+}

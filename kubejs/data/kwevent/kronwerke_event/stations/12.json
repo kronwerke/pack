@@ -1,0 +1,234 @@
+{
+  "enabled": true,
+  "draft": "12_adventsfenster",
+  "name": {
+    "de": "Die blinkenden Adventsfenster",
+    "en": "The flashing advent windows"
+  },
+  "family": "ear",
+  "difficulty": 3,
+  "minutes": 5,
+  "build": "kwevent:build/12",
+  "origin": {
+    "dim": "kronwerke:testworld",
+    "x": 1400.0,
+    "y": 70.0,
+    "z": -450.0
+  },
+  "pos": {
+    "dim": "kronwerke:testworld",
+    "x": 1416.0,
+    "y": 71.0,
+    "z": -434.0
+  },
+  "box": 16.0,
+  "car": {
+    "dim": "kronwerke:testworld",
+    "x": 1416.0,
+    "y": 70.0,
+    "z": -415.0,
+    "facing": "east"
+  },
+  "spawns": {
+    "A": [
+      12.5,
+      1.0,
+      29.5,
+      180.0
+    ],
+    "B": [
+      20.5,
+      1.0,
+      29.5,
+      180.0
+    ],
+    "C": [
+      11.5,
+      1.0,
+      29.5,
+      180.0
+    ]
+  },
+  "take_back": [],
+  "riddles": [
+    {
+      "type": "answer",
+      "answers": [
+        "{word}"
+      ],
+      "hold": 0,
+      "pieces": [
+        {
+          "de": "Vor dir steht ein Adventshaus mit sechs Fenstern. Wenn dein Partner drüben klingelt, springen die Fenster ganz kurz auf, eins nach dem anderen, und jedes zeigt eine Farbe. Merk dir die Farben in der Reihenfolge, in der sie aufblitzen, und sag sie deinem Partner. Er kann so oft klingeln, wie ihr wollt.",
+          "en": "In front of you is an advent house with six windows. When your partner rings the bell over there, the windows pop open for a moment, one after another, each showing a colour. Remember the colours in the order they flash and tell your partner. They can ring as often as you like."
+        },
+        {
+          "de": "Du stehst an der Haustür vom Adventshaus. Drück die Klingel, dann blitzen drüben die Fenster auf. Nur dein Partner sieht sie. Auf deinem Zettel steht, welcher Buchstabe zu welcher Farbe gehört: {legend}. Die Farben in der richtigen Reihenfolge ergeben ein Wort. Tippt es ein.",
+          "en": "You stand at the door of the advent house. Press the bell and the windows over there flash. Only your partner can see them. Your note says which letter belongs to which colour: {legend}. The colours in the right order spell a word (it may be a German word). Type it in."
+        },
+        {
+          "de": "Du schaust mit auf das Haus. Teilt euch die Arbeit: du merkst dir die ersten drei Farben, dein Nachbar die letzten drei.",
+          "en": "You watch the house too. Split the work: you remember the first three colours, your neighbour the last three."
+        }
+      ],
+      "hints": [
+        {
+          "de": "Es zählt die Reihenfolge, in der die Fenster aufblitzen, nicht wo sie sitzen. Lasst mehrmals klingeln und sagt die Farben laut mit.",
+          "en": "What counts is the order in which the windows flash, not where they are. Ring several times and call the colours out loud."
+        },
+        {
+          "de": "Das Wort hat {n} Buchstaben, die erste Farbe ist {first}. Eine Farbe darf zweimal kommen.",
+          "en": "The word has {n} letters, the first colour is {first}. A colour may come twice."
+        }
+      ],
+      "solution": {
+        "de": "Das Wort ist {word}.",
+        "en": "The word is {word}."
+      },
+      "variants": [
+        {
+          "vars": {
+            "c1": "minecraft:blue_concrete",
+            "c2": "minecraft:yellow_concrete",
+            "c3": "minecraft:red_concrete",
+            "c4": "minecraft:magenta_concrete",
+            "c5": "minecraft:white_concrete",
+            "c6": "minecraft:orange_concrete",
+            "word": "WINTER"
+          },
+          "texts": {
+            "legend": {
+              "de": "Rot W, Orange E, Gelb T, Hellgrün L, Hellblau O, Blau I, Pink R, Weiß N",
+              "en": "red W, orange E, yellow T, light green L, light blue O, blue I, pink R, white N"
+            },
+            "first": {
+              "de": "Rot",
+              "en": "red"
+            },
+            "n": 6
+          },
+          "setup": "function kwevent:setup/12 {\"c1\":\"minecraft:blue_concrete\",\"c2\":\"minecraft:yellow_concrete\",\"c3\":\"minecraft:red_concrete\",\"c4\":\"minecraft:magenta_concrete\",\"c5\":\"minecraft:white_concrete\",\"c6\":\"minecraft:orange_concrete\",\"word\":\"WINTER\"}"
+        },
+        {
+          "vars": {
+            "c1": "minecraft:lime_concrete",
+            "c2": "minecraft:blue_concrete",
+            "c3": "minecraft:red_concrete",
+            "c4": "minecraft:light_blue_concrete",
+            "c5": "minecraft:magenta_concrete",
+            "c6": "minecraft:orange_concrete",
+            "word": "ADVENT"
+          },
+          "texts": {
+            "legend": {
+              "de": "Rot A, Orange N, Gelb O, Hellgrün D, Hellblau T, Blau E, Pink V, Weiß I",
+              "en": "red A, orange N, yellow O, light green D, light blue T, blue E, pink V, white I"
+            },
+            "first": {
+              "de": "Rot",
+              "en": "red"
+            },
+            "n": 6
+          },
+          "setup": "function kwevent:setup/12 {\"c1\":\"minecraft:lime_concrete\",\"c2\":\"minecraft:blue_concrete\",\"c3\":\"minecraft:red_concrete\",\"c4\":\"minecraft:light_blue_concrete\",\"c5\":\"minecraft:magenta_concrete\",\"c6\":\"minecraft:orange_concrete\",\"word\":\"ADVENT\"}"
+        },
+        {
+          "vars": {
+            "c1": "minecraft:red_concrete",
+            "c2": "minecraft:white_concrete",
+            "c3": "minecraft:magenta_concrete",
+            "c4": "minecraft:light_blue_concrete",
+            "c5": "minecraft:yellow_concrete",
+            "c6": "minecraft:light_blue_concrete",
+            "word": "SCHNEE"
+          },
+          "texts": {
+            "legend": {
+              "de": "Rot C, Orange R, Gelb H, Hellgrün L, Hellblau E, Blau M, Pink S, Weiß N",
+              "en": "red C, orange R, yellow H, light green L, light blue E, blue M, pink S, white N"
+            },
+            "first": {
+              "de": "Pink",
+              "en": "pink"
+            },
+            "n": 6
+          },
+          "setup": "function kwevent:setup/12 {\"c1\":\"minecraft:red_concrete\",\"c2\":\"minecraft:white_concrete\",\"c3\":\"minecraft:magenta_concrete\",\"c4\":\"minecraft:light_blue_concrete\",\"c5\":\"minecraft:yellow_concrete\",\"c6\":\"minecraft:light_blue_concrete\",\"word\":\"SCHNEE\"}"
+        },
+        {
+          "vars": {
+            "c1": "minecraft:yellow_concrete",
+            "c2": "minecraft:magenta_concrete",
+            "c3": "minecraft:red_concrete",
+            "c4": "minecraft:lime_concrete",
+            "c5": "minecraft:orange_concrete",
+            "c6": "minecraft:yellow_concrete",
+            "word": "KERZEN"
+          },
+          "texts": {
+            "legend": {
+              "de": "Rot K, Orange R, Gelb E, Hellgrün N, Hellblau T, Blau M, Pink Z, Weiß S",
+              "en": "red K, orange R, yellow E, light green N, light blue T, blue M, pink Z, white S"
+            },
+            "first": {
+              "de": "Rot",
+              "en": "red"
+            },
+            "n": 6
+          },
+          "setup": "function kwevent:setup/12 {\"c1\":\"minecraft:yellow_concrete\",\"c2\":\"minecraft:magenta_concrete\",\"c3\":\"minecraft:red_concrete\",\"c4\":\"minecraft:lime_concrete\",\"c5\":\"minecraft:orange_concrete\",\"c6\":\"minecraft:yellow_concrete\",\"word\":\"KERZEN\"}"
+        },
+        {
+          "vars": {
+            "c1": "minecraft:orange_concrete",
+            "c2": "minecraft:magenta_concrete",
+            "c3": "minecraft:red_concrete",
+            "c4": "minecraft:lime_concrete",
+            "c5": "minecraft:white_concrete",
+            "c6": "minecraft:yellow_concrete",
+            "word": "PUNSCH"
+          },
+          "texts": {
+            "legend": {
+              "de": "Rot P, Orange U, Gelb C, Hellgrün H, Hellblau O, Blau M, Pink S, Weiß N",
+              "en": "red P, orange U, yellow C, light green H, light blue O, blue M, pink S, white N"
+            },
+            "first": {
+              "de": "Rot",
+              "en": "red"
+            },
+            "n": 6
+          },
+          "setup": "function kwevent:setup/12 {\"c1\":\"minecraft:orange_concrete\",\"c2\":\"minecraft:magenta_concrete\",\"c3\":\"minecraft:red_concrete\",\"c4\":\"minecraft:lime_concrete\",\"c5\":\"minecraft:white_concrete\",\"c6\":\"minecraft:yellow_concrete\",\"word\":\"PUNSCH\"}"
+        },
+        {
+          "vars": {
+            "c1": "minecraft:lime_concrete",
+            "c2": "minecraft:red_concrete",
+            "c3": "minecraft:orange_concrete",
+            "c4": "minecraft:air",
+            "c5": "minecraft:yellow_concrete",
+            "c6": "minecraft:white_concrete",
+            "word": "FROST"
+          },
+          "texts": {
+            "legend": {
+              "de": "Rot S, Orange F, Gelb O, Hellgrün R, Hellblau A, Blau E, Pink L, Weiß T",
+              "en": "red S, orange F, yellow O, light green R, light blue A, blue E, pink L, white T"
+            },
+            "first": {
+              "de": "Orange",
+              "en": "orange"
+            },
+            "n": 5
+          },
+          "setup": "function kwevent:setup/12 {\"c1\":\"minecraft:lime_concrete\",\"c2\":\"minecraft:red_concrete\",\"c3\":\"minecraft:orange_concrete\",\"c4\":\"minecraft:air\",\"c5\":\"minecraft:yellow_concrete\",\"c6\":\"minecraft:white_concrete\",\"word\":\"FROST\"}"
+        }
+      ],
+      "reset": "function kwevent:reset/12",
+      "on_solve": [
+        "function kwevent:solve/12"
+      ]
+    }
+  ]
+}

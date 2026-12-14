@@ -1,0 +1,19 @@
+# logic 15: a hit target powers the cell behind its (scrambled) bulb; the bulb toggles on the rising edge
+execute unless block ~21 ~8 ~4 minecraft:target[power=0] unless block ~0 ~4 ~14 minecraft:redstone_block run setblock ~0 ~4 ~14 minecraft:redstone_block
+execute if block ~21 ~8 ~4 minecraft:target[power=0] if block ~0 ~4 ~14 minecraft:redstone_block run setblock ~0 ~4 ~14 minecraft:stone
+execute unless block ~24 ~8 ~4 minecraft:target[power=0] unless block ~0 ~2 ~12 minecraft:redstone_block run setblock ~0 ~2 ~12 minecraft:redstone_block
+execute if block ~24 ~8 ~4 minecraft:target[power=0] if block ~0 ~2 ~12 minecraft:redstone_block run setblock ~0 ~2 ~12 minecraft:stone
+execute unless block ~27 ~8 ~4 minecraft:target[power=0] unless block ~0 ~6 ~16 minecraft:redstone_block run setblock ~0 ~6 ~16 minecraft:redstone_block
+execute if block ~27 ~8 ~4 minecraft:target[power=0] if block ~0 ~6 ~16 minecraft:redstone_block run setblock ~0 ~6 ~16 minecraft:stone
+execute unless block ~21 ~5 ~4 minecraft:target[power=0] unless block ~0 ~2 ~16 minecraft:redstone_block run setblock ~0 ~2 ~16 minecraft:redstone_block
+execute if block ~21 ~5 ~4 minecraft:target[power=0] if block ~0 ~2 ~16 minecraft:redstone_block run setblock ~0 ~2 ~16 minecraft:stone
+execute unless block ~24 ~5 ~4 minecraft:target[power=0] unless block ~0 ~6 ~12 minecraft:redstone_block run setblock ~0 ~6 ~12 minecraft:redstone_block
+execute if block ~24 ~5 ~4 minecraft:target[power=0] if block ~0 ~6 ~12 minecraft:redstone_block run setblock ~0 ~6 ~12 minecraft:stone
+execute unless block ~27 ~5 ~4 minecraft:target[power=0] unless block ~0 ~2 ~14 minecraft:redstone_block run setblock ~0 ~2 ~14 minecraft:redstone_block
+execute if block ~27 ~5 ~4 minecraft:target[power=0] if block ~0 ~2 ~14 minecraft:redstone_block run setblock ~0 ~2 ~14 minecraft:stone
+execute unless block ~21 ~2 ~4 minecraft:target[power=0] unless block ~0 ~6 ~14 minecraft:redstone_block run setblock ~0 ~6 ~14 minecraft:redstone_block
+execute if block ~21 ~2 ~4 minecraft:target[power=0] if block ~0 ~6 ~14 minecraft:redstone_block run setblock ~0 ~6 ~14 minecraft:stone
+execute unless block ~24 ~2 ~4 minecraft:target[power=0] unless block ~0 ~4 ~16 minecraft:redstone_block run setblock ~0 ~4 ~16 minecraft:redstone_block
+execute if block ~24 ~2 ~4 minecraft:target[power=0] if block ~0 ~4 ~16 minecraft:redstone_block run setblock ~0 ~4 ~16 minecraft:stone
+execute unless block ~27 ~2 ~4 minecraft:target[power=0] unless block ~0 ~4 ~12 minecraft:redstone_block run setblock ~0 ~4 ~12 minecraft:redstone_block
+execute if block ~27 ~2 ~4 minecraft:target[power=0] if block ~0 ~4 ~12 minecraft:redstone_block run setblock ~0 ~4 ~12 minecraft:stone

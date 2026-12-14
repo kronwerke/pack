@@ -1,0 +1,251 @@
+{
+  "enabled": false,
+  "draft": "18_sternbilder",
+  "name": {
+    "de": "Sternbilder über dem Bahnhof",
+    "en": "Constellations over the station"
+  },
+  "family": "look",
+  "difficulty": 3,
+  "minutes": 6,
+  "build": "kwevent:build/18",
+  "origin": {
+    "dim": "kronwerke:testworld",
+    "x": 800.0,
+    "y": 70.0,
+    "z": 450.0
+  },
+  "pos": {
+    "dim": "kronwerke:testworld",
+    "x": 816.0,
+    "y": 71.0,
+    "z": 466.0
+  },
+  "box": 16.0,
+  "car": {
+    "dim": "kronwerke:testworld",
+    "x": 816.0,
+    "y": 70.0,
+    "z": 485.0,
+    "facing": "east"
+  },
+  "spawns": {
+    "A": [
+      12.5,
+      1.0,
+      29.5,
+      180.0
+    ],
+    "B": [
+      20.5,
+      1.0,
+      29.5,
+      180.0
+    ],
+    "C": [
+      11.5,
+      1.0,
+      29.5,
+      180.0
+    ]
+  },
+  "take_back": [],
+  "riddles": [
+    {
+      "type": "answer",
+      "answers": [
+        "{code}"
+      ],
+      "hold": 0,
+      "pieces": [
+        {
+          "de": "Leg dich hin und schau nach oben: Am Himmel über dem Bahnhof leuchten drei Sternbilder, eins im Norden, eins in der Mitte, eins im Süden. Sie stehen heute ein bisschen schief. Beschreib deinem Partner jedes Sternbild ganz genau. Er hat den Sternatlas mit den Nummern.",
+          "en": "Lie down and look up: three constellations shine in the sky above the station, one in the north, one in the middle, one in the south. Tonight they are a bit tilted. Describe each constellation to your partner exactly. They have the star atlas with the numbers."
+        },
+        {
+          "de": "Vor dir hängt der Sternatlas mit sechs Sternbildern, unter jedem eine Nummer. Dein Partner sieht drei davon am Himmel, aber gedreht. Findet heraus, welche es sind, und tippt ihre Nummern ein, von Norden nach Süden.",
+          "en": "In front of you hangs the star atlas with six constellations, a number under each. Your partner sees three of them in the sky, but turned. Find out which they are and type their numbers, from north to south."
+        },
+        {
+          "de": "Du liegst mit unter dem Sternenhimmel. Nimm dir das südliche Sternbild vor, dein Nachbar die anderen zwei.",
+          "en": "You lie under the night sky too. Take the southern constellation, your neighbour the other two."
+        }
+      ],
+      "hints": [
+        {
+          "de": "Die Sternbilder sind gedreht. Zählt die Sterne und beschreibt Linien und Lücken, nicht oben und unten.",
+          "en": "The constellations are turned. Count the stars and describe lines and gaps, not top and bottom."
+        },
+        {
+          "de": "Das nördliche Sternbild ist {name1}. Die Nummern stehen unter den Bildern im Atlas.",
+          "en": "The northern constellation is {name1}. The numbers are under the pictures in the atlas."
+        }
+      ],
+      "solution": {
+        "de": "Der Code ist {code}.",
+        "en": "The code is {code}."
+      },
+      "variants": [
+        {
+          "vars": {
+            "code": "634",
+            "k1": "k3",
+            "r1": "none",
+            "x1": "4",
+            "z1": "4",
+            "k2": "k6",
+            "r2": "clockwise_90",
+            "x2": "10",
+            "z2": "12",
+            "k3": "k1",
+            "r3": "180",
+            "x3": "10",
+            "z3": "26",
+            "n1": "4",
+            "n2": "1",
+            "n3": "6",
+            "n4": "2",
+            "n5": "5",
+            "n6": "3",
+            "stars": "24"
+          },
+          "texts": {
+            "name1": {
+              "de": "der Schneemann",
+              "en": "the snowman"
+            }
+          },
+          "setup": "function kwevent:setup/18 {\"code\":\"634\",\"k1\":\"k3\",\"r1\":\"none\",\"x1\":4,\"z1\":4,\"k2\":\"k6\",\"r2\":\"clockwise_90\",\"x2\":10,\"z2\":12,\"k3\":\"k1\",\"r3\":\"180\",\"x3\":10,\"z3\":26,\"n1\":4,\"n2\":1,\"n3\":6,\"n4\":2,\"n5\":5,\"n6\":3,\"stars\":24}"
+        },
+        {
+          "vars": {
+            "code": "516",
+            "k1": "k2",
+            "r1": "counterclockwise_90",
+            "x1": "4",
+            "z1": "10",
+            "k2": "k5",
+            "r2": "none",
+            "x2": "4",
+            "z2": "12",
+            "k3": "k4",
+            "r3": "clockwise_90",
+            "x3": "10",
+            "z3": "20",
+            "n1": "2",
+            "n2": "5",
+            "n3": "3",
+            "n4": "6",
+            "n5": "1",
+            "n6": "4",
+            "stars": "31"
+          },
+          "texts": {
+            "name1": {
+              "de": "die Tanne",
+              "en": "the fir"
+            }
+          },
+          "setup": "function kwevent:setup/18 {\"code\":\"516\",\"k1\":\"k2\",\"r1\":\"counterclockwise_90\",\"x1\":4,\"z1\":10,\"k2\":\"k5\",\"r2\":\"none\",\"x2\":4,\"z2\":12,\"k3\":\"k4\",\"r3\":\"clockwise_90\",\"x3\":10,\"z3\":20,\"n1\":2,\"n2\":5,\"n3\":3,\"n4\":6,\"n5\":1,\"n6\":4,\"stars\":31}"
+        },
+        {
+          "vars": {
+            "code": "456",
+            "k1": "k6",
+            "r1": "180",
+            "x1": "10",
+            "z1": "10",
+            "k2": "k4",
+            "r2": "none",
+            "x2": "4",
+            "z2": "12",
+            "k3": "k2",
+            "r3": "counterclockwise_90",
+            "x3": "4",
+            "z3": "26",
+            "n1": "3",
+            "n2": "6",
+            "n3": "1",
+            "n4": "5",
+            "n5": "2",
+            "n6": "4",
+            "stars": "30"
+          },
+          "texts": {
+            "name1": {
+              "de": "das Rentier",
+              "en": "the reindeer"
+            }
+          },
+          "setup": "function kwevent:setup/18 {\"code\":\"456\",\"k1\":\"k6\",\"r1\":\"180\",\"x1\":10,\"z1\":10,\"k2\":\"k4\",\"r2\":\"none\",\"x2\":4,\"z2\":12,\"k3\":\"k2\",\"r3\":\"counterclockwise_90\",\"x3\":4,\"z3\":26,\"n1\":3,\"n2\":6,\"n3\":1,\"n4\":5,\"n5\":2,\"n6\":4,\"stars\":30}"
+        },
+        {
+          "vars": {
+            "code": "643",
+            "k1": "k1",
+            "r1": "clockwise_90",
+            "x1": "10",
+            "z1": "4",
+            "k2": "k3",
+            "r2": "counterclockwise_90",
+            "x2": "4",
+            "z2": "18",
+            "k3": "k5",
+            "r3": "180",
+            "x3": "10",
+            "z3": "26",
+            "n1": "6",
+            "n2": "2",
+            "n3": "4",
+            "n4": "1",
+            "n5": "3",
+            "n6": "5",
+            "stars": "25"
+          },
+          "texts": {
+            "name1": {
+              "de": "die Glocke",
+              "en": "the bell"
+            }
+          },
+          "setup": "function kwevent:setup/18 {\"code\":\"643\",\"k1\":\"k1\",\"r1\":\"clockwise_90\",\"x1\":10,\"z1\":4,\"k2\":\"k3\",\"r2\":\"counterclockwise_90\",\"x2\":4,\"z2\":18,\"k3\":\"k5\",\"r3\":\"180\",\"x3\":10,\"z3\":26,\"n1\":6,\"n2\":2,\"n3\":4,\"n4\":1,\"n5\":3,\"n6\":5,\"stars\":25}"
+        },
+        {
+          "vars": {
+            "code": "234",
+            "k1": "k5",
+            "r1": "counterclockwise_90",
+            "x1": "4",
+            "z1": "10",
+            "k2": "k2",
+            "r2": "180",
+            "x2": "10",
+            "z2": "18",
+            "k3": "k6",
+            "r3": "none",
+            "x3": "4",
+            "z3": "20",
+            "n1": "5",
+            "n2": "3",
+            "n3": "1",
+            "n4": "6",
+            "n5": "2",
+            "n6": "4",
+            "stars": "26"
+          },
+          "texts": {
+            "name1": {
+              "de": "der Stiefel",
+              "en": "the boot"
+            }
+          },
+          "setup": "function kwevent:setup/18 {\"code\":\"234\",\"k1\":\"k5\",\"r1\":\"counterclockwise_90\",\"x1\":4,\"z1\":10,\"k2\":\"k2\",\"r2\":\"180\",\"x2\":10,\"z2\":18,\"k3\":\"k6\",\"r3\":\"none\",\"x3\":4,\"z3\":20,\"n1\":5,\"n2\":3,\"n3\":1,\"n4\":6,\"n5\":2,\"n6\":4,\"stars\":26}"
+        }
+      ],
+      "reset": "function kwevent:reset/18",
+      "on_solve": [
+        "function kwevent:solve/18"
+      ]
+    }
+  ]
+}

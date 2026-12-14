@@ -1,4 +1,4 @@
-# kwevent build 09: Wichtelpost (the village post office)
+# kwevent build 09: Wichtelpost (the railway post office of a wooden mountain town)
 # run as: execute in kronwerke:testworld positioned <origin> run function kwevent:build/09
 # origin = north west corner of the play area at ground level (ground block ~ ~ ~, players stand at ~1)
 # the scene spans ~-64 ~-14 ~-64 .. ~109 ~51 ~109
@@ -97,5 +97,8 @@ place template kwevent:st/09/tile_2_0 ~52 ~-14 ~-64
 place template kwevent:st/09/tile_2_1 ~52 ~-14 ~-6
 place template kwevent:st/09/tile_2_2 ~52 ~-14 ~52
 # decoration entities (tagged, removed by the kill above on a rebuild)
-summon minecraft:painting ~3.5 ~3.5 ~9.5 {facing:5b,variant:"minecraft:kebab",Invulnerable:1b,Tags:["kwevent","kwevent.b09"]}
-summon minecraft:painting ~11.5 ~3.5 ~5.5 {facing:3b,variant:"minecraft:plant",Invulnerable:1b,Tags:["kwevent","kwevent.b09"]}
+summon minecraft:item_frame ~12.5 ~4.5 ~18.5 {Facing:3b,Fixed:1b,Invulnerable:1b,Invisible:0b,Tags:["kwevent","kwevent.b09"],Item:{id:"minecraft:clock",count:1}}
+summon minecraft:item_frame ~2.5 ~3.5 ~22.5 {Facing:5b,Fixed:1b,Invulnerable:1b,Invisible:0b,Tags:["kwevent","kwevent.b09"],Item:{id:"minecraft:map",count:1}}
+summon minecraft:item_frame ~2.5 ~3.5 ~26.5 {Facing:5b,Fixed:1b,Invulnerable:1b,Invisible:0b,Tags:["kwevent","kwevent.b09"],Item:{id:"minecraft:paper",count:1}}
+summon minecraft:item_frame ~17.5 ~3.5 ~19.5 {Facing:5b,Fixed:1b,Invulnerable:1b,Invisible:0b,Tags:["kwevent","kwevent.b09"],Item:{id:"minecraft:paper",count:1}}
+summon minecraft:item_frame ~17.5 ~3.5 ~25.5 {Facing:5b,Fixed:1b,Invulnerable:1b,Invisible:0b,Tags:["kwevent","kwevent.b09"],Item:{id:"minecraft:paper",count:1}}

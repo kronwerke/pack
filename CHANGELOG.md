@@ -804,3 +804,8 @@ The first version of the season. What it brings since 0.25.7:
 ## 1.0.17
 
 - Winter hunt: stations 13 to 16 rebuilt as scenes of their own as well: the glacier crevasses below a mountain station, the Christmas market at the town hall, the guild house with the window lamps and the mountain railway yard with its signal box.
+
+## 1.0.18
+
+- Kronwerke Core 1.0.14: the commentator is off the other players' tab list while in spectator mode and is moved out of walls when leaving it.
+- Winter hunt, second pass on six stations, each with its own architecture and palette, buildings from Towns and Towers where they fit, real snow cover with drifts and cleared paths instead of loose snow plates, furnished rooms: the Swiss village square with the brick transformer tower (01), the mountain halt with two frozen gorges and guide huts (02), the toy maker's half timbered house (03), Grandma's red Swedish cottage (04), the railway post office of a mountain town (09) and the alpine farm with Grandma's chalet (10).

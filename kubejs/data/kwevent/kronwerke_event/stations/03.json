@@ -18,7 +18,7 @@
     "dim": "kronwerke:testworld",
     "x": 4016.0,
     "y": 65.0,
-    "z": 2016.0
+    "z": 2014.0
   },
   "box": 20.0,
   "car": {
@@ -66,12 +66,12 @@
       ],
       "pieces": [
         {
-          "de": "Du stehst in der Werkstatt des Spielzeugmachers. An der Wand hängt ein altes Glockenspiel mit acht Tasten, über jeder Taste ein Bild. Nebenan in der Stube kann dein Partner eine Spieluhr laufen lassen, die eine kurze Melodie spielt; du hörst sie durch die Wand. Jede Taste klingt anders. Finde für jeden Ton der Melodie die Taste, die genau so klingt, und sag deinem Partner die Bilder in der richtigen Reihenfolge.",
-          "en": "You are in the toy maker's workshop. On the wall hangs an old glockenspiel with eight keys, a picture above each key. Next door in the parlour your partner can start a music box that plays a short tune; you hear it through the wall. Every key sounds different. For every note of the tune find the key that sounds exactly the same, and tell your partner the pictures in the right order."
+          "de": "Du stehst in der Werkstatt des Spielzeugmachers. An der Nordwand hängt ein altes Glockenspiel mit acht Tasten, über jeder Taste ein Bild. Nebenan in der Stube kann dein Partner eine Spieluhr laufen lassen, die eine kurze Melodie spielt; du hörst sie durch die dicke Kaminwand. Jede Taste klingt anders. Finde für jeden Ton der Melodie die Taste, die genau so klingt, und sag deinem Partner die Bilder in der richtigen Reihenfolge.",
+          "en": "You are in the toy maker's workshop. On the north wall hangs an old glockenspiel with eight keys, a picture above each key. Next door in the parlour your partner can start a music box that plays a short tune; you hear it through the thick chimney wall. Every key sounds different. For every note of the tune find the key that sounds exactly the same, and tell your partner the pictures in the right order."
         },
         {
-          "de": "Du stehst in der Stube. In der Wand steckt eine Spieluhr: Drück den Knopf daran, dann spielt sie eine kurze Melodie, so oft du willst. Dein Partner hat nebenan ein Glockenspiel mit Bildern auf den Tasten. Dein Zettel sagt, welcher Buchstabe zu welchem Bild gehört: {decoder}. Die Töne der Melodie ergeben der Reihe nach ein Wort. Tippt es ein.",
-          "en": "You are in the parlour. A music box is built into the wall: press its button and it plays a short tune, as often as you like. Next door your partner has a glockenspiel with pictures on its keys. Your note says which letter belongs to which picture: {decoder}. The notes of the tune, in order, spell a word. Type it in."
+          "de": "Du stehst in der Stube. In der Kaminwand steckt eine Spieluhr in einem dunklen Holzschrank: Drück den Knopf daran, dann spielt sie eine kurze Melodie, so oft du willst. Dein Partner hat nebenan ein Glockenspiel mit Bildern auf den Tasten. Dein Zettel sagt, welcher Buchstabe zu welchem Bild gehört: {decoder}. Die Töne der Melodie ergeben der Reihe nach ein Wort. Tippt es ein.",
+          "en": "You are in the parlour. A music box sits in a dark wooden cabinet in the chimney wall: press its button and it plays a short tune, as often as you like. Next door your partner has a glockenspiel with pictures on its keys. Your note says which letter belongs to which picture: {decoder}. The notes of the tune, in order, spell a word. Type it in."
         },
         {
           "de": "Du stehst mit am Glockenspiel. Teilt euch die Arbeit: du probierst die linken vier Tasten, dein Nachbar die rechten vier. Wer den Ton zuerst findet, ruft das Bild.",
@@ -355,7 +355,7 @@
       "on_solve": [
         "playsound minecraft:block.note_block.chime block @a[distance=..60] ~16 ~3 ~10 2 1.0",
         "playsound minecraft:block.note_block.chime block @a[distance=..60] ~16 ~3 ~10 2 1.5",
-        "particle minecraft:note ~16 ~6 ~10 6 2 4 1 30 normal"
+        "particle minecraft:note ~16 ~24 ~10 2 1 2 1 30 normal"
       ]
     }
   ]

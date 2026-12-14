@@ -97,6 +97,9 @@ place template kwevent:st/10/tile_2_0 ~52 ~-14 ~-64
 place template kwevent:st/10/tile_2_1 ~52 ~-14 ~-6
 place template kwevent:st/10/tile_2_2 ~52 ~-14 ~52
 # decoration entities (tagged, removed by the kill above on a rebuild)
-summon minecraft:painting ~12.5 ~3.5 ~6.5 {facing:3b,variant:"minecraft:kebab",Invulnerable:1b,Tags:["kwevent","kwevent.b10"]}
-summon minecraft:painting ~4.5 ~3.5 ~11.5 {facing:5b,variant:"minecraft:plant",Invulnerable:1b,Tags:["kwevent","kwevent.b10"]}
-summon minecraft:snow_golem ~13.5 ~1 ~22.5 {NoAI:1b,Silent:1b,Invulnerable:1b,PersistenceRequired:1b,Pumpkin:1b,Rotation:[0f,0f],Tags:["kwevent","kwevent.b10"]}
+summon minecraft:item_frame ~14.5 ~3.5 ~30.5 {Facing:4b,Fixed:1b,Invulnerable:1b,Invisible:0b,Tags:["kwevent","kwevent.b10"],Item:{id:"minecraft:clock",count:1}}
+summon minecraft:item_frame ~18.5 ~3.5 ~30.5 {Facing:5b,Fixed:1b,Invulnerable:1b,Invisible:0b,Tags:["kwevent","kwevent.b10"],Item:{id:"minecraft:clock",count:1}}
+summon minecraft:item_frame ~4.5 ~2.5 ~15.5 {Facing:5b,Fixed:1b,Invulnerable:1b,Invisible:0b,Tags:["kwevent","kwevent.b10"],Item:{id:"minecraft:clock",count:1}}
+summon minecraft:item_frame ~15.5 ~2.5 ~12.5 {Facing:5b,Fixed:1b,Invulnerable:1b,Invisible:0b,Tags:["kwevent","kwevent.b10"],Item:{id:"minecraft:paper",count:1}}
+summon minecraft:item_frame ~15.5 ~2.5 ~16.5 {Facing:5b,Fixed:1b,Invulnerable:1b,Invisible:0b,Tags:["kwevent","kwevent.b10"],Item:{id:"minecraft:paper",count:1}}
+summon minecraft:snow_golem ~6.5 ~1 ~21.5 {NoAI:1b,Silent:1b,Invulnerable:1b,PersistenceRequired:1b,Pumpkin:1b,Rotation:[180f,0f],Tags:["kwevent","kwevent.b10"]}

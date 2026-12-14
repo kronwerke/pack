@@ -97,36 +97,36 @@
       "conditions": [
         {
           "container": [
-            17,
+            16,
             2,
-            10
+            22
           ],
           "item": "{w1}",
           "count": 1
         },
         {
           "container": [
-            17,
+            16,
             2,
-            10
+            22
           ],
           "item": "{w2}",
           "count": 1
         },
         {
           "container": [
-            17,
+            16,
             2,
-            10
+            22
           ],
           "item": "{w3}",
           "count": 1
         },
         {
           "container": [
-            17,
+            16,
             2,
-            10
+            22
           ],
           "item": "{w4}",
           "count": 1
@@ -162,20 +162,20 @@
         "en": "Into the post box go {w1en}, {w2en}, {w3en} and {w4en}."
       },
       "setup": [
-        "data merge block ~17 ~3 ~10 {Items:[]}",
-        "data merge block ~17 ~2 ~10 {Items:[]}",
-        "data merge block ~4 ~1 ~12 {Items:[]}",
-        "data merge block ~6 ~1 ~12 {Items:[]}",
-        "data merge block ~3 ~1 ~14 {Items:[]}",
-        "data merge block ~7 ~1 ~14 {Items:[]}",
-        "data merge block ~5 ~1 ~15 {Items:[]}",
-        "data merge block ~5 ~1 ~11 {Items:[]}",
-        "data merge block ~21 ~2 ~14 {Items:[]}",
-        "data merge block ~23 ~2 ~14 {Items:[]}",
-        "data merge block ~20 ~2 ~16 {Items:[]}",
-        "data merge block ~24 ~2 ~15 {Items:[]}",
-        "data merge block ~21 ~2 ~17 {Items:[]}",
-        "data merge block ~23 ~2 ~17 {Items:[]}",
+        "data merge block ~16 ~3 ~22 {Items:[]}",
+        "data merge block ~16 ~2 ~22 {Items:[]}",
+        "data merge block ~4 ~1 ~22 {Items:[]}",
+        "data merge block ~5 ~1 ~20 {Items:[]}",
+        "data merge block ~7 ~1 ~20 {Items:[]}",
+        "data merge block ~8 ~1 ~22 {Items:[]}",
+        "data merge block ~7 ~1 ~24 {Items:[]}",
+        "data merge block ~5 ~1 ~24 {Items:[]}",
+        "data merge block ~20 ~2 ~19 {Items:[]}",
+        "data merge block ~23 ~2 ~19 {Items:[]}",
+        "data merge block ~20 ~2 ~22 {Items:[]}",
+        "data merge block ~23 ~2 ~22 {Items:[]}",
+        "data merge block ~21 ~2 ~20 {Items:[]}",
+        "data merge block ~22 ~2 ~21 {Items:[]}",
         "execute positioned ~-2 ~-4 ~-2 run kill @e[type=minecraft:item,dx=40,dy=24,dz=40]"
       ],
       "variants": [
@@ -225,18 +225,18 @@
             "w4en": "the compass"
           },
           "setup": [
-            "setblock ~4 ~1 ~12 supplementaries:present_red[packed=false]{Items:[{Slot:0b,{a1},count:1}]}",
-            "setblock ~6 ~1 ~12 supplementaries:present_green[packed=false]{Items:[{Slot:0b,{a2},count:1}]}",
-            "setblock ~3 ~1 ~14 supplementaries:present_blue[packed=false]{Items:[{Slot:0b,{a3},count:1}]}",
-            "setblock ~7 ~1 ~14 supplementaries:present_yellow[packed=false]{Items:[{Slot:0b,{a4},count:1}]}",
-            "setblock ~5 ~1 ~15 supplementaries:present_white[packed=false]{Items:[{Slot:0b,{a5},count:1}]}",
-            "setblock ~5 ~1 ~11 supplementaries:present_purple[packed=false]{Items:[{Slot:0b,{a6},count:1}]}",
-            "setblock ~21 ~2 ~14 supplementaries:present_orange[packed=false]{Items:[{Slot:0b,{b1},count:1}]}",
-            "setblock ~23 ~2 ~14 supplementaries:present_lime[packed=false]{Items:[{Slot:0b,{b2},count:1}]}",
-            "setblock ~20 ~2 ~16 supplementaries:present_light_blue[packed=false]{Items:[{Slot:0b,{b3},count:1}]}",
-            "setblock ~24 ~2 ~15 supplementaries:present_pink[packed=false]{Items:[{Slot:0b,{b4},count:1}]}",
-            "setblock ~21 ~2 ~17 supplementaries:present_gray[packed=false]{Items:[{Slot:0b,{b5},count:1}]}",
-            "setblock ~23 ~2 ~17 supplementaries:present_cyan[packed=false]{Items:[{Slot:0b,{b6},count:1}]}"
+            "setblock ~4 ~1 ~22 supplementaries:present_red[packed=false]{Items:[{Slot:0b,{a1},count:1}]}",
+            "setblock ~5 ~1 ~20 supplementaries:present_green[packed=false]{Items:[{Slot:0b,{a2},count:1}]}",
+            "setblock ~7 ~1 ~20 supplementaries:present_light_blue[packed=false]{Items:[{Slot:0b,{a3},count:1}]}",
+            "setblock ~8 ~1 ~22 supplementaries:present_pink[packed=false]{Items:[{Slot:0b,{a4},count:1}]}",
+            "setblock ~7 ~1 ~24 supplementaries:present_brown[packed=false]{Items:[{Slot:0b,{a5},count:1}]}",
+            "setblock ~5 ~1 ~24 supplementaries:present_black[packed=false]{Items:[{Slot:0b,{a6},count:1}]}",
+            "setblock ~20 ~2 ~19 supplementaries:present_lime[packed=false]{Items:[{Slot:0b,{b1},count:1}]}",
+            "setblock ~23 ~2 ~19 supplementaries:present_magenta[packed=false]{Items:[{Slot:0b,{b2},count:1}]}",
+            "setblock ~20 ~2 ~22 supplementaries:present_blue[packed=false]{Items:[{Slot:0b,{b3},count:1}]}",
+            "setblock ~23 ~2 ~22 supplementaries:present_purple[packed=false]{Items:[{Slot:0b,{b4},count:1}]}",
+            "setblock ~21 ~2 ~20 supplementaries:present_light_gray[packed=false]{Items:[{Slot:0b,{b5},count:1}]}",
+            "setblock ~22 ~2 ~21 supplementaries:present_white[packed=false]{Items:[{Slot:0b,{b6},count:1}]}"
           ]
         },
         {
@@ -285,18 +285,18 @@
             "w4en": "the milk bucket"
           },
           "setup": [
-            "setblock ~4 ~1 ~12 supplementaries:present_red[packed=false]{Items:[{Slot:0b,{a1},count:1}]}",
-            "setblock ~6 ~1 ~12 supplementaries:present_green[packed=false]{Items:[{Slot:0b,{a2},count:1}]}",
-            "setblock ~3 ~1 ~14 supplementaries:present_blue[packed=false]{Items:[{Slot:0b,{a3},count:1}]}",
-            "setblock ~7 ~1 ~14 supplementaries:present_yellow[packed=false]{Items:[{Slot:0b,{a4},count:1}]}",
-            "setblock ~5 ~1 ~15 supplementaries:present_white[packed=false]{Items:[{Slot:0b,{a5},count:1}]}",
-            "setblock ~5 ~1 ~11 supplementaries:present_purple[packed=false]{Items:[{Slot:0b,{a6},count:1}]}",
-            "setblock ~21 ~2 ~14 supplementaries:present_orange[packed=false]{Items:[{Slot:0b,{b1},count:1}]}",
-            "setblock ~23 ~2 ~14 supplementaries:present_lime[packed=false]{Items:[{Slot:0b,{b2},count:1}]}",
-            "setblock ~20 ~2 ~16 supplementaries:present_light_blue[packed=false]{Items:[{Slot:0b,{b3},count:1}]}",
-            "setblock ~24 ~2 ~15 supplementaries:present_pink[packed=false]{Items:[{Slot:0b,{b4},count:1}]}",
-            "setblock ~21 ~2 ~17 supplementaries:present_gray[packed=false]{Items:[{Slot:0b,{b5},count:1}]}",
-            "setblock ~23 ~2 ~17 supplementaries:present_cyan[packed=false]{Items:[{Slot:0b,{b6},count:1}]}"
+            "setblock ~4 ~1 ~22 supplementaries:present_red[packed=false]{Items:[{Slot:0b,{a1},count:1}]}",
+            "setblock ~5 ~1 ~20 supplementaries:present_green[packed=false]{Items:[{Slot:0b,{a2},count:1}]}",
+            "setblock ~7 ~1 ~20 supplementaries:present_light_blue[packed=false]{Items:[{Slot:0b,{a3},count:1}]}",
+            "setblock ~8 ~1 ~22 supplementaries:present_pink[packed=false]{Items:[{Slot:0b,{a4},count:1}]}",
+            "setblock ~7 ~1 ~24 supplementaries:present_brown[packed=false]{Items:[{Slot:0b,{a5},count:1}]}",
+            "setblock ~5 ~1 ~24 supplementaries:present_black[packed=false]{Items:[{Slot:0b,{a6},count:1}]}",
+            "setblock ~20 ~2 ~19 supplementaries:present_lime[packed=false]{Items:[{Slot:0b,{b1},count:1}]}",
+            "setblock ~23 ~2 ~19 supplementaries:present_magenta[packed=false]{Items:[{Slot:0b,{b2},count:1}]}",
+            "setblock ~20 ~2 ~22 supplementaries:present_blue[packed=false]{Items:[{Slot:0b,{b3},count:1}]}",
+            "setblock ~23 ~2 ~22 supplementaries:present_purple[packed=false]{Items:[{Slot:0b,{b4},count:1}]}",
+            "setblock ~21 ~2 ~20 supplementaries:present_light_gray[packed=false]{Items:[{Slot:0b,{b5},count:1}]}",
+            "setblock ~22 ~2 ~21 supplementaries:present_white[packed=false]{Items:[{Slot:0b,{b6},count:1}]}"
           ]
         },
         {
@@ -345,18 +345,18 @@
             "w4en": "the red wool"
           },
           "setup": [
-            "setblock ~4 ~1 ~12 supplementaries:present_red[packed=false]{Items:[{Slot:0b,{a1},count:1}]}",
-            "setblock ~6 ~1 ~12 supplementaries:present_green[packed=false]{Items:[{Slot:0b,{a2},count:1}]}",
-            "setblock ~3 ~1 ~14 supplementaries:present_blue[packed=false]{Items:[{Slot:0b,{a3},count:1}]}",
-            "setblock ~7 ~1 ~14 supplementaries:present_yellow[packed=false]{Items:[{Slot:0b,{a4},count:1}]}",
-            "setblock ~5 ~1 ~15 supplementaries:present_white[packed=false]{Items:[{Slot:0b,{a5},count:1}]}",
-            "setblock ~5 ~1 ~11 supplementaries:present_purple[packed=false]{Items:[{Slot:0b,{a6},count:1}]}",
-            "setblock ~21 ~2 ~14 supplementaries:present_orange[packed=false]{Items:[{Slot:0b,{b1},count:1}]}",
-            "setblock ~23 ~2 ~14 supplementaries:present_lime[packed=false]{Items:[{Slot:0b,{b2},count:1}]}",
-            "setblock ~20 ~2 ~16 supplementaries:present_light_blue[packed=false]{Items:[{Slot:0b,{b3},count:1}]}",
-            "setblock ~24 ~2 ~15 supplementaries:present_pink[packed=false]{Items:[{Slot:0b,{b4},count:1}]}",
-            "setblock ~21 ~2 ~17 supplementaries:present_gray[packed=false]{Items:[{Slot:0b,{b5},count:1}]}",
-            "setblock ~23 ~2 ~17 supplementaries:present_cyan[packed=false]{Items:[{Slot:0b,{b6},count:1}]}"
+            "setblock ~4 ~1 ~22 supplementaries:present_red[packed=false]{Items:[{Slot:0b,{a1},count:1}]}",
+            "setblock ~5 ~1 ~20 supplementaries:present_green[packed=false]{Items:[{Slot:0b,{a2},count:1}]}",
+            "setblock ~7 ~1 ~20 supplementaries:present_light_blue[packed=false]{Items:[{Slot:0b,{a3},count:1}]}",
+            "setblock ~8 ~1 ~22 supplementaries:present_pink[packed=false]{Items:[{Slot:0b,{a4},count:1}]}",
+            "setblock ~7 ~1 ~24 supplementaries:present_brown[packed=false]{Items:[{Slot:0b,{a5},count:1}]}",
+            "setblock ~5 ~1 ~24 supplementaries:present_black[packed=false]{Items:[{Slot:0b,{a6},count:1}]}",
+            "setblock ~20 ~2 ~19 supplementaries:present_lime[packed=false]{Items:[{Slot:0b,{b1},count:1}]}",
+            "setblock ~23 ~2 ~19 supplementaries:present_magenta[packed=false]{Items:[{Slot:0b,{b2},count:1}]}",
+            "setblock ~20 ~2 ~22 supplementaries:present_blue[packed=false]{Items:[{Slot:0b,{b3},count:1}]}",
+            "setblock ~23 ~2 ~22 supplementaries:present_purple[packed=false]{Items:[{Slot:0b,{b4},count:1}]}",
+            "setblock ~21 ~2 ~20 supplementaries:present_light_gray[packed=false]{Items:[{Slot:0b,{b5},count:1}]}",
+            "setblock ~22 ~2 ~21 supplementaries:present_white[packed=false]{Items:[{Slot:0b,{b6},count:1}]}"
           ]
         },
         {
@@ -405,18 +405,18 @@
             "w4en": "the goat horn"
           },
           "setup": [
-            "setblock ~4 ~1 ~12 supplementaries:present_red[packed=false]{Items:[{Slot:0b,{a1},count:1}]}",
-            "setblock ~6 ~1 ~12 supplementaries:present_green[packed=false]{Items:[{Slot:0b,{a2},count:1}]}",
-            "setblock ~3 ~1 ~14 supplementaries:present_blue[packed=false]{Items:[{Slot:0b,{a3},count:1}]}",
-            "setblock ~7 ~1 ~14 supplementaries:present_yellow[packed=false]{Items:[{Slot:0b,{a4},count:1}]}",
-            "setblock ~5 ~1 ~15 supplementaries:present_white[packed=false]{Items:[{Slot:0b,{a5},count:1}]}",
-            "setblock ~5 ~1 ~11 supplementaries:present_purple[packed=false]{Items:[{Slot:0b,{a6},count:1}]}",
-            "setblock ~21 ~2 ~14 supplementaries:present_orange[packed=false]{Items:[{Slot:0b,{b1},count:1}]}",
-            "setblock ~23 ~2 ~14 supplementaries:present_lime[packed=false]{Items:[{Slot:0b,{b2},count:1}]}",
-            "setblock ~20 ~2 ~16 supplementaries:present_light_blue[packed=false]{Items:[{Slot:0b,{b3},count:1}]}",
-            "setblock ~24 ~2 ~15 supplementaries:present_pink[packed=false]{Items:[{Slot:0b,{b4},count:1}]}",
-            "setblock ~21 ~2 ~17 supplementaries:present_gray[packed=false]{Items:[{Slot:0b,{b5},count:1}]}",
-            "setblock ~23 ~2 ~17 supplementaries:present_cyan[packed=false]{Items:[{Slot:0b,{b6},count:1}]}"
+            "setblock ~4 ~1 ~22 supplementaries:present_red[packed=false]{Items:[{Slot:0b,{a1},count:1}]}",
+            "setblock ~5 ~1 ~20 supplementaries:present_green[packed=false]{Items:[{Slot:0b,{a2},count:1}]}",
+            "setblock ~7 ~1 ~20 supplementaries:present_light_blue[packed=false]{Items:[{Slot:0b,{a3},count:1}]}",
+            "setblock ~8 ~1 ~22 supplementaries:present_pink[packed=false]{Items:[{Slot:0b,{a4},count:1}]}",
+            "setblock ~7 ~1 ~24 supplementaries:present_brown[packed=false]{Items:[{Slot:0b,{a5},count:1}]}",
+            "setblock ~5 ~1 ~24 supplementaries:present_black[packed=false]{Items:[{Slot:0b,{a6},count:1}]}",
+            "setblock ~20 ~2 ~19 supplementaries:present_lime[packed=false]{Items:[{Slot:0b,{b1},count:1}]}",
+            "setblock ~23 ~2 ~19 supplementaries:present_magenta[packed=false]{Items:[{Slot:0b,{b2},count:1}]}",
+            "setblock ~20 ~2 ~22 supplementaries:present_blue[packed=false]{Items:[{Slot:0b,{b3},count:1}]}",
+            "setblock ~23 ~2 ~22 supplementaries:present_purple[packed=false]{Items:[{Slot:0b,{b4},count:1}]}",
+            "setblock ~21 ~2 ~20 supplementaries:present_light_gray[packed=false]{Items:[{Slot:0b,{b5},count:1}]}",
+            "setblock ~22 ~2 ~21 supplementaries:present_white[packed=false]{Items:[{Slot:0b,{b6},count:1}]}"
           ]
         },
         {
@@ -465,18 +465,18 @@
             "w4en": "the compass"
           },
           "setup": [
-            "setblock ~4 ~1 ~12 supplementaries:present_red[packed=false]{Items:[{Slot:0b,{a1},count:1}]}",
-            "setblock ~6 ~1 ~12 supplementaries:present_green[packed=false]{Items:[{Slot:0b,{a2},count:1}]}",
-            "setblock ~3 ~1 ~14 supplementaries:present_blue[packed=false]{Items:[{Slot:0b,{a3},count:1}]}",
-            "setblock ~7 ~1 ~14 supplementaries:present_yellow[packed=false]{Items:[{Slot:0b,{a4},count:1}]}",
-            "setblock ~5 ~1 ~15 supplementaries:present_white[packed=false]{Items:[{Slot:0b,{a5},count:1}]}",
-            "setblock ~5 ~1 ~11 supplementaries:present_purple[packed=false]{Items:[{Slot:0b,{a6},count:1}]}",
-            "setblock ~21 ~2 ~14 supplementaries:present_orange[packed=false]{Items:[{Slot:0b,{b1},count:1}]}",
-            "setblock ~23 ~2 ~14 supplementaries:present_lime[packed=false]{Items:[{Slot:0b,{b2},count:1}]}",
-            "setblock ~20 ~2 ~16 supplementaries:present_light_blue[packed=false]{Items:[{Slot:0b,{b3},count:1}]}",
-            "setblock ~24 ~2 ~15 supplementaries:present_pink[packed=false]{Items:[{Slot:0b,{b4},count:1}]}",
-            "setblock ~21 ~2 ~17 supplementaries:present_gray[packed=false]{Items:[{Slot:0b,{b5},count:1}]}",
-            "setblock ~23 ~2 ~17 supplementaries:present_cyan[packed=false]{Items:[{Slot:0b,{b6},count:1}]}"
+            "setblock ~4 ~1 ~22 supplementaries:present_red[packed=false]{Items:[{Slot:0b,{a1},count:1}]}",
+            "setblock ~5 ~1 ~20 supplementaries:present_green[packed=false]{Items:[{Slot:0b,{a2},count:1}]}",
+            "setblock ~7 ~1 ~20 supplementaries:present_light_blue[packed=false]{Items:[{Slot:0b,{a3},count:1}]}",
+            "setblock ~8 ~1 ~22 supplementaries:present_pink[packed=false]{Items:[{Slot:0b,{a4},count:1}]}",
+            "setblock ~7 ~1 ~24 supplementaries:present_brown[packed=false]{Items:[{Slot:0b,{a5},count:1}]}",
+            "setblock ~5 ~1 ~24 supplementaries:present_black[packed=false]{Items:[{Slot:0b,{a6},count:1}]}",
+            "setblock ~20 ~2 ~19 supplementaries:present_lime[packed=false]{Items:[{Slot:0b,{b1},count:1}]}",
+            "setblock ~23 ~2 ~19 supplementaries:present_magenta[packed=false]{Items:[{Slot:0b,{b2},count:1}]}",
+            "setblock ~20 ~2 ~22 supplementaries:present_blue[packed=false]{Items:[{Slot:0b,{b3},count:1}]}",
+            "setblock ~23 ~2 ~22 supplementaries:present_purple[packed=false]{Items:[{Slot:0b,{b4},count:1}]}",
+            "setblock ~21 ~2 ~20 supplementaries:present_light_gray[packed=false]{Items:[{Slot:0b,{b5},count:1}]}",
+            "setblock ~22 ~2 ~21 supplementaries:present_white[packed=false]{Items:[{Slot:0b,{b6},count:1}]}"
           ]
         },
         {
@@ -525,42 +525,42 @@
             "w4en": "the red wool"
           },
           "setup": [
-            "setblock ~4 ~1 ~12 supplementaries:present_red[packed=false]{Items:[{Slot:0b,{a1},count:1}]}",
-            "setblock ~6 ~1 ~12 supplementaries:present_green[packed=false]{Items:[{Slot:0b,{a2},count:1}]}",
-            "setblock ~3 ~1 ~14 supplementaries:present_blue[packed=false]{Items:[{Slot:0b,{a3},count:1}]}",
-            "setblock ~7 ~1 ~14 supplementaries:present_yellow[packed=false]{Items:[{Slot:0b,{a4},count:1}]}",
-            "setblock ~5 ~1 ~15 supplementaries:present_white[packed=false]{Items:[{Slot:0b,{a5},count:1}]}",
-            "setblock ~5 ~1 ~11 supplementaries:present_purple[packed=false]{Items:[{Slot:0b,{a6},count:1}]}",
-            "setblock ~21 ~2 ~14 supplementaries:present_orange[packed=false]{Items:[{Slot:0b,{b1},count:1}]}",
-            "setblock ~23 ~2 ~14 supplementaries:present_lime[packed=false]{Items:[{Slot:0b,{b2},count:1}]}",
-            "setblock ~20 ~2 ~16 supplementaries:present_light_blue[packed=false]{Items:[{Slot:0b,{b3},count:1}]}",
-            "setblock ~24 ~2 ~15 supplementaries:present_pink[packed=false]{Items:[{Slot:0b,{b4},count:1}]}",
-            "setblock ~21 ~2 ~17 supplementaries:present_gray[packed=false]{Items:[{Slot:0b,{b5},count:1}]}",
-            "setblock ~23 ~2 ~17 supplementaries:present_cyan[packed=false]{Items:[{Slot:0b,{b6},count:1}]}"
+            "setblock ~4 ~1 ~22 supplementaries:present_red[packed=false]{Items:[{Slot:0b,{a1},count:1}]}",
+            "setblock ~5 ~1 ~20 supplementaries:present_green[packed=false]{Items:[{Slot:0b,{a2},count:1}]}",
+            "setblock ~7 ~1 ~20 supplementaries:present_light_blue[packed=false]{Items:[{Slot:0b,{a3},count:1}]}",
+            "setblock ~8 ~1 ~22 supplementaries:present_pink[packed=false]{Items:[{Slot:0b,{a4},count:1}]}",
+            "setblock ~7 ~1 ~24 supplementaries:present_brown[packed=false]{Items:[{Slot:0b,{a5},count:1}]}",
+            "setblock ~5 ~1 ~24 supplementaries:present_black[packed=false]{Items:[{Slot:0b,{a6},count:1}]}",
+            "setblock ~20 ~2 ~19 supplementaries:present_lime[packed=false]{Items:[{Slot:0b,{b1},count:1}]}",
+            "setblock ~23 ~2 ~19 supplementaries:present_magenta[packed=false]{Items:[{Slot:0b,{b2},count:1}]}",
+            "setblock ~20 ~2 ~22 supplementaries:present_blue[packed=false]{Items:[{Slot:0b,{b3},count:1}]}",
+            "setblock ~23 ~2 ~22 supplementaries:present_purple[packed=false]{Items:[{Slot:0b,{b4},count:1}]}",
+            "setblock ~21 ~2 ~20 supplementaries:present_light_gray[packed=false]{Items:[{Slot:0b,{b5},count:1}]}",
+            "setblock ~22 ~2 ~21 supplementaries:present_white[packed=false]{Items:[{Slot:0b,{b6},count:1}]}"
           ]
         }
       ],
       "reset": [
-        "data merge block ~17 ~3 ~10 {Items:[]}",
-        "data merge block ~17 ~2 ~10 {Items:[]}",
-        "data merge block ~4 ~1 ~12 {Items:[]}",
-        "data merge block ~6 ~1 ~12 {Items:[]}",
-        "data merge block ~3 ~1 ~14 {Items:[]}",
-        "data merge block ~7 ~1 ~14 {Items:[]}",
-        "data merge block ~5 ~1 ~15 {Items:[]}",
-        "data merge block ~5 ~1 ~11 {Items:[]}",
-        "data merge block ~21 ~2 ~14 {Items:[]}",
-        "data merge block ~23 ~2 ~14 {Items:[]}",
-        "data merge block ~20 ~2 ~16 {Items:[]}",
-        "data merge block ~24 ~2 ~15 {Items:[]}",
-        "data merge block ~21 ~2 ~17 {Items:[]}",
-        "data merge block ~23 ~2 ~17 {Items:[]}",
+        "data merge block ~16 ~3 ~22 {Items:[]}",
+        "data merge block ~16 ~2 ~22 {Items:[]}",
+        "data merge block ~4 ~1 ~22 {Items:[]}",
+        "data merge block ~5 ~1 ~20 {Items:[]}",
+        "data merge block ~7 ~1 ~20 {Items:[]}",
+        "data merge block ~8 ~1 ~22 {Items:[]}",
+        "data merge block ~7 ~1 ~24 {Items:[]}",
+        "data merge block ~5 ~1 ~24 {Items:[]}",
+        "data merge block ~20 ~2 ~19 {Items:[]}",
+        "data merge block ~23 ~2 ~19 {Items:[]}",
+        "data merge block ~20 ~2 ~22 {Items:[]}",
+        "data merge block ~23 ~2 ~22 {Items:[]}",
+        "data merge block ~21 ~2 ~20 {Items:[]}",
+        "data merge block ~22 ~2 ~21 {Items:[]}",
         "execute positioned ~-2 ~-4 ~-2 run kill @e[type=minecraft:item,dx=40,dy=24,dz=40]"
       ],
       "on_solve": [
-        "particle minecraft:happy_villager ~17 ~3 ~10 1.5 1 1.5 0 40 force",
-        "playsound minecraft:block.note_block.chime block @a[distance=..60] ~17 ~2 ~10 1 1.2",
-        "playsound minecraft:block.note_block.chime block @a[distance=..60] ~8 ~2 ~12 1 1.5"
+        "particle minecraft:happy_villager ~16 ~3 ~22 1.5 1 1.5 0 40 force",
+        "playsound minecraft:block.note_block.chime block @a[distance=..60] ~16 ~2 ~22 1 1.2",
+        "playsound minecraft:block.note_block.chime block @a[distance=..60] ~6 ~2 ~22 1 1.5"
       ]
     }
   ]

@@ -1,4 +1,4 @@
-# kwevent build 01: Kabelsalat am Lichterbaum (stations v2, builder a)
+# kwevent build 01: Kabelsalat am Lichterbaum (stations v2 round 2, builder a)
 # run as: execute in kronwerke:testworld positioned <origin> run function kwevent:build/01
 # origin = north west corner of the play area at ground level (ground block y = 64)
 # the scene: x ~-64..~103, y ~-10..~45, z ~-64..~107, as 9 structure tiles kwevent:st/01/t_<i>_<j>
@@ -137,3 +137,7 @@ place template kwevent:st/01/t_1_2 ~ ~-10 ~64
 place template kwevent:st/01/t_2_0 ~64 ~-10 ~-64
 place template kwevent:st/01/t_2_1 ~64 ~-10 ~
 place template kwevent:st/01/t_2_2 ~64 ~-10 ~64
+# 4) fixed item frames (tagged kwev_st01)
+summon minecraft:item_frame ~1 ~4 ~7 {Facing:2b,Fixed:1b,Invulnerable:1b,Invisible:0b,ItemRotation:0b,Item:{id:"minecraft:clock",count:1},Tags:["kwev_st01","kwevent"]}
+summon minecraft:item_frame ~5 ~4 ~7 {Facing:2b,Fixed:1b,Invulnerable:1b,Invisible:0b,ItemRotation:0b,Item:{id:"minecraft:leather_chestplate",count:1},Tags:["kwev_st01","kwevent"]}
+summon minecraft:item_frame ~12 ~7 ~27 {Facing:3b,Fixed:1b,Invulnerable:1b,Invisible:0b,ItemRotation:0b,Item:{id:"minecraft:clock",count:1},Tags:["kwev_st01","kwevent"]}

@@ -1,4 +1,4 @@
-# kwevent build 03: Das schiefe Glockenspiel (stations v2, builder a)
+# kwevent build 03: Das schiefe Glockenspiel (stations v2 round 2, builder a)
 # run as: execute in kronwerke:testworld positioned <origin> run function kwevent:build/03
 # origin = north west corner of the play area at ground level (ground block y = 64)
 # the scene: x ~-64..~103, y ~-10..~45, z ~-64..~107, as 9 structure tiles kwevent:st/03/t_<i>_<j>
@@ -146,3 +146,7 @@ summon minecraft:item_frame ~9 ~3 ~5 {Facing:3b,Fixed:1b,Invulnerable:1b,Invisib
 summon minecraft:item_frame ~10 ~3 ~5 {Facing:3b,Fixed:1b,Invulnerable:1b,Invisible:0b,ItemRotation:0b,Item:{id:"minecraft:spruce_sapling",count:1},Tags:["kwev_st03","kwevent"]}
 summon minecraft:item_frame ~11 ~3 ~5 {Facing:3b,Fixed:1b,Invulnerable:1b,Invisible:0b,ItemRotation:0b,Item:{id:"minecraft:milk_bucket",count:1},Tags:["kwev_st03","kwevent"]}
 summon minecraft:item_frame ~12 ~3 ~5 {Facing:3b,Fixed:1b,Invulnerable:1b,Invisible:0b,ItemRotation:0b,Item:{id:"minecraft:carved_pumpkin",count:1},Tags:["kwev_st03","kwevent"]}
+summon minecraft:item_frame ~13 ~3 ~11 {Facing:4b,Fixed:1b,Invulnerable:1b,Invisible:0b,ItemRotation:0b,Item:{id:"minecraft:shears",count:1},Tags:["kwev_st03","kwevent"]}
+summon minecraft:item_frame ~13 ~3 ~12 {Facing:4b,Fixed:1b,Invulnerable:1b,Invisible:0b,ItemRotation:0b,Item:{id:"minecraft:iron_axe",count:1},Tags:["kwev_st03","kwevent"]}
+summon minecraft:item_frame ~13 ~3 ~14 {Facing:4b,Fixed:1b,Invulnerable:1b,Invisible:0b,ItemRotation:0b,Item:{id:"minecraft:leather_chestplate",count:1},Tags:["kwev_st03","kwevent"]}
+summon minecraft:item_frame ~24 ~2 ~15 {Facing:2b,Fixed:1b,Invulnerable:1b,Invisible:0b,ItemRotation:0b,Item:{id:"minecraft:clock",count:1},Tags:["kwev_st03","kwevent"]}

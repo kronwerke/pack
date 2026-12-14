@@ -1,6 +1,5 @@
 {
   "enabled": true,
-  "draft": "09_wichtelpost",
   "name": {
     "de": "Wichtelpost",
     "en": "Secret Santa post"
@@ -8,47 +7,6 @@
   "family": "try",
   "difficulty": 2,
   "minutes": 6,
-  "build": "kwevent:build/09",
-  "origin": {
-    "dim": "minecraft:overworld",
-    "x": 356.0,
-    "y": 63.0,
-    "z": -64.0
-  },
-  "pos": {
-    "dim": "minecraft:overworld",
-    "x": 372.0,
-    "y": 64.0,
-    "z": -48.0
-  },
-  "box": 16.0,
-  "car": {
-    "dim": "minecraft:overworld",
-    "x": 372.0,
-    "y": 63.0,
-    "z": -29.0,
-    "facing": "east"
-  },
-  "spawns": {
-    "A": [
-      12.5,
-      1.0,
-      29.5,
-      180.0
-    ],
-    "B": [
-      20.5,
-      1.0,
-      29.5,
-      180.0
-    ],
-    "C": [
-      21.5,
-      1.0,
-      29.5,
-      180.0
-    ]
-  },
   "take_back": [
     "minecraft:amethyst_shard",
     "minecraft:beetroot",
@@ -92,42 +50,83 @@
     "minecraft:writable_book",
     "minecraft:written_book"
   ],
+  "build": "kwevent:build/09",
+  "origin": {
+    "dim": "kronwerke:testworld",
+    "x": 2000.0,
+    "y": 64.0,
+    "z": 4000.0
+  },
+  "pos": {
+    "dim": "kronwerke:testworld",
+    "x": 2018.0,
+    "y": 65.0,
+    "z": 4019.5
+  },
+  "box": 19.5,
+  "car": {
+    "dim": "kronwerke:testworld",
+    "x": 2016.0,
+    "y": 64.0,
+    "z": 4035.0,
+    "facing": "east"
+  },
+  "spawns": {
+    "A": [
+      11.5,
+      0.0,
+      30.5,
+      180.0
+    ],
+    "B": [
+      19.5,
+      0.0,
+      30.5,
+      180.0
+    ],
+    "C": [
+      9.5,
+      0.0,
+      30.5,
+      180.0
+    ]
+  },
   "riddles": [
     {
       "type": "all",
       "conditions": [
         {
           "container": [
-            16,
-            1,
-            16
+            17,
+            2,
+            10
           ],
           "item": "{w1}",
           "count": 1
         },
         {
           "container": [
-            16,
-            1,
-            16
+            17,
+            2,
+            10
           ],
           "item": "{w2}",
           "count": 1
         },
         {
           "container": [
-            16,
-            1,
-            16
+            17,
+            2,
+            10
           ],
           "item": "{w3}",
           "count": 1
         },
         {
           "container": [
-            16,
-            1,
-            16
+            17,
+            2,
+            10
           ],
           "item": "{w4}",
           "count": 1
@@ -136,32 +135,49 @@
       "hold": 10,
       "pieces": [
         {
-          "de": "Die Wichtelpost ist da! Du hast zwei Wunschzettel: {r1} {r2} Aber die Wünsche liegen in den Geschenken deines Partners, drüben hinter dem Glas. In deinen Geschenken liegen dafür seine. Die Geschenke öffnest du mit Rechtsklick wie eine Truhe. Erzählt euch, was drin ist, und werft die vier richtigen Sachen in den Briefkasten in der Glaswand.",
-          "en": "The Secret Santa post is here! You have two wish notes: {r1} {r2} But the wished things are in your partner's presents, over there behind the glass. Your presents hold their wishes instead. Open a present with right click, like a chest. Tell each other what is inside and drop the four right things into the post box in the glass wall."
+          "de": "Du stehst in der Schalterhalle der Post. Deine zwei Wunschzettel: {r1} {r2} Diese Sachen stecken in den Geschenken auf dem Sortiertisch deines Partners. In den sechs Geschenken unter deinem Weihnachtsbaum liegen dafür seine Wünsche. Ein Geschenk öffnest du mit Rechtsklick wie eine Truhe. Erzählt euch, was drin ist. Die vier gewünschten Sachen kommen in den Briefkasten: Du wirfst deine oben in den Schlitz des gelben Kastens an der Wand, dein Partner legt seine hinten direkt ins Fach. Ins Fach passen nur fünf Dinge.",
+          "en": "You are in the post hall. Your two wish notes: {r1} {r2} These things are in the presents on your partner's sorting table. The six presents under your Christmas tree hold their wishes instead. Open a present with right click, like a chest. Tell each other what is inside. The four wished things go into the post box: you drop yours into the slot at the top of the yellow box on the wall, your partner puts theirs straight into the compartment from behind. The compartment holds only five things."
         },
         {
-          "de": "Die Wichtelpost ist da! Du hast zwei Wunschzettel: {r3} {r4} Aber die Wünsche liegen in den Geschenken deines Partners, drüben hinter dem Glas. In deinen Geschenken liegen dafür seine. Die Geschenke öffnest du mit Rechtsklick wie eine Truhe. Erzählt euch, was drin ist, und werft die vier richtigen Sachen in den Briefkasten in der Glaswand.",
-          "en": "The Secret Santa post is here! You have two wish notes: {r3} {r4} But the wished things are in your partner's presents, over there behind the glass. Your presents hold their wishes instead. Open a present with right click, like a chest. Tell each other what is inside and drop the four right things into the post box in the glass wall."
+          "de": "Du bist im Sortierraum der Post. Deine zwei Wunschzettel: {r3} {r4} Diese Sachen stecken in den Geschenken unter dem Weihnachtsbaum deines Partners in der Schalterhalle. In den sechs Geschenken auf deinem Sortiertisch liegen dafür seine Wünsche. Ein Geschenk öffnest du mit Rechtsklick wie eine Truhe. Erzählt euch, was drin ist. Die vier gewünschten Sachen kommen ins Fach des Briefkastens hier in der Wand, das du mit Rechtsklick öffnest: Deine legst du selbst hinein, die deines Partners fallen von oben hinein. Ins Fach passen nur fünf Dinge.",
+          "en": "You are in the sorting room of the post office. Your two wish notes: {r3} {r4} These things are in the presents under your partner's Christmas tree in the post hall. The six presents on your sorting table hold their wishes instead. Open a present with right click, like a chest. Tell each other what is inside. The four wished things go into the compartment of the post box here in the wall, which you open with right click: you put yours in yourself, your partner's drop in from above. The compartment holds only five things."
         },
         {
-          "de": "Du hilfst beim Auspacken. Öffne die Geschenke auf deiner Seite und lies laut vor, was drin ist. Der Briefkasten hat nur fünf Fächer, also nichts Falsches hineinwerfen.",
-          "en": "You help unpack. Open the presents on your side and read out what is inside. The post box has only five slots, so do not drop anything wrong into it."
+          "de": "Du hilfst in der Schalterhalle beim Auspacken. Öffne die Geschenke unter dem Baum und lies laut vor, was drin ist. Ins Fach des Briefkastens passen nur fünf Dinge, also nichts Falsches einwerfen.",
+          "en": "You help unpack in the post hall. Open the presents under the tree and read out what is inside. The post box holds only five things, so do not drop anything wrong into it."
         }
       ],
       "hints": [
         {
-          "de": "Eure Wünsche liegen beim anderen. Packt alles aus und lest euch gegenseitig vor, was in jedem Geschenk ist.",
-          "en": "Your wishes are with the other one. Unpack everything and read each other what is in each present."
+          "de": "Eure Wünsche liegen jeweils beim anderen. Packt alle Geschenke aus und lest euch vor, was in jedem ist.",
+          "en": "Your wishes are with the other one. Unpack every present and read each other what is in each."
         },
         {
-          "de": "Achtet auf die Kleinigkeiten in den Wünschen: aus Leder oder Gold, leer oder beschrieben, Wolle oder Teppich. Nur vier Sachen gehören in den Briefkasten.",
-          "en": "Watch the small words in the wishes: leather or gold, empty or written, wool or carpet. Only four things go into the post box."
+          "de": "Achtet auf die kleinen Wörter in den Wünschen: aus Leder oder aus Gold, leer oder beschrieben, Wolle oder Teppich. Nur vier Sachen gehören in den Briefkasten. Was falsch drin liegt, kann dein Partner im Sortierraum wieder herausnehmen.",
+          "en": "Watch the small words in the wishes: leather or gold, empty or written, wool or carpet. Only four things go into the post box. Your partner in the sorting room can take out anything wrong."
         }
       ],
       "solution": {
         "de": "In den Briefkasten gehören {w1de}, {w2de}, {w3de} und {w4de}.",
         "en": "Into the post box go {w1en}, {w2en}, {w3en} and {w4en}."
       },
+      "setup": [
+        "data merge block ~17 ~3 ~10 {Items:[]}",
+        "data merge block ~17 ~2 ~10 {Items:[]}",
+        "data merge block ~4 ~1 ~12 {Items:[]}",
+        "data merge block ~6 ~1 ~12 {Items:[]}",
+        "data merge block ~3 ~1 ~14 {Items:[]}",
+        "data merge block ~7 ~1 ~14 {Items:[]}",
+        "data merge block ~5 ~1 ~15 {Items:[]}",
+        "data merge block ~5 ~1 ~11 {Items:[]}",
+        "data merge block ~21 ~2 ~14 {Items:[]}",
+        "data merge block ~23 ~2 ~14 {Items:[]}",
+        "data merge block ~20 ~2 ~16 {Items:[]}",
+        "data merge block ~24 ~2 ~15 {Items:[]}",
+        "data merge block ~21 ~2 ~17 {Items:[]}",
+        "data merge block ~23 ~2 ~17 {Items:[]}",
+        "execute positioned ~-2 ~-4 ~-2 run kill @e[type=minecraft:item,dx=40,dy=24,dz=40]"
+      ],
       "variants": [
         {
           "vars": {
@@ -208,7 +224,20 @@
             "w4de": "den Kompass",
             "w4en": "the compass"
           },
-          "setup": "function kwevent:setup/09 {\"a1\":\"id:\\\"minecraft:bread\\\"\",\"a2\":\"id:\\\"minecraft:compass\\\"\",\"a3\":\"id:\\\"minecraft:map\\\"\",\"a4\":\"id:\\\"minecraft:cookie\\\"\",\"a5\":\"id:\\\"minecraft:clock\\\"\",\"a6\":\"id:\\\"minecraft:pumpkin_pie\\\"\",\"b1\":\"id:\\\"minecraft:snowball\\\"\",\"b2\":\"id:\\\"minecraft:leather_boots\\\"\",\"b3\":\"id:\\\"minecraft:firework_rocket\\\"\",\"b4\":\"id:\\\"minecraft:gunpowder\\\"\",\"b5\":\"id:\\\"minecraft:leather_helmet\\\"\",\"b6\":\"id:\\\"minecraft:leather_chestplate\\\"\",\"w1\":\"minecraft:leather_helmet\",\"w2\":\"minecraft:firework_rocket\",\"w3\":\"minecraft:cookie\",\"w4\":\"minecraft:compass\"}"
+          "setup": [
+            "setblock ~4 ~1 ~12 supplementaries:present_red[packed=false]{Items:[{Slot:0b,{a1},count:1}]}",
+            "setblock ~6 ~1 ~12 supplementaries:present_green[packed=false]{Items:[{Slot:0b,{a2},count:1}]}",
+            "setblock ~3 ~1 ~14 supplementaries:present_blue[packed=false]{Items:[{Slot:0b,{a3},count:1}]}",
+            "setblock ~7 ~1 ~14 supplementaries:present_yellow[packed=false]{Items:[{Slot:0b,{a4},count:1}]}",
+            "setblock ~5 ~1 ~15 supplementaries:present_white[packed=false]{Items:[{Slot:0b,{a5},count:1}]}",
+            "setblock ~5 ~1 ~11 supplementaries:present_purple[packed=false]{Items:[{Slot:0b,{a6},count:1}]}",
+            "setblock ~21 ~2 ~14 supplementaries:present_orange[packed=false]{Items:[{Slot:0b,{b1},count:1}]}",
+            "setblock ~23 ~2 ~14 supplementaries:present_lime[packed=false]{Items:[{Slot:0b,{b2},count:1}]}",
+            "setblock ~20 ~2 ~16 supplementaries:present_light_blue[packed=false]{Items:[{Slot:0b,{b3},count:1}]}",
+            "setblock ~24 ~2 ~15 supplementaries:present_pink[packed=false]{Items:[{Slot:0b,{b4},count:1}]}",
+            "setblock ~21 ~2 ~17 supplementaries:present_gray[packed=false]{Items:[{Slot:0b,{b5},count:1}]}",
+            "setblock ~23 ~2 ~17 supplementaries:present_cyan[packed=false]{Items:[{Slot:0b,{b6},count:1}]}"
+          ]
         },
         {
           "vars": {
@@ -255,7 +284,20 @@
             "w4de": "den Milcheimer",
             "w4en": "the milk bucket"
           },
-          "setup": "function kwevent:setup/09 {\"a1\":\"id:\\\"minecraft:water_bucket\\\"\",\"a2\":\"id:\\\"minecraft:written_book\\\",components:{\\\"minecraft:written_book_content\\\":{title:\\\"Wintermärchen\\\",author:\\\"Oma\\\",pages:['\\\"Es war einmal ein Schneemann...\\\"']}}\",\"a3\":\"id:\\\"minecraft:honey_bottle\\\"\",\"a4\":\"id:\\\"minecraft:book\\\"\",\"a5\":\"id:\\\"minecraft:milk_bucket\\\"\",\"a6\":\"id:\\\"minecraft:writable_book\\\"\",\"b1\":\"id:\\\"minecraft:golden_carrot\\\"\",\"b2\":\"id:\\\"minecraft:bell\\\"\",\"b3\":\"id:\\\"minecraft:note_block\\\"\",\"b4\":\"id:\\\"minecraft:carrot\\\"\",\"b5\":\"id:\\\"minecraft:beetroot\\\"\",\"b6\":\"id:\\\"minecraft:goat_horn\\\"\",\"w1\":\"minecraft:bell\",\"w2\":\"minecraft:carrot\",\"w3\":\"minecraft:written_book\",\"w4\":\"minecraft:milk_bucket\"}"
+          "setup": [
+            "setblock ~4 ~1 ~12 supplementaries:present_red[packed=false]{Items:[{Slot:0b,{a1},count:1}]}",
+            "setblock ~6 ~1 ~12 supplementaries:present_green[packed=false]{Items:[{Slot:0b,{a2},count:1}]}",
+            "setblock ~3 ~1 ~14 supplementaries:present_blue[packed=false]{Items:[{Slot:0b,{a3},count:1}]}",
+            "setblock ~7 ~1 ~14 supplementaries:present_yellow[packed=false]{Items:[{Slot:0b,{a4},count:1}]}",
+            "setblock ~5 ~1 ~15 supplementaries:present_white[packed=false]{Items:[{Slot:0b,{a5},count:1}]}",
+            "setblock ~5 ~1 ~11 supplementaries:present_purple[packed=false]{Items:[{Slot:0b,{a6},count:1}]}",
+            "setblock ~21 ~2 ~14 supplementaries:present_orange[packed=false]{Items:[{Slot:0b,{b1},count:1}]}",
+            "setblock ~23 ~2 ~14 supplementaries:present_lime[packed=false]{Items:[{Slot:0b,{b2},count:1}]}",
+            "setblock ~20 ~2 ~16 supplementaries:present_light_blue[packed=false]{Items:[{Slot:0b,{b3},count:1}]}",
+            "setblock ~24 ~2 ~15 supplementaries:present_pink[packed=false]{Items:[{Slot:0b,{b4},count:1}]}",
+            "setblock ~21 ~2 ~17 supplementaries:present_gray[packed=false]{Items:[{Slot:0b,{b5},count:1}]}",
+            "setblock ~23 ~2 ~17 supplementaries:present_cyan[packed=false]{Items:[{Slot:0b,{b6},count:1}]}"
+          ]
         },
         {
           "vars": {
@@ -302,7 +344,20 @@
             "w4de": "die rote Wolle",
             "w4en": "the red wool"
           },
-          "setup": "function kwevent:setup/09 {\"a1\":\"id:\\\"minecraft:red_carpet\\\"\",\"a2\":\"id:\\\"minecraft:snow_block\\\"\",\"a3\":\"id:\\\"minecraft:snowball\\\"\",\"a4\":\"id:\\\"minecraft:white_wool\\\"\",\"a5\":\"id:\\\"minecraft:ice\\\"\",\"a6\":\"id:\\\"minecraft:red_wool\\\"\",\"b1\":\"id:\\\"minecraft:diamond\\\"\",\"b2\":\"id:\\\"minecraft:spruce_sapling\\\"\",\"b3\":\"id:\\\"minecraft:birch_sapling\\\"\",\"b4\":\"id:\\\"minecraft:amethyst_shard\\\"\",\"b5\":\"id:\\\"minecraft:oak_sapling\\\"\",\"b6\":\"id:\\\"minecraft:nether_star\\\"\",\"w1\":\"minecraft:spruce_sapling\",\"w2\":\"minecraft:nether_star\",\"w3\":\"minecraft:snowball\",\"w4\":\"minecraft:red_wool\"}"
+          "setup": [
+            "setblock ~4 ~1 ~12 supplementaries:present_red[packed=false]{Items:[{Slot:0b,{a1},count:1}]}",
+            "setblock ~6 ~1 ~12 supplementaries:present_green[packed=false]{Items:[{Slot:0b,{a2},count:1}]}",
+            "setblock ~3 ~1 ~14 supplementaries:present_blue[packed=false]{Items:[{Slot:0b,{a3},count:1}]}",
+            "setblock ~7 ~1 ~14 supplementaries:present_yellow[packed=false]{Items:[{Slot:0b,{a4},count:1}]}",
+            "setblock ~5 ~1 ~15 supplementaries:present_white[packed=false]{Items:[{Slot:0b,{a5},count:1}]}",
+            "setblock ~5 ~1 ~11 supplementaries:present_purple[packed=false]{Items:[{Slot:0b,{a6},count:1}]}",
+            "setblock ~21 ~2 ~14 supplementaries:present_orange[packed=false]{Items:[{Slot:0b,{b1},count:1}]}",
+            "setblock ~23 ~2 ~14 supplementaries:present_lime[packed=false]{Items:[{Slot:0b,{b2},count:1}]}",
+            "setblock ~20 ~2 ~16 supplementaries:present_light_blue[packed=false]{Items:[{Slot:0b,{b3},count:1}]}",
+            "setblock ~24 ~2 ~15 supplementaries:present_pink[packed=false]{Items:[{Slot:0b,{b4},count:1}]}",
+            "setblock ~21 ~2 ~17 supplementaries:present_gray[packed=false]{Items:[{Slot:0b,{b5},count:1}]}",
+            "setblock ~23 ~2 ~17 supplementaries:present_cyan[packed=false]{Items:[{Slot:0b,{b6},count:1}]}"
+          ]
         },
         {
           "vars": {
@@ -349,7 +404,20 @@
             "w4de": "das Ziegenhorn",
             "w4en": "the goat horn"
           },
-          "setup": "function kwevent:setup/09 {\"a1\":\"id:\\\"minecraft:gold_ingot\\\"\",\"a2\":\"id:\\\"minecraft:goat_horn\\\"\",\"a3\":\"id:\\\"minecraft:bell\\\"\",\"a4\":\"id:\\\"minecraft:clock\\\"\",\"a5\":\"id:\\\"minecraft:compass\\\"\",\"a6\":\"id:\\\"minecraft:note_block\\\"\",\"b1\":\"id:\\\"minecraft:stick\\\"\",\"b2\":\"id:\\\"minecraft:honeycomb\\\"\",\"b3\":\"id:\\\"minecraft:fishing_rod\\\"\",\"b4\":\"id:\\\"minecraft:sugar\\\"\",\"b5\":\"id:\\\"minecraft:honey_bottle\\\"\",\"b6\":\"id:\\\"minecraft:string\\\"\",\"w1\":\"minecraft:fishing_rod\",\"w2\":\"minecraft:honey_bottle\",\"w3\":\"minecraft:clock\",\"w4\":\"minecraft:goat_horn\"}"
+          "setup": [
+            "setblock ~4 ~1 ~12 supplementaries:present_red[packed=false]{Items:[{Slot:0b,{a1},count:1}]}",
+            "setblock ~6 ~1 ~12 supplementaries:present_green[packed=false]{Items:[{Slot:0b,{a2},count:1}]}",
+            "setblock ~3 ~1 ~14 supplementaries:present_blue[packed=false]{Items:[{Slot:0b,{a3},count:1}]}",
+            "setblock ~7 ~1 ~14 supplementaries:present_yellow[packed=false]{Items:[{Slot:0b,{a4},count:1}]}",
+            "setblock ~5 ~1 ~15 supplementaries:present_white[packed=false]{Items:[{Slot:0b,{a5},count:1}]}",
+            "setblock ~5 ~1 ~11 supplementaries:present_purple[packed=false]{Items:[{Slot:0b,{a6},count:1}]}",
+            "setblock ~21 ~2 ~14 supplementaries:present_orange[packed=false]{Items:[{Slot:0b,{b1},count:1}]}",
+            "setblock ~23 ~2 ~14 supplementaries:present_lime[packed=false]{Items:[{Slot:0b,{b2},count:1}]}",
+            "setblock ~20 ~2 ~16 supplementaries:present_light_blue[packed=false]{Items:[{Slot:0b,{b3},count:1}]}",
+            "setblock ~24 ~2 ~15 supplementaries:present_pink[packed=false]{Items:[{Slot:0b,{b4},count:1}]}",
+            "setblock ~21 ~2 ~17 supplementaries:present_gray[packed=false]{Items:[{Slot:0b,{b5},count:1}]}",
+            "setblock ~23 ~2 ~17 supplementaries:present_cyan[packed=false]{Items:[{Slot:0b,{b6},count:1}]}"
+          ]
         },
         {
           "vars": {
@@ -396,7 +464,20 @@
             "w4de": "den Kompass",
             "w4en": "the compass"
           },
-          "setup": "function kwevent:setup/09 {\"a1\":\"id:\\\"minecraft:cookie\\\"\",\"a2\":\"id:\\\"minecraft:pumpkin_pie\\\"\",\"a3\":\"id:\\\"minecraft:clock\\\"\",\"a4\":\"id:\\\"minecraft:compass\\\"\",\"a5\":\"id:\\\"minecraft:map\\\"\",\"a6\":\"id:\\\"minecraft:bread\\\"\",\"b1\":\"id:\\\"minecraft:leather_chestplate\\\"\",\"b2\":\"id:\\\"minecraft:leather_helmet\\\"\",\"b3\":\"id:\\\"minecraft:snowball\\\"\",\"b4\":\"id:\\\"minecraft:leather_boots\\\"\",\"b5\":\"id:\\\"minecraft:gunpowder\\\"\",\"b6\":\"id:\\\"minecraft:firework_rocket\\\"\",\"w1\":\"minecraft:leather_helmet\",\"w2\":\"minecraft:firework_rocket\",\"w3\":\"minecraft:cookie\",\"w4\":\"minecraft:compass\"}"
+          "setup": [
+            "setblock ~4 ~1 ~12 supplementaries:present_red[packed=false]{Items:[{Slot:0b,{a1},count:1}]}",
+            "setblock ~6 ~1 ~12 supplementaries:present_green[packed=false]{Items:[{Slot:0b,{a2},count:1}]}",
+            "setblock ~3 ~1 ~14 supplementaries:present_blue[packed=false]{Items:[{Slot:0b,{a3},count:1}]}",
+            "setblock ~7 ~1 ~14 supplementaries:present_yellow[packed=false]{Items:[{Slot:0b,{a4},count:1}]}",
+            "setblock ~5 ~1 ~15 supplementaries:present_white[packed=false]{Items:[{Slot:0b,{a5},count:1}]}",
+            "setblock ~5 ~1 ~11 supplementaries:present_purple[packed=false]{Items:[{Slot:0b,{a6},count:1}]}",
+            "setblock ~21 ~2 ~14 supplementaries:present_orange[packed=false]{Items:[{Slot:0b,{b1},count:1}]}",
+            "setblock ~23 ~2 ~14 supplementaries:present_lime[packed=false]{Items:[{Slot:0b,{b2},count:1}]}",
+            "setblock ~20 ~2 ~16 supplementaries:present_light_blue[packed=false]{Items:[{Slot:0b,{b3},count:1}]}",
+            "setblock ~24 ~2 ~15 supplementaries:present_pink[packed=false]{Items:[{Slot:0b,{b4},count:1}]}",
+            "setblock ~21 ~2 ~17 supplementaries:present_gray[packed=false]{Items:[{Slot:0b,{b5},count:1}]}",
+            "setblock ~23 ~2 ~17 supplementaries:present_cyan[packed=false]{Items:[{Slot:0b,{b6},count:1}]}"
+          ]
         },
         {
           "vars": {
@@ -443,12 +524,43 @@
             "w4de": "die rote Wolle",
             "w4en": "the red wool"
           },
-          "setup": "function kwevent:setup/09 {\"a1\":\"id:\\\"minecraft:snowball\\\"\",\"a2\":\"id:\\\"minecraft:ice\\\"\",\"a3\":\"id:\\\"minecraft:red_wool\\\"\",\"a4\":\"id:\\\"minecraft:red_carpet\\\"\",\"a5\":\"id:\\\"minecraft:white_wool\\\"\",\"a6\":\"id:\\\"minecraft:snow_block\\\"\",\"b1\":\"id:\\\"minecraft:oak_sapling\\\"\",\"b2\":\"id:\\\"minecraft:nether_star\\\"\",\"b3\":\"id:\\\"minecraft:diamond\\\"\",\"b4\":\"id:\\\"minecraft:spruce_sapling\\\"\",\"b5\":\"id:\\\"minecraft:amethyst_shard\\\"\",\"b6\":\"id:\\\"minecraft:birch_sapling\\\"\",\"w1\":\"minecraft:spruce_sapling\",\"w2\":\"minecraft:nether_star\",\"w3\":\"minecraft:snowball\",\"w4\":\"minecraft:red_wool\"}"
+          "setup": [
+            "setblock ~4 ~1 ~12 supplementaries:present_red[packed=false]{Items:[{Slot:0b,{a1},count:1}]}",
+            "setblock ~6 ~1 ~12 supplementaries:present_green[packed=false]{Items:[{Slot:0b,{a2},count:1}]}",
+            "setblock ~3 ~1 ~14 supplementaries:present_blue[packed=false]{Items:[{Slot:0b,{a3},count:1}]}",
+            "setblock ~7 ~1 ~14 supplementaries:present_yellow[packed=false]{Items:[{Slot:0b,{a4},count:1}]}",
+            "setblock ~5 ~1 ~15 supplementaries:present_white[packed=false]{Items:[{Slot:0b,{a5},count:1}]}",
+            "setblock ~5 ~1 ~11 supplementaries:present_purple[packed=false]{Items:[{Slot:0b,{a6},count:1}]}",
+            "setblock ~21 ~2 ~14 supplementaries:present_orange[packed=false]{Items:[{Slot:0b,{b1},count:1}]}",
+            "setblock ~23 ~2 ~14 supplementaries:present_lime[packed=false]{Items:[{Slot:0b,{b2},count:1}]}",
+            "setblock ~20 ~2 ~16 supplementaries:present_light_blue[packed=false]{Items:[{Slot:0b,{b3},count:1}]}",
+            "setblock ~24 ~2 ~15 supplementaries:present_pink[packed=false]{Items:[{Slot:0b,{b4},count:1}]}",
+            "setblock ~21 ~2 ~17 supplementaries:present_gray[packed=false]{Items:[{Slot:0b,{b5},count:1}]}",
+            "setblock ~23 ~2 ~17 supplementaries:present_cyan[packed=false]{Items:[{Slot:0b,{b6},count:1}]}"
+          ]
         }
       ],
-      "reset": "function kwevent:reset/09",
+      "reset": [
+        "data merge block ~17 ~3 ~10 {Items:[]}",
+        "data merge block ~17 ~2 ~10 {Items:[]}",
+        "data merge block ~4 ~1 ~12 {Items:[]}",
+        "data merge block ~6 ~1 ~12 {Items:[]}",
+        "data merge block ~3 ~1 ~14 {Items:[]}",
+        "data merge block ~7 ~1 ~14 {Items:[]}",
+        "data merge block ~5 ~1 ~15 {Items:[]}",
+        "data merge block ~5 ~1 ~11 {Items:[]}",
+        "data merge block ~21 ~2 ~14 {Items:[]}",
+        "data merge block ~23 ~2 ~14 {Items:[]}",
+        "data merge block ~20 ~2 ~16 {Items:[]}",
+        "data merge block ~24 ~2 ~15 {Items:[]}",
+        "data merge block ~21 ~2 ~17 {Items:[]}",
+        "data merge block ~23 ~2 ~17 {Items:[]}",
+        "execute positioned ~-2 ~-4 ~-2 run kill @e[type=minecraft:item,dx=40,dy=24,dz=40]"
+      ],
       "on_solve": [
-        "function kwevent:solve/09"
+        "particle minecraft:happy_villager ~17 ~3 ~10 1.5 1 1.5 0 40 force",
+        "playsound minecraft:block.note_block.chime block @a[distance=..60] ~17 ~2 ~10 1 1.2",
+        "playsound minecraft:block.note_block.chime block @a[distance=..60] ~8 ~2 ~12 1 1.5"
       ]
     }
   ]

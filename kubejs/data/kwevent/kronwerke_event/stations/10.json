@@ -1,6 +1,5 @@
 {
   "enabled": true,
-  "draft": "10_kakao",
   "name": {
     "de": "Was Warmes für den Schneemann",
     "en": "Something warm for the snowman"
@@ -8,47 +7,6 @@
   "family": "talk",
   "difficulty": 3,
   "minutes": 6,
-  "build": "kwevent:build/10",
-  "origin": {
-    "dim": "minecraft:overworld",
-    "x": 432.0,
-    "y": 66.0,
-    "z": -196.0
-  },
-  "pos": {
-    "dim": "minecraft:overworld",
-    "x": 448.0,
-    "y": 67.0,
-    "z": -180.0
-  },
-  "box": 16.0,
-  "car": {
-    "dim": "minecraft:overworld",
-    "x": 448.0,
-    "y": 66.0,
-    "z": -161.0,
-    "facing": "east"
-  },
-  "spawns": {
-    "A": [
-      12.5,
-      1.0,
-      29.5,
-      180.0
-    ],
-    "B": [
-      20.5,
-      1.0,
-      29.5,
-      180.0
-    ],
-    "C": [
-      21.5,
-      1.0,
-      29.5,
-      180.0
-    ]
-  },
   "take_back": [
     "farmersdelight:apple_cider",
     "farmersdelight:cabbage",
@@ -75,15 +33,56 @@
     "minecraft:sweet_berries",
     "minecraft:wheat"
   ],
+  "build": "kwevent:build/10",
+  "origin": {
+    "dim": "kronwerke:testworld",
+    "x": 3000.0,
+    "y": 64.0,
+    "z": 4000.0
+  },
+  "pos": {
+    "dim": "kronwerke:testworld",
+    "x": 3018.0,
+    "y": 65.0,
+    "z": 4019.5
+  },
+  "box": 19.5,
+  "car": {
+    "dim": "kronwerke:testworld",
+    "x": 3016.0,
+    "y": 64.0,
+    "z": 4035.0,
+    "facing": "east"
+  },
+  "spawns": {
+    "A": [
+      11.5,
+      0.0,
+      30.5,
+      180.0
+    ],
+    "B": [
+      19.5,
+      0.0,
+      30.5,
+      180.0
+    ],
+    "C": [
+      9.5,
+      0.0,
+      30.5,
+      180.0
+    ]
+  },
   "riddles": [
     {
       "type": "all",
       "conditions": [
         {
           "container": [
-            8,
+            16,
             2,
-            12
+            6
           ],
           "item": "{meal}",
           "count": 1
@@ -92,70 +91,74 @@
       "hold": 10,
       "pieces": [
         {
-          "de": "Es klopft! Draußen steht {gast} und friert: \"{wunsch}\" Du hast den Kochtopf über dem Feuer. Rechtsklick öffnet den Topf. Leg die Zutaten in die sechs Felder, das Feuer darunter kocht, nach ein paar Sekunden ist es fertig. Die Rezepte und die Vorratskammer hat dein Partner. Was er dir schickt, landet in der Kiste an der Durchreiche.",
-          "en": "Knock knock! Outside stands {gast}, freezing: \"{wunsch}\" You have the cooking pot over the fire. Right click opens the pot. Put the ingredients into the six slots, the fire below cooks, after a few seconds it is ready. Your partner has the recipes and the pantry. What they send lands in the chest at the hatch."
+          "de": "Du bist in Omas Küche. Draußen vor dem Küchenfenster steht der Schneemann und friert. Er wünscht sich etwas Warmes: \"{wunsch}\" Auf dem Herd steht der Kochtopf. Rechtsklick öffnet ihn: Leg die Zutaten in die sechs Felder, der heiße Herd kocht, nach ein paar Sekunden ist es fertig. Die Rezepte und die Vorratskammer hat dein Partner. Was er dir durch die Durchreiche schickt, landet im Fass auf der Anrichte an der Wand.",
+          "en": "You are in Grandma's kitchen. Outside the kitchen window the snowman stands and freezes. He wishes for something warm: \"{wunsch}\" The cooking pot sits on the stove. Right click opens it: put the ingredients into the six slots, the hot stove cooks, after a few seconds it is ready. Your partner has the recipes and the pantry. What they send through the hatch lands in the barrel on the counter by the wall."
         },
         {
-          "de": "Du bist in Omas Vorratskammer. Omas Rezeptkarten: Heiße Schokolade: 1 Milchflasche, 1 Zucker, 2 Kakaobohnen. Apfelwein: 2 Äpfel, 1 Zucker. Gemüsesuppe: 1 Karotte, 1 Kartoffel, 1 Rote Bete, 1 Weißkohl. Kürbissuppe: 1 Kürbisscheibe, 1 Weißkohl, 1 rohes Schweinefleisch, 1 Milchflasche. Suppe aus Roter Bete: 3 Rote Bete. Was der Gast will, weiß dein Partner. Leg die Zutaten in den Trichter an der Durchreiche.",
-          "en": "You are in Grandma's pantry. Grandma's recipe cards: Hot cocoa: 1 milk bottle, 1 sugar, 2 cocoa beans. Apple cider: 2 apples, 1 sugar. Vegetable soup: 1 carrot, 1 potato, 1 beetroot, 1 cabbage. Pumpkin soup: 1 pumpkin slice, 1 cabbage, 1 raw porkchop, 1 milk bottle. Beetroot soup: 3 beetroots. Your partner knows what the guest wants. Put the ingredients into the hopper at the hatch."
+          "de": "Du bist in Omas Vorratskammer. Omas Rezeptkarten: Heiße Schokolade: 1 Milchflasche, 1 Zucker, 2 Kakaobohnen. Apfelwein: 2 Äpfel, 1 Zucker. Gemüsesuppe: 1 Karotte, 1 Kartoffel, 1 Rote Bete, 1 Weißkohl. Kürbissuppe: 1 Kürbisscheibe, 1 Weißkohl, 1 rohes Schweinefleisch, 1 Milchflasche. Suppe aus Roter Bete: 3 Rote Bete. Was der Schneemann sich wünscht, weiß dein Partner in der Küche. Die Zutaten liegen in den Fässern. Leg sie in den Trichter der Durchreiche in der Wand, dann rutschen sie zu ihm.",
+          "en": "You are in Grandma's pantry. Grandma's recipe cards: Hot cocoa: 1 milk bottle, 1 sugar, 2 cocoa beans. Apple cider: 2 apples, 1 sugar. Vegetable soup: 1 carrot, 1 potato, 1 beetroot, 1 cabbage. Pumpkin soup: 1 pumpkin slice, 1 cabbage, 1 raw porkchop, 1 milk bottle. Beetroot soup: 3 beetroots. Your partner in the kitchen knows what the snowman wishes for. The ingredients are in the barrels. Put them into the hopper of the hatch in the wall and they slide over to your partner."
         },
         {
-          "de": "Du hilfst in der Vorratskammer. Durchsucht die Fässer zu zweit, einer liest die Rezepte vor, der andere sammelt.",
-          "en": "You help in the pantry. Search the barrels together, one reads the recipes, the other collects."
+          "de": "Du hilfst in der Küche. Sag deinem Partner in der Vorratskammer, was der Schneemann will, und koch mit.",
+          "en": "You help in the kitchen. Tell your partner in the pantry what the snowman wants, and cook along."
         }
       ],
       "hints": [
         {
-          "de": "Der Gast sagt nur, wie es schmecken soll. Geht die Rezeptkarten zusammen durch: süß oder herzhaft, mit Milch oder ohne, mit Fleisch oder ohne.",
-          "en": "The guest only says how it should taste. Go through the recipe cards together: sweet or savoury, with milk or without, with meat or without."
+          "de": "Der Schneemann sagt nur, wie es schmecken soll. Geht die Rezeptkarten zusammen durch: süß oder herzhaft, mit Milch oder ohne, mit Fleisch oder ohne, wie viele verschiedene Zutaten.",
+          "en": "The snowman only says how it should taste. Go through the recipe cards together: sweet or savoury, with milk or without, with meat or without, how many different ingredients."
         },
         {
-          "de": "Der Gast will {gericht}. Eine Milchflasche ist kein Milcheimer.",
-          "en": "The guest wants {gericht}. A milk bottle is not a milk bucket."
+          "de": "Der Schneemann will {gericht}. Leg genau die Zutaten von der Karte in den Topf, nichts mehr.",
+          "en": "The snowman wants {gericht}. Put exactly the ingredients of the card into the pot, nothing more."
         }
       ],
       "solution": {
         "de": "Kocht {gericht}: {zutaten}.",
         "en": "Cook {gericht}: {zutaten}."
       },
+      "setup": [
+        "setblock ~16 ~2 ~6 minecraft:air",
+        "setblock ~16 ~2 ~6 farmersdelight:cooking_pot[facing=south,support=none,waterlogged=false]",
+        "setblock ~16 ~1 ~6 farmersdelight:stove[facing=south,lit=true]",
+        "data merge block ~19 ~2 ~12 {Items:[]}",
+        "data merge block ~20 ~2 ~12 {Items:[]}",
+        "execute positioned ~-2 ~-4 ~-2 run kill @e[type=minecraft:item,dx=40,dy=24,dz=40]",
+        "data merge block ~21 ~1 ~8 {Items:[{Slot:0b,id:\"farmersdelight:milk_bottle\",count:2}]}",
+        "data merge block ~22 ~1 ~8 {Items:[{Slot:0b,id:\"minecraft:sugar\",count:2},{Slot:1b,id:\"minecraft:honey_bottle\",count:1}]}",
+        "data merge block ~23 ~1 ~8 {Items:[{Slot:0b,id:\"minecraft:cocoa_beans\",count:3},{Slot:1b,id:\"minecraft:sweet_berries\",count:2}]}",
+        "data merge block ~24 ~1 ~8 {Items:[{Slot:0b,id:\"minecraft:apple\",count:3},{Slot:1b,id:\"minecraft:egg\",count:2}]}",
+        "data merge block ~25 ~1 ~8 {Items:[{Slot:0b,id:\"minecraft:carrot\",count:2},{Slot:1b,id:\"minecraft:potato\",count:2}]}",
+        "data merge block ~26 ~1 ~15 {Items:[{Slot:0b,id:\"minecraft:beetroot\",count:4},{Slot:1b,id:\"minecraft:glow_berries\",count:2}]}",
+        "data merge block ~25 ~1 ~15 {Items:[{Slot:0b,id:\"farmersdelight:cabbage\",count:2},{Slot:1b,id:\"minecraft:wheat\",count:3}]}",
+        "data merge block ~23 ~1 ~15 {Items:[{Slot:0b,id:\"farmersdelight:pumpkin_slice\",count:2},{Slot:1b,id:\"minecraft:pumpkin_pie\",count:1}]}",
+        "data merge block ~22 ~1 ~15 {Items:[{Slot:0b,id:\"minecraft:porkchop\",count:2},{Slot:1b,id:\"minecraft:cod\",count:1}]}"
+      ],
       "variants": [
         {
           "vars": {
-            "meal": "farmersdelight:hot_cocoa",
-            "gast_de": "Schneemann",
-            "gast_en": "Snowman"
+            "meal": "farmersdelight:hot_cocoa"
           },
           "texts": {
-            "gast": {
-              "de": "Schneemann",
-              "en": "Snowman"
-            },
             "wunsch": {
               "de": "Ich will etwas Süßes. Und ich liebe Milch.",
               "en": "I want something sweet. And I love milk."
             },
             "gericht": {
-              "de": "Heiße Schokolade",
+              "de": "heiße Schokolade",
               "en": "hot cocoa"
             },
             "zutaten": {
               "de": "1 Milchflasche, 1 Zucker, 2 Kakaobohnen",
               "en": "1 milk bottle, 1 sugar, 2 cocoa beans"
             }
-          },
-          "setup": "function kwevent:setup/10 {\"meal\":\"farmersdelight:hot_cocoa\",\"gast_de\":\"Schneemann\",\"gast_en\":\"Snowman\"}"
+          }
         },
         {
           "vars": {
-            "meal": "farmersdelight:apple_cider",
-            "gast_de": "Rentier",
-            "gast_en": "Reindeer"
+            "meal": "farmersdelight:apple_cider"
           },
           "texts": {
-            "gast": {
-              "de": "Rentier",
-              "en": "Reindeer"
-            },
             "wunsch": {
               "de": "Ich will etwas Süßes, aber Milch vertrage ich nicht.",
               "en": "I want something sweet, but I cannot have milk."
@@ -168,20 +171,13 @@
               "de": "2 Äpfel, 1 Zucker",
               "en": "2 apples, 1 sugar"
             }
-          },
-          "setup": "function kwevent:setup/10 {\"meal\":\"farmersdelight:apple_cider\",\"gast_de\":\"Rentier\",\"gast_en\":\"Reindeer\"}"
+          }
         },
         {
           "vars": {
-            "meal": "farmersdelight:vegetable_soup",
-            "gast_de": "Weihnachtsmann",
-            "gast_en": "Santa"
+            "meal": "farmersdelight:vegetable_soup"
           },
           "texts": {
-            "gast": {
-              "de": "Weihnachtsmann",
-              "en": "Santa"
-            },
             "wunsch": {
               "de": "Nichts Süßes, kein Fleisch, aber mindestens drei verschiedene Zutaten.",
               "en": "Nothing sweet, no meat, but at least three different ingredients."
@@ -194,20 +190,13 @@
               "de": "1 Karotte, 1 Kartoffel, 1 Rote Bete, 1 Weißkohl",
               "en": "1 carrot, 1 potato, 1 beetroot, 1 cabbage"
             }
-          },
-          "setup": "function kwevent:setup/10 {\"meal\":\"farmersdelight:vegetable_soup\",\"gast_de\":\"Weihnachtsmann\",\"gast_en\":\"Santa\"}"
+          }
         },
         {
           "vars": {
-            "meal": "farmersdelight:pumpkin_soup",
-            "gast_de": "Pinguin",
-            "gast_en": "Penguin"
+            "meal": "farmersdelight:pumpkin_soup"
           },
           "texts": {
-            "gast": {
-              "de": "Pinguin",
-              "en": "Penguin"
-            },
             "wunsch": {
               "de": "Etwas Herzhaftes, und Milch muss drin sein.",
               "en": "Something savoury, and it must have milk in it."
@@ -220,20 +209,13 @@
               "de": "1 Kürbisscheibe, 1 Weißkohl, 1 rohes Schweinefleisch, 1 Milchflasche",
               "en": "1 pumpkin slice, 1 cabbage, 1 raw porkchop, 1 milk bottle"
             }
-          },
-          "setup": "function kwevent:setup/10 {\"meal\":\"farmersdelight:pumpkin_soup\",\"gast_de\":\"Pinguin\",\"gast_en\":\"Penguin\"}"
+          }
         },
         {
           "vars": {
-            "meal": "minecraft:beetroot_soup",
-            "gast_de": "Schneeeule",
-            "gast_en": "Snowy owl"
+            "meal": "minecraft:beetroot_soup"
           },
           "texts": {
-            "gast": {
-              "de": "Schneeeule",
-              "en": "Snowy owl"
-            },
             "wunsch": {
               "de": "Etwas ganz Einfaches: nur eine Sorte Zutat, und nichts Süßes.",
               "en": "Something very simple: only one kind of ingredient, and nothing sweet."
@@ -246,13 +228,31 @@
               "de": "3 Rote Bete",
               "en": "3 beetroots"
             }
-          },
-          "setup": "function kwevent:setup/10 {\"meal\":\"minecraft:beetroot_soup\",\"gast_de\":\"Schneeeule\",\"gast_en\":\"Snowy owl\"}"
+          }
         }
       ],
-      "reset": "function kwevent:reset/10",
+      "reset": [
+        "setblock ~16 ~2 ~6 minecraft:air",
+        "setblock ~16 ~2 ~6 farmersdelight:cooking_pot[facing=south,support=none,waterlogged=false]",
+        "setblock ~16 ~1 ~6 farmersdelight:stove[facing=south,lit=true]",
+        "data merge block ~19 ~2 ~12 {Items:[]}",
+        "data merge block ~20 ~2 ~12 {Items:[]}",
+        "execute positioned ~-2 ~-4 ~-2 run kill @e[type=minecraft:item,dx=40,dy=24,dz=40]",
+        "data merge block ~21 ~1 ~8 {Items:[]}",
+        "data merge block ~22 ~1 ~8 {Items:[]}",
+        "data merge block ~23 ~1 ~8 {Items:[]}",
+        "data merge block ~24 ~1 ~8 {Items:[]}",
+        "data merge block ~25 ~1 ~8 {Items:[]}",
+        "data merge block ~26 ~1 ~15 {Items:[]}",
+        "data merge block ~25 ~1 ~15 {Items:[]}",
+        "data merge block ~23 ~1 ~15 {Items:[]}",
+        "data merge block ~22 ~1 ~15 {Items:[]}"
+      ],
       "on_solve": [
-        "function kwevent:solve/10"
+        "particle minecraft:heart ~13.5 ~2.8 ~22.5 0.4 0.3 0.4 0 6 force",
+        "particle minecraft:campfire_cosy_smoke ~16.5 ~2.8 ~6.5 0.1 0.2 0.1 0.01 6 force",
+        "playsound minecraft:entity.snow_golem.ambient neutral @a[distance=..60] ~13.5 ~1 ~22.5 1 1.3",
+        "playsound minecraft:block.note_block.chime block @a[distance=..60] ~16 ~2 ~6 1 1.2"
       ]
     }
   ]

@@ -1,68 +1,101 @@
-# kwevent build 09: Wichtelpost
-# run as: execute positioned <origin> run function kwevent:build/09
-# origin = north west corner of the 32x32 box at ground level (ground block y=0)
-execute positioned ~ ~-6 ~ run kill @e[type=!minecraft:player,tag=kwevent.b09,dx=31,dy=60,dz=31]
-execute positioned ~ ~-6 ~ run kill @e[type=minecraft:item,dx=31,dy=60,dz=31]
-# biome of the source terrain (layout.json box03), whole box incl. the cut below ground
-fillbiome ~ ~-6 ~ ~31 ~19 ~31 minecraft:old_growth_spruce_taiga
-fillbiome ~ ~20 ~ ~31 ~47 ~31 minecraft:old_growth_spruce_taiga
-# level pad x0..31 z0..31
-fill ~ ~1 ~ ~31 ~20 ~31 minecraft:air
-fill ~ ~21 ~ ~31 ~40 ~31 minecraft:air
-fill ~ ~-4 ~ ~31 ~-1 ~31 minecraft:dirt replace #minecraft:replaceable
-fill ~ ~ ~ ~31 ~ ~31 minecraft:spruce_planks
-# divider x=16, minecraft:glass, topped with barrier
-fill ~16 ~-3 ~ ~16 ~10 ~31 minecraft:glass
-fill ~16 ~11 ~ ~16 ~39 ~31 minecraft:barrier
-fill ~16 ~40 ~ ~16 ~40 ~31 minecraft:barrier
-# post box: hopper in the glass wall pointing down into stone, signs on both sides
-setblock ~16 ~ ~16 minecraft:stone
-setblock ~16 ~1 ~16 minecraft:hopper[facing=down,enabled=true]
-setblock ~15 ~2 ~16 minecraft:spruce_wall_sign[facing=west]{front_text:{messages:['"Wichtelpost"','"Secret Santa"','"post"','""'],has_glowing_text:1b},back_text:{messages:['"Wichtelpost"','"Secret Santa"','"post"','""']},is_waxed:1b}
-setblock ~17 ~2 ~16 minecraft:spruce_wall_sign[facing=east]{front_text:{messages:['"Wichtelpost"','"Secret Santa"','"post"','""'],has_glowing_text:1b},back_text:{messages:['"Wichtelpost"','"Secret Santa"','"post"','""']},is_waxed:1b}
-# A: fireplace, tree, armchair; B: tree, sofa (props)
-fill ~1 ~1 ~24 ~5 ~4 ~24 minecraft:bricks
-setblock ~3 ~1 ~23 minecraft:campfire[lit=true,facing=south]
-fill ~2 ~1 ~23 ~2 ~2 ~23 minecraft:bricks
-fill ~4 ~1 ~23 ~4 ~2 ~23 minecraft:bricks
-fill ~2 ~3 ~23 ~4 ~3 ~23 minecraft:bricks
-fill ~8 ~1 ~26 ~8 ~6 ~26 minecraft:spruce_log
-fill ~6 ~2 ~24 ~10 ~2 ~28 minecraft:spruce_leaves[persistent=true] replace minecraft:air
-fill ~6 ~3 ~24 ~10 ~3 ~28 minecraft:spruce_leaves[persistent=true] replace minecraft:air
-fill ~7 ~4 ~25 ~9 ~4 ~27 minecraft:spruce_leaves[persistent=true] replace minecraft:air
-fill ~7 ~5 ~25 ~9 ~5 ~27 minecraft:spruce_leaves[persistent=true] replace minecraft:air
-fill ~7 ~6 ~25 ~9 ~6 ~27 minecraft:spruce_leaves[persistent=true] replace minecraft:air
-setblock ~8 ~7 ~26 minecraft:glowstone
-fill ~24 ~1 ~26 ~24 ~6 ~26 minecraft:spruce_log
-fill ~22 ~2 ~24 ~26 ~2 ~28 minecraft:spruce_leaves[persistent=true] replace minecraft:air
-fill ~22 ~3 ~24 ~26 ~3 ~28 minecraft:spruce_leaves[persistent=true] replace minecraft:air
-fill ~23 ~4 ~25 ~25 ~4 ~27 minecraft:spruce_leaves[persistent=true] replace minecraft:air
-fill ~23 ~5 ~25 ~25 ~5 ~27 minecraft:spruce_leaves[persistent=true] replace minecraft:air
-fill ~23 ~6 ~25 ~25 ~6 ~27 minecraft:spruce_leaves[persistent=true] replace minecraft:air
-setblock ~24 ~7 ~26 minecraft:glowstone
-setblock ~12 ~1 ~24 minecraft:red_wool
-setblock ~12 ~1 ~25 minecraft:red_wool
-fill ~19 ~1 ~24 ~21 ~1 ~24 minecraft:spruce_stairs[facing=north]
-setblock ~8 ~1 ~14 minecraft:lantern[hanging=false]
-setblock ~24 ~1 ~14 minecraft:lantern[hanging=false]
-# barrier fence along the box edge, 3 high
-fill ~ ~1 ~ ~31 ~3 ~ minecraft:barrier replace minecraft:air
-fill ~ ~1 ~31 ~31 ~3 ~31 minecraft:barrier replace minecraft:air
-fill ~ ~1 ~1 ~ ~3 ~30 minecraft:barrier replace minecraft:air
-fill ~31 ~1 ~1 ~31 ~3 ~30 minecraft:barrier replace minecraft:air
-setblock ~12 ~1 ~31 minecraft:air
-setblock ~12 ~2 ~31 minecraft:air
-setblock ~12 ~3 ~31 minecraft:air
-setblock ~20 ~1 ~31 minecraft:air
-setblock ~20 ~2 ~31 minecraft:air
-setblock ~20 ~3 ~31 minecraft:air
-setblock ~15 ~1 ~31 minecraft:air
-setblock ~15 ~2 ~31 minecraft:air
-setblock ~15 ~3 ~31 minecraft:air
-setblock ~17 ~1 ~31 minecraft:air
-setblock ~17 ~2 ~31 minecraft:air
-setblock ~17 ~3 ~31 minecraft:air
-# temporary gold markers under the car door tiles (the engine places the car)
-setblock ~12 ~ ~31 minecraft:gold_block
-setblock ~16 ~ ~31 minecraft:gold_block
-setblock ~20 ~ ~31 minecraft:gold_block
+# kwevent build 09: Wichtelpost (the village post office)
+# run as: execute in kronwerke:testworld positioned <origin> run function kwevent:build/09
+# origin = north west corner of the play area at ground level (ground block ~ ~ ~, players stand at ~1)
+# the scene spans ~-64 ~-14 ~-64 .. ~109 ~51 ~109
+execute positioned ~-64 ~-14 ~-64 run kill @e[type=!minecraft:player,tag=kwevent.b09,dx=173,dy=65,dz=173]
+execute positioned ~-64 ~-14 ~-64 run kill @e[type=minecraft:item,dx=173,dy=65,dz=173]
+# snowy biome over the whole scene (y 40..120), so the real weather snows here
+fillbiome ~-64 ~-24 ~-64 ~-45 ~56 ~-45 minecraft:snowy_taiga
+fillbiome ~-64 ~-24 ~-44 ~-45 ~56 ~-25 minecraft:snowy_taiga
+fillbiome ~-64 ~-24 ~-24 ~-45 ~56 ~-5 minecraft:snowy_taiga
+fillbiome ~-64 ~-24 ~-4 ~-45 ~56 ~15 minecraft:snowy_taiga
+fillbiome ~-64 ~-24 ~16 ~-45 ~56 ~35 minecraft:snowy_taiga
+fillbiome ~-64 ~-24 ~36 ~-45 ~56 ~55 minecraft:snowy_taiga
+fillbiome ~-64 ~-24 ~56 ~-45 ~56 ~75 minecraft:snowy_taiga
+fillbiome ~-64 ~-24 ~76 ~-45 ~56 ~95 minecraft:snowy_taiga
+fillbiome ~-64 ~-24 ~96 ~-45 ~56 ~109 minecraft:snowy_taiga
+fillbiome ~-44 ~-24 ~-64 ~-25 ~56 ~-45 minecraft:snowy_taiga
+fillbiome ~-44 ~-24 ~-44 ~-25 ~56 ~-25 minecraft:snowy_taiga
+fillbiome ~-44 ~-24 ~-24 ~-25 ~56 ~-5 minecraft:snowy_taiga
+fillbiome ~-44 ~-24 ~-4 ~-25 ~56 ~15 minecraft:snowy_taiga
+fillbiome ~-44 ~-24 ~16 ~-25 ~56 ~35 minecraft:snowy_taiga
+fillbiome ~-44 ~-24 ~36 ~-25 ~56 ~55 minecraft:snowy_taiga
+fillbiome ~-44 ~-24 ~56 ~-25 ~56 ~75 minecraft:snowy_taiga
+fillbiome ~-44 ~-24 ~76 ~-25 ~56 ~95 minecraft:snowy_taiga
+fillbiome ~-44 ~-24 ~96 ~-25 ~56 ~109 minecraft:snowy_taiga
+fillbiome ~-24 ~-24 ~-64 ~-5 ~56 ~-45 minecraft:snowy_taiga
+fillbiome ~-24 ~-24 ~-44 ~-5 ~56 ~-25 minecraft:snowy_taiga
+fillbiome ~-24 ~-24 ~-24 ~-5 ~56 ~-5 minecraft:snowy_taiga
+fillbiome ~-24 ~-24 ~-4 ~-5 ~56 ~15 minecraft:snowy_taiga
+fillbiome ~-24 ~-24 ~16 ~-5 ~56 ~35 minecraft:snowy_taiga
+fillbiome ~-24 ~-24 ~36 ~-5 ~56 ~55 minecraft:snowy_taiga
+fillbiome ~-24 ~-24 ~56 ~-5 ~56 ~75 minecraft:snowy_taiga
+fillbiome ~-24 ~-24 ~76 ~-5 ~56 ~95 minecraft:snowy_taiga
+fillbiome ~-24 ~-24 ~96 ~-5 ~56 ~109 minecraft:snowy_taiga
+fillbiome ~-4 ~-24 ~-64 ~15 ~56 ~-45 minecraft:snowy_taiga
+fillbiome ~-4 ~-24 ~-44 ~15 ~56 ~-25 minecraft:snowy_taiga
+fillbiome ~-4 ~-24 ~-24 ~15 ~56 ~-5 minecraft:snowy_taiga
+fillbiome ~-4 ~-24 ~-4 ~15 ~56 ~15 minecraft:snowy_taiga
+fillbiome ~-4 ~-24 ~16 ~15 ~56 ~35 minecraft:snowy_taiga
+fillbiome ~-4 ~-24 ~36 ~15 ~56 ~55 minecraft:snowy_taiga
+fillbiome ~-4 ~-24 ~56 ~15 ~56 ~75 minecraft:snowy_taiga
+fillbiome ~-4 ~-24 ~76 ~15 ~56 ~95 minecraft:snowy_taiga
+fillbiome ~-4 ~-24 ~96 ~15 ~56 ~109 minecraft:snowy_taiga
+fillbiome ~16 ~-24 ~-64 ~35 ~56 ~-45 minecraft:snowy_taiga
+fillbiome ~16 ~-24 ~-44 ~35 ~56 ~-25 minecraft:snowy_taiga
+fillbiome ~16 ~-24 ~-24 ~35 ~56 ~-5 minecraft:snowy_taiga
+fillbiome ~16 ~-24 ~-4 ~35 ~56 ~15 minecraft:snowy_taiga
+fillbiome ~16 ~-24 ~16 ~35 ~56 ~35 minecraft:snowy_taiga
+fillbiome ~16 ~-24 ~36 ~35 ~56 ~55 minecraft:snowy_taiga
+fillbiome ~16 ~-24 ~56 ~35 ~56 ~75 minecraft:snowy_taiga
+fillbiome ~16 ~-24 ~76 ~35 ~56 ~95 minecraft:snowy_taiga
+fillbiome ~16 ~-24 ~96 ~35 ~56 ~109 minecraft:snowy_taiga
+fillbiome ~36 ~-24 ~-64 ~55 ~56 ~-45 minecraft:snowy_taiga
+fillbiome ~36 ~-24 ~-44 ~55 ~56 ~-25 minecraft:snowy_taiga
+fillbiome ~36 ~-24 ~-24 ~55 ~56 ~-5 minecraft:snowy_taiga
+fillbiome ~36 ~-24 ~-4 ~55 ~56 ~15 minecraft:snowy_taiga
+fillbiome ~36 ~-24 ~16 ~55 ~56 ~35 minecraft:snowy_taiga
+fillbiome ~36 ~-24 ~36 ~55 ~56 ~55 minecraft:snowy_taiga
+fillbiome ~36 ~-24 ~56 ~55 ~56 ~75 minecraft:snowy_taiga
+fillbiome ~36 ~-24 ~76 ~55 ~56 ~95 minecraft:snowy_taiga
+fillbiome ~36 ~-24 ~96 ~55 ~56 ~109 minecraft:snowy_taiga
+fillbiome ~56 ~-24 ~-64 ~75 ~56 ~-45 minecraft:snowy_taiga
+fillbiome ~56 ~-24 ~-44 ~75 ~56 ~-25 minecraft:snowy_taiga
+fillbiome ~56 ~-24 ~-24 ~75 ~56 ~-5 minecraft:snowy_taiga
+fillbiome ~56 ~-24 ~-4 ~75 ~56 ~15 minecraft:snowy_taiga
+fillbiome ~56 ~-24 ~16 ~75 ~56 ~35 minecraft:snowy_taiga
+fillbiome ~56 ~-24 ~36 ~75 ~56 ~55 minecraft:snowy_taiga
+fillbiome ~56 ~-24 ~56 ~75 ~56 ~75 minecraft:snowy_taiga
+fillbiome ~56 ~-24 ~76 ~75 ~56 ~95 minecraft:snowy_taiga
+fillbiome ~56 ~-24 ~96 ~75 ~56 ~109 minecraft:snowy_taiga
+fillbiome ~76 ~-24 ~-64 ~95 ~56 ~-45 minecraft:snowy_taiga
+fillbiome ~76 ~-24 ~-44 ~95 ~56 ~-25 minecraft:snowy_taiga
+fillbiome ~76 ~-24 ~-24 ~95 ~56 ~-5 minecraft:snowy_taiga
+fillbiome ~76 ~-24 ~-4 ~95 ~56 ~15 minecraft:snowy_taiga
+fillbiome ~76 ~-24 ~16 ~95 ~56 ~35 minecraft:snowy_taiga
+fillbiome ~76 ~-24 ~36 ~95 ~56 ~55 minecraft:snowy_taiga
+fillbiome ~76 ~-24 ~56 ~95 ~56 ~75 minecraft:snowy_taiga
+fillbiome ~76 ~-24 ~76 ~95 ~56 ~95 minecraft:snowy_taiga
+fillbiome ~76 ~-24 ~96 ~95 ~56 ~109 minecraft:snowy_taiga
+fillbiome ~96 ~-24 ~-64 ~109 ~56 ~-45 minecraft:snowy_taiga
+fillbiome ~96 ~-24 ~-44 ~109 ~56 ~-25 minecraft:snowy_taiga
+fillbiome ~96 ~-24 ~-24 ~109 ~56 ~-5 minecraft:snowy_taiga
+fillbiome ~96 ~-24 ~-4 ~109 ~56 ~15 minecraft:snowy_taiga
+fillbiome ~96 ~-24 ~16 ~109 ~56 ~35 minecraft:snowy_taiga
+fillbiome ~96 ~-24 ~36 ~109 ~56 ~55 minecraft:snowy_taiga
+fillbiome ~96 ~-24 ~56 ~109 ~56 ~75 minecraft:snowy_taiga
+fillbiome ~96 ~-24 ~76 ~109 ~56 ~95 minecraft:snowy_taiga
+fillbiome ~96 ~-24 ~96 ~109 ~56 ~109 minecraft:snowy_taiga
+# the scene: 3 x 3 structure tiles (air included, so a rebuild resets everything)
+place template kwevent:st/09/tile_0_0 ~-64 ~-14 ~-64
+place template kwevent:st/09/tile_0_1 ~-64 ~-14 ~-6
+place template kwevent:st/09/tile_0_2 ~-64 ~-14 ~52
+place template kwevent:st/09/tile_1_0 ~-6 ~-14 ~-64
+place template kwevent:st/09/tile_1_1 ~-6 ~-14 ~-6
+place template kwevent:st/09/tile_1_2 ~-6 ~-14 ~52
+place template kwevent:st/09/tile_2_0 ~52 ~-14 ~-64
+place template kwevent:st/09/tile_2_1 ~52 ~-14 ~-6
+place template kwevent:st/09/tile_2_2 ~52 ~-14 ~52
+# decoration entities (tagged, removed by the kill above on a rebuild)
+summon minecraft:painting ~3.5 ~3.5 ~9.5 {facing:5b,variant:"minecraft:kebab",Invulnerable:1b,Tags:["kwevent","kwevent.b09"]}
+summon minecraft:painting ~11.5 ~3.5 ~5.5 {facing:3b,variant:"minecraft:plant",Invulnerable:1b,Tags:["kwevent","kwevent.b09"]}

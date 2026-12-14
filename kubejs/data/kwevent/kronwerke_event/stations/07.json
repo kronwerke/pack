@@ -1,6 +1,5 @@
 {
   "enabled": true,
-  "draft": "07_schatzkarte",
   "name": {
     "de": "X markiert den Schatz",
     "en": "X marks the treasure"
@@ -10,28 +9,44 @@
   "minutes": 5,
   "build": "kwevent:build/07",
   "origin": {
-    "dim": "minecraft:overworld",
-    "x": 96.0,
-    "y": 63.0,
-    "z": 92.0
+    "dim": "kronwerke:testworld",
+    "x": 4000,
+    "y": 64,
+    "z": 3000
   },
   "pos": {
-    "dim": "minecraft:overworld",
-    "x": 112.0,
-    "y": 64.0,
-    "z": 108.0
+    "dim": "kronwerke:testworld",
+    "x": 4016.0,
+    "y": 65.0,
+    "z": 3016.0
   },
-  "box": 16.0,
+  "box": 22.0,
   "car": {
-    "dim": "minecraft:overworld",
-    "x": 112.0,
-    "y": 63.0,
-    "z": 127.0,
+    "dim": "kronwerke:testworld",
+    "x": 4016,
+    "y": 64,
+    "z": 3035,
     "facing": "east"
   },
+  "doors": [
+    {
+      "dim": "kronwerke:testworld",
+      "x": 4013,
+      "y": 65,
+      "z": 3030,
+      "block": ""
+    },
+    {
+      "dim": "kronwerke:testworld",
+      "x": 4018,
+      "y": 65,
+      "z": 3030,
+      "block": ""
+    }
+  ],
   "spawns": {
     "A": [
-      12.5,
+      9.5,
       1.0,
       29.5,
       180.0
@@ -43,7 +58,7 @@
       180.0
     ],
     "C": [
-      21.5,
+      8.5,
       1.0,
       29.5,
       180.0
@@ -73,22 +88,22 @@
       "hold": 100,
       "pieces": [
         {
-          "de": "Du sitzt im Kartenzimmer hoch über dem Schneewald. Der Boden ist eine Karte vom Wald, das rote Feld ist der Schatz. Die Legende hängt am Schwarzen Brett. Lotse deinen Partner genau auf das rote Feld. Wenn er fünf Sekunden still darauf steht, habt ihr den Schatz.",
-          "en": "You sit in the map room high above the snowy wood. The floor is a map of the wood, the red square is the treasure. The legend hangs on the notice board. Guide your partner exactly onto the red square. When they stand on it for five seconds, you have the treasure."
+          "de": "Geh in die Försterhütte. Der große Tisch ist eine Karte der Lichtung dahinter, oben ist Norden (weg vom Gleis), ein Feld sind zwei Schritte. Weiß ist Schnee, Dunkelgrün sind die Stämme der Tannen, Hellblau ist der zugefrorene Teich, Braun ist der Weg, Orange der Schneemann, Gelb sind die zwei Laternen, Grau die Felsen, Schwarz der Hochsitz, Heu die Futterkrippe. Das rote Feld ist der Schatz. Lotse deinen Partner genau auf das rote Feld. Steht er fünf Sekunden still darauf, habt ihr den Schatz.",
+          "en": "Go into the forester's lodge. The big table is a map of the clearing behind it, the top is north (away from the track), one square is two steps. White is snow, dark green are the trunks of the firs, light blue is the frozen pond, brown is the path, orange the snowman, yellow the two lanterns, grey the rocks, black the hunting stand, hay the feeding rack. The red square is the treasure. Guide your partner exactly onto the red square. When they stand still on it for five seconds, you have the treasure."
         },
         {
-          "de": "Du stehst im Schneewald. Irgendwo hier liegt ein Schatz, aber nichts verrät ihn. Dein Partner hat die Karte. Erzähl ihm, was du um dich herum siehst, und lass dich hinführen. Norden ist da, wo die Eiswand steht. Wenn ihr glaubt, du stehst richtig, bleib fünf Sekunden ganz still stehen.",
-          "en": "You are in the snowy wood. Somewhere here a treasure is buried, but nothing gives it away. Your partner has the map. Tell them what you see around you and let them lead you. North is where the ice wall stands. When you think you are on the spot, stand perfectly still for five seconds."
+          "de": "Geh durch das Gatter auf die Lichtung. Irgendwo hier liegt ein Schatz, aber nichts verrät ihn. Dein Partner hat die Karte. Erzähl ihm, was du um dich herum siehst, und lass dich hinführen. Norden ist weg vom Gleis, der Zug steht im Süden. Wenn ihr glaubt, du stehst richtig, bleib fünf Sekunden ganz still stehen.",
+          "en": "Go through the gate onto the clearing. Somewhere here a treasure is buried, but nothing gives it away. Your partner has the map. Tell them what you see around you and let them lead you. North is away from the track, the train is in the south. When you think you are on the spot, stand perfectly still for five seconds."
         },
         {
-          "de": "Du bist mit im Wald. Lauft getrennt los und meldet beide, was ihr seht. Es reicht, wenn einer von euch fünf Sekunden auf dem Schatz steht.",
-          "en": "You are in the wood too. Split up and both report what you see. It is enough if one of you stands on the treasure for five seconds."
+          "de": "Du bist mit in der Försterhütte. Schaut zu zweit auf die Karte: Einer zählt die Felder, der andere lotst.",
+          "en": "You are in the forester's lodge too. Look at the map together: one counts the squares, the other guides."
         }
       ],
       "hints": [
         {
-          "de": "Fangt bei etwas an, das man auf der Karte und im Wald sicher erkennt: der Teich, der Schneemann, der Weg. Ein Kartenfeld sind zwei Schritte.",
-          "en": "Start from something you can surely spot on the map and in the wood: the pond, the snowman, the path. One map square is two steps."
+          "de": "Fangt bei etwas an, das man auf der Karte und auf der Lichtung sicher erkennt: der Teich, der Schneemann, der Hochsitz, die Futterkrippe. Ein Kartenfeld sind zwei Schritte.",
+          "en": "Start from something you can surely spot on the map and on the clearing: the pond, the snowman, the hunting stand, the feeding rack. One map square is two steps."
         },
         {
           "de": "Der Schatz liegt in der Nähe von {landmark}. Zählt die Felder ab und geht genau so viele Doppelschritte.",
@@ -99,13 +114,16 @@
         "de": "{route}. Dort fünf Sekunden still stehen.",
         "en": "{route}. Stand still there for five seconds."
       },
+      "on_solve": [
+        "particle minecraft:totem_of_undying ~{x2} ~1.5 ~{z2} 0.6 0.6 0.6 0.3 60",
+        "playsound minecraft:block.bell.use block @a[distance=..60] ~{x2} ~2 ~{z2} 2 1",
+        "playsound minecraft:entity.player.levelup block @a[distance=..60] ~6 ~2 ~17 0.7 1.2"
+      ],
       "variants": [
         {
           "vars": {
-            "mx": "10",
-            "mz": "11",
-            "x1": "4",
-            "x2": "5",
+            "x1": "19",
+            "x2": "20",
             "z1": "6",
             "z2": "7"
           },
@@ -115,39 +133,45 @@
               "en": "the lantern in the north west"
             },
             "route": {
-              "de": "Von der Laterne im Nordwesten 3 Schritte nach Norden, dann 3 nach Osten",
-              "en": "From the lantern in the north west, 3 steps north, then 3 east"
+              "de": "Von der Laterne im Nordwesten aus 2 Felder (4 Schritte) nach Süden, dann 1 Feld (2 Schritte) nach Osten",
+              "en": "From the lantern in the north west, 2 squares (4 steps) south, then 1 square (2 steps) east"
             }
           },
-          "setup": "function kwevent:setup/07 {\"mx\":10,\"mz\":11,\"x1\":4,\"x2\":5,\"z1\":6,\"z2\":7}"
+          "setup": [
+            "setblock ~4 ~1 ~14 minecraft:red_concrete"
+          ],
+          "reset": [
+            "setblock ~4 ~1 ~14 minecraft:white_concrete"
+          ]
         },
         {
           "vars": {
-            "mx": "19",
-            "mz": "10",
-            "x1": "22",
-            "x2": "23",
-            "z1": "4",
-            "z2": "5"
+            "x1": "29",
+            "x2": "30",
+            "z1": "12",
+            "z2": "13"
           },
           "texts": {
             "landmark": {
-              "de": "dem Teich",
-              "en": "the pond"
+              "de": "der Laterne im Osten",
+              "en": "the lantern in the east"
             },
             "route": {
-              "de": "Vom Teich 4 Schritte nach Norden, dann 6 nach Osten",
-              "en": "From the pond, 4 steps north, then 6 east"
+              "de": "Von der Laterne im Osten aus 1 Feld (2 Schritte) nach Westen",
+              "en": "From the lantern in the east, 1 square (2 steps) west"
             }
           },
-          "setup": "function kwevent:setup/07 {\"mx\":19,\"mz\":10,\"x1\":22,\"x2\":23,\"z1\":4,\"z2\":5}"
+          "setup": [
+            "setblock ~9 ~1 ~17 minecraft:red_concrete"
+          ],
+          "reset": [
+            "setblock ~9 ~1 ~17 minecraft:white_concrete"
+          ]
         },
         {
           "vars": {
-            "mx": "14",
-            "mz": "15",
-            "x1": "12",
-            "x2": "13",
+            "x1": "21",
+            "x2": "22",
             "z1": "14",
             "z2": "15"
           },
@@ -157,121 +181,137 @@
               "en": "the snowman"
             },
             "route": {
-              "de": "Vom Schneemann 2 Schritte nach Süden, dann 4 nach Osten",
-              "en": "From the snowman, 2 steps south, then 4 east"
+              "de": "Von dem Schneemann aus 2 Felder (4 Schritte) nach Süden",
+              "en": "From the snowman, 2 squares (4 steps) south"
             }
           },
-          "setup": "function kwevent:setup/07 {\"mx\":14,\"mz\":15,\"x1\":12,\"x2\":13,\"z1\":14,\"z2\":15}"
+          "setup": [
+            "setblock ~5 ~1 ~18 minecraft:red_concrete"
+          ],
+          "reset": [
+            "setblock ~5 ~1 ~18 minecraft:white_concrete"
+          ]
         },
         {
           "vars": {
-            "mx": "21",
-            "mz": "16",
-            "x1": "26",
-            "x2": "27",
-            "z1": "16",
-            "z2": "17"
+            "x1": "27",
+            "x2": "28",
+            "z1": "14",
+            "z2": "15"
           },
           "texts": {
             "landmark": {
-              "de": "der Laterne im Osten",
-              "en": "the lantern in the east"
+              "de": "dem Hochsitz",
+              "en": "the hunting stand"
             },
             "route": {
-              "de": "Von der Laterne im Osten 5 Schritte nach Süden, dann 1 nach Osten",
-              "en": "From the lantern in the east, 5 steps south, then 1 east"
+              "de": "Von dem Hochsitz aus 2 Felder (4 Schritte) nach Norden, dann 1 Feld (2 Schritte) nach Westen",
+              "en": "From the hunting stand, 2 squares (4 steps) north, then 1 square (2 steps) west"
             }
           },
-          "setup": "function kwevent:setup/07 {\"mx\":21,\"mz\":16,\"x1\":26,\"x2\":27,\"z1\":16,\"z2\":17}"
+          "setup": [
+            "setblock ~8 ~1 ~18 minecraft:red_concrete"
+          ],
+          "reset": [
+            "setblock ~8 ~1 ~18 minecraft:white_concrete"
+          ]
         },
         {
           "vars": {
-            "mx": "11",
-            "mz": "20",
-            "x1": "6",
-            "x2": "7",
-            "z1": "24",
-            "z2": "25"
+            "x1": "23",
+            "x2": "24",
+            "z1": "0",
+            "z2": "1"
           },
           "texts": {
             "landmark": {
-              "de": "dem Glasturm",
-              "en": "the glass tower"
+              "de": "der Futterkrippe",
+              "en": "the feeding rack"
             },
             "route": {
-              "de": "Vom Glasturm 1 Schritte nach Norden, dann 6 nach Westen",
-              "en": "From the glass tower, 1 steps north, then 6 west"
+              "de": "Von der Futterkrippe aus 1 Feld (2 Schritte) nach Norden, dann 2 Felder (4 Schritte) nach Westen",
+              "en": "From the feeding rack, 1 square (2 steps) north, then 2 squares (4 steps) west"
             }
           },
-          "setup": "function kwevent:setup/07 {\"mx\":11,\"mz\":20,\"x1\":6,\"x2\":7,\"z1\":24,\"z2\":25}"
+          "setup": [
+            "setblock ~6 ~1 ~11 minecraft:red_concrete"
+          ],
+          "reset": [
+            "setblock ~6 ~1 ~11 minecraft:white_concrete"
+          ]
         },
         {
           "vars": {
-            "mx": "17",
-            "mz": "21",
-            "x1": "18",
-            "x2": "19",
-            "z1": "26",
-            "z2": "27"
-          },
-          "texts": {
-            "landmark": {
-              "de": "der Tanne im Südosten",
-              "en": "the fir in the south east"
-            },
-            "route": {
-              "de": "Von der Tanne im Südosten 4 Schritte nach Westen",
-              "en": "From the fir in the south east, 4 steps west"
-            }
-          },
-          "setup": "function kwevent:setup/07 {\"mx\":17,\"mz\":21,\"x1\":18,\"x2\":19,\"z1\":26,\"z2\":27}"
-        },
-        {
-          "vars": {
-            "mx": "22",
-            "mz": "22",
-            "x1": "28",
-            "x2": "29",
-            "z1": "28",
-            "z2": "29"
-          },
-          "texts": {
-            "landmark": {
-              "de": "der Tanne im Südosten",
-              "en": "the fir in the south east"
-            },
-            "route": {
-              "de": "Von der Tanne im Südosten 2 Schritte nach Süden, dann 6 nach Osten",
-              "en": "From the fir in the south east, 2 steps south, then 6 east"
-            }
-          },
-          "setup": "function kwevent:setup/07 {\"mx\":22,\"mz\":22,\"x1\":28,\"x2\":29,\"z1\":28,\"z2\":29}"
-        },
-        {
-          "vars": {
-            "mx": "15",
-            "mz": "9",
-            "x1": "14",
-            "x2": "15",
+            "x1": "29",
+            "x2": "30",
             "z1": "2",
             "z2": "3"
           },
           "texts": {
             "landmark": {
-              "de": "dem Teich",
-              "en": "the pond"
+              "de": "der Futterkrippe",
+              "en": "the feeding rack"
             },
             "route": {
-              "de": "Vom Teich 6 Schritte nach Norden, dann 2 nach Westen",
-              "en": "From the pond, 6 steps north, then 2 west"
+              "de": "Von der Futterkrippe aus 1 Feld (2 Schritte) nach Osten",
+              "en": "From the feeding rack, 1 square (2 steps) east"
             }
           },
-          "setup": "function kwevent:setup/07 {\"mx\":15,\"mz\":9,\"x1\":14,\"x2\":15,\"z1\":2,\"z2\":3}"
+          "setup": [
+            "setblock ~9 ~1 ~12 minecraft:red_concrete"
+          ],
+          "reset": [
+            "setblock ~9 ~1 ~12 minecraft:white_concrete"
+          ]
+        },
+        {
+          "vars": {
+            "x1": "25",
+            "x2": "26",
+            "z1": "20",
+            "z2": "21"
+          },
+          "texts": {
+            "landmark": {
+              "de": "dem Hochsitz",
+              "en": "the hunting stand"
+            },
+            "route": {
+              "de": "Von dem Hochsitz aus 1 Feld (2 Schritte) nach Süden, dann 2 Felder (4 Schritte) nach Westen",
+              "en": "From the hunting stand, 1 square (2 steps) south, then 2 squares (4 steps) west"
+            }
+          },
+          "setup": [
+            "setblock ~7 ~1 ~21 minecraft:red_concrete"
+          ],
+          "reset": [
+            "setblock ~7 ~1 ~21 minecraft:white_concrete"
+          ]
+        },
+        {
+          "vars": {
+            "x1": "29",
+            "x2": "30",
+            "z1": "24",
+            "z2": "25"
+          },
+          "texts": {
+            "landmark": {
+              "de": "dem Felsen im Südosten",
+              "en": "the rock in the south east"
+            },
+            "route": {
+              "de": "Von dem Felsen im Südosten aus 1 Feld (2 Schritte) nach Süden, dann 1 Feld (2 Schritte) nach Westen",
+              "en": "From the rock in the south east, 1 square (2 steps) south, then 1 square (2 steps) west"
+            }
+          },
+          "setup": [
+            "setblock ~9 ~1 ~23 minecraft:red_concrete"
+          ],
+          "reset": [
+            "setblock ~9 ~1 ~23 minecraft:white_concrete"
+          ]
         }
-      ],
-      "reset": "function kwevent:reset/07",
-      "on_solve": [
-        "function kwevent:solve/07"
       ]
     }
   ]

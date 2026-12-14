@@ -1,6 +1,5 @@
 {
   "enabled": true,
-  "draft": "01_kabelsalat",
   "name": {
     "de": "Kabelsalat am Lichterbaum",
     "en": "Wire mess at the light tree"
@@ -10,45 +9,54 @@
   "minutes": 5,
   "build": "kwevent:build/01",
   "origin": {
-    "dim": "minecraft:overworld",
-    "x": 60.0,
-    "y": 65.0,
-    "z": 180.0
+    "dim": "kronwerke:testworld",
+    "x": 2000.0,
+    "y": 64.0,
+    "z": 2000.0
   },
   "pos": {
-    "dim": "minecraft:overworld",
-    "x": 76.0,
-    "y": 66.0,
-    "z": 196.0
-  },
-  "box": 16.0,
-  "car": {
-    "dim": "minecraft:overworld",
-    "x": 76.0,
+    "dim": "kronwerke:testworld",
+    "x": 2016.0,
     "y": 65.0,
-    "z": 215.0,
+    "z": 2016.0
+  },
+  "box": 20.0,
+  "car": {
+    "dim": "kronwerke:testworld",
+    "x": 2016.0,
+    "y": 64.0,
+    "z": 2035.0,
     "facing": "east"
   },
   "spawns": {
     "A": [
-      12.5,
+      11.5,
       1.0,
-      29.5,
+      30.5,
       180.0
     ],
     "B": [
-      20.5,
+      19.5,
       1.0,
-      29.5,
+      30.5,
       180.0
     ],
     "C": [
-      11.5,
+      10.5,
       1.0,
       29.5,
       180.0
     ]
   },
+  "doors": [
+    {
+      "dim": "kronwerke:testworld",
+      "x": 2016.0,
+      "y": 65.0,
+      "z": 2032.0,
+      "block": "minecraft:iron_door[facing=east,half=lower,hinge=left,open=false,powered=false]"
+    }
+  ],
   "take_back": [],
   "riddles": [
     {
@@ -56,9 +64,9 @@
       "conditions": [
         {
           "block": [
-            2,
+            0,
             6,
-            9
+            3
           ],
           "is": "minecraft:lever",
           "state": {
@@ -67,9 +75,9 @@
         },
         {
           "block": [
-            2,
+            0,
             5,
-            9
+            3
           ],
           "is": "minecraft:lever",
           "state": {
@@ -78,9 +86,9 @@
         },
         {
           "block": [
-            2,
+            0,
             4,
-            9
+            3
           ],
           "is": "minecraft:lever",
           "state": {
@@ -89,9 +97,9 @@
         },
         {
           "block": [
-            2,
+            0,
             3,
-            9
+            3
           ],
           "is": "minecraft:lever",
           "state": {
@@ -100,9 +108,9 @@
         },
         {
           "block": [
+            0,
             2,
-            2,
-            9
+            3
           ],
           "is": "minecraft:lever",
           "state": {
@@ -111,9 +119,9 @@
         },
         {
           "block": [
-            2,
+            0,
             1,
-            9
+            3
           ],
           "is": "minecraft:lever",
           "state": {
@@ -122,9 +130,9 @@
         },
         {
           "block": [
-            2,
+            4,
             6,
-            18
+            1
           ],
           "is": "minecraft:lever",
           "state": {
@@ -133,9 +141,9 @@
         },
         {
           "block": [
-            2,
+            4,
             5,
-            18
+            1
           ],
           "is": "minecraft:lever",
           "state": {
@@ -144,9 +152,9 @@
         },
         {
           "block": [
-            2,
             4,
-            18
+            4,
+            1
           ],
           "is": "minecraft:lever",
           "state": {
@@ -155,9 +163,9 @@
         },
         {
           "block": [
-            2,
+            4,
             3,
-            18
+            1
           ],
           "is": "minecraft:lever",
           "state": {
@@ -166,9 +174,9 @@
         },
         {
           "block": [
+            4,
             2,
-            2,
-            18
+            1
           ],
           "is": "minecraft:lever",
           "state": {
@@ -177,9 +185,9 @@
         },
         {
           "block": [
-            2,
+            4,
             1,
-            18
+            1
           ],
           "is": "minecraft:lever",
           "state": {
@@ -188,9 +196,9 @@
         },
         {
           "block": [
-            2,
             6,
-            27
+            6,
+            5
           ],
           "is": "minecraft:lever",
           "state": {
@@ -199,9 +207,9 @@
         },
         {
           "block": [
-            2,
+            6,
             5,
-            27
+            5
           ],
           "is": "minecraft:lever",
           "state": {
@@ -210,9 +218,9 @@
         },
         {
           "block": [
-            2,
+            6,
             4,
-            27
+            5
           ],
           "is": "minecraft:lever",
           "state": {
@@ -221,9 +229,9 @@
         },
         {
           "block": [
-            2,
+            6,
             3,
-            27
+            5
           ],
           "is": "minecraft:lever",
           "state": {
@@ -232,9 +240,9 @@
         },
         {
           "block": [
+            6,
             2,
-            2,
-            27
+            5
           ],
           "is": "minecraft:lever",
           "state": {
@@ -243,9 +251,9 @@
         },
         {
           "block": [
-            2,
+            6,
             1,
-            27
+            5
           ],
           "is": "minecraft:lever",
           "state": {
@@ -256,41 +264,35 @@
       "hold": 20,
       "pieces": [
         {
-          "de": "Du stehst am Sicherungskasten vom großen Lichterbaum, und der Strom ist weg. In jedem der drei Kästen laufen bunte Drähte, neben jedem Draht ist ein Hebel. Pro Kasten muss genau ein Hebel an sein, alle anderen aus. Welcher? Das steht im Handbuch, und das hat dein Partner. Sag ihm genau, was du siehst: wie viele Drähte, welche Farben, von oben nach unten.",
-          "en": "You are at the fuse boxes of the big light tree, and the power is gone. Each of the three boxes has coloured wires, with a lever next to every wire. In each box exactly one lever must be on, all others off. Which one? That is in the manual, and your partner has it. Tell them exactly what you see: how many wires, which colours, from top to bottom."
+          "de": "Du stehst im Umspannhaus, und der große Lichterbaum auf dem Platz ist dunkel. An drei Wänden hängt je ein Sicherungskasten: links, geradeaus und rechts, wenn du von der Tür hereinkommst. In jedem Kasten laufen bunte Drähte (hellgraue leere Felder sind keine Drähte), rechts neben jeder Reihe sitzt ein Hebel. Pro Kasten muss genau ein Hebel an sein, alle anderen aus. Welcher? Das weiß nur dein Partner aus seinem Handbuch. Sag ihm Kasten für Kasten genau, was du siehst: wie viele Drähte und welche Farben, von oben nach unten.",
+          "en": "You are in the transformer house, and the big light tree on the square is dark. There is a fuse cabinet on three walls: left, straight ahead and right as you come in through the door. Each cabinet has coloured wires (light grey empty spots are not wires), with a lever to the right of every row. In each cabinet exactly one lever must be on, all others off. Which one? Only your partner knows, from the manual. Tell them cabinet by cabinet exactly what you see: how many wires and which colours, from top to bottom."
         },
         {
-          "de": "Handbuch Lichterbaum. Dein Partner sieht drei Kästen. Für jeden Kasten: Zähl die Drähte von oben, graue Plätze sind keine Drähte. Nimm die erste Regel, die passt, und sag, welcher Hebel an muss. Der Hebel sitzt immer neben seinem Draht.\nVier Drähte: Kein roter dabei? Der zweite. Sonst, ist der letzte weiß? Der letzte. Sonst, mehr als ein blauer? Der letzte blaue. Sonst der erste.\nFünf Drähte: Ist der letzte schwarz? Der vierte. Sonst, genau ein roter und mehr als ein gelber? Der erste. Sonst, kein schwarzer dabei? Der zweite. Sonst der erste.\nSechs Drähte: Kein gelber dabei? Der dritte. Sonst, genau ein gelber und mehr als ein weißer? Der vierte. Sonst, kein roter dabei? Der letzte. Sonst der vierte.",
-          "en": "Light tree manual. Your partner sees three boxes. For each box: count the wires from the top, grey spots are not wires. Take the first rule that fits and say which lever must be on. The lever is always next to its wire.\nFour wires: no red one? The second. Otherwise, is the last one white? The last. Otherwise, more than one blue? The last blue one. Otherwise the first.\nFive wires: is the last one black? The fourth. Otherwise, exactly one red and more than one yellow? The first. Otherwise, no black one? The second. Otherwise the first.\nSix wires: no yellow one? The third. Otherwise, exactly one yellow and more than one white? The fourth. Otherwise, no red one? The last. Otherwise the fourth."
+          "de": "Du stehst am dunklen Lichterbaum. Dein Partner steht im Umspannhaus vor drei Sicherungskästen (links, geradeaus, rechts). Hier ist das Handbuch. Für jeden Kasten: Zählt die Drähte von oben, hellgraue leere Plätze sind keine Drähte. Nimm die erste Regel, die passt, und sag, welcher Hebel an muss (von oben gezählt).\nVier Drähte: Kein roter dabei? Der zweite. Sonst, ist der letzte weiß? Der letzte. Sonst, mehr als ein blauer? Der letzte blaue. Sonst der erste.\nFünf Drähte: Ist der letzte schwarz? Der vierte. Sonst, genau ein roter und mehr als ein gelber? Der erste. Sonst, kein schwarzer dabei? Der zweite. Sonst der erste.\nSechs Drähte: Kein gelber dabei? Der dritte. Sonst, genau ein gelber und mehr als ein weißer? Der vierte. Sonst, kein roter dabei? Der letzte. Sonst der vierte.\nWenn alles stimmt, leuchtet der Baum.",
+          "en": "You stand at the dark light tree. Your partner is in the transformer house in front of three fuse cabinets (left, straight ahead, right). Here is the manual. For each cabinet: count the wires from the top, light grey empty spots are not wires. Take the first rule that fits and say which lever must be on (counted from the top).\nFour wires: no red one? The second. Otherwise, is the last one white? The last. Otherwise, more than one blue? The last blue one. Otherwise the first.\nFive wires: is the last one black? The fourth. Otherwise, exactly one red and more than one yellow? The first. Otherwise, no black one? The second. Otherwise the first.\nSix wires: no yellow one? The third. Otherwise, exactly one yellow and more than one white? The fourth. Otherwise, no red one? The last. Otherwise the fourth.\nWhen everything is right, the tree lights up."
         },
         {
-          "de": "Du hilfst am Sicherungskasten. Kasten 3 gehört dir: Beschreib ihn dem Partner mit dem Handbuch, Draht für Draht, und stell seinen Hebel. Kasten 1 und 2 macht dein Nachbar.",
-          "en": "You help at the fuse boxes. Box 3 is yours: describe it to the partner with the manual, wire by wire, and set its lever. Your neighbour does boxes 1 and 2."
+          "de": "Du hilfst im Umspannhaus. Der rechte Kasten gehört dir: Beschreib ihn dem Partner mit dem Handbuch, Draht für Draht von oben, und stell seinen Hebel. Die anderen zwei macht dein Nachbar.",
+          "en": "You help in the transformer house. The right cabinet is yours: describe it to the partner with the manual, wire by wire from the top, and set its lever. Your neighbour does the other two."
         }
       ],
       "hints": [
         {
-          "de": "Einer sieht die Drähte, der andere hat die Regeln. Fangt mit Kasten 1 an: Wie viele Drähte hat er?",
-          "en": "One of you sees the wires, the other has the rules. Start with box 1: how many wires does it have?"
+          "de": "Einer sieht die Drähte, der andere hat die Regeln. Fangt mit dem linken Kasten an: Wie viele Drähte hat er?",
+          "en": "One of you sees the wires, the other has the rules. Start with the left cabinet: how many wires does it have?"
         },
         {
-          "de": "Lest die Regeln der Reihe nach und hört bei der ersten passenden auf. Graue Plätze zählen nicht. In jedem Kasten müssen alle anderen Hebel aus sein.",
-          "en": "Read the rules in order and stop at the first one that fits. Grey spots do not count. In each box all other levers must be off."
+          "de": "Lest die Regeln der Reihe nach und hört bei der ersten passenden auf. Hellgraue leere Plätze zählen nicht. In jedem Kasten müssen alle anderen Hebel aus sein.",
+          "en": "Read the rules in order and stop at the first one that fits. Light grey empty spots do not count. In each cabinet all other levers must be off."
         }
       ],
       "solution": {
-        "de": "Kasten 1: Hebel {s1}. Kasten 2: Hebel {s2}. Kasten 3: Hebel {s3}. Von oben gezählt, alle anderen aus.",
-        "en": "Box 1: lever {s1}. Box 2: lever {s2}. Box 3: lever {s3}. Counted from the top, all others off."
+        "de": "Linker Kasten: Hebel {s1}. Kasten geradeaus: Hebel {s2}. Rechter Kasten: Hebel {s3}. Von oben gezählt, alle anderen aus.",
+        "en": "Left cabinet: lever {s1}. Cabinet straight ahead: lever {s2}. Right cabinet: lever {s3}. Counted from the top, all others off."
       },
       "variants": [
         {
           "vars": {
-            "p1w1": "minecraft:red_wool",
-            "p1w2": "minecraft:blue_wool",
-            "p1w3": "minecraft:blue_wool",
-            "p1w4": "minecraft:yellow_wool",
-            "p1w5": "minecraft:gray_concrete",
-            "p1w6": "minecraft:gray_concrete",
             "s1": "3",
             "p1r1": "false",
             "p1r2": "false",
@@ -298,12 +300,6 @@
             "p1r4": "false",
             "p1r5": "false",
             "p1r6": "false",
-            "p2w1": "minecraft:white_wool",
-            "p2w2": "minecraft:red_wool",
-            "p2w3": "minecraft:blue_wool",
-            "p2w4": "minecraft:yellow_wool",
-            "p2w5": "minecraft:white_wool",
-            "p2w6": "minecraft:gray_concrete",
             "s2": "2",
             "p2r1": "false",
             "p2r2": "true",
@@ -311,12 +307,6 @@
             "p2r4": "false",
             "p2r5": "false",
             "p2r6": "false",
-            "p3w1": "minecraft:yellow_wool",
-            "p3w2": "minecraft:yellow_wool",
-            "p3w3": "minecraft:blue_wool",
-            "p3w4": "minecraft:white_wool",
-            "p3w5": "minecraft:blue_wool",
-            "p3w6": "minecraft:black_wool",
             "s3": "6",
             "p3r1": "false",
             "p3r2": "false",
@@ -325,17 +315,26 @@
             "p3r5": "false",
             "p3r6": "true"
           },
-          "texts": {},
-          "setup": "function kwevent:setup/01 {\"p1w1\":\"minecraft:red_wool\",\"p1w2\":\"minecraft:blue_wool\",\"p1w3\":\"minecraft:blue_wool\",\"p1w4\":\"minecraft:yellow_wool\",\"p1w5\":\"minecraft:gray_concrete\",\"p1w6\":\"minecraft:gray_concrete\",\"s1\":3,\"p1r1\":\"false\",\"p1r2\":\"false\",\"p1r3\":\"true\",\"p1r4\":\"false\",\"p1r5\":\"false\",\"p1r6\":\"false\",\"p2w1\":\"minecraft:white_wool\",\"p2w2\":\"minecraft:red_wool\",\"p2w3\":\"minecraft:blue_wool\",\"p2w4\":\"minecraft:yellow_wool\",\"p2w5\":\"minecraft:white_wool\",\"p2w6\":\"minecraft:gray_concrete\",\"s2\":2,\"p2r1\":\"false\",\"p2r2\":\"true\",\"p2r3\":\"false\",\"p2r4\":\"false\",\"p2r5\":\"false\",\"p2r6\":\"false\",\"p3w1\":\"minecraft:yellow_wool\",\"p3w2\":\"minecraft:yellow_wool\",\"p3w3\":\"minecraft:blue_wool\",\"p3w4\":\"minecraft:white_wool\",\"p3w5\":\"minecraft:blue_wool\",\"p3w6\":\"minecraft:black_wool\",\"s3\":6,\"p3r1\":\"false\",\"p3r2\":\"false\",\"p3r3\":\"false\",\"p3r4\":\"false\",\"p3r5\":\"false\",\"p3r6\":\"true\"}"
+          "setup": [
+            "fill ~-1 ~6 ~4 ~-1 ~6 ~5 minecraft:red_wool",
+            "fill ~-1 ~5 ~4 ~-1 ~5 ~5 minecraft:blue_wool",
+            "fill ~-1 ~4 ~4 ~-1 ~4 ~5 minecraft:blue_wool",
+            "fill ~-1 ~3 ~4 ~-1 ~3 ~5 minecraft:yellow_wool",
+            "fill ~2 ~6 ~0 ~3 ~6 ~0 minecraft:white_wool",
+            "fill ~2 ~5 ~0 ~3 ~5 ~0 minecraft:red_wool",
+            "fill ~2 ~4 ~0 ~3 ~4 ~0 minecraft:blue_wool",
+            "fill ~2 ~3 ~0 ~3 ~3 ~0 minecraft:yellow_wool",
+            "fill ~2 ~2 ~0 ~3 ~2 ~0 minecraft:white_wool",
+            "fill ~7 ~6 ~3 ~7 ~6 ~4 minecraft:yellow_wool",
+            "fill ~7 ~5 ~3 ~7 ~5 ~4 minecraft:yellow_wool",
+            "fill ~7 ~4 ~3 ~7 ~4 ~4 minecraft:blue_wool",
+            "fill ~7 ~3 ~3 ~7 ~3 ~4 minecraft:white_wool",
+            "fill ~7 ~2 ~3 ~7 ~2 ~4 minecraft:blue_wool",
+            "fill ~7 ~1 ~3 ~7 ~1 ~4 minecraft:black_wool"
+          ]
         },
         {
           "vars": {
-            "p1w1": "minecraft:blue_wool",
-            "p1w2": "minecraft:yellow_wool",
-            "p1w3": "minecraft:white_wool",
-            "p1w4": "minecraft:black_wool",
-            "p1w5": "minecraft:gray_concrete",
-            "p1w6": "minecraft:gray_concrete",
             "s1": "2",
             "p1r1": "false",
             "p1r2": "true",
@@ -343,12 +342,6 @@
             "p1r4": "false",
             "p1r5": "false",
             "p1r6": "false",
-            "p2w1": "minecraft:red_wool",
-            "p2w2": "minecraft:yellow_wool",
-            "p2w3": "minecraft:yellow_wool",
-            "p2w4": "minecraft:black_wool",
-            "p2w5": "minecraft:blue_wool",
-            "p2w6": "minecraft:gray_concrete",
             "s2": "1",
             "p2r1": "true",
             "p2r2": "false",
@@ -356,12 +349,6 @@
             "p2r4": "false",
             "p2r5": "false",
             "p2r6": "false",
-            "p3w1": "minecraft:red_wool",
-            "p3w2": "minecraft:blue_wool",
-            "p3w3": "minecraft:white_wool",
-            "p3w4": "minecraft:blue_wool",
-            "p3w5": "minecraft:red_wool",
-            "p3w6": "minecraft:black_wool",
             "s3": "3",
             "p3r1": "false",
             "p3r2": "false",
@@ -370,17 +357,26 @@
             "p3r5": "false",
             "p3r6": "false"
           },
-          "texts": {},
-          "setup": "function kwevent:setup/01 {\"p1w1\":\"minecraft:blue_wool\",\"p1w2\":\"minecraft:yellow_wool\",\"p1w3\":\"minecraft:white_wool\",\"p1w4\":\"minecraft:black_wool\",\"p1w5\":\"minecraft:gray_concrete\",\"p1w6\":\"minecraft:gray_concrete\",\"s1\":2,\"p1r1\":\"false\",\"p1r2\":\"true\",\"p1r3\":\"false\",\"p1r4\":\"false\",\"p1r5\":\"false\",\"p1r6\":\"false\",\"p2w1\":\"minecraft:red_wool\",\"p2w2\":\"minecraft:yellow_wool\",\"p2w3\":\"minecraft:yellow_wool\",\"p2w4\":\"minecraft:black_wool\",\"p2w5\":\"minecraft:blue_wool\",\"p2w6\":\"minecraft:gray_concrete\",\"s2\":1,\"p2r1\":\"true\",\"p2r2\":\"false\",\"p2r3\":\"false\",\"p2r4\":\"false\",\"p2r5\":\"false\",\"p2r6\":\"false\",\"p3w1\":\"minecraft:red_wool\",\"p3w2\":\"minecraft:blue_wool\",\"p3w3\":\"minecraft:white_wool\",\"p3w4\":\"minecraft:blue_wool\",\"p3w5\":\"minecraft:red_wool\",\"p3w6\":\"minecraft:black_wool\",\"s3\":3,\"p3r1\":\"false\",\"p3r2\":\"false\",\"p3r3\":\"true\",\"p3r4\":\"false\",\"p3r5\":\"false\",\"p3r6\":\"false\"}"
+          "setup": [
+            "fill ~-1 ~6 ~4 ~-1 ~6 ~5 minecraft:blue_wool",
+            "fill ~-1 ~5 ~4 ~-1 ~5 ~5 minecraft:yellow_wool",
+            "fill ~-1 ~4 ~4 ~-1 ~4 ~5 minecraft:white_wool",
+            "fill ~-1 ~3 ~4 ~-1 ~3 ~5 minecraft:black_wool",
+            "fill ~2 ~6 ~0 ~3 ~6 ~0 minecraft:red_wool",
+            "fill ~2 ~5 ~0 ~3 ~5 ~0 minecraft:yellow_wool",
+            "fill ~2 ~4 ~0 ~3 ~4 ~0 minecraft:yellow_wool",
+            "fill ~2 ~3 ~0 ~3 ~3 ~0 minecraft:black_wool",
+            "fill ~2 ~2 ~0 ~3 ~2 ~0 minecraft:blue_wool",
+            "fill ~7 ~6 ~3 ~7 ~6 ~4 minecraft:red_wool",
+            "fill ~7 ~5 ~3 ~7 ~5 ~4 minecraft:blue_wool",
+            "fill ~7 ~4 ~3 ~7 ~4 ~4 minecraft:white_wool",
+            "fill ~7 ~3 ~3 ~7 ~3 ~4 minecraft:blue_wool",
+            "fill ~7 ~2 ~3 ~7 ~2 ~4 minecraft:red_wool",
+            "fill ~7 ~1 ~3 ~7 ~1 ~4 minecraft:black_wool"
+          ]
         },
         {
           "vars": {
-            "p1w1": "minecraft:red_wool",
-            "p1w2": "minecraft:red_wool",
-            "p1w3": "minecraft:blue_wool",
-            "p1w4": "minecraft:yellow_wool",
-            "p1w5": "minecraft:gray_concrete",
-            "p1w6": "minecraft:gray_concrete",
             "s1": "1",
             "p1r1": "true",
             "p1r2": "false",
@@ -388,12 +384,6 @@
             "p1r4": "false",
             "p1r5": "false",
             "p1r6": "false",
-            "p2w1": "minecraft:red_wool",
-            "p2w2": "minecraft:yellow_wool",
-            "p2w3": "minecraft:yellow_wool",
-            "p2w4": "minecraft:blue_wool",
-            "p2w5": "minecraft:black_wool",
-            "p2w6": "minecraft:gray_concrete",
             "s2": "4",
             "p2r1": "false",
             "p2r2": "false",
@@ -401,12 +391,6 @@
             "p2r4": "true",
             "p2r5": "false",
             "p2r6": "false",
-            "p3w1": "minecraft:yellow_wool",
-            "p3w2": "minecraft:white_wool",
-            "p3w3": "minecraft:blue_wool",
-            "p3w4": "minecraft:white_wool",
-            "p3w5": "minecraft:red_wool",
-            "p3w6": "minecraft:black_wool",
             "s3": "4",
             "p3r1": "false",
             "p3r2": "false",
@@ -415,17 +399,26 @@
             "p3r5": "false",
             "p3r6": "false"
           },
-          "texts": {},
-          "setup": "function kwevent:setup/01 {\"p1w1\":\"minecraft:red_wool\",\"p1w2\":\"minecraft:red_wool\",\"p1w3\":\"minecraft:blue_wool\",\"p1w4\":\"minecraft:yellow_wool\",\"p1w5\":\"minecraft:gray_concrete\",\"p1w6\":\"minecraft:gray_concrete\",\"s1\":1,\"p1r1\":\"true\",\"p1r2\":\"false\",\"p1r3\":\"false\",\"p1r4\":\"false\",\"p1r5\":\"false\",\"p1r6\":\"false\",\"p2w1\":\"minecraft:red_wool\",\"p2w2\":\"minecraft:yellow_wool\",\"p2w3\":\"minecraft:yellow_wool\",\"p2w4\":\"minecraft:blue_wool\",\"p2w5\":\"minecraft:black_wool\",\"p2w6\":\"minecraft:gray_concrete\",\"s2\":4,\"p2r1\":\"false\",\"p2r2\":\"false\",\"p2r3\":\"false\",\"p2r4\":\"true\",\"p2r5\":\"false\",\"p2r6\":\"false\",\"p3w1\":\"minecraft:yellow_wool\",\"p3w2\":\"minecraft:white_wool\",\"p3w3\":\"minecraft:blue_wool\",\"p3w4\":\"minecraft:white_wool\",\"p3w5\":\"minecraft:red_wool\",\"p3w6\":\"minecraft:black_wool\",\"s3\":4,\"p3r1\":\"false\",\"p3r2\":\"false\",\"p3r3\":\"false\",\"p3r4\":\"true\",\"p3r5\":\"false\",\"p3r6\":\"false\"}"
+          "setup": [
+            "fill ~-1 ~6 ~4 ~-1 ~6 ~5 minecraft:red_wool",
+            "fill ~-1 ~5 ~4 ~-1 ~5 ~5 minecraft:red_wool",
+            "fill ~-1 ~4 ~4 ~-1 ~4 ~5 minecraft:blue_wool",
+            "fill ~-1 ~3 ~4 ~-1 ~3 ~5 minecraft:yellow_wool",
+            "fill ~2 ~6 ~0 ~3 ~6 ~0 minecraft:red_wool",
+            "fill ~2 ~5 ~0 ~3 ~5 ~0 minecraft:yellow_wool",
+            "fill ~2 ~4 ~0 ~3 ~4 ~0 minecraft:yellow_wool",
+            "fill ~2 ~3 ~0 ~3 ~3 ~0 minecraft:blue_wool",
+            "fill ~2 ~2 ~0 ~3 ~2 ~0 minecraft:black_wool",
+            "fill ~7 ~6 ~3 ~7 ~6 ~4 minecraft:yellow_wool",
+            "fill ~7 ~5 ~3 ~7 ~5 ~4 minecraft:white_wool",
+            "fill ~7 ~4 ~3 ~7 ~4 ~4 minecraft:blue_wool",
+            "fill ~7 ~3 ~3 ~7 ~3 ~4 minecraft:white_wool",
+            "fill ~7 ~2 ~3 ~7 ~2 ~4 minecraft:red_wool",
+            "fill ~7 ~1 ~3 ~7 ~1 ~4 minecraft:black_wool"
+          ]
         },
         {
           "vars": {
-            "p1w1": "minecraft:blue_wool",
-            "p1w2": "minecraft:black_wool",
-            "p1w3": "minecraft:red_wool",
-            "p1w4": "minecraft:yellow_wool",
-            "p1w5": "minecraft:white_wool",
-            "p1w6": "minecraft:gray_concrete",
             "s1": "1",
             "p1r1": "true",
             "p1r2": "false",
@@ -433,12 +426,6 @@
             "p1r4": "false",
             "p1r5": "false",
             "p1r6": "false",
-            "p2w1": "minecraft:red_wool",
-            "p2w2": "minecraft:blue_wool",
-            "p2w3": "minecraft:white_wool",
-            "p2w4": "minecraft:blue_wool",
-            "p2w5": "minecraft:red_wool",
-            "p2w6": "minecraft:black_wool",
             "s2": "3",
             "p2r1": "false",
             "p2r2": "false",
@@ -446,12 +433,6 @@
             "p2r4": "false",
             "p2r5": "false",
             "p2r6": "false",
-            "p3w1": "minecraft:red_wool",
-            "p3w2": "minecraft:white_wool",
-            "p3w3": "minecraft:yellow_wool",
-            "p3w4": "minecraft:white_wool",
-            "p3w5": "minecraft:gray_concrete",
-            "p3w6": "minecraft:gray_concrete",
             "s3": "4",
             "p3r1": "false",
             "p3r2": "false",
@@ -460,17 +441,26 @@
             "p3r5": "false",
             "p3r6": "false"
           },
-          "texts": {},
-          "setup": "function kwevent:setup/01 {\"p1w1\":\"minecraft:blue_wool\",\"p1w2\":\"minecraft:black_wool\",\"p1w3\":\"minecraft:red_wool\",\"p1w4\":\"minecraft:yellow_wool\",\"p1w5\":\"minecraft:white_wool\",\"p1w6\":\"minecraft:gray_concrete\",\"s1\":1,\"p1r1\":\"true\",\"p1r2\":\"false\",\"p1r3\":\"false\",\"p1r4\":\"false\",\"p1r5\":\"false\",\"p1r6\":\"false\",\"p2w1\":\"minecraft:red_wool\",\"p2w2\":\"minecraft:blue_wool\",\"p2w3\":\"minecraft:white_wool\",\"p2w4\":\"minecraft:blue_wool\",\"p2w5\":\"minecraft:red_wool\",\"p2w6\":\"minecraft:black_wool\",\"s2\":3,\"p2r1\":\"false\",\"p2r2\":\"false\",\"p2r3\":\"true\",\"p2r4\":\"false\",\"p2r5\":\"false\",\"p2r6\":\"false\",\"p3w1\":\"minecraft:red_wool\",\"p3w2\":\"minecraft:white_wool\",\"p3w3\":\"minecraft:yellow_wool\",\"p3w4\":\"minecraft:white_wool\",\"p3w5\":\"minecraft:gray_concrete\",\"p3w6\":\"minecraft:gray_concrete\",\"s3\":4,\"p3r1\":\"false\",\"p3r2\":\"false\",\"p3r3\":\"false\",\"p3r4\":\"true\",\"p3r5\":\"false\",\"p3r6\":\"false\"}"
+          "setup": [
+            "fill ~-1 ~6 ~4 ~-1 ~6 ~5 minecraft:blue_wool",
+            "fill ~-1 ~5 ~4 ~-1 ~5 ~5 minecraft:black_wool",
+            "fill ~-1 ~4 ~4 ~-1 ~4 ~5 minecraft:red_wool",
+            "fill ~-1 ~3 ~4 ~-1 ~3 ~5 minecraft:yellow_wool",
+            "fill ~-1 ~2 ~4 ~-1 ~2 ~5 minecraft:white_wool",
+            "fill ~2 ~6 ~0 ~3 ~6 ~0 minecraft:red_wool",
+            "fill ~2 ~5 ~0 ~3 ~5 ~0 minecraft:blue_wool",
+            "fill ~2 ~4 ~0 ~3 ~4 ~0 minecraft:white_wool",
+            "fill ~2 ~3 ~0 ~3 ~3 ~0 minecraft:blue_wool",
+            "fill ~2 ~2 ~0 ~3 ~2 ~0 minecraft:red_wool",
+            "fill ~2 ~1 ~0 ~3 ~1 ~0 minecraft:black_wool",
+            "fill ~7 ~6 ~3 ~7 ~6 ~4 minecraft:red_wool",
+            "fill ~7 ~5 ~3 ~7 ~5 ~4 minecraft:white_wool",
+            "fill ~7 ~4 ~3 ~7 ~4 ~4 minecraft:yellow_wool",
+            "fill ~7 ~3 ~3 ~7 ~3 ~4 minecraft:white_wool"
+          ]
         },
         {
           "vars": {
-            "p1w1": "minecraft:yellow_wool",
-            "p1w2": "minecraft:white_wool",
-            "p1w3": "minecraft:blue_wool",
-            "p1w4": "minecraft:white_wool",
-            "p1w5": "minecraft:red_wool",
-            "p1w6": "minecraft:black_wool",
             "s1": "4",
             "p1r1": "false",
             "p1r2": "false",
@@ -478,12 +468,6 @@
             "p1r4": "true",
             "p1r5": "false",
             "p1r6": "false",
-            "p2w1": "minecraft:blue_wool",
-            "p2w2": "minecraft:yellow_wool",
-            "p2w3": "minecraft:white_wool",
-            "p2w4": "minecraft:black_wool",
-            "p2w5": "minecraft:gray_concrete",
-            "p2w6": "minecraft:gray_concrete",
             "s2": "2",
             "p2r1": "false",
             "p2r2": "true",
@@ -491,12 +475,6 @@
             "p2r4": "false",
             "p2r5": "false",
             "p2r6": "false",
-            "p3w1": "minecraft:red_wool",
-            "p3w2": "minecraft:yellow_wool",
-            "p3w3": "minecraft:yellow_wool",
-            "p3w4": "minecraft:black_wool",
-            "p3w5": "minecraft:blue_wool",
-            "p3w6": "minecraft:gray_concrete",
             "s3": "1",
             "p3r1": "true",
             "p3r2": "false",
@@ -505,17 +483,26 @@
             "p3r5": "false",
             "p3r6": "false"
           },
-          "texts": {},
-          "setup": "function kwevent:setup/01 {\"p1w1\":\"minecraft:yellow_wool\",\"p1w2\":\"minecraft:white_wool\",\"p1w3\":\"minecraft:blue_wool\",\"p1w4\":\"minecraft:white_wool\",\"p1w5\":\"minecraft:red_wool\",\"p1w6\":\"minecraft:black_wool\",\"s1\":4,\"p1r1\":\"false\",\"p1r2\":\"false\",\"p1r3\":\"false\",\"p1r4\":\"true\",\"p1r5\":\"false\",\"p1r6\":\"false\",\"p2w1\":\"minecraft:blue_wool\",\"p2w2\":\"minecraft:yellow_wool\",\"p2w3\":\"minecraft:white_wool\",\"p2w4\":\"minecraft:black_wool\",\"p2w5\":\"minecraft:gray_concrete\",\"p2w6\":\"minecraft:gray_concrete\",\"s2\":2,\"p2r1\":\"false\",\"p2r2\":\"true\",\"p2r3\":\"false\",\"p2r4\":\"false\",\"p2r5\":\"false\",\"p2r6\":\"false\",\"p3w1\":\"minecraft:red_wool\",\"p3w2\":\"minecraft:yellow_wool\",\"p3w3\":\"minecraft:yellow_wool\",\"p3w4\":\"minecraft:black_wool\",\"p3w5\":\"minecraft:blue_wool\",\"p3w6\":\"minecraft:gray_concrete\",\"s3\":1,\"p3r1\":\"true\",\"p3r2\":\"false\",\"p3r3\":\"false\",\"p3r4\":\"false\",\"p3r5\":\"false\",\"p3r6\":\"false\"}"
+          "setup": [
+            "fill ~-1 ~6 ~4 ~-1 ~6 ~5 minecraft:yellow_wool",
+            "fill ~-1 ~5 ~4 ~-1 ~5 ~5 minecraft:white_wool",
+            "fill ~-1 ~4 ~4 ~-1 ~4 ~5 minecraft:blue_wool",
+            "fill ~-1 ~3 ~4 ~-1 ~3 ~5 minecraft:white_wool",
+            "fill ~-1 ~2 ~4 ~-1 ~2 ~5 minecraft:red_wool",
+            "fill ~-1 ~1 ~4 ~-1 ~1 ~5 minecraft:black_wool",
+            "fill ~2 ~6 ~0 ~3 ~6 ~0 minecraft:blue_wool",
+            "fill ~2 ~5 ~0 ~3 ~5 ~0 minecraft:yellow_wool",
+            "fill ~2 ~4 ~0 ~3 ~4 ~0 minecraft:white_wool",
+            "fill ~2 ~3 ~0 ~3 ~3 ~0 minecraft:black_wool",
+            "fill ~7 ~6 ~3 ~7 ~6 ~4 minecraft:red_wool",
+            "fill ~7 ~5 ~3 ~7 ~5 ~4 minecraft:yellow_wool",
+            "fill ~7 ~4 ~3 ~7 ~4 ~4 minecraft:yellow_wool",
+            "fill ~7 ~3 ~3 ~7 ~3 ~4 minecraft:black_wool",
+            "fill ~7 ~2 ~3 ~7 ~2 ~4 minecraft:blue_wool"
+          ]
         },
         {
           "vars": {
-            "p1w1": "minecraft:red_wool",
-            "p1w2": "minecraft:yellow_wool",
-            "p1w3": "minecraft:blue_wool",
-            "p1w4": "minecraft:blue_wool",
-            "p1w5": "minecraft:white_wool",
-            "p1w6": "minecraft:yellow_wool",
             "s1": "4",
             "p1r1": "false",
             "p1r2": "false",
@@ -523,12 +510,6 @@
             "p1r4": "true",
             "p1r5": "false",
             "p1r6": "false",
-            "p2w1": "minecraft:white_wool",
-            "p2w2": "minecraft:red_wool",
-            "p2w3": "minecraft:blue_wool",
-            "p2w4": "minecraft:yellow_wool",
-            "p2w5": "minecraft:white_wool",
-            "p2w6": "minecraft:gray_concrete",
             "s2": "2",
             "p2r1": "false",
             "p2r2": "true",
@@ -536,12 +517,6 @@
             "p2r4": "false",
             "p2r5": "false",
             "p2r6": "false",
-            "p3w1": "minecraft:red_wool",
-            "p3w2": "minecraft:blue_wool",
-            "p3w3": "minecraft:blue_wool",
-            "p3w4": "minecraft:yellow_wool",
-            "p3w5": "minecraft:gray_concrete",
-            "p3w6": "minecraft:gray_concrete",
             "s3": "3",
             "p3r1": "false",
             "p3r2": "false",
@@ -550,13 +525,94 @@
             "p3r5": "false",
             "p3r6": "false"
           },
-          "texts": {},
-          "setup": "function kwevent:setup/01 {\"p1w1\":\"minecraft:red_wool\",\"p1w2\":\"minecraft:yellow_wool\",\"p1w3\":\"minecraft:blue_wool\",\"p1w4\":\"minecraft:blue_wool\",\"p1w5\":\"minecraft:white_wool\",\"p1w6\":\"minecraft:yellow_wool\",\"s1\":4,\"p1r1\":\"false\",\"p1r2\":\"false\",\"p1r3\":\"false\",\"p1r4\":\"true\",\"p1r5\":\"false\",\"p1r6\":\"false\",\"p2w1\":\"minecraft:white_wool\",\"p2w2\":\"minecraft:red_wool\",\"p2w3\":\"minecraft:blue_wool\",\"p2w4\":\"minecraft:yellow_wool\",\"p2w5\":\"minecraft:white_wool\",\"p2w6\":\"minecraft:gray_concrete\",\"s2\":2,\"p2r1\":\"false\",\"p2r2\":\"true\",\"p2r3\":\"false\",\"p2r4\":\"false\",\"p2r5\":\"false\",\"p2r6\":\"false\",\"p3w1\":\"minecraft:red_wool\",\"p3w2\":\"minecraft:blue_wool\",\"p3w3\":\"minecraft:blue_wool\",\"p3w4\":\"minecraft:yellow_wool\",\"p3w5\":\"minecraft:gray_concrete\",\"p3w6\":\"minecraft:gray_concrete\",\"s3\":3,\"p3r1\":\"false\",\"p3r2\":\"false\",\"p3r3\":\"true\",\"p3r4\":\"false\",\"p3r5\":\"false\",\"p3r6\":\"false\"}"
+          "setup": [
+            "fill ~-1 ~6 ~4 ~-1 ~6 ~5 minecraft:red_wool",
+            "fill ~-1 ~5 ~4 ~-1 ~5 ~5 minecraft:yellow_wool",
+            "fill ~-1 ~4 ~4 ~-1 ~4 ~5 minecraft:blue_wool",
+            "fill ~-1 ~3 ~4 ~-1 ~3 ~5 minecraft:blue_wool",
+            "fill ~-1 ~2 ~4 ~-1 ~2 ~5 minecraft:white_wool",
+            "fill ~-1 ~1 ~4 ~-1 ~1 ~5 minecraft:yellow_wool",
+            "fill ~2 ~6 ~0 ~3 ~6 ~0 minecraft:white_wool",
+            "fill ~2 ~5 ~0 ~3 ~5 ~0 minecraft:red_wool",
+            "fill ~2 ~4 ~0 ~3 ~4 ~0 minecraft:blue_wool",
+            "fill ~2 ~3 ~0 ~3 ~3 ~0 minecraft:yellow_wool",
+            "fill ~2 ~2 ~0 ~3 ~2 ~0 minecraft:white_wool",
+            "fill ~7 ~6 ~3 ~7 ~6 ~4 minecraft:red_wool",
+            "fill ~7 ~5 ~3 ~7 ~5 ~4 minecraft:blue_wool",
+            "fill ~7 ~4 ~3 ~7 ~4 ~4 minecraft:blue_wool",
+            "fill ~7 ~3 ~3 ~7 ~3 ~4 minecraft:yellow_wool"
+          ]
         }
       ],
-      "reset": "function kwevent:reset/01",
+      "setup": [
+        "setblock ~0 ~6 ~3 minecraft:lever[face=wall,facing=east,powered=false]",
+        "setblock ~0 ~5 ~3 minecraft:lever[face=wall,facing=east,powered=false]",
+        "setblock ~0 ~4 ~3 minecraft:lever[face=wall,facing=east,powered=false]",
+        "setblock ~0 ~3 ~3 minecraft:lever[face=wall,facing=east,powered=false]",
+        "setblock ~0 ~2 ~3 minecraft:lever[face=wall,facing=east,powered=false]",
+        "setblock ~0 ~1 ~3 minecraft:lever[face=wall,facing=east,powered=false]",
+        "setblock ~4 ~6 ~1 minecraft:lever[face=wall,facing=south,powered=false]",
+        "setblock ~4 ~5 ~1 minecraft:lever[face=wall,facing=south,powered=false]",
+        "setblock ~4 ~4 ~1 minecraft:lever[face=wall,facing=south,powered=false]",
+        "setblock ~4 ~3 ~1 minecraft:lever[face=wall,facing=south,powered=false]",
+        "setblock ~4 ~2 ~1 minecraft:lever[face=wall,facing=south,powered=false]",
+        "setblock ~4 ~1 ~1 minecraft:lever[face=wall,facing=south,powered=false]",
+        "setblock ~6 ~6 ~5 minecraft:lever[face=wall,facing=west,powered=false]",
+        "setblock ~6 ~5 ~5 minecraft:lever[face=wall,facing=west,powered=false]",
+        "setblock ~6 ~4 ~5 minecraft:lever[face=wall,facing=west,powered=false]",
+        "setblock ~6 ~3 ~5 minecraft:lever[face=wall,facing=west,powered=false]",
+        "setblock ~6 ~2 ~5 minecraft:lever[face=wall,facing=west,powered=false]",
+        "setblock ~6 ~1 ~5 minecraft:lever[face=wall,facing=west,powered=false]",
+        "fill ~-1 ~1 ~4 ~-1 ~6 ~5 minecraft:smooth_stone",
+        "fill ~2 ~1 ~0 ~3 ~6 ~0 minecraft:smooth_stone",
+        "fill ~7 ~1 ~3 ~7 ~6 ~4 minecraft:smooth_stone"
+      ],
+      "reset": [
+        "setblock ~0 ~6 ~3 minecraft:lever[face=wall,facing=east,powered=false]",
+        "setblock ~0 ~5 ~3 minecraft:lever[face=wall,facing=east,powered=false]",
+        "setblock ~0 ~4 ~3 minecraft:lever[face=wall,facing=east,powered=false]",
+        "setblock ~0 ~3 ~3 minecraft:lever[face=wall,facing=east,powered=false]",
+        "setblock ~0 ~2 ~3 minecraft:lever[face=wall,facing=east,powered=false]",
+        "setblock ~0 ~1 ~3 minecraft:lever[face=wall,facing=east,powered=false]",
+        "setblock ~4 ~6 ~1 minecraft:lever[face=wall,facing=south,powered=false]",
+        "setblock ~4 ~5 ~1 minecraft:lever[face=wall,facing=south,powered=false]",
+        "setblock ~4 ~4 ~1 minecraft:lever[face=wall,facing=south,powered=false]",
+        "setblock ~4 ~3 ~1 minecraft:lever[face=wall,facing=south,powered=false]",
+        "setblock ~4 ~2 ~1 minecraft:lever[face=wall,facing=south,powered=false]",
+        "setblock ~4 ~1 ~1 minecraft:lever[face=wall,facing=south,powered=false]",
+        "setblock ~6 ~6 ~5 minecraft:lever[face=wall,facing=west,powered=false]",
+        "setblock ~6 ~5 ~5 minecraft:lever[face=wall,facing=west,powered=false]",
+        "setblock ~6 ~4 ~5 minecraft:lever[face=wall,facing=west,powered=false]",
+        "setblock ~6 ~3 ~5 minecraft:lever[face=wall,facing=west,powered=false]",
+        "setblock ~6 ~2 ~5 minecraft:lever[face=wall,facing=west,powered=false]",
+        "setblock ~6 ~1 ~5 minecraft:lever[face=wall,facing=west,powered=false]",
+        "fill ~-1 ~1 ~4 ~-1 ~6 ~5 minecraft:smooth_stone",
+        "fill ~2 ~1 ~0 ~3 ~6 ~0 minecraft:smooth_stone",
+        "fill ~7 ~1 ~3 ~7 ~6 ~4 minecraft:smooth_stone",
+        "setblock ~20 ~3 ~7 minecraft:spruce_log[axis=y]",
+        "setblock ~26 ~4 ~7 minecraft:spruce_log[axis=y]",
+        "setblock ~24 ~5 ~11 minecraft:spruce_log[axis=y]",
+        "setblock ~21 ~7 ~11 minecraft:spruce_log[axis=y]",
+        "setblock ~24 ~8 ~10 minecraft:spruce_log[axis=y]",
+        "setblock ~23 ~9 ~8 minecraft:spruce_log[axis=y]",
+        "setblock ~23 ~11 ~10 minecraft:spruce_log[axis=y]",
+        "setblock ~23 ~12 ~8 minecraft:spruce_log[axis=y]",
+        "setblock ~25 ~3 ~12 minecraft:spruce_log[axis=y]",
+        "setblock ~23 ~18 ~9 minecraft:spruce_log[axis=y]"
+      ],
       "on_solve": [
-        "function kwevent:solve/01"
+        "setblock ~20 ~3 ~7 minecraft:redstone_block",
+        "setblock ~26 ~4 ~7 minecraft:redstone_block",
+        "setblock ~24 ~5 ~11 minecraft:redstone_block",
+        "setblock ~21 ~7 ~11 minecraft:redstone_block",
+        "setblock ~24 ~8 ~10 minecraft:redstone_block",
+        "setblock ~23 ~9 ~8 minecraft:redstone_block",
+        "setblock ~23 ~11 ~10 minecraft:redstone_block",
+        "setblock ~23 ~12 ~8 minecraft:redstone_block",
+        "setblock ~25 ~3 ~12 minecraft:redstone_block",
+        "setblock ~23 ~18 ~9 minecraft:redstone_block",
+        "playsound minecraft:block.note_block.chime block @a[distance=..60] ~23 ~10 ~9 2 1.2",
+        "particle minecraft:end_rod ~23 ~10 ~9 3 6 3 0.02 60 normal"
       ]
     }
   ]

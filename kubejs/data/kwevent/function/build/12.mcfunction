@@ -1,91 +1,102 @@
-# kwevent build 12: Die blinkenden Adventsfenster
-# run as: execute positioned <origin> run function kwevent:build/12
-# origin = north west corner of the 32x32 box at ground level (ground block y=0)
-execute positioned ~ ~-6 ~ run kill @e[type=!minecraft:player,tag=kwevent.b12,dx=31,dy=60,dz=31]
-execute positioned ~ ~-6 ~ run kill @e[type=minecraft:item,dx=31,dy=60,dz=31]
-# biome of the source terrain (layout.json box05), whole box incl. the cut below ground
-fillbiome ~ ~-6 ~ ~31 ~19 ~31 biomesoplenty:muskeg
-fillbiome ~ ~20 ~ ~31 ~47 ~31 biomesoplenty:muskeg
-# level pad x0..31 z0..31
-fill ~ ~1 ~ ~31 ~20 ~31 minecraft:air
-fill ~ ~21 ~ ~31 ~40 ~31 minecraft:air
-fill ~ ~-4 ~ ~31 ~-1 ~31 minecraft:dirt replace #minecraft:replaceable
-fill ~ ~ ~ ~31 ~ ~31 minecraft:snow_block
-# divider x=16, minecraft:white_concrete, topped with barrier
-fill ~16 ~-3 ~ ~16 ~10 ~31 minecraft:white_concrete
-fill ~16 ~11 ~ ~16 ~39 ~31 minecraft:barrier
-fill ~16 ~40 ~ ~16 ~40 ~31 minecraft:barrier
-# A: advent house front x=3 with six windows; colour cells hidden behind the facade
-fill ~ ~1 ~4 ~3 ~7 ~26 minecraft:spruce_planks
-fill ~3 ~8 ~4 ~3 ~8 ~26 minecraft:spruce_slab[type=bottom]
-setblock ~2 ~3 ~8 minecraft:air
-setblock ~1 ~3 ~8 minecraft:black_concrete
-setblock ~2 ~4 ~8 minecraft:glowstone
-setblock ~3 ~3 ~8 minecraft:glass
-setblock ~2 ~3 ~7 minecraft:air
-setblock ~2 ~3 ~11 minecraft:air
-setblock ~1 ~3 ~11 minecraft:black_concrete
-setblock ~2 ~4 ~11 minecraft:glowstone
-setblock ~3 ~3 ~11 minecraft:glass
-setblock ~2 ~3 ~10 minecraft:air
-setblock ~2 ~3 ~14 minecraft:air
-setblock ~1 ~3 ~14 minecraft:black_concrete
-setblock ~2 ~4 ~14 minecraft:glowstone
-setblock ~3 ~3 ~14 minecraft:glass
-setblock ~2 ~3 ~13 minecraft:air
-setblock ~2 ~3 ~17 minecraft:air
-setblock ~1 ~3 ~17 minecraft:black_concrete
-setblock ~2 ~4 ~17 minecraft:glowstone
-setblock ~3 ~3 ~17 minecraft:glass
-setblock ~2 ~3 ~16 minecraft:air
-setblock ~2 ~3 ~20 minecraft:air
-setblock ~1 ~3 ~20 minecraft:black_concrete
-setblock ~2 ~4 ~20 minecraft:glowstone
-setblock ~3 ~3 ~20 minecraft:glass
-setblock ~2 ~3 ~19 minecraft:air
-setblock ~2 ~3 ~23 minecraft:air
-setblock ~1 ~3 ~23 minecraft:black_concrete
-setblock ~2 ~4 ~23 minecraft:glowstone
-setblock ~3 ~3 ~23 minecraft:glass
-setblock ~2 ~3 ~22 minecraft:air
-setblock ~3 ~1 ~15 minecraft:spruce_door[facing=east,half=lower,hinge=left,open=false]
-setblock ~3 ~2 ~15 minecraft:spruce_door[facing=east,half=upper,hinge=left,open=false]
-setblock ~4 ~6 ~15 minecraft:spruce_wall_sign[facing=east]{front_text:{messages:['"Adventshaus"','"advent house"','""','""']},back_text:{messages:['"Adventshaus"','"advent house"','""','""']},is_waxed:1b}
-setblock ~5 ~1 ~6 minecraft:lantern[hanging=false]
-setblock ~5 ~1 ~24 minecraft:lantern[hanging=false]
-# B: front door with the doorbell button at (24,2,16)
-fill ~25 ~1 ~13 ~25 ~5 ~19 minecraft:spruce_planks
-setblock ~24 ~2 ~16 minecraft:stone_button[face=wall,facing=west,powered=false]
-setblock ~24 ~3 ~16 minecraft:spruce_wall_sign[facing=west]{front_text:{messages:['"Klingel"','"doorbell"','""','""']},back_text:{messages:['"Klingel"','"doorbell"','""','""']},is_waxed:1b}
-setblock ~24 ~1 ~14 minecraft:lantern[hanging=false]
-setblock ~22 ~1 ~20 minecraft:lectern[facing=east]
-# barrier fence along the box edge, 3 high
-fill ~ ~1 ~ ~31 ~3 ~ minecraft:barrier replace minecraft:air
-fill ~ ~1 ~31 ~31 ~3 ~31 minecraft:barrier replace minecraft:air
-fill ~ ~1 ~1 ~ ~3 ~30 minecraft:barrier replace minecraft:air
-fill ~31 ~1 ~1 ~31 ~3 ~30 minecraft:barrier replace minecraft:air
-setblock ~12 ~1 ~31 minecraft:air
-setblock ~12 ~2 ~31 minecraft:air
-setblock ~12 ~3 ~31 minecraft:air
-setblock ~20 ~1 ~31 minecraft:air
-setblock ~20 ~2 ~31 minecraft:air
-setblock ~20 ~3 ~31 minecraft:air
-setblock ~15 ~1 ~31 minecraft:air
-setblock ~15 ~2 ~31 minecraft:air
-setblock ~15 ~3 ~31 minecraft:air
-setblock ~17 ~1 ~31 minecraft:air
-setblock ~17 ~2 ~31 minecraft:air
-setblock ~17 ~3 ~31 minecraft:air
-# temporary gold markers under the car door tiles (the engine places the car)
-setblock ~12 ~ ~31 minecraft:gold_block
-setblock ~16 ~ ~31 minecraft:gold_block
-setblock ~20 ~ ~31 minecraft:gold_block
-# logic marker: kwevent:tick runs kwevent:logic/12 at it
-kill @e[type=minecraft:marker,tag=kwevent.p12,distance=..2]
+# kwevent build 12: Die blinkenden Adventsfenster (the advent house on the market square)
+# run as: execute in kronwerke:testworld positioned <origin> run function kwevent:build/12
+# origin = north west corner of the play area at ground level (ground block ~ ~ ~, players stand at ~1)
+# the scene spans ~-64 ~-14 ~-64 .. ~109 ~51 ~109
+execute positioned ~-64 ~-14 ~-64 run kill @e[type=!minecraft:player,tag=kwevent.b12,dx=173,dy=65,dz=173]
+execute positioned ~-64 ~-14 ~-64 run kill @e[type=minecraft:item,dx=173,dy=65,dz=173]
+# snowy biome over the whole scene (y 40..120), so the real weather snows here
+fillbiome ~-64 ~-24 ~-64 ~-45 ~56 ~-45 minecraft:snowy_taiga
+fillbiome ~-64 ~-24 ~-44 ~-45 ~56 ~-25 minecraft:snowy_taiga
+fillbiome ~-64 ~-24 ~-24 ~-45 ~56 ~-5 minecraft:snowy_taiga
+fillbiome ~-64 ~-24 ~-4 ~-45 ~56 ~15 minecraft:snowy_taiga
+fillbiome ~-64 ~-24 ~16 ~-45 ~56 ~35 minecraft:snowy_taiga
+fillbiome ~-64 ~-24 ~36 ~-45 ~56 ~55 minecraft:snowy_taiga
+fillbiome ~-64 ~-24 ~56 ~-45 ~56 ~75 minecraft:snowy_taiga
+fillbiome ~-64 ~-24 ~76 ~-45 ~56 ~95 minecraft:snowy_taiga
+fillbiome ~-64 ~-24 ~96 ~-45 ~56 ~109 minecraft:snowy_taiga
+fillbiome ~-44 ~-24 ~-64 ~-25 ~56 ~-45 minecraft:snowy_taiga
+fillbiome ~-44 ~-24 ~-44 ~-25 ~56 ~-25 minecraft:snowy_taiga
+fillbiome ~-44 ~-24 ~-24 ~-25 ~56 ~-5 minecraft:snowy_taiga
+fillbiome ~-44 ~-24 ~-4 ~-25 ~56 ~15 minecraft:snowy_taiga
+fillbiome ~-44 ~-24 ~16 ~-25 ~56 ~35 minecraft:snowy_taiga
+fillbiome ~-44 ~-24 ~36 ~-25 ~56 ~55 minecraft:snowy_taiga
+fillbiome ~-44 ~-24 ~56 ~-25 ~56 ~75 minecraft:snowy_taiga
+fillbiome ~-44 ~-24 ~76 ~-25 ~56 ~95 minecraft:snowy_taiga
+fillbiome ~-44 ~-24 ~96 ~-25 ~56 ~109 minecraft:snowy_taiga
+fillbiome ~-24 ~-24 ~-64 ~-5 ~56 ~-45 minecraft:snowy_taiga
+fillbiome ~-24 ~-24 ~-44 ~-5 ~56 ~-25 minecraft:snowy_taiga
+fillbiome ~-24 ~-24 ~-24 ~-5 ~56 ~-5 minecraft:snowy_taiga
+fillbiome ~-24 ~-24 ~-4 ~-5 ~56 ~15 minecraft:snowy_taiga
+fillbiome ~-24 ~-24 ~16 ~-5 ~56 ~35 minecraft:snowy_taiga
+fillbiome ~-24 ~-24 ~36 ~-5 ~56 ~55 minecraft:snowy_taiga
+fillbiome ~-24 ~-24 ~56 ~-5 ~56 ~75 minecraft:snowy_taiga
+fillbiome ~-24 ~-24 ~76 ~-5 ~56 ~95 minecraft:snowy_taiga
+fillbiome ~-24 ~-24 ~96 ~-5 ~56 ~109 minecraft:snowy_taiga
+fillbiome ~-4 ~-24 ~-64 ~15 ~56 ~-45 minecraft:snowy_taiga
+fillbiome ~-4 ~-24 ~-44 ~15 ~56 ~-25 minecraft:snowy_taiga
+fillbiome ~-4 ~-24 ~-24 ~15 ~56 ~-5 minecraft:snowy_taiga
+fillbiome ~-4 ~-24 ~-4 ~15 ~56 ~15 minecraft:snowy_taiga
+fillbiome ~-4 ~-24 ~16 ~15 ~56 ~35 minecraft:snowy_taiga
+fillbiome ~-4 ~-24 ~36 ~15 ~56 ~55 minecraft:snowy_taiga
+fillbiome ~-4 ~-24 ~56 ~15 ~56 ~75 minecraft:snowy_taiga
+fillbiome ~-4 ~-24 ~76 ~15 ~56 ~95 minecraft:snowy_taiga
+fillbiome ~-4 ~-24 ~96 ~15 ~56 ~109 minecraft:snowy_taiga
+fillbiome ~16 ~-24 ~-64 ~35 ~56 ~-45 minecraft:snowy_taiga
+fillbiome ~16 ~-24 ~-44 ~35 ~56 ~-25 minecraft:snowy_taiga
+fillbiome ~16 ~-24 ~-24 ~35 ~56 ~-5 minecraft:snowy_taiga
+fillbiome ~16 ~-24 ~-4 ~35 ~56 ~15 minecraft:snowy_taiga
+fillbiome ~16 ~-24 ~16 ~35 ~56 ~35 minecraft:snowy_taiga
+fillbiome ~16 ~-24 ~36 ~35 ~56 ~55 minecraft:snowy_taiga
+fillbiome ~16 ~-24 ~56 ~35 ~56 ~75 minecraft:snowy_taiga
+fillbiome ~16 ~-24 ~76 ~35 ~56 ~95 minecraft:snowy_taiga
+fillbiome ~16 ~-24 ~96 ~35 ~56 ~109 minecraft:snowy_taiga
+fillbiome ~36 ~-24 ~-64 ~55 ~56 ~-45 minecraft:snowy_taiga
+fillbiome ~36 ~-24 ~-44 ~55 ~56 ~-25 minecraft:snowy_taiga
+fillbiome ~36 ~-24 ~-24 ~55 ~56 ~-5 minecraft:snowy_taiga
+fillbiome ~36 ~-24 ~-4 ~55 ~56 ~15 minecraft:snowy_taiga
+fillbiome ~36 ~-24 ~16 ~55 ~56 ~35 minecraft:snowy_taiga
+fillbiome ~36 ~-24 ~36 ~55 ~56 ~55 minecraft:snowy_taiga
+fillbiome ~36 ~-24 ~56 ~55 ~56 ~75 minecraft:snowy_taiga
+fillbiome ~36 ~-24 ~76 ~55 ~56 ~95 minecraft:snowy_taiga
+fillbiome ~36 ~-24 ~96 ~55 ~56 ~109 minecraft:snowy_taiga
+fillbiome ~56 ~-24 ~-64 ~75 ~56 ~-45 minecraft:snowy_taiga
+fillbiome ~56 ~-24 ~-44 ~75 ~56 ~-25 minecraft:snowy_taiga
+fillbiome ~56 ~-24 ~-24 ~75 ~56 ~-5 minecraft:snowy_taiga
+fillbiome ~56 ~-24 ~-4 ~75 ~56 ~15 minecraft:snowy_taiga
+fillbiome ~56 ~-24 ~16 ~75 ~56 ~35 minecraft:snowy_taiga
+fillbiome ~56 ~-24 ~36 ~75 ~56 ~55 minecraft:snowy_taiga
+fillbiome ~56 ~-24 ~56 ~75 ~56 ~75 minecraft:snowy_taiga
+fillbiome ~56 ~-24 ~76 ~75 ~56 ~95 minecraft:snowy_taiga
+fillbiome ~56 ~-24 ~96 ~75 ~56 ~109 minecraft:snowy_taiga
+fillbiome ~76 ~-24 ~-64 ~95 ~56 ~-45 minecraft:snowy_taiga
+fillbiome ~76 ~-24 ~-44 ~95 ~56 ~-25 minecraft:snowy_taiga
+fillbiome ~76 ~-24 ~-24 ~95 ~56 ~-5 minecraft:snowy_taiga
+fillbiome ~76 ~-24 ~-4 ~95 ~56 ~15 minecraft:snowy_taiga
+fillbiome ~76 ~-24 ~16 ~95 ~56 ~35 minecraft:snowy_taiga
+fillbiome ~76 ~-24 ~36 ~95 ~56 ~55 minecraft:snowy_taiga
+fillbiome ~76 ~-24 ~56 ~95 ~56 ~75 minecraft:snowy_taiga
+fillbiome ~76 ~-24 ~76 ~95 ~56 ~95 minecraft:snowy_taiga
+fillbiome ~76 ~-24 ~96 ~95 ~56 ~109 minecraft:snowy_taiga
+fillbiome ~96 ~-24 ~-64 ~109 ~56 ~-45 minecraft:snowy_taiga
+fillbiome ~96 ~-24 ~-44 ~109 ~56 ~-25 minecraft:snowy_taiga
+fillbiome ~96 ~-24 ~-24 ~109 ~56 ~-5 minecraft:snowy_taiga
+fillbiome ~96 ~-24 ~-4 ~109 ~56 ~15 minecraft:snowy_taiga
+fillbiome ~96 ~-24 ~16 ~109 ~56 ~35 minecraft:snowy_taiga
+fillbiome ~96 ~-24 ~36 ~109 ~56 ~55 minecraft:snowy_taiga
+fillbiome ~96 ~-24 ~56 ~109 ~56 ~75 minecraft:snowy_taiga
+fillbiome ~96 ~-24 ~76 ~109 ~56 ~95 minecraft:snowy_taiga
+fillbiome ~96 ~-24 ~96 ~109 ~56 ~109 minecraft:snowy_taiga
+# the scene: 3 x 3 structure tiles (air included, so a rebuild resets everything)
+place template kwevent:st/12/tile_0_0 ~-64 ~-14 ~-64
+place template kwevent:st/12/tile_0_1 ~-64 ~-14 ~-6
+place template kwevent:st/12/tile_0_2 ~-64 ~-14 ~52
+place template kwevent:st/12/tile_1_0 ~-6 ~-14 ~-64
+place template kwevent:st/12/tile_1_1 ~-6 ~-14 ~-6
+place template kwevent:st/12/tile_1_2 ~-6 ~-14 ~52
+place template kwevent:st/12/tile_2_0 ~52 ~-14 ~-64
+place template kwevent:st/12/tile_2_1 ~52 ~-14 ~-6
+place template kwevent:st/12/tile_2_2 ~52 ~-14 ~52
+# logic marker: kwevent:tick runs kwevent:logic/12 (out/12/logic.mcfunction) at it
 execute align xyz run summon minecraft:marker ~ ~ ~ {Tags:["kwevent","kwevent.logic","kwevent.p12","kwevent.b12"]}
 scoreboard players set @e[type=minecraft:marker,tag=kwevent.p12,distance=..2] kw.t 0
 scoreboard players set @e[type=minecraft:marker,tag=kwevent.p12,distance=..2] kw.solved 0
-scoreboard players set @e[type=minecraft:marker,tag=kwevent.p12,distance=..2] kw.la 0
-scoreboard players set @e[type=minecraft:marker,tag=kwevent.p12,distance=..2] kw.ka 0
-scoreboard players set @e[type=minecraft:marker,tag=kwevent.p12,distance=..2] kw.lb 0
-scoreboard players set @e[type=minecraft:marker,tag=kwevent.p12,distance=..2] kw.kb 0

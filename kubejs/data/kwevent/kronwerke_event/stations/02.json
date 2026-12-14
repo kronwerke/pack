@@ -1,6 +1,5 @@
 {
   "enabled": true,
-  "draft": "02_eisbruecke",
   "name": {
     "de": "Die unsichtbare Eisbrücke",
     "en": "The invisible ice bridge"
@@ -10,45 +9,54 @@
   "minutes": 6,
   "build": "kwevent:build/02",
   "origin": {
-    "dim": "minecraft:overworld",
-    "x": 328.0,
-    "y": 67.0,
-    "z": -436.0
+    "dim": "kronwerke:testworld",
+    "x": 3000.0,
+    "y": 64.0,
+    "z": 2000.0
   },
   "pos": {
-    "dim": "minecraft:overworld",
-    "x": 344.0,
-    "y": 68.0,
-    "z": -420.0
+    "dim": "kronwerke:testworld",
+    "x": 3016.0,
+    "y": 65.0,
+    "z": 2014.0
   },
-  "box": 16.0,
+  "box": 20.0,
   "car": {
-    "dim": "minecraft:overworld",
-    "x": 344.0,
-    "y": 75.0,
-    "z": -401.0,
+    "dim": "kronwerke:testworld",
+    "x": 3016.0,
+    "y": 64.0,
+    "z": 2035.0,
     "facing": "east"
   },
   "spawns": {
     "A": [
-      12.5,
-      9.0,
-      29.5,
+      11.5,
+      1.0,
+      30.5,
       180.0
     ],
     "B": [
-      20.5,
-      9.0,
-      29.5,
+      19.5,
+      1.0,
+      30.5,
       180.0
     ],
     "C": [
-      11.5,
-      9.0,
+      10.5,
+      1.0,
       29.5,
       180.0
     ]
   },
+  "doors": [
+    {
+      "dim": "kronwerke:testworld",
+      "x": 3016.0,
+      "y": 65.0,
+      "z": 2032.0,
+      "block": "minecraft:iron_door[facing=east,half=lower,hinge=left,open=false,powered=false]"
+    }
+  ],
   "take_back": [],
   "riddles": [
     {
@@ -56,9 +64,9 @@
       "conditions": [
         {
           "block": [
-            12,
-            4,
-            4
+            6,
+            1,
+            3
           ],
           "is": "minecraft:lever",
           "state": {
@@ -67,9 +75,9 @@
         },
         {
           "block": [
-            20,
-            4,
-            4
+            25,
+            1,
+            3
           ],
           "is": "minecraft:lever",
           "state": {
@@ -80,139 +88,197 @@
       "hold": 10,
       "pieces": [
         {
-          "de": "Vor dir liegt ein zugefrorener Weiher mit einer unsichtbaren Brücke. Den Plan deiner Brücke hat dein Partner auf seinem Turm, er sieht dich durch die Glaswand. Lass dich Feld für Feld lotsen und leg am Ende den Hebel um. Dann tauscht ihr: Auf deinem Turm liegt der Plan für die Brücke deines Partners. Wer ins Wasser plumpst, schwimmt zur Leiter und fängt neu an.",
-          "en": "In front of you is a frozen pond with an invisible bridge. Your partner has the plan of your bridge on their tower and can see you through the glass. Let them guide you square by square and flip the lever at the end. Then you swap: the plan of your partner's bridge lies on your tower. Whoever splashes into the water swims to the ladder and starts again."
+          "de": "Hinter deiner Hütte liegt eine Eisrinne im zugefrorenen Weiher, darüber führt eine unsichtbare Brücke aus klarem Eis bis zum Steg mit dem Hebel. Wo sie liegt, zeigt der Teppich in der Hütte deines Partners. Auf deinem Teppich liegt dagegen der Plan seiner Brücke: weiß ist Eis, blau ist Wasser. Einer läuft, der andere sagt Feld für Feld an, dann tauscht ihr. Die Spalten haben die Farben der Wimpel am anderen Ende (von links: Rot, Gelb, Grün, Lila, Schwarz), die Reihen zählt ihr an den Laternen vom Steg aus. Wer ins Wasser fällt, klettert an der Leiter wieder hoch. Am Ende legt jeder seinen Hebel um.",
+          "en": "Behind your hut an ice channel is cut into the frozen pond, and an invisible bridge of clear ice leads across it to the landing with the lever. Where it lies is shown on the rug in your partner's hut. Your rug shows the plan of their bridge instead: white is ice, blue is water. One walks, the other calls the squares one by one, then you swap. The columns have the colours of the pennants at the far end (from the left: red, yellow, green, purple, black), the rows are counted by the lanterns from the jetty. Whoever falls in climbs back up the ladder. In the end each of you flips their lever."
         },
         {
-          "de": "Vor dir liegt ein zugefrorener Weiher mit einer unsichtbaren Brücke. Den Plan deiner Brücke hat dein Partner auf seinem Turm, er sieht dich durch die Glaswand. Lass dich Feld für Feld lotsen und leg am Ende den Hebel um. Dann tauscht ihr: Auf deinem Turm liegt der Plan für die Brücke deines Partners. Wer ins Wasser plumpst, schwimmt zur Leiter und fängt neu an.",
-          "en": "In front of you is a frozen pond with an invisible bridge. Your partner has the plan of your bridge on their tower and can see you through the glass. Let them guide you square by square and flip the lever at the end. Then you swap: the plan of your partner's bridge lies on your tower. Whoever splashes into the water swims to the ladder and starts again."
+          "de": "Hinter deiner Hütte liegt eine Eisrinne im zugefrorenen Weiher, darüber führt eine unsichtbare Brücke aus klarem Eis bis zum Steg mit dem Hebel. Wo sie liegt, zeigt der Teppich in der Hütte deines Partners. Auf deinem Teppich liegt dagegen der Plan seiner Brücke: weiß ist Eis, blau ist Wasser. Einer läuft, der andere sagt Feld für Feld an, dann tauscht ihr. Die Spalten haben die Farben der Wimpel am anderen Ende (von links: Rot, Gelb, Grün, Lila, Schwarz), die Reihen zählt ihr an den Laternen vom Steg aus. Wer ins Wasser fällt, klettert an der Leiter wieder hoch. Am Ende legt jeder seinen Hebel um.",
+          "en": "Behind your hut an ice channel is cut into the frozen pond, and an invisible bridge of clear ice leads across it to the landing with the lever. Where it lies is shown on the rug in your partner's hut. Your rug shows the plan of their bridge instead: white is ice, blue is water. One walks, the other calls the squares one by one, then you swap. The columns have the colours of the pennants at the far end (from the left: red, yellow, green, purple, black), the rows are counted by the lanterns from the jetty. Whoever falls in climbs back up the ladder. In the end each of you flips their lever."
         },
         {
-          "de": "Ihr seid zu dritt, also hast du den besten Job: Du bist Lotse. Stell dich auf einen der beiden Türme und hilf beim Ansagen. Wenn beide Hebel umgelegt sind, seid ihr fertig.",
-          "en": "There are three of you, so you get the best job: you are a pilot. Stand on one of the two towers and help call the squares. When both levers are flipped, you are done."
+          "de": "Ihr seid zu dritt, also hast du den besten Job: Du bist Lotse. Steh am Teppich in deiner Hütte und hilf beim Ansagen, oder lauf selbst über die Rinne. Wenn beide Hebel umgelegt sind, seid ihr fertig.",
+          "en": "There are three of you, so you get the best job: you are a pilot. Stand at the rug in your hut and help call the squares, or walk the channel yourself. When both levers are flipped, you are done."
         }
       ],
       "hints": [
         {
-          "de": "Der Plan auf deinem Turm ist nicht deiner, sondern der deines Partners. Einer läuft, einer sagt an.",
-          "en": "The plan on your tower is not yours, it is your partner's. One walks, one calls."
+          "de": "Der Teppich in deiner Hütte zeigt nicht deine Brücke, sondern die deines Partners. Einer läuft, einer sagt an.",
+          "en": "The rug in your hut does not show your bridge, it shows your partner's. One walks, one calls."
         },
         {
-          "de": "Sagt Felder an statt links und rechts, zum Beispiel: Gelb, Reihe 11. Die Farben stehen am Ufer, die Zahlen an der Wand, und der Plan liegt so wie der Weiher.",
-          "en": "Call squares instead of left and right, for example: yellow, row 11. Colours are on the bank, numbers on the wall, and the plan lies the same way as the pond."
+          "de": "Sagt Felder an statt links und rechts, zum Beispiel: Gelb, Reihe 3. Die Farben stehen als Wimpel am anderen Ende und als Teppich am Steg, die Reihen zählt ihr an den Laternen. Der Teppich liegt genauso wie die Rinne: oben ist das Ziel.",
+          "en": "Call squares instead of left and right, for example: yellow, row 3. The colours are the pennants at the far end and the carpets on the jetty, the rows are counted by the lanterns. The rug lies the same way as the channel: the goal is at the top."
         }
       ],
       "solution": {
-        "de": "Weg A: {routeA}. Weg B: {routeB}. Immer geradeaus zwischen zwei Ecken.",
-        "en": "Path A: {routeA}. Path B: {routeB}. Always straight between two corners."
+        "de": "Brücke auf der Seite des ersten Spielers: {routeA}. Brücke auf der anderen Seite: {routeB}. Immer geradeaus zwischen zwei Ecken, Reihen vom Steg aus gezählt.",
+        "en": "Bridge on the first player's side: {routeA}. Bridge on the other side: {routeB}. Always straight between two corners, rows counted from the jetty."
       },
       "variants": [
         {
           "vars": {
             "la": "l1",
-            "lb": "l3"
+            "lb": "l3",
+            "routeA": "Lila 1, Lila 4, Rot 4, Rot 6, Grün 6, Grün 8",
+            "routeB": "Grün 1, Grün 2, Rot 2, Rot 4, Grün 4, Grün 6, Schwarz 6, Schwarz 8"
           },
           "texts": {
             "routeA": {
-              "de": "Gelb 12, Gelb 11, Rot 11, Rot 9, Grün 9, Grün 7, Blau 7, Blau 5, Orange 5, Orange 3, Grün 3, Grün 1",
-              "en": "yellow 12, yellow 11, red 11, red 9, green 9, green 7, blue 7, blue 5, orange 5, orange 3, green 3, green 1"
+              "de": "Lila 1, Lila 4, Rot 4, Rot 6, Grün 6, Grün 8",
+              "en": "purple 1, purple 4, red 4, red 6, green 6, green 8"
             },
             "routeB": {
-              "de": "Hellblau 12, Hellblau 9, Gelb 9, Gelb 7, Lila 7, Lila 5, Grün 5, Grün 3, Rot 3, Rot 1",
-              "en": "light blue 12, light blue 9, yellow 9, yellow 7, purple 7, purple 5, green 5, green 3, red 3, red 1"
+              "de": "Grün 1, Grün 2, Rot 2, Rot 4, Grün 4, Grün 6, Schwarz 6, Schwarz 8",
+              "en": "green 1, green 2, red 2, red 4, green 4, green 6, black 6, black 8"
             }
           },
-          "setup": "function kwevent:setup/02 {\"la\":\"l1\",\"lb\":\"l3\"}"
+          "setup": [
+            "place template kwevent:st/02/path_l1 ~4 ~-1 ~5",
+            "place template kwevent:st/02/path_l3 ~23 ~-1 ~5",
+            "place template kwevent:st/02/plan_l3 ~4 ~1 ~17",
+            "place template kwevent:st/02/plan_l1 ~23 ~1 ~17"
+          ]
         },
         {
           "vars": {
             "la": "l2",
-            "lb": "l4"
+            "lb": "l4",
+            "routeA": "Schwarz 1, Schwarz 3, Gelb 3, Gelb 5, Lila 5, Lila 7, Gelb 7, Gelb 8",
+            "routeB": "Gelb 1, Gelb 3, Schwarz 3, Schwarz 5, Grün 5, Grün 7, Rot 7, Rot 8"
           },
           "texts": {
             "routeA": {
-              "de": "Blau 12, Blau 11, Gelb 11, Gelb 9, Hellblau 9, Hellblau 7, Orange 7, Orange 5, Grün 5, Grün 3, Blau 3, Blau 1",
-              "en": "blue 12, blue 11, yellow 11, yellow 9, light blue 9, light blue 7, orange 7, orange 5, green 5, green 3, blue 3, blue 1"
+              "de": "Schwarz 1, Schwarz 3, Gelb 3, Gelb 5, Lila 5, Lila 7, Gelb 7, Gelb 8",
+              "en": "black 1, black 3, yellow 3, yellow 5, purple 5, purple 7, yellow 7, yellow 8"
             },
             "routeB": {
-              "de": "Lila 12, Lila 11, Hellblau 11, Hellblau 9, Rot 9, Rot 5, Grün 5, Grün 7, Blau 7, Blau 3, Gelb 3, Gelb 1",
-              "en": "purple 12, purple 11, light blue 11, light blue 9, red 9, red 5, green 5, green 7, blue 7, blue 3, yellow 3, yellow 1"
+              "de": "Gelb 1, Gelb 3, Schwarz 3, Schwarz 5, Grün 5, Grün 7, Rot 7, Rot 8",
+              "en": "yellow 1, yellow 3, black 3, black 5, green 5, green 7, red 7, red 8"
             }
           },
-          "setup": "function kwevent:setup/02 {\"la\":\"l2\",\"lb\":\"l4\"}"
+          "setup": [
+            "place template kwevent:st/02/path_l2 ~4 ~-1 ~5",
+            "place template kwevent:st/02/path_l4 ~23 ~-1 ~5",
+            "place template kwevent:st/02/plan_l4 ~4 ~1 ~17",
+            "place template kwevent:st/02/plan_l2 ~23 ~1 ~17"
+          ]
         },
         {
           "vars": {
             "la": "l3",
-            "lb": "l2"
+            "lb": "l2",
+            "routeA": "Grün 1, Grün 2, Rot 2, Rot 4, Grün 4, Grün 6, Schwarz 6, Schwarz 8",
+            "routeB": "Schwarz 1, Schwarz 3, Gelb 3, Gelb 5, Lila 5, Lila 7, Gelb 7, Gelb 8"
           },
           "texts": {
             "routeA": {
-              "de": "Hellblau 12, Hellblau 9, Gelb 9, Gelb 7, Lila 7, Lila 5, Grün 5, Grün 3, Rot 3, Rot 1",
-              "en": "light blue 12, light blue 9, yellow 9, yellow 7, purple 7, purple 5, green 5, green 3, red 3, red 1"
+              "de": "Grün 1, Grün 2, Rot 2, Rot 4, Grün 4, Grün 6, Schwarz 6, Schwarz 8",
+              "en": "green 1, green 2, red 2, red 4, green 4, green 6, black 6, black 8"
             },
             "routeB": {
-              "de": "Blau 12, Blau 11, Gelb 11, Gelb 9, Hellblau 9, Hellblau 7, Orange 7, Orange 5, Grün 5, Grün 3, Blau 3, Blau 1",
-              "en": "blue 12, blue 11, yellow 11, yellow 9, light blue 9, light blue 7, orange 7, orange 5, green 5, green 3, blue 3, blue 1"
+              "de": "Schwarz 1, Schwarz 3, Gelb 3, Gelb 5, Lila 5, Lila 7, Gelb 7, Gelb 8",
+              "en": "black 1, black 3, yellow 3, yellow 5, purple 5, purple 7, yellow 7, yellow 8"
             }
           },
-          "setup": "function kwevent:setup/02 {\"la\":\"l3\",\"lb\":\"l2\"}"
+          "setup": [
+            "place template kwevent:st/02/path_l3 ~4 ~-1 ~5",
+            "place template kwevent:st/02/path_l2 ~23 ~-1 ~5",
+            "place template kwevent:st/02/plan_l2 ~4 ~1 ~17",
+            "place template kwevent:st/02/plan_l3 ~23 ~1 ~17"
+          ]
         },
         {
           "vars": {
             "la": "l4",
-            "lb": "l1"
+            "lb": "l1",
+            "routeA": "Gelb 1, Gelb 3, Schwarz 3, Schwarz 5, Grün 5, Grün 7, Rot 7, Rot 8",
+            "routeB": "Lila 1, Lila 4, Rot 4, Rot 6, Grün 6, Grün 8"
           },
           "texts": {
             "routeA": {
-              "de": "Lila 12, Lila 11, Hellblau 11, Hellblau 9, Rot 9, Rot 5, Grün 5, Grün 7, Blau 7, Blau 3, Gelb 3, Gelb 1",
-              "en": "purple 12, purple 11, light blue 11, light blue 9, red 9, red 5, green 5, green 7, blue 7, blue 3, yellow 3, yellow 1"
+              "de": "Gelb 1, Gelb 3, Schwarz 3, Schwarz 5, Grün 5, Grün 7, Rot 7, Rot 8",
+              "en": "yellow 1, yellow 3, black 3, black 5, green 5, green 7, red 7, red 8"
             },
             "routeB": {
-              "de": "Gelb 12, Gelb 11, Rot 11, Rot 9, Grün 9, Grün 7, Blau 7, Blau 5, Orange 5, Orange 3, Grün 3, Grün 1",
-              "en": "yellow 12, yellow 11, red 11, red 9, green 9, green 7, blue 7, blue 5, orange 5, orange 3, green 3, green 1"
+              "de": "Lila 1, Lila 4, Rot 4, Rot 6, Grün 6, Grün 8",
+              "en": "purple 1, purple 4, red 4, red 6, green 6, green 8"
             }
           },
-          "setup": "function kwevent:setup/02 {\"la\":\"l4\",\"lb\":\"l1\"}"
+          "setup": [
+            "place template kwevent:st/02/path_l4 ~4 ~-1 ~5",
+            "place template kwevent:st/02/path_l1 ~23 ~-1 ~5",
+            "place template kwevent:st/02/plan_l1 ~4 ~1 ~17",
+            "place template kwevent:st/02/plan_l4 ~23 ~1 ~17"
+          ]
         },
         {
           "vars": {
             "la": "l2",
-            "lb": "l1"
+            "lb": "l1",
+            "routeA": "Schwarz 1, Schwarz 3, Gelb 3, Gelb 5, Lila 5, Lila 7, Gelb 7, Gelb 8",
+            "routeB": "Lila 1, Lila 4, Rot 4, Rot 6, Grün 6, Grün 8"
           },
           "texts": {
             "routeA": {
-              "de": "Blau 12, Blau 11, Gelb 11, Gelb 9, Hellblau 9, Hellblau 7, Orange 7, Orange 5, Grün 5, Grün 3, Blau 3, Blau 1",
-              "en": "blue 12, blue 11, yellow 11, yellow 9, light blue 9, light blue 7, orange 7, orange 5, green 5, green 3, blue 3, blue 1"
+              "de": "Schwarz 1, Schwarz 3, Gelb 3, Gelb 5, Lila 5, Lila 7, Gelb 7, Gelb 8",
+              "en": "black 1, black 3, yellow 3, yellow 5, purple 5, purple 7, yellow 7, yellow 8"
             },
             "routeB": {
-              "de": "Gelb 12, Gelb 11, Rot 11, Rot 9, Grün 9, Grün 7, Blau 7, Blau 5, Orange 5, Orange 3, Grün 3, Grün 1",
-              "en": "yellow 12, yellow 11, red 11, red 9, green 9, green 7, blue 7, blue 5, orange 5, orange 3, green 3, green 1"
+              "de": "Lila 1, Lila 4, Rot 4, Rot 6, Grün 6, Grün 8",
+              "en": "purple 1, purple 4, red 4, red 6, green 6, green 8"
             }
           },
-          "setup": "function kwevent:setup/02 {\"la\":\"l2\",\"lb\":\"l1\"}"
+          "setup": [
+            "place template kwevent:st/02/path_l2 ~4 ~-1 ~5",
+            "place template kwevent:st/02/path_l1 ~23 ~-1 ~5",
+            "place template kwevent:st/02/plan_l1 ~4 ~1 ~17",
+            "place template kwevent:st/02/plan_l2 ~23 ~1 ~17"
+          ]
         },
         {
           "vars": {
             "la": "l3",
-            "lb": "l4"
+            "lb": "l4",
+            "routeA": "Grün 1, Grün 2, Rot 2, Rot 4, Grün 4, Grün 6, Schwarz 6, Schwarz 8",
+            "routeB": "Gelb 1, Gelb 3, Schwarz 3, Schwarz 5, Grün 5, Grün 7, Rot 7, Rot 8"
           },
           "texts": {
             "routeA": {
-              "de": "Hellblau 12, Hellblau 9, Gelb 9, Gelb 7, Lila 7, Lila 5, Grün 5, Grün 3, Rot 3, Rot 1",
-              "en": "light blue 12, light blue 9, yellow 9, yellow 7, purple 7, purple 5, green 5, green 3, red 3, red 1"
+              "de": "Grün 1, Grün 2, Rot 2, Rot 4, Grün 4, Grün 6, Schwarz 6, Schwarz 8",
+              "en": "green 1, green 2, red 2, red 4, green 4, green 6, black 6, black 8"
             },
             "routeB": {
-              "de": "Lila 12, Lila 11, Hellblau 11, Hellblau 9, Rot 9, Rot 5, Grün 5, Grün 7, Blau 7, Blau 3, Gelb 3, Gelb 1",
-              "en": "purple 12, purple 11, light blue 11, light blue 9, red 9, red 5, green 5, green 7, blue 7, blue 3, yellow 3, yellow 1"
+              "de": "Gelb 1, Gelb 3, Schwarz 3, Schwarz 5, Grün 5, Grün 7, Rot 7, Rot 8",
+              "en": "yellow 1, yellow 3, black 3, black 5, green 5, green 7, red 7, red 8"
             }
           },
-          "setup": "function kwevent:setup/02 {\"la\":\"l3\",\"lb\":\"l4\"}"
+          "setup": [
+            "place template kwevent:st/02/path_l3 ~4 ~-1 ~5",
+            "place template kwevent:st/02/path_l4 ~23 ~-1 ~5",
+            "place template kwevent:st/02/plan_l4 ~4 ~1 ~17",
+            "place template kwevent:st/02/plan_l3 ~23 ~1 ~17"
+          ]
         }
       ],
-      "reset": "function kwevent:reset/02",
+      "setup": [
+        "fill ~4 ~-1 ~5 ~8 ~-1 ~12 minecraft:air replace minecraft:barrier",
+        "fill ~4 ~1 ~17 ~8 ~1 ~24 minecraft:blue_carpet replace minecraft:white_carpet",
+        "setblock ~6 ~1 ~3 minecraft:lever[face=wall,facing=south,powered=false]",
+        "fill ~23 ~-1 ~5 ~27 ~-1 ~12 minecraft:air replace minecraft:barrier",
+        "fill ~23 ~1 ~17 ~27 ~1 ~24 minecraft:blue_carpet replace minecraft:white_carpet",
+        "setblock ~25 ~1 ~3 minecraft:lever[face=wall,facing=south,powered=false]"
+      ],
+      "reset": [
+        "fill ~4 ~-1 ~5 ~8 ~-1 ~12 minecraft:air replace minecraft:barrier",
+        "fill ~4 ~1 ~17 ~8 ~1 ~24 minecraft:blue_carpet replace minecraft:white_carpet",
+        "setblock ~6 ~1 ~3 minecraft:lever[face=wall,facing=south,powered=false]",
+        "fill ~23 ~-1 ~5 ~27 ~-1 ~12 minecraft:air replace minecraft:barrier",
+        "fill ~23 ~1 ~17 ~27 ~1 ~24 minecraft:blue_carpet replace minecraft:white_carpet",
+        "setblock ~25 ~1 ~3 minecraft:lever[face=wall,facing=south,powered=false]"
+      ],
       "on_solve": [
-        "function kwevent:solve/02"
+        "playsound minecraft:block.bell.use block @a[distance=..60] ~16 ~4 ~12 2 1.0",
+        "particle minecraft:snowflake ~16 ~3 ~8 8 2 4 0.02 120 normal"
       ]
     }
   ]

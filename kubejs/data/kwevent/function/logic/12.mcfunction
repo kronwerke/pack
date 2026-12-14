@@ -1,17 +1,25 @@
-# logic 12: the bell flashes the windows W3 W1 W5 W2 W6 W4, 12 ticks apart, each open 8 ticks
-execute if score @s kw.t matches 0 if block ~24 ~2 ~16 minecraft:stone_button[powered=true] run scoreboard players set @s kw.t 1
+# logic 12: the doorbell at the back door flashes the six advent windows W3 W1 W5 W2 W6 W4, 16 ticks apart, each open 10 ticks
+# runs at the marker kwevent.p12 on the origin (kwevent:tick calls it); positions are relative to the origin
+execute if score @s kw.t matches 0 if block ~17 ~2 ~6 minecraft:polished_blackstone_button[powered=true] run scoreboard players set @s kw.t 1
 execute if score @s kw.t matches 1.. run scoreboard players add @s kw.t 1
-execute if score @s kw.t matches 2 run playsound minecraft:block.bell.use block @a[distance=..40] ~24 ~2 ~16 1 1.6
-execute if score @s kw.t matches 6 run clone ~2 ~3 ~13 ~2 ~3 ~13 ~2 ~3 ~14
-execute if score @s kw.t matches 14 run setblock ~2 ~3 ~14 minecraft:air
-execute if score @s kw.t matches 18 run clone ~2 ~3 ~7 ~2 ~3 ~7 ~2 ~3 ~8
-execute if score @s kw.t matches 26 run setblock ~2 ~3 ~8 minecraft:air
-execute if score @s kw.t matches 30 run clone ~2 ~3 ~19 ~2 ~3 ~19 ~2 ~3 ~20
-execute if score @s kw.t matches 38 run setblock ~2 ~3 ~20 minecraft:air
-execute if score @s kw.t matches 42 run clone ~2 ~3 ~10 ~2 ~3 ~10 ~2 ~3 ~11
-execute if score @s kw.t matches 50 run setblock ~2 ~3 ~11 minecraft:air
-execute if score @s kw.t matches 54 run clone ~2 ~3 ~22 ~2 ~3 ~22 ~2 ~3 ~23
-execute if score @s kw.t matches 62 run setblock ~2 ~3 ~23 minecraft:air
-execute if score @s kw.t matches 66 run clone ~2 ~3 ~16 ~2 ~3 ~16 ~2 ~3 ~17
-execute if score @s kw.t matches 74 run setblock ~2 ~3 ~17 minecraft:air
-execute if score @s kw.t matches 90.. run scoreboard players set @s kw.t 0
+execute if score @s kw.t matches 2 run playsound minecraft:block.bell.use block @a[distance=..60] ~14 ~3 ~7 1 1.4
+execute if score @s kw.t matches 2 run playsound minecraft:block.bell.use block @a[distance=..60] ~14 ~6 ~20 0.7 1.4
+execute if score @s kw.t matches 12 run clone ~18 ~5 ~15 ~18 ~5 ~15 ~18 ~5 ~16
+execute if score @s kw.t matches 12 run playsound minecraft:block.note_block.chime block @a[distance=..60] ~18 ~5 ~18 0.6 1.0
+execute if score @s kw.t matches 22 run setblock ~18 ~5 ~16 minecraft:dark_oak_planks
+execute if score @s kw.t matches 28 run clone ~10 ~5 ~15 ~10 ~5 ~15 ~10 ~5 ~16
+execute if score @s kw.t matches 28 run playsound minecraft:block.note_block.chime block @a[distance=..60] ~10 ~5 ~18 0.6 1.1
+execute if score @s kw.t matches 38 run setblock ~10 ~5 ~16 minecraft:dark_oak_planks
+execute if score @s kw.t matches 44 run clone ~14 ~9 ~15 ~14 ~9 ~15 ~14 ~9 ~16
+execute if score @s kw.t matches 44 run playsound minecraft:block.note_block.chime block @a[distance=..60] ~14 ~9 ~18 0.6 1.2
+execute if score @s kw.t matches 54 run setblock ~14 ~9 ~16 minecraft:dark_oak_planks
+execute if score @s kw.t matches 60 run clone ~14 ~5 ~15 ~14 ~5 ~15 ~14 ~5 ~16
+execute if score @s kw.t matches 60 run playsound minecraft:block.note_block.chime block @a[distance=..60] ~14 ~5 ~18 0.6 1.3
+execute if score @s kw.t matches 70 run setblock ~14 ~5 ~16 minecraft:dark_oak_planks
+execute if score @s kw.t matches 76 run clone ~17 ~9 ~15 ~17 ~9 ~15 ~17 ~9 ~16
+execute if score @s kw.t matches 76 run playsound minecraft:block.note_block.chime block @a[distance=..60] ~17 ~9 ~18 0.6 1.4
+execute if score @s kw.t matches 86 run setblock ~17 ~9 ~16 minecraft:dark_oak_planks
+execute if score @s kw.t matches 92 run clone ~11 ~9 ~15 ~11 ~9 ~15 ~11 ~9 ~16
+execute if score @s kw.t matches 92 run playsound minecraft:block.note_block.chime block @a[distance=..60] ~11 ~9 ~18 0.6 1.5
+execute if score @s kw.t matches 102 run setblock ~11 ~9 ~16 minecraft:dark_oak_planks
+execute if score @s kw.t matches 130.. run scoreboard players set @s kw.t 0

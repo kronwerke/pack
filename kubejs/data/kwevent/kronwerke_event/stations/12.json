@@ -1,6 +1,5 @@
 {
   "enabled": true,
-  "draft": "12_adventsfenster",
   "name": {
     "de": "Die blinkenden Adventsfenster",
     "en": "The flashing advent windows"
@@ -10,65 +9,63 @@
   "minutes": 5,
   "build": "kwevent:build/12",
   "origin": {
-    "dim": "minecraft:overworld",
-    "x": 52.0,
-    "y": 69.0,
-    "z": -368.0
+    "dim": "kronwerke:testworld",
+    "x": 5000.0,
+    "y": 64.0,
+    "z": 4000.0
   },
   "pos": {
-    "dim": "minecraft:overworld",
-    "x": 68.0,
-    "y": 70.0,
-    "z": -352.0
+    "dim": "kronwerke:testworld",
+    "x": 5016.5,
+    "y": 65.0,
+    "z": 4019.0
   },
-  "box": 16.0,
+  "box": 20.0,
   "car": {
-    "dim": "minecraft:overworld",
-    "x": 68.0,
-    "y": 69.0,
-    "z": -333.0,
+    "dim": "kronwerke:testworld",
+    "x": 5016.0,
+    "y": 64.0,
+    "z": 4035.0,
     "facing": "east"
   },
   "spawns": {
     "A": [
-      12.5,
-      1.0,
-      29.5,
+      11.5,
+      0.0,
+      30.5,
       180.0
     ],
     "B": [
-      20.5,
-      1.0,
-      29.5,
+      19.5,
+      0.0,
+      30.5,
       180.0
     ],
     "C": [
-      11.5,
-      1.0,
-      29.5,
+      9.5,
+      0.0,
+      30.5,
       180.0
     ]
   },
-  "take_back": [],
   "riddles": [
     {
       "type": "answer",
       "answers": [
         "{word}"
       ],
-      "hold": 0,
       "pieces": [
         {
-          "de": "Vor dir steht ein Adventshaus mit sechs Fenstern. Wenn dein Partner drüben klingelt, springen die Fenster ganz kurz auf, eins nach dem anderen, und jedes zeigt eine Farbe. Merk dir die Farben in der Reihenfolge, in der sie aufblitzen, und sag sie deinem Partner. Er kann so oft klingeln, wie ihr wollt.",
-          "en": "In front of you is an advent house with six windows. When your partner rings the bell over there, the windows pop open for a moment, one after another, each showing a colour. Remember the colours in the order they flash and tell your partner. They can ring as often as you like."
+          "de": "Du stehst auf dem Marktplatz vor dem Adventshaus. Im Giebel hat es sechs kleine Fenster mit geschlossenen Holzläden. Wenn dein Partner hinten an der Tür klingelt, hörst du die Glocke, und die Fenster gehen ganz kurz auf, eins nach dem anderen, und jedes zeigt eine Farbe. Merk dir die Farben in der Reihenfolge, in der sie aufblitzen, und sag sie deinem Partner. Er kann so oft klingeln, wie ihr wollt.",
+          "en": "You stand on the market square in front of the advent house. Its gable has six small windows with closed wooden shutters. When your partner rings at the back door, you hear the bell and the windows open for a moment, one after another, each showing a colour. Remember the colours in the order they flash and tell your partner. They can ring as often as you like."
         },
         {
-          "de": "Du stehst an der Haustür vom Adventshaus. Drück die Klingel, dann blitzen drüben die Fenster auf. Nur dein Partner sieht sie. Auf deinem Zettel steht, welcher Buchstabe zu welcher Farbe gehört: {legend}. Die Farben in der richtigen Reihenfolge ergeben ein Wort. Tippt es ein.",
-          "en": "You stand at the door of the advent house. Press the bell and the windows over there flash. Only your partner can see them. Your note says which letter belongs to which colour: {legend}. The colours in the right order spell a word (it may be a German word). Type it in."
+          "de": "Du stehst im Garten hinter dem Adventshaus an der Hintertür. Die Klingel ist der kleine schwarze Knopf an der Wand links neben der Tür. Drück ihn, dann blitzen vorne am Haus die Fenster auf, nur dein Partner auf dem Marktplatz sieht sie. Auf deinem Zettel steht, welcher Buchstabe zu welcher Farbe gehört: {legend}. Die Farben in der richtigen Reihenfolge ergeben ein Wort. Tippt es ein.",
+          "en": "You stand in the garden behind the advent house at the back door. The bell is the small black button on the wall left of the door. Press it and the windows at the front of the house flash; only your partner on the market square sees them. Your note says which letter belongs to which colour: {legend}. The colours in the right order spell a word (it may be a German word). Type it in."
         },
         {
-          "de": "Du schaust mit auf das Haus. Teilt euch die Arbeit: du merkst dir die ersten drei Farben, dein Nachbar die letzten drei.",
-          "en": "You watch the house too. Split the work: you remember the first three colours, your neighbour the last three."
+          "de": "Du schaust mit auf das Adventshaus. Teilt euch die Arbeit: Du merkst dir die ersten drei Farben, dein Nachbar die letzten drei.",
+          "en": "You watch the advent house too. Split the work: you remember the first three colours, your neighbour the last three."
         }
       ],
       "hints": [
@@ -77,7 +74,7 @@
           "en": "What counts is the order in which the windows flash, not where they are. Ring several times and call the colours out loud."
         },
         {
-          "de": "Das Wort hat {n} Buchstaben, die erste Farbe ist {first}. Eine Farbe darf zweimal kommen.",
+          "de": "Das Wort hat {n} Buchstaben, die erste Farbe ist {first}. Eine Farbe kann zweimal kommen.",
           "en": "The word has {n} letters, the first colour is {first}. A colour may come twice."
         }
       ],
@@ -85,15 +82,25 @@
         "de": "Das Wort ist {word}.",
         "en": "The word is {word}."
       },
+      "setup": [
+        "setblock ~10 ~5 ~16 minecraft:dark_oak_planks",
+        "setblock ~14 ~5 ~16 minecraft:dark_oak_planks",
+        "setblock ~18 ~5 ~16 minecraft:dark_oak_planks",
+        "setblock ~11 ~9 ~16 minecraft:dark_oak_planks",
+        "setblock ~14 ~9 ~16 minecraft:dark_oak_planks",
+        "setblock ~17 ~9 ~16 minecraft:dark_oak_planks",
+        "setblock ~10 ~5 ~15 minecraft:spruce_planks",
+        "setblock ~14 ~5 ~15 minecraft:spruce_planks",
+        "setblock ~18 ~5 ~15 minecraft:spruce_planks",
+        "setblock ~11 ~9 ~15 minecraft:spruce_planks",
+        "setblock ~14 ~9 ~15 minecraft:spruce_planks",
+        "setblock ~17 ~9 ~15 minecraft:spruce_planks",
+        "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p12,distance=..2] kw.t 0",
+        "setblock ~17 ~2 ~6 minecraft:polished_blackstone_button[face=wall,facing=north,powered=false]"
+      ],
       "variants": [
         {
           "vars": {
-            "c1": "minecraft:blue_concrete",
-            "c2": "minecraft:yellow_concrete",
-            "c3": "minecraft:red_concrete",
-            "c4": "minecraft:magenta_concrete",
-            "c5": "minecraft:white_concrete",
-            "c6": "minecraft:orange_concrete",
             "word": "WINTER"
           },
           "texts": {
@@ -105,18 +112,22 @@
               "de": "Rot",
               "en": "red"
             },
-            "n": 6
+            "n": {
+              "de": "6",
+              "en": "6"
+            }
           },
-          "setup": "function kwevent:setup/12 {\"c1\":\"minecraft:blue_concrete\",\"c2\":\"minecraft:yellow_concrete\",\"c3\":\"minecraft:red_concrete\",\"c4\":\"minecraft:magenta_concrete\",\"c5\":\"minecraft:white_concrete\",\"c6\":\"minecraft:orange_concrete\",\"word\":\"WINTER\"}"
+          "setup": [
+            "setblock ~10 ~5 ~15 minecraft:blue_concrete",
+            "setblock ~14 ~5 ~15 minecraft:yellow_concrete",
+            "setblock ~18 ~5 ~15 minecraft:red_concrete",
+            "setblock ~11 ~9 ~15 minecraft:pink_concrete",
+            "setblock ~14 ~9 ~15 minecraft:white_concrete",
+            "setblock ~17 ~9 ~15 minecraft:orange_concrete"
+          ]
         },
         {
           "vars": {
-            "c1": "minecraft:lime_concrete",
-            "c2": "minecraft:blue_concrete",
-            "c3": "minecraft:red_concrete",
-            "c4": "minecraft:light_blue_concrete",
-            "c5": "minecraft:magenta_concrete",
-            "c6": "minecraft:orange_concrete",
             "word": "ADVENT"
           },
           "texts": {
@@ -128,18 +139,22 @@
               "de": "Rot",
               "en": "red"
             },
-            "n": 6
+            "n": {
+              "de": "6",
+              "en": "6"
+            }
           },
-          "setup": "function kwevent:setup/12 {\"c1\":\"minecraft:lime_concrete\",\"c2\":\"minecraft:blue_concrete\",\"c3\":\"minecraft:red_concrete\",\"c4\":\"minecraft:light_blue_concrete\",\"c5\":\"minecraft:magenta_concrete\",\"c6\":\"minecraft:orange_concrete\",\"word\":\"ADVENT\"}"
+          "setup": [
+            "setblock ~10 ~5 ~15 minecraft:lime_concrete",
+            "setblock ~14 ~5 ~15 minecraft:blue_concrete",
+            "setblock ~18 ~5 ~15 minecraft:red_concrete",
+            "setblock ~11 ~9 ~15 minecraft:light_blue_concrete",
+            "setblock ~14 ~9 ~15 minecraft:pink_concrete",
+            "setblock ~17 ~9 ~15 minecraft:orange_concrete"
+          ]
         },
         {
           "vars": {
-            "c1": "minecraft:red_concrete",
-            "c2": "minecraft:white_concrete",
-            "c3": "minecraft:magenta_concrete",
-            "c4": "minecraft:light_blue_concrete",
-            "c5": "minecraft:yellow_concrete",
-            "c6": "minecraft:light_blue_concrete",
             "word": "SCHNEE"
           },
           "texts": {
@@ -151,18 +166,22 @@
               "de": "Pink",
               "en": "pink"
             },
-            "n": 6
+            "n": {
+              "de": "6",
+              "en": "6"
+            }
           },
-          "setup": "function kwevent:setup/12 {\"c1\":\"minecraft:red_concrete\",\"c2\":\"minecraft:white_concrete\",\"c3\":\"minecraft:magenta_concrete\",\"c4\":\"minecraft:light_blue_concrete\",\"c5\":\"minecraft:yellow_concrete\",\"c6\":\"minecraft:light_blue_concrete\",\"word\":\"SCHNEE\"}"
+          "setup": [
+            "setblock ~10 ~5 ~15 minecraft:red_concrete",
+            "setblock ~14 ~5 ~15 minecraft:white_concrete",
+            "setblock ~18 ~5 ~15 minecraft:pink_concrete",
+            "setblock ~11 ~9 ~15 minecraft:light_blue_concrete",
+            "setblock ~14 ~9 ~15 minecraft:yellow_concrete",
+            "setblock ~17 ~9 ~15 minecraft:light_blue_concrete"
+          ]
         },
         {
           "vars": {
-            "c1": "minecraft:yellow_concrete",
-            "c2": "minecraft:magenta_concrete",
-            "c3": "minecraft:red_concrete",
-            "c4": "minecraft:lime_concrete",
-            "c5": "minecraft:orange_concrete",
-            "c6": "minecraft:yellow_concrete",
             "word": "KERZEN"
           },
           "texts": {
@@ -174,18 +193,22 @@
               "de": "Rot",
               "en": "red"
             },
-            "n": 6
+            "n": {
+              "de": "6",
+              "en": "6"
+            }
           },
-          "setup": "function kwevent:setup/12 {\"c1\":\"minecraft:yellow_concrete\",\"c2\":\"minecraft:magenta_concrete\",\"c3\":\"minecraft:red_concrete\",\"c4\":\"minecraft:lime_concrete\",\"c5\":\"minecraft:orange_concrete\",\"c6\":\"minecraft:yellow_concrete\",\"word\":\"KERZEN\"}"
+          "setup": [
+            "setblock ~10 ~5 ~15 minecraft:yellow_concrete",
+            "setblock ~14 ~5 ~15 minecraft:pink_concrete",
+            "setblock ~18 ~5 ~15 minecraft:red_concrete",
+            "setblock ~11 ~9 ~15 minecraft:lime_concrete",
+            "setblock ~14 ~9 ~15 minecraft:orange_concrete",
+            "setblock ~17 ~9 ~15 minecraft:yellow_concrete"
+          ]
         },
         {
           "vars": {
-            "c1": "minecraft:orange_concrete",
-            "c2": "minecraft:magenta_concrete",
-            "c3": "minecraft:red_concrete",
-            "c4": "minecraft:lime_concrete",
-            "c5": "minecraft:white_concrete",
-            "c6": "minecraft:yellow_concrete",
             "word": "PUNSCH"
           },
           "texts": {
@@ -197,37 +220,68 @@
               "de": "Rot",
               "en": "red"
             },
-            "n": 6
+            "n": {
+              "de": "6",
+              "en": "6"
+            }
           },
-          "setup": "function kwevent:setup/12 {\"c1\":\"minecraft:orange_concrete\",\"c2\":\"minecraft:magenta_concrete\",\"c3\":\"minecraft:red_concrete\",\"c4\":\"minecraft:lime_concrete\",\"c5\":\"minecraft:white_concrete\",\"c6\":\"minecraft:yellow_concrete\",\"word\":\"PUNSCH\"}"
+          "setup": [
+            "setblock ~10 ~5 ~15 minecraft:orange_concrete",
+            "setblock ~14 ~5 ~15 minecraft:pink_concrete",
+            "setblock ~18 ~5 ~15 minecraft:red_concrete",
+            "setblock ~11 ~9 ~15 minecraft:lime_concrete",
+            "setblock ~14 ~9 ~15 minecraft:white_concrete",
+            "setblock ~17 ~9 ~15 minecraft:yellow_concrete"
+          ]
         },
         {
           "vars": {
-            "c1": "minecraft:lime_concrete",
-            "c2": "minecraft:red_concrete",
-            "c3": "minecraft:orange_concrete",
-            "c4": "minecraft:air",
-            "c5": "minecraft:yellow_concrete",
-            "c6": "minecraft:white_concrete",
-            "word": "FROST"
+            "word": "STERNE"
           },
           "texts": {
             "legend": {
-              "de": "Rot S, Orange F, Gelb O, Hellgrün R, Hellblau A, Blau E, Pink L, Weiß T",
-              "en": "red S, orange F, yellow O, light green R, light blue A, blue E, pink L, white T"
+              "de": "Rot K, Orange E, Gelb N, Hellgrün R, Hellblau L, Blau S, Pink A, Weiß T",
+              "en": "red K, orange E, yellow N, light green R, light blue L, blue S, pink A, white T"
             },
             "first": {
-              "de": "Orange",
-              "en": "orange"
+              "de": "Blau",
+              "en": "blue"
             },
-            "n": 5
+            "n": {
+              "de": "6",
+              "en": "6"
+            }
           },
-          "setup": "function kwevent:setup/12 {\"c1\":\"minecraft:lime_concrete\",\"c2\":\"minecraft:red_concrete\",\"c3\":\"minecraft:orange_concrete\",\"c4\":\"minecraft:air\",\"c5\":\"minecraft:yellow_concrete\",\"c6\":\"minecraft:white_concrete\",\"word\":\"FROST\"}"
+          "setup": [
+            "setblock ~10 ~5 ~15 minecraft:white_concrete",
+            "setblock ~14 ~5 ~15 minecraft:lime_concrete",
+            "setblock ~18 ~5 ~15 minecraft:blue_concrete",
+            "setblock ~11 ~9 ~15 minecraft:orange_concrete",
+            "setblock ~14 ~9 ~15 minecraft:orange_concrete",
+            "setblock ~17 ~9 ~15 minecraft:yellow_concrete"
+          ]
         }
       ],
-      "reset": "function kwevent:reset/12",
+      "reset": [
+        "setblock ~10 ~5 ~16 minecraft:dark_oak_planks",
+        "setblock ~14 ~5 ~16 minecraft:dark_oak_planks",
+        "setblock ~18 ~5 ~16 minecraft:dark_oak_planks",
+        "setblock ~11 ~9 ~16 minecraft:dark_oak_planks",
+        "setblock ~14 ~9 ~16 minecraft:dark_oak_planks",
+        "setblock ~17 ~9 ~16 minecraft:dark_oak_planks",
+        "setblock ~10 ~5 ~15 minecraft:spruce_planks",
+        "setblock ~14 ~5 ~15 minecraft:spruce_planks",
+        "setblock ~18 ~5 ~15 minecraft:spruce_planks",
+        "setblock ~11 ~9 ~15 minecraft:spruce_planks",
+        "setblock ~14 ~9 ~15 minecraft:spruce_planks",
+        "setblock ~17 ~9 ~15 minecraft:spruce_planks",
+        "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p12,distance=..2] kw.t 0",
+        "setblock ~17 ~2 ~6 minecraft:polished_blackstone_button[face=wall,facing=north,powered=false]"
+      ],
       "on_solve": [
-        "function kwevent:solve/12"
+        "particle minecraft:end_rod ~14 ~8 ~17 3 3 0.2 0.02 40 force",
+        "playsound minecraft:block.bell.use block @a[distance=..60] ~14 ~6 ~16 1 1.0",
+        "playsound minecraft:block.bell.resonate block @a[distance=..60] ~14 ~6 ~16 0.6 1.2"
       ]
     }
   ]

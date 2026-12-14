@@ -767,3 +767,8 @@ The first version of the season. What it brings since 0.25.7:
 
 - Kronwerke Core 1.0.7: a snowstorm round the travel car while riding (fog, snow past the windows, the landscape strip fades instead of ending), quieter event sounds, steady snowfall at the stations and in the lobby.
 - Winter hunt: the land around every station slopes down or up to the level of its pad over 12 blocks and the car strip is level with the pad, ponds around the stations are frozen (`kwevent:terrain/all`, then `kw event station build all`).
+
+## 1.0.10
+
+- Winter hunt lobby: lights in the station hall and under the platform roof, a Christmas tree with presents in the hall, eight market stalls on the station square (`kwevent:lobby/decor`). The treasure chest appears on the square at the finale.
+- Stations: the wall between the two halves of a station is visible only 10 blocks high, with invisible barrier above, instead of a 40 block tower in the landscape.

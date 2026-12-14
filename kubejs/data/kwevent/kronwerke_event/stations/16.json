@@ -16,11 +16,11 @@
   },
   "pos": {
     "dim": "kronwerke:testworld",
-    "x": 5016.0,
+    "x": 5011.5,
     "y": 65.0,
-    "z": 5019.0
+    "z": 5011.0
   },
-  "box": 20.0,
+  "box": 24.0,
   "car": {
     "dim": "kronwerke:testworld",
     "x": 5016.0,
@@ -59,7 +59,7 @@
           "block": [
             "{endX}",
             1,
-            4
+            -2
           ],
           "is": "minecraft:detector_rail",
           "state": {
@@ -72,12 +72,12 @@
             [
               "{endX1}",
               1,
-              3
+              -3
             ],
             [
               "{endX2}",
               3,
-              6
+              0
             ]
           ]
         }
@@ -85,12 +85,12 @@
       "hold": 20,
       "pieces": [
         {
-          "de": "Deine Fahrkarte: einmal nach {ziel}, bitte. Jede Endstation hat über dem Prellbock ein leuchtendes Bild, {ziel} hat {symbol}. Mit dem Knopf oben auf dem Wagenspender holst du einen Wagen. Setz dich hinein und drück den Knopf auf dem Pfosten daneben, dann geht es los, durch dunkle Tunnel mit drei Weichen. An jeder Weiche hängt eine Laterne unter einem bunten Block. Die Weichen stellt dein Partner im Stellwerk. Erzähl ihm nach jeder Fahrt, wo du angekommen bist und an welcher Farbe es links oder rechts ging. Zurück zum Start führt der Weg am Westrand.",
-          "en": "Your ticket: one to {ziel}, please. Every end stop has a glowing picture above its buffer, {ziel} has {symbol}. The button on top of the cart dispenser gives you a cart. Sit in it and press the button on the post next to it, and off you go through dark tunnels with three switches. At each switch a lantern hangs under a coloured block. Your partner sets the switches in the signal box. After every ride tell them where you arrived and at which colour you went left or right. The way back to the start runs along the west edge."
+          "de": "Deine Fahrkarte: einmal nach {ziel}, bitte. Hinter dem Berg liegt der kleine Kopfbahnhof mit vier Gleisen, und über jedem Prellbock hängt eine Tafel mit einem leuchtenden Bild, {ziel} hat {symbol}. Mit dem Knopf oben auf dem Wagenspender unter dem Vordach holst du einen Wagen. Setz dich hinein und drück den Knopf auf dem Pfosten daneben, dann geht es los, durch dunkle Tunnel mit drei Weichen. An jeder Weiche hängt eine Laterne unter einem bunten Block. Die Weichen stellt dein Partner im Stellwerk. Erzähl ihm nach jeder Fahrt, wo du angekommen bist und an welcher Farbe es links oder rechts ging. Zurück zum Start führt der Weg am Westrand des Berges.",
+          "en": "Your ticket: one to {ziel}, please. Behind the mountain lies the little terminus with four tracks, and above every buffer stop hangs a board with a glowing picture, {ziel} has {symbol}. The button on top of the cart dispenser under the canopy gives you a cart. Sit in it and press the button on the post next to it, and off you go through dark tunnels with three switches. At each switch a lantern hangs under a coloured block. Your partner sets the switches in the signal box. After every ride tell them where you arrived and at which colour you went left or right. The way back to the start runs along the west side of the mountain."
         },
         {
-          "de": "Du sitzt oben im Stellwerk. Die drei Hebel an der Wand stellen drei Weichen, jeder Hebel sitzt auf einem bunten Block. Die Gleise siehst du von hier nicht. Dein Partner fährt los und erzählt dir, wo er ankommt. Stellt die Weichen gemeinsam so, dass er an seinem Ziel ankommt.",
-          "en": "You sit upstairs in the signal box. The three levers on the wall set three switches, each lever sits on a coloured block. You cannot see the tracks from here. Your partner rides off and tells you where they arrive. Together, set the switches so they arrive at their destination."
+          "de": "Du sitzt oben im Stellwerk am Berg. Die drei Hebel an der Wand stellen drei Weichen, jeder Hebel sitzt auf einem bunten Block. Die Gleise im Berg siehst du von hier nicht. Dein Partner fährt los und erzählt dir, wo er ankommt. Stellt die Weichen gemeinsam so, dass er an seinem Ziel ankommt.",
+          "en": "You sit upstairs in the signal box at the foot of the mountain. The three levers on the wall set three switches, each lever sits on a coloured block. You cannot see the tracks in the mountain from here. Your partner rides off and tells you where they arrive. Together, set the switches so they arrive at their destination."
         },
         {
           "de": "Du fährst mit! Nehmt nacheinander einen Wagen. Achte auf die Laternen und sag die Farben deinem Partner im Stellwerk.",
@@ -355,20 +355,20 @@
       ],
       "setup": [
         "fill ~19 ~7 ~21 ~23 ~7 ~21 minecraft:lever[face=wall,facing=south,powered=false] replace minecraft:lever",
-        "execute positioned ~-5 ~-2 ~-3 run kill @e[type=minecraft:minecart,dx=42,dy=14,dz=38]",
-        "execute positioned ~-5 ~-2 ~-3 run kill @e[type=minecraft:item,dx=42,dy=14,dz=38]",
+        "execute positioned ~-12 ~-2 ~-12 run kill @e[type=minecraft:minecart,dx=48,dy=14,dz=46]",
+        "execute positioned ~-12 ~-2 ~-12 run kill @e[type=minecraft:item,dx=48,dy=14,dz=46]",
         "data merge block ~7 ~1 ~27 {Items:[{Slot:0b,id:\"minecraft:minecart\",count:1},{Slot:1b,id:\"minecraft:minecart\",count:1},{Slot:2b,id:\"minecraft:minecart\",count:1},{Slot:3b,id:\"minecraft:minecart\",count:1},{Slot:4b,id:\"minecraft:minecart\",count:1},{Slot:5b,id:\"minecraft:minecart\",count:1},{Slot:6b,id:\"minecraft:minecart\",count:1},{Slot:7b,id:\"minecraft:minecart\",count:1},{Slot:8b,id:\"minecraft:minecart\",count:1}]}",
         "summon minecraft:minecart ~7.5 ~1.1 ~26.5"
       ],
       "reset": [
         "fill ~19 ~7 ~21 ~23 ~7 ~21 minecraft:lever[face=wall,facing=south,powered=false] replace minecraft:lever",
-        "execute positioned ~-5 ~-2 ~-3 run kill @e[type=minecraft:minecart,dx=42,dy=14,dz=38]",
-        "execute positioned ~-5 ~-2 ~-3 run kill @e[type=minecraft:item,dx=42,dy=14,dz=38]",
+        "execute positioned ~-12 ~-2 ~-12 run kill @e[type=minecraft:minecart,dx=48,dy=14,dz=46]",
+        "execute positioned ~-12 ~-2 ~-12 run kill @e[type=minecraft:item,dx=48,dy=14,dz=46]",
         "data merge block ~7 ~1 ~27 {Items:[{Slot:0b,id:\"minecraft:minecart\",count:1},{Slot:1b,id:\"minecraft:minecart\",count:1},{Slot:2b,id:\"minecraft:minecart\",count:1},{Slot:3b,id:\"minecraft:minecart\",count:1},{Slot:4b,id:\"minecraft:minecart\",count:1},{Slot:5b,id:\"minecraft:minecart\",count:1},{Slot:6b,id:\"minecraft:minecart\",count:1},{Slot:7b,id:\"minecraft:minecart\",count:1},{Slot:8b,id:\"minecraft:minecart\",count:1}]}"
       ],
       "on_solve": [
-        "particle minecraft:firework ~{endX} ~3 ~4 1 1 1 0.05 60 force",
-        "playsound minecraft:block.note_block.bell master @a[distance=..48] ~16 ~3 ~16 2 1.2"
+        "particle minecraft:firework ~{endX} ~3 ~-3 1 1 1 0.05 60 force",
+        "playsound minecraft:block.note_block.bell master @a[distance=..48] ~14 ~3 ~10 2 1.2"
       ]
     }
   ]

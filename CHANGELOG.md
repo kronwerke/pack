@@ -818,3 +818,7 @@ The first version of the season. What it brings since 0.25.7:
 
 - Winter hunt, second pass on stations 11 to 14 and on the lobby: the alpine village school with its bell tower and the teacher's study in the inn next door (11); the walled town with its Christmas market square, the advent house and the back lane along the town wall (12, the white flash is now purple so it shows on the plaster); the square in front of the station is a dense Christmas market with lanes of huts under light strings, a Christmas pyramid, a skating rink and the town houses close around it.
 - Station 13 is a high valley station below a glacier: two crevasses between rock walls, a real drawbridge and the mountain hut at the end; the buttons now cock the partner's spring, so both players reach the top (before, whoever went up first could no longer help). Station 14 is a brick gothic old town with the town hall between two mirrored market yards.
+
+## 1.0.21
+
+- Winter hunt, second pass on stations 15 and 16: a Swedish village with the falu red village hall and its nine window lamps, the farmyard with a snow fort and the barn with the targets (15); a Swiss mountain railway with the cart ride through lit tunnels to a terminus behind the mountain and the signal box at its foot (16).

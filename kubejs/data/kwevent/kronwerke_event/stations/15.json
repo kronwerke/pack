@@ -16,11 +16,11 @@
   },
   "pos": {
     "dim": "kronwerke:testworld",
-    "x": 4016.0,
+    "x": 4016.5,
     "y": 65.0,
-    "z": 5019.0
+    "z": 5017.0
   },
-  "box": 20.0,
+  "box": 23.0,
   "car": {
     "dim": "kronwerke:testworld",
     "x": 4016.0,
@@ -59,7 +59,7 @@
           "block": [
             13,
             8,
-            12
+            8
           ],
           "is": "minecraft:waxed_copper_bulb",
           "state": {
@@ -70,7 +70,7 @@
           "block": [
             13,
             8,
-            16
+            14
           ],
           "is": "minecraft:waxed_copper_bulb",
           "state": {
@@ -92,7 +92,7 @@
           "block": [
             13,
             5,
-            12
+            8
           ],
           "is": "minecraft:waxed_copper_bulb",
           "state": {
@@ -103,7 +103,7 @@
           "block": [
             13,
             5,
-            16
+            14
           ],
           "is": "minecraft:waxed_copper_bulb",
           "state": {
@@ -125,7 +125,7 @@
           "block": [
             13,
             2,
-            12
+            8
           ],
           "is": "minecraft:waxed_copper_bulb",
           "state": {
@@ -136,7 +136,7 @@
           "block": [
             13,
             2,
-            16
+            14
           ],
           "is": "minecraft:waxed_copper_bulb",
           "state": {
@@ -158,16 +158,16 @@
       "hold": 40,
       "pieces": [
         {
-          "de": "Vor dir steht das Zunfthaus. In seiner Wand sitzen neun Fensterlampen, drei Reihen zu je drei. So sollen sie am Ende leuchten, Reihe für Reihe von oben, X leuchtet, Punkt ist dunkel: {bild}. Dein Partner wirft hinter dem Haus Schneebälle auf neun Zielscheiben, und jeder Treffer schaltet eine deiner Lampen um, an oder aus. Welche Scheibe welche Lampe schaltet, weiß keiner. Sag ihm nach jedem Treffer, welche Lampe sich geändert hat.",
-          "en": "In front of you stands the guild house. Nine window lamps sit in its wall, three rows of three. This is how they should shine in the end, row by row from the top, X lit, dot dark: {bild}. Behind the house your partner throws snowballs at nine targets, and every hit switches one of your lamps, on or off. Nobody knows which target switches which lamp. After every hit tell them which lamp changed."
+          "de": "Vor dir steht die rote Gillestuga, das Gemeindehaus des Dorfes. In ihrer Wand zum Platz sitzen neun Fensterlampen, drei Reihen zu je drei. So sollen sie am Ende leuchten, Reihe für Reihe von oben, X leuchtet, Punkt ist dunkel: {bild}. Dein Partner wirft hinter dem Haus Schneebälle auf neun Zielscheiben, und jeder Treffer schaltet eine deiner Lampen um, an oder aus. Welche Scheibe welche Lampe schaltet, weiß keiner. Sag ihm nach jedem Treffer, welche Lampe sich geändert hat.",
+          "en": "In front of you stands the red Gillestuga, the village hall. In its wall facing the square sit nine window lamps, three rows of three. This is how they should shine in the end, row by row from the top, X lit, dot dark: {bild}. Behind the hall your partner throws snowballs at nine targets, and every hit switches one of your lamps, on or off. Nobody knows which target switches which lamp. After every hit tell them which lamp changed."
         },
         {
-          "de": "Schneeballschlacht! In der Kiste am Wurfstand liegen Schneebälle. Vor dir an der Scheune hängen neun Zielscheiben, unter jeder eine Farbe. Jeder Treffer schaltet bei deinem Partner vorn am Haus eine Lampe um. Er weiß, wie die Lampen am Ende leuchten sollen. Wirf, sag die Farbe, und hör auf ihn. Ein zweiter Treffer auf dieselbe Scheibe schaltet die Lampe wieder zurück.",
-          "en": "Snowball fight! The chest at the throwing stand holds snowballs. In front of you on the barn hang nine targets, a colour under each. Every hit switches a lamp at the front of the house on your partner's side. They know how the lamps should shine in the end. Throw, say the colour, and listen to them. A second hit on the same target switches that lamp back."
+          "de": "Schneeballschlacht! Im Fass neben dem Holzstapel an der Halle liegen Schneebälle. Vor dir an der roten Scheune hängen hinter dem Zaun neun Zielscheiben, unter jeder eine farbige Tafel. Jeder Treffer schaltet bei deinem Partner vorn am Haus eine Lampe um. Er weiß, wie die Lampen am Ende leuchten sollen. Wirf, sag die Farbe, und hör auf ihn. Ein zweiter Treffer auf dieselbe Scheibe schaltet die Lampe wieder zurück.",
+          "en": "Snowball fight! The barrel by the woodpile next to the hall holds snowballs. Beyond the fence, on the red barn, hang nine targets, a coloured plate under each. Every hit switches a lamp at the front of the hall on your partner's side. They know how the lamps should shine in the end. Throw, say the colour, and listen to them. A second hit on the same target switches that lamp back."
         },
         {
-          "de": "Du stehst mit vor dem Haus. Achtet zu zweit auf die Lampen und sagt nach jedem Treffer sofort, welche sich geändert hat.",
-          "en": "You stand in front of the house too. Watch the lamps together and say right after every hit which one changed."
+          "de": "Du stehst mit auf dem Platz vor der Halle. Achtet zu zweit auf die Lampen und sagt nach jedem Treffer sofort, welche sich geändert hat.",
+          "en": "You stand on the square in front of the hall too. Watch the lamps together and say right after every hit which one changed."
         }
       ],
       "hints": [
@@ -226,25 +226,25 @@
             }
           },
           "setup": [
-            "fill ~14 ~2 ~12 ~14 ~8 ~20 minecraft:stone replace minecraft:redstone_block",
-            "setblock ~13 ~8 ~12 minecraft:waxed_copper_bulb[lit={b1},powered=false]",
-            "setblock ~13 ~8 ~16 minecraft:waxed_copper_bulb[lit={b2},powered=false]",
+            "fill ~14 ~2 ~8 ~14 ~8 ~20 minecraft:stone replace minecraft:redstone_block",
+            "setblock ~13 ~8 ~8 minecraft:waxed_copper_bulb[lit={b1},powered=false]",
+            "setblock ~13 ~8 ~14 minecraft:waxed_copper_bulb[lit={b2},powered=false]",
             "setblock ~13 ~8 ~20 minecraft:waxed_copper_bulb[lit={b3},powered=false]",
-            "setblock ~13 ~5 ~12 minecraft:waxed_copper_bulb[lit={b4},powered=false]",
-            "setblock ~13 ~5 ~16 minecraft:waxed_copper_bulb[lit={b5},powered=false]",
+            "setblock ~13 ~5 ~8 minecraft:waxed_copper_bulb[lit={b4},powered=false]",
+            "setblock ~13 ~5 ~14 minecraft:waxed_copper_bulb[lit={b5},powered=false]",
             "setblock ~13 ~5 ~20 minecraft:waxed_copper_bulb[lit={b6},powered=false]",
-            "setblock ~13 ~2 ~12 minecraft:waxed_copper_bulb[lit={b7},powered=false]",
-            "setblock ~13 ~2 ~16 minecraft:waxed_copper_bulb[lit={b8},powered=false]",
+            "setblock ~13 ~2 ~8 minecraft:waxed_copper_bulb[lit={b7},powered=false]",
+            "setblock ~13 ~2 ~14 minecraft:waxed_copper_bulb[lit={b8},powered=false]",
             "setblock ~13 ~2 ~20 minecraft:waxed_copper_bulb[lit={b9},powered=false]",
-            "setblock ~21 ~7 ~4 {l1}",
-            "setblock ~25 ~7 ~4 {l2}",
-            "setblock ~29 ~7 ~4 {l3}",
-            "setblock ~21 ~4 ~4 {l4}",
-            "setblock ~25 ~4 ~4 {l5}",
-            "setblock ~29 ~4 ~4 {l6}",
-            "setblock ~21 ~1 ~4 {l7}",
-            "setblock ~25 ~1 ~4 {l8}",
-            "setblock ~29 ~1 ~4 {l9}"
+            "setblock ~22 ~7 ~4 {l1}",
+            "setblock ~26 ~7 ~4 {l2}",
+            "setblock ~30 ~7 ~4 {l3}",
+            "setblock ~22 ~4 ~4 {l4}",
+            "setblock ~26 ~4 ~4 {l5}",
+            "setblock ~30 ~4 ~4 {l6}",
+            "setblock ~22 ~1 ~4 {l7}",
+            "setblock ~26 ~1 ~4 {l8}",
+            "setblock ~30 ~1 ~4 {l9}"
           ]
         },
         {
@@ -288,25 +288,25 @@
             }
           },
           "setup": [
-            "fill ~14 ~2 ~12 ~14 ~8 ~20 minecraft:stone replace minecraft:redstone_block",
-            "setblock ~13 ~8 ~12 minecraft:waxed_copper_bulb[lit={b1},powered=false]",
-            "setblock ~13 ~8 ~16 minecraft:waxed_copper_bulb[lit={b2},powered=false]",
+            "fill ~14 ~2 ~8 ~14 ~8 ~20 minecraft:stone replace minecraft:redstone_block",
+            "setblock ~13 ~8 ~8 minecraft:waxed_copper_bulb[lit={b1},powered=false]",
+            "setblock ~13 ~8 ~14 minecraft:waxed_copper_bulb[lit={b2},powered=false]",
             "setblock ~13 ~8 ~20 minecraft:waxed_copper_bulb[lit={b3},powered=false]",
-            "setblock ~13 ~5 ~12 minecraft:waxed_copper_bulb[lit={b4},powered=false]",
-            "setblock ~13 ~5 ~16 minecraft:waxed_copper_bulb[lit={b5},powered=false]",
+            "setblock ~13 ~5 ~8 minecraft:waxed_copper_bulb[lit={b4},powered=false]",
+            "setblock ~13 ~5 ~14 minecraft:waxed_copper_bulb[lit={b5},powered=false]",
             "setblock ~13 ~5 ~20 minecraft:waxed_copper_bulb[lit={b6},powered=false]",
-            "setblock ~13 ~2 ~12 minecraft:waxed_copper_bulb[lit={b7},powered=false]",
-            "setblock ~13 ~2 ~16 minecraft:waxed_copper_bulb[lit={b8},powered=false]",
+            "setblock ~13 ~2 ~8 minecraft:waxed_copper_bulb[lit={b7},powered=false]",
+            "setblock ~13 ~2 ~14 minecraft:waxed_copper_bulb[lit={b8},powered=false]",
             "setblock ~13 ~2 ~20 minecraft:waxed_copper_bulb[lit={b9},powered=false]",
-            "setblock ~21 ~7 ~4 {l1}",
-            "setblock ~25 ~7 ~4 {l2}",
-            "setblock ~29 ~7 ~4 {l3}",
-            "setblock ~21 ~4 ~4 {l4}",
-            "setblock ~25 ~4 ~4 {l5}",
-            "setblock ~29 ~4 ~4 {l6}",
-            "setblock ~21 ~1 ~4 {l7}",
-            "setblock ~25 ~1 ~4 {l8}",
-            "setblock ~29 ~1 ~4 {l9}"
+            "setblock ~22 ~7 ~4 {l1}",
+            "setblock ~26 ~7 ~4 {l2}",
+            "setblock ~30 ~7 ~4 {l3}",
+            "setblock ~22 ~4 ~4 {l4}",
+            "setblock ~26 ~4 ~4 {l5}",
+            "setblock ~30 ~4 ~4 {l6}",
+            "setblock ~22 ~1 ~4 {l7}",
+            "setblock ~26 ~1 ~4 {l8}",
+            "setblock ~30 ~1 ~4 {l9}"
           ]
         },
         {
@@ -350,25 +350,25 @@
             }
           },
           "setup": [
-            "fill ~14 ~2 ~12 ~14 ~8 ~20 minecraft:stone replace minecraft:redstone_block",
-            "setblock ~13 ~8 ~12 minecraft:waxed_copper_bulb[lit={b1},powered=false]",
-            "setblock ~13 ~8 ~16 minecraft:waxed_copper_bulb[lit={b2},powered=false]",
+            "fill ~14 ~2 ~8 ~14 ~8 ~20 minecraft:stone replace minecraft:redstone_block",
+            "setblock ~13 ~8 ~8 minecraft:waxed_copper_bulb[lit={b1},powered=false]",
+            "setblock ~13 ~8 ~14 minecraft:waxed_copper_bulb[lit={b2},powered=false]",
             "setblock ~13 ~8 ~20 minecraft:waxed_copper_bulb[lit={b3},powered=false]",
-            "setblock ~13 ~5 ~12 minecraft:waxed_copper_bulb[lit={b4},powered=false]",
-            "setblock ~13 ~5 ~16 minecraft:waxed_copper_bulb[lit={b5},powered=false]",
+            "setblock ~13 ~5 ~8 minecraft:waxed_copper_bulb[lit={b4},powered=false]",
+            "setblock ~13 ~5 ~14 minecraft:waxed_copper_bulb[lit={b5},powered=false]",
             "setblock ~13 ~5 ~20 minecraft:waxed_copper_bulb[lit={b6},powered=false]",
-            "setblock ~13 ~2 ~12 minecraft:waxed_copper_bulb[lit={b7},powered=false]",
-            "setblock ~13 ~2 ~16 minecraft:waxed_copper_bulb[lit={b8},powered=false]",
+            "setblock ~13 ~2 ~8 minecraft:waxed_copper_bulb[lit={b7},powered=false]",
+            "setblock ~13 ~2 ~14 minecraft:waxed_copper_bulb[lit={b8},powered=false]",
             "setblock ~13 ~2 ~20 minecraft:waxed_copper_bulb[lit={b9},powered=false]",
-            "setblock ~21 ~7 ~4 {l1}",
-            "setblock ~25 ~7 ~4 {l2}",
-            "setblock ~29 ~7 ~4 {l3}",
-            "setblock ~21 ~4 ~4 {l4}",
-            "setblock ~25 ~4 ~4 {l5}",
-            "setblock ~29 ~4 ~4 {l6}",
-            "setblock ~21 ~1 ~4 {l7}",
-            "setblock ~25 ~1 ~4 {l8}",
-            "setblock ~29 ~1 ~4 {l9}"
+            "setblock ~22 ~7 ~4 {l1}",
+            "setblock ~26 ~7 ~4 {l2}",
+            "setblock ~30 ~7 ~4 {l3}",
+            "setblock ~22 ~4 ~4 {l4}",
+            "setblock ~26 ~4 ~4 {l5}",
+            "setblock ~30 ~4 ~4 {l6}",
+            "setblock ~22 ~1 ~4 {l7}",
+            "setblock ~26 ~1 ~4 {l8}",
+            "setblock ~30 ~1 ~4 {l9}"
           ]
         },
         {
@@ -412,25 +412,25 @@
             }
           },
           "setup": [
-            "fill ~14 ~2 ~12 ~14 ~8 ~20 minecraft:stone replace minecraft:redstone_block",
-            "setblock ~13 ~8 ~12 minecraft:waxed_copper_bulb[lit={b1},powered=false]",
-            "setblock ~13 ~8 ~16 minecraft:waxed_copper_bulb[lit={b2},powered=false]",
+            "fill ~14 ~2 ~8 ~14 ~8 ~20 minecraft:stone replace minecraft:redstone_block",
+            "setblock ~13 ~8 ~8 minecraft:waxed_copper_bulb[lit={b1},powered=false]",
+            "setblock ~13 ~8 ~14 minecraft:waxed_copper_bulb[lit={b2},powered=false]",
             "setblock ~13 ~8 ~20 minecraft:waxed_copper_bulb[lit={b3},powered=false]",
-            "setblock ~13 ~5 ~12 minecraft:waxed_copper_bulb[lit={b4},powered=false]",
-            "setblock ~13 ~5 ~16 minecraft:waxed_copper_bulb[lit={b5},powered=false]",
+            "setblock ~13 ~5 ~8 minecraft:waxed_copper_bulb[lit={b4},powered=false]",
+            "setblock ~13 ~5 ~14 minecraft:waxed_copper_bulb[lit={b5},powered=false]",
             "setblock ~13 ~5 ~20 minecraft:waxed_copper_bulb[lit={b6},powered=false]",
-            "setblock ~13 ~2 ~12 minecraft:waxed_copper_bulb[lit={b7},powered=false]",
-            "setblock ~13 ~2 ~16 minecraft:waxed_copper_bulb[lit={b8},powered=false]",
+            "setblock ~13 ~2 ~8 minecraft:waxed_copper_bulb[lit={b7},powered=false]",
+            "setblock ~13 ~2 ~14 minecraft:waxed_copper_bulb[lit={b8},powered=false]",
             "setblock ~13 ~2 ~20 minecraft:waxed_copper_bulb[lit={b9},powered=false]",
-            "setblock ~21 ~7 ~4 {l1}",
-            "setblock ~25 ~7 ~4 {l2}",
-            "setblock ~29 ~7 ~4 {l3}",
-            "setblock ~21 ~4 ~4 {l4}",
-            "setblock ~25 ~4 ~4 {l5}",
-            "setblock ~29 ~4 ~4 {l6}",
-            "setblock ~21 ~1 ~4 {l7}",
-            "setblock ~25 ~1 ~4 {l8}",
-            "setblock ~29 ~1 ~4 {l9}"
+            "setblock ~22 ~7 ~4 {l1}",
+            "setblock ~26 ~7 ~4 {l2}",
+            "setblock ~30 ~7 ~4 {l3}",
+            "setblock ~22 ~4 ~4 {l4}",
+            "setblock ~26 ~4 ~4 {l5}",
+            "setblock ~30 ~4 ~4 {l6}",
+            "setblock ~22 ~1 ~4 {l7}",
+            "setblock ~26 ~1 ~4 {l8}",
+            "setblock ~30 ~1 ~4 {l9}"
           ]
         },
         {
@@ -474,25 +474,25 @@
             }
           },
           "setup": [
-            "fill ~14 ~2 ~12 ~14 ~8 ~20 minecraft:stone replace minecraft:redstone_block",
-            "setblock ~13 ~8 ~12 minecraft:waxed_copper_bulb[lit={b1},powered=false]",
-            "setblock ~13 ~8 ~16 minecraft:waxed_copper_bulb[lit={b2},powered=false]",
+            "fill ~14 ~2 ~8 ~14 ~8 ~20 minecraft:stone replace minecraft:redstone_block",
+            "setblock ~13 ~8 ~8 minecraft:waxed_copper_bulb[lit={b1},powered=false]",
+            "setblock ~13 ~8 ~14 minecraft:waxed_copper_bulb[lit={b2},powered=false]",
             "setblock ~13 ~8 ~20 minecraft:waxed_copper_bulb[lit={b3},powered=false]",
-            "setblock ~13 ~5 ~12 minecraft:waxed_copper_bulb[lit={b4},powered=false]",
-            "setblock ~13 ~5 ~16 minecraft:waxed_copper_bulb[lit={b5},powered=false]",
+            "setblock ~13 ~5 ~8 minecraft:waxed_copper_bulb[lit={b4},powered=false]",
+            "setblock ~13 ~5 ~14 minecraft:waxed_copper_bulb[lit={b5},powered=false]",
             "setblock ~13 ~5 ~20 minecraft:waxed_copper_bulb[lit={b6},powered=false]",
-            "setblock ~13 ~2 ~12 minecraft:waxed_copper_bulb[lit={b7},powered=false]",
-            "setblock ~13 ~2 ~16 minecraft:waxed_copper_bulb[lit={b8},powered=false]",
+            "setblock ~13 ~2 ~8 minecraft:waxed_copper_bulb[lit={b7},powered=false]",
+            "setblock ~13 ~2 ~14 minecraft:waxed_copper_bulb[lit={b8},powered=false]",
             "setblock ~13 ~2 ~20 minecraft:waxed_copper_bulb[lit={b9},powered=false]",
-            "setblock ~21 ~7 ~4 {l1}",
-            "setblock ~25 ~7 ~4 {l2}",
-            "setblock ~29 ~7 ~4 {l3}",
-            "setblock ~21 ~4 ~4 {l4}",
-            "setblock ~25 ~4 ~4 {l5}",
-            "setblock ~29 ~4 ~4 {l6}",
-            "setblock ~21 ~1 ~4 {l7}",
-            "setblock ~25 ~1 ~4 {l8}",
-            "setblock ~29 ~1 ~4 {l9}"
+            "setblock ~22 ~7 ~4 {l1}",
+            "setblock ~26 ~7 ~4 {l2}",
+            "setblock ~30 ~7 ~4 {l3}",
+            "setblock ~22 ~4 ~4 {l4}",
+            "setblock ~26 ~4 ~4 {l5}",
+            "setblock ~30 ~4 ~4 {l6}",
+            "setblock ~22 ~1 ~4 {l7}",
+            "setblock ~26 ~1 ~4 {l8}",
+            "setblock ~30 ~1 ~4 {l9}"
           ]
         },
         {
@@ -536,40 +536,41 @@
             }
           },
           "setup": [
-            "fill ~14 ~2 ~12 ~14 ~8 ~20 minecraft:stone replace minecraft:redstone_block",
-            "setblock ~13 ~8 ~12 minecraft:waxed_copper_bulb[lit={b1},powered=false]",
-            "setblock ~13 ~8 ~16 minecraft:waxed_copper_bulb[lit={b2},powered=false]",
+            "fill ~14 ~2 ~8 ~14 ~8 ~20 minecraft:stone replace minecraft:redstone_block",
+            "setblock ~13 ~8 ~8 minecraft:waxed_copper_bulb[lit={b1},powered=false]",
+            "setblock ~13 ~8 ~14 minecraft:waxed_copper_bulb[lit={b2},powered=false]",
             "setblock ~13 ~8 ~20 minecraft:waxed_copper_bulb[lit={b3},powered=false]",
-            "setblock ~13 ~5 ~12 minecraft:waxed_copper_bulb[lit={b4},powered=false]",
-            "setblock ~13 ~5 ~16 minecraft:waxed_copper_bulb[lit={b5},powered=false]",
+            "setblock ~13 ~5 ~8 minecraft:waxed_copper_bulb[lit={b4},powered=false]",
+            "setblock ~13 ~5 ~14 minecraft:waxed_copper_bulb[lit={b5},powered=false]",
             "setblock ~13 ~5 ~20 minecraft:waxed_copper_bulb[lit={b6},powered=false]",
-            "setblock ~13 ~2 ~12 minecraft:waxed_copper_bulb[lit={b7},powered=false]",
-            "setblock ~13 ~2 ~16 minecraft:waxed_copper_bulb[lit={b8},powered=false]",
+            "setblock ~13 ~2 ~8 minecraft:waxed_copper_bulb[lit={b7},powered=false]",
+            "setblock ~13 ~2 ~14 minecraft:waxed_copper_bulb[lit={b8},powered=false]",
             "setblock ~13 ~2 ~20 minecraft:waxed_copper_bulb[lit={b9},powered=false]",
-            "setblock ~21 ~7 ~4 {l1}",
-            "setblock ~25 ~7 ~4 {l2}",
-            "setblock ~29 ~7 ~4 {l3}",
-            "setblock ~21 ~4 ~4 {l4}",
-            "setblock ~25 ~4 ~4 {l5}",
-            "setblock ~29 ~4 ~4 {l6}",
-            "setblock ~21 ~1 ~4 {l7}",
-            "setblock ~25 ~1 ~4 {l8}",
-            "setblock ~29 ~1 ~4 {l9}"
+            "setblock ~22 ~7 ~4 {l1}",
+            "setblock ~26 ~7 ~4 {l2}",
+            "setblock ~30 ~7 ~4 {l3}",
+            "setblock ~22 ~4 ~4 {l4}",
+            "setblock ~26 ~4 ~4 {l5}",
+            "setblock ~30 ~4 ~4 {l6}",
+            "setblock ~22 ~1 ~4 {l7}",
+            "setblock ~26 ~1 ~4 {l8}",
+            "setblock ~30 ~1 ~4 {l9}"
           ]
         }
       ],
       "setup": [
-        "data merge block ~25 ~1 ~18 {Items:[{Slot:0b,id:\"minecraft:snowball\",count:16},{Slot:1b,id:\"minecraft:snowball\",count:16},{Slot:2b,id:\"minecraft:snowball\",count:16},{Slot:3b,id:\"minecraft:snowball\",count:16}]}"
+        "data merge block ~21 ~1 ~24 {Items:[{Slot:0b,id:\"minecraft:snowball\",count:16},{Slot:1b,id:\"minecraft:snowball\",count:16},{Slot:2b,id:\"minecraft:snowball\",count:16},{Slot:3b,id:\"minecraft:snowball\",count:16}]}"
       ],
       "reset": [
-        "fill ~14 ~2 ~12 ~14 ~8 ~20 minecraft:stone replace minecraft:redstone_block",
-        "fill ~13 ~2 ~12 ~13 ~8 ~20 minecraft:waxed_copper_bulb[lit=false,powered=false] replace minecraft:waxed_copper_bulb",
-        "execute positioned ~-2 ~-4 ~-2 run kill @e[type=minecraft:snowball,dx=36,dy=24,dz=36]",
-        "execute positioned ~-2 ~-4 ~-2 run kill @e[type=minecraft:item,dx=36,dy=24,dz=36]"
+        "fill ~14 ~2 ~8 ~14 ~8 ~20 minecraft:stone replace minecraft:redstone_block",
+        "fill ~13 ~2 ~8 ~13 ~8 ~20 minecraft:waxed_copper_bulb[lit=false,powered=false] replace minecraft:waxed_copper_bulb",
+        "execute positioned ~-8 ~-4 ~-8 run kill @e[type=minecraft:snowball,dx=50,dy=30,dz=42]",
+        "execute positioned ~-8 ~-4 ~-8 run kill @e[type=minecraft:item,dx=50,dy=30,dz=42]"
       ],
       "on_solve": [
-        "particle minecraft:firework ~12 ~6 ~16 1 3 4 0.03 80 force",
-        "particle minecraft:firework ~25 ~6 ~5 3 3 1 0.03 80 force",
+        "particle minecraft:firework ~12 ~7 ~14 1 3 5 0.03 80 force",
+        "particle minecraft:firework ~26 ~7 ~5 4 3 1 0.03 80 force",
+        "playsound minecraft:block.bell.use master @a[distance=..48] ~16 ~16 ~14 2 1",
         "playsound minecraft:entity.player.levelup master @a[distance=..48] ~16 ~4 ~16 2 1"
       ]
     }

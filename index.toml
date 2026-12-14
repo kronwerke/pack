@@ -818,7 +818,7 @@ hash = "c53c103b82a6b611a38172136de35e7983058d124d31be81a93c70b8e8b1672b"
 
 [[files]]
 file = "kronwerke/pack.json"
-hash = "06447cd8a3c0c9a3836119dcb0af789c147f65b1667a54b680cc82f82a3e6bd6"
+hash = "1c4e137fa7e2cdc51c7bf561446a8b2cdaee68e1ab6fbd446721b9d5f9da2e34"
 
 [[files]]
 file = "kronwerke/updater/sync.jar"
@@ -6701,16 +6701,20 @@ file = "kubejs/data/kwevent/function/build/20.mcfunction"
 hash = "a56a808849f6dc154c9b00a6fa57117383ad90314b6d7d346bbf3ed972df6433"
 
 [[files]]
+file = "kubejs/data/kwevent/function/build/lobby.mcfunction"
+hash = "54a468a766d4abfab6250ee66384a983c057f2a6d2f30060ee5f74d3b7911c38"
+
+[[files]]
 file = "kubejs/data/kwevent/function/finale/fireworks.mcfunction"
-hash = "8f9ab66a98ea2b2419d08df280a0ef62dc00920f87a35007497558135ebed7f2"
+hash = "b2b509ab494d9d39093c16a5c95bbe93a1a1811b9f3cd41b61f2d8c7e6e8e324"
 
 [[files]]
 file = "kubejs/data/kwevent/function/finale/fireworks2.mcfunction"
-hash = "8ea2430e7d89858b8422a129e9c11a55eb0e8a5c3fc89d9ab51b7eff6da6320c"
+hash = "2d78e765044f7d69edca7e0fa1cfa9e888ac59eb259dcb00ad3aa6749bff9c72"
 
 [[files]]
 file = "kubejs/data/kwevent/function/finale/fireworks3.mcfunction"
-hash = "19e3c61cd9591239ead92de1ffbb457443e4e82bc3f5013fef8052c0a17bc73e"
+hash = "72ce5972af6eebae63454e57686fb0331729f964519c70f4ff95dd362f797627"
 
 [[files]]
 file = "kubejs/data/kwevent/function/load.mcfunction"
@@ -7314,15 +7318,139 @@ hash = "b40b1d7ea4d19104f7c68edf2d20bb429a31f3d93f72fdd68e9f522b25075638"
 
 [[files]]
 file = "kubejs/data/kwevent/kronwerke_event/treasure.json"
-hash = "7173627514750fff7c78af1be7410b1f879343b45452b434270bf0ea314af326"
+hash = "34353875fa5aed319c55f3af93f521828b282879df3931fbb34f3179d03c008b"
 
 [[files]]
 file = "kubejs/data/kwevent/structure/car.nbt"
-hash = "9e67aa18fd33655023bb5cbd4e885f745fcf1ae290842edcdd8199b9f9644fcd"
+hash = "5e4f9b02e99caa6774df986a75942566c4e22455cd4375cb1a934bbc71385716"
+
+[[files]]
+file = "kubejs/data/kwevent/structure/car_base.nbt"
+hash = "a3d71f4421465e5c1dee89c68f8b73fb8d68b45a8b1b901a90bed8c88757046c"
 
 [[files]]
 file = "kubejs/data/kwevent/structure/lobby.nbt"
 hash = "4f20c62f272b006d6eb55f3838306d62c82ddb8a7531448151a90c3333ad2e3d"
+
+[[files]]
+file = "kubejs/data/kwevent/structure/lobby2/p_0_0.nbt"
+hash = "044929fe6c6afec26220c475628d0295d2326986d4ed6b0a256bafd001b0dff3"
+
+[[files]]
+file = "kubejs/data/kwevent/structure/lobby2/p_0_1.nbt"
+hash = "6b07983a97e117ef443079fda4e211b037ac7459a418068659c0e4cf2c40c5ce"
+
+[[files]]
+file = "kubejs/data/kwevent/structure/lobby2/p_0_2.nbt"
+hash = "8c9835825ee0f4c7bff3a03d87c3a0e13e70f636c377a59d19dffc50b59e7e11"
+
+[[files]]
+file = "kubejs/data/kwevent/structure/lobby2/p_0_3.nbt"
+hash = "833ef4990794cb19e1fe8b39ebeee65b1283440b4e9b611150c00d35f0e534b1"
+
+[[files]]
+file = "kubejs/data/kwevent/structure/lobby2/p_0_4.nbt"
+hash = "6cde3ecde9fe437e7ccc57ac9aa520356533b9f4370fae3b6a1efc88309e4720"
+
+[[files]]
+file = "kubejs/data/kwevent/structure/lobby2/p_0_5.nbt"
+hash = "dbbda0c952a86b117ecb4b555aa2a2f18a7f0f8182b68c748ee0d62b00f318e1"
+
+[[files]]
+file = "kubejs/data/kwevent/structure/lobby2/p_1_0.nbt"
+hash = "199504a7415698dc944c2cd0ae9e2a071d98ef19efb94260744b42f29641bb85"
+
+[[files]]
+file = "kubejs/data/kwevent/structure/lobby2/p_1_1.nbt"
+hash = "19eebc3078d56a33482abaf1c359fe0857589a092f3c367649d162470c7e90b5"
+
+[[files]]
+file = "kubejs/data/kwevent/structure/lobby2/p_1_2.nbt"
+hash = "ac8386a5fe9dfa5bb4e98860aa1282f3d3a0689c0d7b9ce44d7b6ab2c4617660"
+
+[[files]]
+file = "kubejs/data/kwevent/structure/lobby2/p_1_3.nbt"
+hash = "64e4681b92c161a745119ec6e78ca68aa79e2994351ce63baddb93feceba2fbb"
+
+[[files]]
+file = "kubejs/data/kwevent/structure/lobby2/p_1_4.nbt"
+hash = "91ddb2128627faa266d2c46ea64a7746a3a625bfd68dd94e17e2bf359c8ccc86"
+
+[[files]]
+file = "kubejs/data/kwevent/structure/lobby2/p_1_5.nbt"
+hash = "93c05ce6af0a6b7a72a5a1400f9d29534618a9a785a09351964d4f2ca8e9e988"
+
+[[files]]
+file = "kubejs/data/kwevent/structure/lobby2/p_2_0.nbt"
+hash = "2bf2ae888870b3662e6e86e0fb076152eb4a578daadb94cd82c1d2ffaa0c09e2"
+
+[[files]]
+file = "kubejs/data/kwevent/structure/lobby2/p_2_1.nbt"
+hash = "03bfe0c32cd193120ad06e9594f39d25c48ba722839c8c735cb572d51b2d2a49"
+
+[[files]]
+file = "kubejs/data/kwevent/structure/lobby2/p_2_2.nbt"
+hash = "114ef2a91e5fa32bf55c24a2a9f83c45d92a10eb1dc9482ad9b43ccb18fc9653"
+
+[[files]]
+file = "kubejs/data/kwevent/structure/lobby2/p_2_3.nbt"
+hash = "2b67b055ccbc49510a56ae0e2a3938870042724e062d02c07296157de38f5c71"
+
+[[files]]
+file = "kubejs/data/kwevent/structure/lobby2/p_2_4.nbt"
+hash = "1c6bd5740f4f394e91547c8fabc87dc360712b081b9b4235005bb7de7d7245bf"
+
+[[files]]
+file = "kubejs/data/kwevent/structure/lobby2/p_2_5.nbt"
+hash = "2cd6392a4a241c06c9a859c589246ff21e5a808a38d49b4e23c85d57c9c75558"
+
+[[files]]
+file = "kubejs/data/kwevent/structure/lobby2/p_3_0.nbt"
+hash = "9edbfd0251cf8e63ac4fd7593e87f9e30b42418938700fb2633fde4b87321913"
+
+[[files]]
+file = "kubejs/data/kwevent/structure/lobby2/p_3_1.nbt"
+hash = "897538e2fe6ab8a42bc70a0bdda7a6c04b702dd4cff357e5c276e0d23da63cef"
+
+[[files]]
+file = "kubejs/data/kwevent/structure/lobby2/p_3_2.nbt"
+hash = "9feaa0cc1c03fb4ebb901d597addbe2cfa76a06c4b36cbc9c6bbafc17e21179a"
+
+[[files]]
+file = "kubejs/data/kwevent/structure/lobby2/p_3_3.nbt"
+hash = "a656e0ad3ffc82b17272d604d752abb259c0f667e7f4a9244fadd680d7dc16fb"
+
+[[files]]
+file = "kubejs/data/kwevent/structure/lobby2/p_3_4.nbt"
+hash = "df7906f5556ce09882aa00bbe8d74a5388355b3286dd405d91402bfe782a3352"
+
+[[files]]
+file = "kubejs/data/kwevent/structure/lobby2/p_3_5.nbt"
+hash = "6ffa311ea39163ff84fb6a3a20c0fb1432cfc70cb1c557409f37b8e8402e7e1b"
+
+[[files]]
+file = "kubejs/data/kwevent/structure/lobby2/p_4_0.nbt"
+hash = "67b01e05bf9f731785434dbb9ff933c3106708d882a663ce2ba07d9fcf26c0b2"
+
+[[files]]
+file = "kubejs/data/kwevent/structure/lobby2/p_4_1.nbt"
+hash = "cf5164078d792c9c0615b9ac2419f8ef11a52cafd207927ec9b0c9b8d1e5a6ac"
+
+[[files]]
+file = "kubejs/data/kwevent/structure/lobby2/p_4_2.nbt"
+hash = "62d856374b0fb930288d7bad6a338f085f77c2a9c7d619bdf8cf3d50aa2564b9"
+
+[[files]]
+file = "kubejs/data/kwevent/structure/lobby2/p_4_3.nbt"
+hash = "4556b842ea1870e7bb85c509dedb945c6538706abba0fdd84909947ffd9bb3c0"
+
+[[files]]
+file = "kubejs/data/kwevent/structure/lobby2/p_4_4.nbt"
+hash = "b7ccc6e91f220c0b09eb7d3ebed04cbfcc82ee82c130e0dee9889d8f900c4b08"
+
+[[files]]
+file = "kubejs/data/kwevent/structure/lobby2/p_4_5.nbt"
+hash = "7c1a96045b0c0111b32af1261ef44540656b1c222a223e4c07b8ad6cf8486eb8"
 
 [[files]]
 file = "kubejs/data/kwevent/structure/station.nbt"
@@ -9740,7 +9868,7 @@ metafile = true
 
 [[files]]
 file = "mods/kronwerke-core.pw.toml"
-hash = "393225ad0deb18e688080ac7ac04f675b05a6cae59f5b7187d04e144ec233244"
+hash = "2933df0e1cc8f1126c96f8e2afb1e4659afccaa8c9ce69c5ede36b1f415a53c9"
 metafile = true
 
 [[files]]

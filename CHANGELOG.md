@@ -776,3 +776,7 @@ The first version of the season. What it brings since 0.25.7:
 ## 1.0.11
 
 - Kronwerke Core 1.0.8: no "Overworld" dimension titles over every arrival during the winter hunt, and players put into a travel car without a place of their own no longer stand inside each other.
+
+## 1.0.12
+
+- Kronwerke Core 1.0.9: the quiet dimension titles during the winter hunt now really hold (no "???" on the ride, no "Overworld" at a station).

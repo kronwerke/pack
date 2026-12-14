@@ -750,3 +750,7 @@ The first version of the season. What it brings since 0.25.7:
 ## 1.0.5
 
 - Kronwerke Core 1.0.5: players can join the event server directly, nothing of theirs goes to main from there, and the first-join books and packages of the mods are taken away in the event lobby.
+
+## 1.0.6
+
+- Kronwerke Core 1.0.6: the event server sets peaceful, no fall damage, noon and clear weather at every start.

@@ -12,7 +12,8 @@ fill ~ ~21 ~ ~31 ~40 ~31 minecraft:air
 fill ~ ~-6 ~ ~31 ~-1 ~31 minecraft:packed_ice replace #minecraft:replaceable
 fill ~ ~ ~ ~31 ~ ~31 minecraft:snow_block
 # divider x=16, minecraft:glass, topped with barrier
-fill ~16 ~-6 ~ ~16 ~39 ~31 minecraft:glass
+fill ~16 ~-6 ~ ~16 ~10 ~31 minecraft:glass
+fill ~16 ~11 ~ ~16 ~39 ~31 minecraft:barrier
 fill ~16 ~40 ~ ~16 ~40 ~31 minecraft:barrier
 # lane A: crevasse with 2 deep water, start, pillars, bridge, spring platform, goal ledge
 fill ~1 ~-6 ~1 ~15 ~-6 ~30 minecraft:packed_ice

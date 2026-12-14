@@ -12,7 +12,8 @@ fill ~ ~21 ~ ~31 ~40 ~31 minecraft:air
 fill ~ ~-4 ~ ~31 ~-1 ~31 minecraft:dirt replace #minecraft:replaceable
 fill ~ ~ ~ ~31 ~ ~31 minecraft:spruce_planks
 # divider x=16, minecraft:spruce_planks, topped with barrier
-fill ~16 ~-3 ~ ~16 ~39 ~31 minecraft:spruce_planks
+fill ~16 ~-3 ~ ~16 ~10 ~31 minecraft:spruce_planks
+fill ~16 ~11 ~ ~16 ~39 ~31 minecraft:barrier
 fill ~16 ~40 ~ ~16 ~40 ~31 minecraft:barrier
 # hatch: chest (A) <- hopper in the wall <- hopper (B)
 setblock ~15 ~1 ~12 minecraft:spruce_planks

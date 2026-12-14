@@ -102,7 +102,8 @@ fill ~9 ~4 ~4 ~15 ~4 ~4 minecraft:snow[layers=1] replace minecraft:air
 fill ~17 ~4 ~18 ~23 ~4 ~19 minecraft:snow[layers=1] replace minecraft:air
 fill ~17 ~4 ~4 ~23 ~4 ~4 minecraft:snow[layers=1] replace minecraft:air
 # divider x=16, minecraft:glass, topped with barrier
-fill ~16 ~-2 ~ ~16 ~39 ~31 minecraft:glass
+fill ~16 ~-2 ~ ~16 ~10 ~31 minecraft:glass
+fill ~16 ~11 ~ ~16 ~39 ~31 minecraft:barrier
 fill ~16 ~40 ~ ~16 ~40 ~31 minecraft:barrier
 # goal levers
 setblock ~12 ~4 ~4 minecraft:lever[face=floor,facing=north,powered=false]

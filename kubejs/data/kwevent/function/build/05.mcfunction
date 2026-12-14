@@ -12,7 +12,8 @@ fill ~ ~21 ~ ~31 ~40 ~31 minecraft:air
 fill ~ ~-4 ~ ~31 ~-1 ~31 minecraft:dirt replace #minecraft:replaceable
 fill ~ ~ ~ ~31 ~ ~31 minecraft:packed_ice
 # divider x=16, minecraft:stone_bricks, topped with barrier
-fill ~16 ~-3 ~ ~16 ~39 ~31 minecraft:stone_bricks
+fill ~16 ~-3 ~ ~16 ~10 ~31 minecraft:stone_bricks
+fill ~16 ~11 ~ ~16 ~39 ~31 minecraft:barrier
 fill ~16 ~40 ~ ~16 ~40 ~31 minecraft:barrier
 # both halves: solid block of rooms, carved out below; glass roof at y=4 for daylight
 fill ~ ~1 ~ ~15 ~3 ~31 minecraft:spruce_planks

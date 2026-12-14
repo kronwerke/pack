@@ -12,7 +12,8 @@ fill ~ ~21 ~ ~31 ~40 ~31 minecraft:air
 fill ~ ~-5 ~ ~31 ~-1 ~31 minecraft:stone replace #minecraft:replaceable
 fill ~ ~ ~ ~31 ~ ~31 minecraft:snow_block
 # divider x=16, minecraft:white_concrete, topped with barrier
-fill ~16 ~-5 ~ ~16 ~39 ~31 minecraft:white_concrete
+fill ~16 ~-5 ~ ~16 ~10 ~31 minecraft:white_concrete
+fill ~16 ~11 ~ ~16 ~39 ~31 minecraft:barrier
 fill ~16 ~40 ~ ~16 ~40 ~31 minecraft:barrier
 # glockenspiel wall: hidden note blocks at x=2, buttons on wall x=3, pictures above
 fill ~1 ~1 ~6 ~3 ~4 ~24 minecraft:spruce_planks

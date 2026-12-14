@@ -12,7 +12,8 @@ fill ~ ~21 ~ ~31 ~40 ~31 minecraft:air
 fill ~ ~-4 ~ ~31 ~-1 ~31 minecraft:dirt replace #minecraft:replaceable
 fill ~ ~ ~ ~31 ~ ~31 minecraft:snow_block
 # divider x=16, minecraft:packed_ice, topped with barrier
-fill ~16 ~-3 ~ ~16 ~39 ~31 minecraft:packed_ice
+fill ~16 ~-3 ~ ~16 ~10 ~31 minecraft:packed_ice
+fill ~16 ~11 ~ ~16 ~39 ~31 minecraft:barrier
 fill ~16 ~40 ~ ~16 ~40 ~31 minecraft:barrier
 # fuse wall (stone bricks) at x=1
 fill ~1 ~ ~2 ~1 ~8 ~29 minecraft:stone_bricks

@@ -12,7 +12,8 @@ fill ~ ~21 ~ ~31 ~40 ~31 minecraft:air
 fill ~ ~-4 ~ ~31 ~-1 ~31 minecraft:dirt replace #minecraft:replaceable
 fill ~ ~ ~ ~31 ~ ~31 minecraft:spruce_planks
 # divider x=16, minecraft:glass, topped with barrier
-fill ~16 ~-3 ~ ~16 ~39 ~31 minecraft:glass
+fill ~16 ~-3 ~ ~16 ~10 ~31 minecraft:glass
+fill ~16 ~11 ~ ~16 ~39 ~31 minecraft:barrier
 fill ~16 ~40 ~ ~16 ~40 ~31 minecraft:barrier
 # post box: hopper in the glass wall pointing down into stone, signs on both sides
 setblock ~16 ~ ~16 minecraft:stone

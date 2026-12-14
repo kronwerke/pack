@@ -7,7 +7,6 @@ execute in minecraft:overworld run place template kwevent:car -91 68 246
 execute in minecraft:overworld run place template kwevent:car -77 68 246
 execute in minecraft:overworld run place template kwevent:car -63 68 246
 execute in minecraft:overworld run place template kwevent:car -49 68 246
-execute in minecraft:overworld run setblock -63 67 175 minecraft:chest[facing=south]
 execute in minecraft:overworld run setblock -67 69 226 minecraft:spruce_sign[rotation=8]{front_text:{messages:['"Bahnhof:"','"Stubbs1"','"Fahrzeuge:"','"DreamWanderer"']},is_waxed:1b}
 execute in minecraft:overworld run setblock -58 69 226 minecraft:spruce_sign[rotation=8]{front_text:{messages:['""','"Bäume:"','"The_funkuchen"','"planetminecraft.com"']},is_waxed:1b}
 execute in minecraft:overworld run fill -152 60 118 -152 110 265 minecraft:barrier replace #minecraft:replaceable
@@ -16,3 +15,4 @@ execute in minecraft:overworld run fill -152 60 118 30 110 118 minecraft:barrier
 execute in minecraft:overworld run fill -152 60 265 30 110 265 minecraft:barrier replace #minecraft:replaceable
 execute in minecraft:overworld run kill @e[type=minecraft:item,x=-160,y=40,z=110,dx=198,dy=80,dz=163]
 schedule function kwevent:lobby/build3 40t
+execute in minecraft:overworld run function kwevent:lobby/decor

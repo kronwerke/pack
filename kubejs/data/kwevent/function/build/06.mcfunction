@@ -12,7 +12,8 @@ fill ~ ~21 ~ ~31 ~40 ~31 minecraft:air
 fill ~ ~-4 ~ ~31 ~-1 ~31 minecraft:dirt replace #minecraft:replaceable
 fill ~ ~ ~ ~31 ~ ~31 minecraft:polished_andesite
 # divider x=16, minecraft:bricks, topped with barrier
-fill ~16 ~-3 ~ ~16 ~39 ~31 minecraft:bricks
+fill ~16 ~-3 ~ ~16 ~10 ~31 minecraft:bricks
+fill ~16 ~11 ~ ~16 ~39 ~31 minecraft:barrier
 fill ~16 ~40 ~ ~16 ~40 ~31 minecraft:barrier
 # B: station hall, departure board wall at z=5 with 24 nixie tubes (z=6, facing south)
 fill ~17 ~1 ~4 ~31 ~10 ~5 minecraft:stone_bricks

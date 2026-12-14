@@ -45,7 +45,10 @@
     "en": "The chest springs open. There is something inside for everyone, and a note: thank you for being here. Happy holidays!"
   },
   "reward": "minecraft:cake",
-  "on_open": [],
+  "on_open": [
+    "function kwevent:finale/fireworks",
+    "execute in kronwerke:testworld as @a[distance=0..] at @s run playsound minecraft:entity.firework_rocket.large_blast master @s ~ ~ ~ 1 1"
+  ],
   "chest": {
     "dim": "kronwerke:testworld",
     "x": 0,

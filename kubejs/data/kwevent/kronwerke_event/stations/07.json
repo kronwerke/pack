@@ -33,7 +33,7 @@
       "dim": "kronwerke:testworld",
       "x": 4013,
       "y": 65,
-      "z": 3030,
+      "z": 3028,
       "block": ""
     },
     {
@@ -88,15 +88,15 @@
       "hold": 100,
       "pieces": [
         {
-          "de": "Geh in die Försterhütte. Der große Tisch ist eine Karte der Lichtung dahinter, oben ist Norden (weg vom Gleis), ein Feld sind zwei Schritte. Weiß ist Schnee, Dunkelgrün sind die Stämme der Tannen, Hellblau ist der zugefrorene Teich, Braun ist der Weg, Orange der Schneemann, Gelb sind die zwei Laternen, Grau die Felsen, Schwarz der Hochsitz, Heu die Futterkrippe. Das rote Feld ist der Schatz. Lotse deinen Partner genau auf das rote Feld. Steht er fünf Sekunden still darauf, habt ihr den Schatz.",
-          "en": "Go into the forester's lodge. The big table is a map of the clearing behind it, the top is north (away from the track), one square is two steps. White is snow, dark green are the trunks of the firs, light blue is the frozen pond, brown is the path, orange the snowman, yellow the two lanterns, grey the rocks, black the hunting stand, hay the feeding rack. The red square is the treasure. Guide your partner exactly onto the red square. When they stand still on it for five seconds, you have the treasure."
+          "de": "Geh ins Forsthaus. In den Boden der Halle ist eine Karte der Lichtung dahinter gewebt, von der Galerie oben siehst du sie am besten. Oben auf der Karte ist Norden (weg vom Gleis), ein Feld sind zwei Schritte, die hellen und dunklen Bretter am Rand der Galerie zeigen die Felder. Weiß ist Schnee, Dunkelgrün sind die Stämme der Tannen, Hellblau ist der zugefrorene Teich, Braun ist der Weg, Orange der Schneemann, Gelb sind die zwei Laternen, Grau die Felsen, Schwarz der Hochsitz, Heu die Futterkrippe. Das rote Feld ist der Schatz. Lotse deinen Partner genau auf das rote Feld. Steht er fünf Sekunden still darauf, habt ihr den Schatz.",
+          "en": "Go into the forester's lodge. A map of the clearing behind it is woven into the floor of the hall; you see it best from the gallery upstairs. The top of the map is north (away from the track), one square is two steps, and the light and dark boards along the edge of the gallery mark the squares. White is snow, dark green are the trunks of the firs, light blue is the frozen pond, brown is the path, orange the snowman, yellow the two lanterns, grey the rocks, black the hunting stand, hay the feeding rack. The red square is the treasure. Guide your partner exactly onto the red square. When they stand still on it for five seconds, you have the treasure."
         },
         {
           "de": "Geh durch das Gatter auf die Lichtung. Irgendwo hier liegt ein Schatz, aber nichts verrät ihn. Dein Partner hat die Karte. Erzähl ihm, was du um dich herum siehst, und lass dich hinführen. Norden ist weg vom Gleis, der Zug steht im Süden. Wenn ihr glaubt, du stehst richtig, bleib fünf Sekunden ganz still stehen.",
           "en": "Go through the gate onto the clearing. Somewhere here a treasure is buried, but nothing gives it away. Your partner has the map. Tell them what you see around you and let them lead you. North is away from the track, the train is in the south. When you think you are on the spot, stand perfectly still for five seconds."
         },
         {
-          "de": "Du bist mit in der Försterhütte. Schaut zu zweit auf die Karte: Einer zählt die Felder, der andere lotst.",
+          "de": "Du bist mit im Forsthaus. Schaut zu zweit auf die Karte: Einer zählt die Felder, der andere lotst.",
           "en": "You are in the forester's lodge too. Look at the map together: one counts the squares, the other guides."
         }
       ],
@@ -106,7 +106,7 @@
           "en": "Start from something you can surely spot on the map and on the clearing: the pond, the snowman, the hunting stand, the feeding rack. One map square is two steps."
         },
         {
-          "de": "Der Schatz liegt in der Nähe von {landmark}. Zählt die Felder ab und geht genau so viele Doppelschritte.",
+          "de": "Der Schatz liegt nahe bei {landmark}. Zählt die Felder ab und geht genau so viele Doppelschritte.",
           "en": "The treasure is near {landmark}. Count the squares and walk that many double steps."
         }
       ],
@@ -117,7 +117,7 @@
       "on_solve": [
         "particle minecraft:totem_of_undying ~{x2} ~1.5 ~{z2} 0.6 0.6 0.6 0.3 60",
         "playsound minecraft:block.bell.use block @a[distance=..60] ~{x2} ~2 ~{z2} 2 1",
-        "playsound minecraft:entity.player.levelup block @a[distance=..60] ~6 ~2 ~17 0.7 1.2"
+        "playsound minecraft:entity.player.levelup block @a[distance=..60] ~8 ~5 ~12 0.7 1.2"
       ],
       "variants": [
         {
@@ -138,10 +138,10 @@
             }
           },
           "setup": [
-            "setblock ~4 ~1 ~14 minecraft:red_concrete"
+            "setblock ~5 ~1 ~8 minecraft:red_carpet"
           ],
           "reset": [
-            "setblock ~4 ~1 ~14 minecraft:white_concrete"
+            "setblock ~5 ~1 ~8 minecraft:white_carpet"
           ]
         },
         {
@@ -162,10 +162,10 @@
             }
           },
           "setup": [
-            "setblock ~9 ~1 ~17 minecraft:red_concrete"
+            "setblock ~10 ~1 ~11 minecraft:red_carpet"
           ],
           "reset": [
-            "setblock ~9 ~1 ~17 minecraft:white_concrete"
+            "setblock ~10 ~1 ~11 minecraft:white_carpet"
           ]
         },
         {
@@ -186,10 +186,10 @@
             }
           },
           "setup": [
-            "setblock ~5 ~1 ~18 minecraft:red_concrete"
+            "setblock ~6 ~1 ~12 minecraft:red_carpet"
           ],
           "reset": [
-            "setblock ~5 ~1 ~18 minecraft:white_concrete"
+            "setblock ~6 ~1 ~12 minecraft:white_carpet"
           ]
         },
         {
@@ -210,10 +210,10 @@
             }
           },
           "setup": [
-            "setblock ~8 ~1 ~18 minecraft:red_concrete"
+            "setblock ~9 ~1 ~12 minecraft:red_carpet"
           ],
           "reset": [
-            "setblock ~8 ~1 ~18 minecraft:white_concrete"
+            "setblock ~9 ~1 ~12 minecraft:white_carpet"
           ]
         },
         {
@@ -225,43 +225,43 @@
           },
           "texts": {
             "landmark": {
-              "de": "der Futterkrippe",
-              "en": "the feeding rack"
+              "de": "dem westlichen Feld der Futterkrippe",
+              "en": "the western square of the feeding rack"
             },
             "route": {
-              "de": "Von der Futterkrippe aus 1 Feld (2 Schritte) nach Norden, dann 2 Felder (4 Schritte) nach Westen",
-              "en": "From the feeding rack, 1 square (2 steps) north, then 2 squares (4 steps) west"
+              "de": "Von dem westlichen Feld der Futterkrippe aus 1 Feld (2 Schritte) nach Norden, dann 2 Felder (4 Schritte) nach Westen",
+              "en": "From the western square of the feeding rack, 1 square (2 steps) north, then 2 squares (4 steps) west"
             }
           },
           "setup": [
-            "setblock ~6 ~1 ~11 minecraft:red_concrete"
+            "setblock ~7 ~1 ~5 minecraft:red_carpet"
           ],
           "reset": [
-            "setblock ~6 ~1 ~11 minecraft:white_concrete"
+            "setblock ~7 ~1 ~5 minecraft:white_carpet"
           ]
         },
         {
           "vars": {
-            "x1": "29",
-            "x2": "30",
-            "z1": "2",
-            "z2": "3"
+            "x1": "31",
+            "x2": "32",
+            "z1": "0",
+            "z2": "1"
           },
           "texts": {
             "landmark": {
-              "de": "der Futterkrippe",
-              "en": "the feeding rack"
+              "de": "dem östlichen Feld der Futterkrippe",
+              "en": "the eastern square of the feeding rack"
             },
             "route": {
-              "de": "Von der Futterkrippe aus 1 Feld (2 Schritte) nach Osten",
-              "en": "From the feeding rack, 1 square (2 steps) east"
+              "de": "Von dem östlichen Feld der Futterkrippe aus 1 Feld (2 Schritte) nach Norden, dann 1 Feld (2 Schritte) nach Osten",
+              "en": "From the eastern square of the feeding rack, 1 square (2 steps) north, then 1 square (2 steps) east"
             }
           },
           "setup": [
-            "setblock ~9 ~1 ~12 minecraft:red_concrete"
+            "setblock ~11 ~1 ~5 minecraft:red_carpet"
           ],
           "reset": [
-            "setblock ~9 ~1 ~12 minecraft:white_concrete"
+            "setblock ~11 ~1 ~5 minecraft:white_carpet"
           ]
         },
         {
@@ -282,10 +282,10 @@
             }
           },
           "setup": [
-            "setblock ~7 ~1 ~21 minecraft:red_concrete"
+            "setblock ~8 ~1 ~15 minecraft:red_carpet"
           ],
           "reset": [
-            "setblock ~7 ~1 ~21 minecraft:white_concrete"
+            "setblock ~8 ~1 ~15 minecraft:white_carpet"
           ]
         },
         {
@@ -306,10 +306,10 @@
             }
           },
           "setup": [
-            "setblock ~9 ~1 ~23 minecraft:red_concrete"
+            "setblock ~10 ~1 ~17 minecraft:red_carpet"
           ],
           "reset": [
-            "setblock ~9 ~1 ~23 minecraft:white_concrete"
+            "setblock ~10 ~1 ~17 minecraft:white_carpet"
           ]
         }
       ]

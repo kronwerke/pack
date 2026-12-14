@@ -16,11 +16,11 @@
   },
   "pos": {
     "dim": "kronwerke:testworld",
-    "x": 5016.5,
+    "x": 5018.5,
     "y": 65.0,
-    "z": 4019.0
+    "z": 4016.0
   },
-  "box": 20.0,
+  "box": 23.0,
   "car": {
     "dim": "kronwerke:testworld",
     "x": 5016.0,
@@ -56,12 +56,12 @@
       ],
       "pieces": [
         {
-          "de": "Du stehst auf dem Marktplatz vor dem Adventshaus. Im Giebel hat es sechs kleine Fenster mit geschlossenen Holzläden. Wenn dein Partner hinten an der Tür klingelt, hörst du die Glocke, und die Fenster gehen ganz kurz auf, eins nach dem anderen, und jedes zeigt eine Farbe. Merk dir die Farben in der Reihenfolge, in der sie aufblitzen, und sag sie deinem Partner. Er kann so oft klingeln, wie ihr wollt.",
-          "en": "You stand on the market square in front of the advent house. Its gable has six small windows with closed wooden shutters. When your partner rings at the back door, you hear the bell and the windows open for a moment, one after another, each showing a colour. Remember the colours in the order they flash and tell your partner. They can ring as often as you like."
+          "de": "Du stehst auf dem Weihnachtsmarkt vor dem Adventshaus, dem Fachwerkhaus mit dem Stern im Giebel. Seine Giebelseite hat sechs kleine Fenster mit geschlossenen Holzläden, zwei Reihen zu drei. Wenn dein Partner hinten an der Tür klingelt, hörst du die Glocke, und die Fenster gehen ganz kurz auf, eins nach dem anderen, und jedes zeigt eine Farbe. Merk dir die Farben in der Reihenfolge, in der sie aufblitzen, und sag sie deinem Partner. Er kann so oft klingeln, wie ihr wollt.",
+          "en": "You stand on the Christmas market in front of the advent house, the half-timbered house with the star in its gable. Its gabled front has six small windows with closed wooden shutters, two rows of three. When your partner rings at the back door, you hear the bell and the windows open for a moment, one after another, each showing a colour. Remember the colours in the order they flash and tell your partner. They can ring as often as you like."
         },
         {
-          "de": "Du stehst im Garten hinter dem Adventshaus an der Hintertür. Die Klingel ist der kleine schwarze Knopf an der Wand links neben der Tür. Drück ihn, dann blitzen vorne am Haus die Fenster auf, nur dein Partner auf dem Marktplatz sieht sie. Auf deinem Zettel steht, welcher Buchstabe zu welcher Farbe gehört: {legend}. Die Farben in der richtigen Reihenfolge ergeben ein Wort. Tippt es ein.",
-          "en": "You stand in the garden behind the advent house at the back door. The bell is the small black button on the wall left of the door. Press it and the windows at the front of the house flash; only your partner on the market square sees them. Your note says which letter belongs to which colour: {legend}. The colours in the right order spell a word (it may be a German word). Type it in."
+          "de": "Du stehst im Garten hinter dem Adventshaus an der eisernen Hintertür. Die Klingel ist der kleine schwarze Knopf an der Wand links neben der Tür. Drück ihn, dann blitzen vorne am Haus die Fenster auf, nur dein Partner auf dem Marktplatz sieht sie. Auf deinem Zettel steht, welcher Buchstabe zu welcher Farbe gehört: {legend}. Die Farben in der richtigen Reihenfolge ergeben ein Wort. Tippt es ein.",
+          "en": "You stand in the garden behind the advent house at the iron back door. The bell is the small black button on the wall left of the door. Press it and the windows at the front of the house flash; only your partner on the market square sees them. Your note says which letter belongs to which colour: {legend}. The colours in the right order spell a word (it may be a German word). Type it in."
         },
         {
           "de": "Du schaust mit auf das Adventshaus. Teilt euch die Arbeit: Du merkst dir die ersten drei Farben, dein Nachbar die letzten drei.",
@@ -83,18 +83,18 @@
         "en": "The word is {word}."
       },
       "setup": [
-        "setblock ~10 ~5 ~16 minecraft:dark_oak_planks",
-        "setblock ~14 ~5 ~16 minecraft:dark_oak_planks",
-        "setblock ~18 ~5 ~16 minecraft:dark_oak_planks",
-        "setblock ~11 ~9 ~16 minecraft:dark_oak_planks",
-        "setblock ~14 ~9 ~16 minecraft:dark_oak_planks",
-        "setblock ~17 ~9 ~16 minecraft:dark_oak_planks",
+        "setblock ~10 ~5 ~16 minecraft:spruce_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=false]",
+        "setblock ~14 ~5 ~16 minecraft:spruce_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=false]",
+        "setblock ~18 ~5 ~16 minecraft:spruce_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=false]",
+        "setblock ~10 ~9 ~16 minecraft:spruce_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=false]",
+        "setblock ~14 ~9 ~16 minecraft:spruce_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=false]",
+        "setblock ~18 ~9 ~16 minecraft:spruce_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=false]",
         "setblock ~10 ~5 ~15 minecraft:spruce_planks",
         "setblock ~14 ~5 ~15 minecraft:spruce_planks",
         "setblock ~18 ~5 ~15 minecraft:spruce_planks",
-        "setblock ~11 ~9 ~15 minecraft:spruce_planks",
+        "setblock ~10 ~9 ~15 minecraft:spruce_planks",
         "setblock ~14 ~9 ~15 minecraft:spruce_planks",
-        "setblock ~17 ~9 ~15 minecraft:spruce_planks",
+        "setblock ~18 ~9 ~15 minecraft:spruce_planks",
         "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p12,distance=..2] kw.t 0",
         "setblock ~17 ~2 ~6 minecraft:polished_blackstone_button[face=wall,facing=north,powered=false]"
       ],
@@ -105,8 +105,8 @@
           },
           "texts": {
             "legend": {
-              "de": "Rot W, Orange E, Gelb T, Hellgrün L, Hellblau O, Blau I, Pink R, Weiß N",
-              "en": "red W, orange E, yellow T, light green L, light blue O, blue I, pink R, white N"
+              "de": "Rot W, Orange E, Gelb T, Hellgrün L, Hellblau O, Blau I, Rosa R, Lila N",
+              "en": "red W, orange E, yellow T, light green L, light blue O, blue I, pink R, purple N"
             },
             "first": {
               "de": "Rot",
@@ -121,9 +121,9 @@
             "setblock ~10 ~5 ~15 minecraft:blue_concrete",
             "setblock ~14 ~5 ~15 minecraft:yellow_concrete",
             "setblock ~18 ~5 ~15 minecraft:red_concrete",
-            "setblock ~11 ~9 ~15 minecraft:pink_concrete",
-            "setblock ~14 ~9 ~15 minecraft:white_concrete",
-            "setblock ~17 ~9 ~15 minecraft:orange_concrete"
+            "setblock ~10 ~9 ~15 minecraft:pink_concrete",
+            "setblock ~14 ~9 ~15 minecraft:purple_concrete",
+            "setblock ~18 ~9 ~15 minecraft:orange_concrete"
           ]
         },
         {
@@ -132,8 +132,8 @@
           },
           "texts": {
             "legend": {
-              "de": "Rot A, Orange N, Gelb O, Hellgrün D, Hellblau T, Blau E, Pink V, Weiß I",
-              "en": "red A, orange N, yellow O, light green D, light blue T, blue E, pink V, white I"
+              "de": "Rot A, Orange N, Gelb O, Hellgrün D, Hellblau T, Blau E, Rosa V, Lila I",
+              "en": "red A, orange N, yellow O, light green D, light blue T, blue E, pink V, purple I"
             },
             "first": {
               "de": "Rot",
@@ -148,9 +148,9 @@
             "setblock ~10 ~5 ~15 minecraft:lime_concrete",
             "setblock ~14 ~5 ~15 minecraft:blue_concrete",
             "setblock ~18 ~5 ~15 minecraft:red_concrete",
-            "setblock ~11 ~9 ~15 minecraft:light_blue_concrete",
+            "setblock ~10 ~9 ~15 minecraft:light_blue_concrete",
             "setblock ~14 ~9 ~15 minecraft:pink_concrete",
-            "setblock ~17 ~9 ~15 minecraft:orange_concrete"
+            "setblock ~18 ~9 ~15 minecraft:orange_concrete"
           ]
         },
         {
@@ -159,11 +159,11 @@
           },
           "texts": {
             "legend": {
-              "de": "Rot C, Orange R, Gelb H, Hellgrün L, Hellblau E, Blau M, Pink S, Weiß N",
-              "en": "red C, orange R, yellow H, light green L, light blue E, blue M, pink S, white N"
+              "de": "Rot C, Orange R, Gelb H, Hellgrün L, Hellblau E, Blau M, Rosa S, Lila N",
+              "en": "red C, orange R, yellow H, light green L, light blue E, blue M, pink S, purple N"
             },
             "first": {
-              "de": "Pink",
+              "de": "Rosa",
               "en": "pink"
             },
             "n": {
@@ -173,11 +173,11 @@
           },
           "setup": [
             "setblock ~10 ~5 ~15 minecraft:red_concrete",
-            "setblock ~14 ~5 ~15 minecraft:white_concrete",
+            "setblock ~14 ~5 ~15 minecraft:purple_concrete",
             "setblock ~18 ~5 ~15 minecraft:pink_concrete",
-            "setblock ~11 ~9 ~15 minecraft:light_blue_concrete",
+            "setblock ~10 ~9 ~15 minecraft:light_blue_concrete",
             "setblock ~14 ~9 ~15 minecraft:yellow_concrete",
-            "setblock ~17 ~9 ~15 minecraft:light_blue_concrete"
+            "setblock ~18 ~9 ~15 minecraft:light_blue_concrete"
           ]
         },
         {
@@ -186,8 +186,8 @@
           },
           "texts": {
             "legend": {
-              "de": "Rot K, Orange R, Gelb E, Hellgrün N, Hellblau T, Blau M, Pink Z, Weiß S",
-              "en": "red K, orange R, yellow E, light green N, light blue T, blue M, pink Z, white S"
+              "de": "Rot K, Orange R, Gelb E, Hellgrün N, Hellblau T, Blau M, Rosa Z, Lila S",
+              "en": "red K, orange R, yellow E, light green N, light blue T, blue M, pink Z, purple S"
             },
             "first": {
               "de": "Rot",
@@ -202,9 +202,9 @@
             "setblock ~10 ~5 ~15 minecraft:yellow_concrete",
             "setblock ~14 ~5 ~15 minecraft:pink_concrete",
             "setblock ~18 ~5 ~15 minecraft:red_concrete",
-            "setblock ~11 ~9 ~15 minecraft:lime_concrete",
+            "setblock ~10 ~9 ~15 minecraft:lime_concrete",
             "setblock ~14 ~9 ~15 minecraft:orange_concrete",
-            "setblock ~17 ~9 ~15 minecraft:yellow_concrete"
+            "setblock ~18 ~9 ~15 minecraft:yellow_concrete"
           ]
         },
         {
@@ -213,8 +213,8 @@
           },
           "texts": {
             "legend": {
-              "de": "Rot P, Orange U, Gelb C, Hellgrün H, Hellblau O, Blau M, Pink S, Weiß N",
-              "en": "red P, orange U, yellow C, light green H, light blue O, blue M, pink S, white N"
+              "de": "Rot P, Orange U, Gelb C, Hellgrün H, Hellblau O, Blau M, Rosa S, Lila N",
+              "en": "red P, orange U, yellow C, light green H, light blue O, blue M, pink S, purple N"
             },
             "first": {
               "de": "Rot",
@@ -229,9 +229,9 @@
             "setblock ~10 ~5 ~15 minecraft:orange_concrete",
             "setblock ~14 ~5 ~15 minecraft:pink_concrete",
             "setblock ~18 ~5 ~15 minecraft:red_concrete",
-            "setblock ~11 ~9 ~15 minecraft:lime_concrete",
-            "setblock ~14 ~9 ~15 minecraft:white_concrete",
-            "setblock ~17 ~9 ~15 minecraft:yellow_concrete"
+            "setblock ~10 ~9 ~15 minecraft:lime_concrete",
+            "setblock ~14 ~9 ~15 minecraft:purple_concrete",
+            "setblock ~18 ~9 ~15 minecraft:yellow_concrete"
           ]
         },
         {
@@ -240,8 +240,8 @@
           },
           "texts": {
             "legend": {
-              "de": "Rot K, Orange E, Gelb N, Hellgrün R, Hellblau L, Blau S, Pink A, Weiß T",
-              "en": "red K, orange E, yellow N, light green R, light blue L, blue S, pink A, white T"
+              "de": "Rot K, Orange E, Gelb N, Hellgrün R, Hellblau L, Blau S, Rosa A, Lila T",
+              "en": "red K, orange E, yellow N, light green R, light blue L, blue S, pink A, purple T"
             },
             "first": {
               "de": "Blau",
@@ -253,28 +253,28 @@
             }
           },
           "setup": [
-            "setblock ~10 ~5 ~15 minecraft:white_concrete",
+            "setblock ~10 ~5 ~15 minecraft:purple_concrete",
             "setblock ~14 ~5 ~15 minecraft:lime_concrete",
             "setblock ~18 ~5 ~15 minecraft:blue_concrete",
-            "setblock ~11 ~9 ~15 minecraft:orange_concrete",
+            "setblock ~10 ~9 ~15 minecraft:orange_concrete",
             "setblock ~14 ~9 ~15 minecraft:orange_concrete",
-            "setblock ~17 ~9 ~15 minecraft:yellow_concrete"
+            "setblock ~18 ~9 ~15 minecraft:yellow_concrete"
           ]
         }
       ],
       "reset": [
-        "setblock ~10 ~5 ~16 minecraft:dark_oak_planks",
-        "setblock ~14 ~5 ~16 minecraft:dark_oak_planks",
-        "setblock ~18 ~5 ~16 minecraft:dark_oak_planks",
-        "setblock ~11 ~9 ~16 minecraft:dark_oak_planks",
-        "setblock ~14 ~9 ~16 minecraft:dark_oak_planks",
-        "setblock ~17 ~9 ~16 minecraft:dark_oak_planks",
+        "setblock ~10 ~5 ~16 minecraft:spruce_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=false]",
+        "setblock ~14 ~5 ~16 minecraft:spruce_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=false]",
+        "setblock ~18 ~5 ~16 minecraft:spruce_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=false]",
+        "setblock ~10 ~9 ~16 minecraft:spruce_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=false]",
+        "setblock ~14 ~9 ~16 minecraft:spruce_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=false]",
+        "setblock ~18 ~9 ~16 minecraft:spruce_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=false]",
         "setblock ~10 ~5 ~15 minecraft:spruce_planks",
         "setblock ~14 ~5 ~15 minecraft:spruce_planks",
         "setblock ~18 ~5 ~15 minecraft:spruce_planks",
-        "setblock ~11 ~9 ~15 minecraft:spruce_planks",
+        "setblock ~10 ~9 ~15 minecraft:spruce_planks",
         "setblock ~14 ~9 ~15 minecraft:spruce_planks",
-        "setblock ~17 ~9 ~15 minecraft:spruce_planks",
+        "setblock ~18 ~9 ~15 minecraft:spruce_planks",
         "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p12,distance=..2] kw.t 0",
         "setblock ~17 ~2 ~6 minecraft:polished_blackstone_button[face=wall,facing=north,powered=false]"
       ],

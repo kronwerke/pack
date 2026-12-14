@@ -1,6 +1,7 @@
-# kwevent:build/lobby  (the Christmas lobby: the Gare with its station square in a winter town)
+# kwevent:build/lobby  (the Christmas lobby: the Gare with its station square, now a Christmas market, in a winter town; round 2)
 # run as: execute in kronwerke:testworld positioned -2076 59 1958 run function kwevent:build/lobby
-# builds into empty void: template pieces do not clear old blocks. Scene box relative to the origin:
+# places over round 1 (or into empty void): the pieces carry air where round 1 had blocks that round 2 removed and over the whole
+# square and forecourt, never at the treasure block and never in the car spaces. Scene box relative to the origin:
 #   x -72..224, y -12..70, z -104..256 (world x -2148..-1852, y 47..129, z 1854..2214)
 # spawn ~76.5 ~6 ~42.5 yaw 0 (world -1999.5 65 2000.5); treasure block ~76 ~2 ~-5 (world -2000 61 1953), kept air
 

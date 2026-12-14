@@ -813,3 +813,7 @@ The first version of the season. What it brings since 0.25.7:
 ## 1.0.19
 
 - Winter hunt, second pass on stations 05 to 08: Burg Kurbelstein, a snowy castle with wide passages, gate walls and furnished halls around the crank puzzle (05); the mountain station Schneedorf with its town square, signal box and goods shed, the departure board in the ticket hall (06); the forester's lodge with the treasure map woven into the hall floor and the game clearing behind it (07); Grandma's half timbered house at the edge of a Tudor village (08). Barriers at the ends of the station cars four blocks high, so nobody steps over them onto the track.
+
+## 1.0.20
+
+- Winter hunt, second pass on stations 11 and 12 and on the lobby: the alpine village school with its bell tower and the teacher's study in the inn next door (11); the walled town with its Christmas market square, the advent house and the back lane along the town wall (12, the white flash is now purple so it shows on the plaster); the square in front of the station is a dense Christmas market with lanes of huts under light strings, a Christmas pyramid, a skating rink and the town houses close around it.

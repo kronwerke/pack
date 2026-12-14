@@ -1,4 +1,4 @@
-# kwevent build 11: Keine Flocke gleicht der anderen (the village school)
+# kwevent build 11: Keine Flocke gleicht der anderen (the alpine village school and the teacher's house)
 # run as: execute in kronwerke:testworld positioned <origin> run function kwevent:build/11
 # origin = north west corner of the play area at ground level (ground block ~ ~ ~, players stand at ~1)
 # the scene spans ~-64 ~-14 ~-64 .. ~109 ~51 ~109
@@ -96,5 +96,3 @@ place template kwevent:st/11/tile_1_2 ~-6 ~-14 ~52
 place template kwevent:st/11/tile_2_0 ~52 ~-14 ~-64
 place template kwevent:st/11/tile_2_1 ~52 ~-14 ~-6
 place template kwevent:st/11/tile_2_2 ~52 ~-14 ~52
-# decoration entities (tagged, removed by the kill above on a rebuild)
-summon minecraft:painting ~3.5 ~3.5 ~14.5 {facing:5b,variant:"minecraft:kebab",Invulnerable:1b,Tags:["kwevent","kwevent.b11"]}

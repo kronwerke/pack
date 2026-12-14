@@ -131,15 +131,4 @@ setblock ~22 ~3 ~7 minecraft:air
 setblock ~22 ~3 ~7 create:analog_lever[face=wall,facing=south]{State:0}
 setblock ~25 ~3 ~7 minecraft:air
 setblock ~25 ~3 ~7 create:analog_lever[face=wall,facing=south]{State:0}
-# the stockings and pictures of the first variant (setup replaces them on every visit)
-execute positioned ~-2 ~ ~2 run kill @e[type=minecraft:item_frame,tag=kwevent.v08,dx=34,dy=8,dz=16]
-summon minecraft:item_frame ~12.5 ~3.5 ~7.5 {Facing:4b,Fixed:1b,Invulnerable:1b,Item:{id:"minecraft:leather_boots",count:1,components:{"minecraft:dyed_color":{rgb:16383998}}},Tags:["kwevent","kwevent.v08"]}
-summon minecraft:item_frame ~12.5 ~3.5 ~8.5 {Facing:4b,Fixed:1b,Invulnerable:1b,Item:{id:"minecraft:leather_boots",count:1,components:{"minecraft:dyed_color":{rgb:16383998}}},Tags:["kwevent","kwevent.v08"]}
-summon minecraft:item_frame ~12.5 ~3.5 ~9.5 {Facing:4b,Fixed:1b,Invulnerable:1b,Item:{id:"minecraft:leather_boots",count:1,components:{"minecraft:dyed_color":{rgb:11546150}}},Tags:["kwevent","kwevent.v08"]}
-summon minecraft:item_frame ~12.5 ~3.5 ~10.5 {Facing:4b,Fixed:1b,Invulnerable:1b,Item:{id:"minecraft:leather_boots",count:1,components:{"minecraft:dyed_color":{rgb:16383998}}},Tags:["kwevent","kwevent.v08"]}
-summon minecraft:item_frame ~12.5 ~3.5 ~11.5 {Facing:4b,Fixed:1b,Invulnerable:1b,Item:{id:"minecraft:leather_boots",count:1,components:{"minecraft:dyed_color":{rgb:11546150}}},Tags:["kwevent","kwevent.v08"]}
-summon minecraft:item_frame ~12.5 ~3.5 ~13.5 {Facing:4b,Fixed:1b,Invulnerable:1b,Item:{id:"minecraft:leather_boots",count:1,components:{"minecraft:dyed_color":{rgb:11546150}}},Tags:["kwevent","kwevent.v08"]}
-summon minecraft:item_frame ~12.5 ~3.5 ~14.5 {Facing:4b,Fixed:1b,Invulnerable:1b,Item:{id:"minecraft:leather_boots",count:1,components:{"minecraft:dyed_color":{rgb:6192150}}},Tags:["kwevent","kwevent.v08"]}
-summon minecraft:item_frame ~19.5 ~4.5 ~7.5 {Facing:3b,Fixed:1b,Invulnerable:1b,Item:{id:"minecraft:lantern",count:1},Tags:["kwevent","kwevent.v08"]}
-summon minecraft:item_frame ~22.5 ~4.5 ~7.5 {Facing:3b,Fixed:1b,Invulnerable:1b,Item:{id:"minecraft:red_candle",count:1},Tags:["kwevent","kwevent.v08"]}
-summon minecraft:item_frame ~25.5 ~4.5 ~7.5 {Facing:3b,Fixed:1b,Invulnerable:1b,Item:{id:"minecraft:leather_boots",count:1,components:{"minecraft:dyed_color":{rgb:11546150}}},Tags:["kwevent","kwevent.v08"]}
+# no frames here: the stockings and the pictures over the levers come only from the drawn variant's setup

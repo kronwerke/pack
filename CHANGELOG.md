@@ -822,3 +822,8 @@ The first version of the season. What it brings since 0.25.7:
 ## 1.0.21
 
 - Winter hunt, second pass on stations 15 and 16: a Swedish village with the falu red village hall and its nine window lamps, the farmyard with a snow fort and the barn with the targets (15); a Swiss mountain railway with the cart ride through lit tunnels to a terminus behind the mountain and the signal box at its foot (16).
+
+## 1.0.22
+
+- Kronwerke Core 1.0.15: station setups that set a block with data clear it first (presents stayed empty, banners kept their pattern), solutions in the book with the visit's values, truer texts in the train.
+- Winter hunt, fixes after a first test with players: station 13 has snow bridges from the platform to the switch shelf (it could only be reached with three running jumps) and its spring flags can be seen; station 12's B finds the garden by a lit lane and its piece describes the way (it said B starts in the garden), no doors that lead nowhere; station 11's teacher's house door stands open; station 08 has exactly one picture over each safe lever.

@@ -762,3 +762,8 @@ The first version of the season. What it brings since 0.25.7:
 ## 1.0.8
 
 - Winter hunt: the lobby is a snowed-in German railway station in the event world ("German Train Station - Mittelstadt" by Stubbs1 on PlanetMinecraft, vehicles by DreamWanderer, trees by The_funkuchen). The four boarding cars wait on track 1, the treasure chest and the fireworks are on the station square. `kwevent:lobby/build` places it once.
+
+## 1.0.9
+
+- Kronwerke Core 1.0.7: a snowstorm round the travel car while riding (fog, snow past the windows, the landscape strip fades instead of ending), quieter event sounds, steady snowfall at the stations and in the lobby.
+- Winter hunt: the land around every station slopes down or up to the level of its pad over 12 blocks and the car strip is level with the pad, ponds around the stations are frozen (`kwevent:terrain/all`, then `kw event station build all`).

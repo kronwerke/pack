@@ -1,6 +1,5 @@
 {
   "enabled": true,
-  "draft": "16_rangierbahnhof",
   "name": {
     "de": "Der Rangierbahnhof",
     "en": "The switch yard"
@@ -10,42 +9,42 @@
   "minutes": 6,
   "build": "kwevent:build/16",
   "origin": {
-    "dim": "minecraft:overworld",
-    "x": 264.0,
-    "y": 66.0,
-    "z": -500.0
+    "dim": "kronwerke:testworld",
+    "x": 5000.0,
+    "y": 64.0,
+    "z": 5000.0
   },
   "pos": {
-    "dim": "minecraft:overworld",
-    "x": 280.0,
-    "y": 67.0,
-    "z": -484.0
+    "dim": "kronwerke:testworld",
+    "x": 5016.0,
+    "y": 65.0,
+    "z": 5019.0
   },
-  "box": 16.0,
+  "box": 20.0,
   "car": {
-    "dim": "minecraft:overworld",
-    "x": 280.0,
-    "y": 66.0,
-    "z": -465.0,
+    "dim": "kronwerke:testworld",
+    "x": 5016.0,
+    "y": 64.0,
+    "z": 5035.0,
     "facing": "east"
   },
   "spawns": {
     "A": [
-      20.5,
+      11.5,
       1.0,
-      29.5,
+      31.5,
       180.0
     ],
     "B": [
-      12.5,
+      19.5,
       1.0,
-      29.5,
+      31.5,
       180.0
     ],
     "C": [
-      19.5,
+      9.5,
       1.0,
-      28.5,
+      31.5,
       180.0
     ]
   },
@@ -86,25 +85,25 @@
       "hold": 20,
       "pieces": [
         {
-          "de": "Deine Fahrkarte: einmal nach {ziel}, bitte. Setz dich in den Wagen und drück den Knopf Abfahrt. Die Strecke führt durch dunkle Tunnel mit drei Weichen, an jeder hängt eine bunte Laterne. Die Weichen stellt dein Partner im Stellwerk. Erzähl ihm nach jeder Fahrt, wo du gelandet bist und wo es an welcher Laterne langging. Neuen Wagen gibt es am Knopf.",
-          "en": "Your ticket: one to {ziel}, please. Sit in the cart and press the Abfahrt button. The line runs through dark tunnels with three switches, a coloured lantern hangs at each. Your partner sets the switches in the signal box. After every ride tell them where you ended up and which way you went at which lantern. The button gives you a new cart."
+          "de": "Deine Fahrkarte: einmal nach {ziel}, bitte. Jede Endstation hat über dem Prellbock ein leuchtendes Bild, {ziel} hat {symbol}. Mit dem Knopf oben auf dem Wagenspender holst du einen Wagen. Setz dich hinein und drück den Knopf auf dem Pfosten daneben, dann geht es los, durch dunkle Tunnel mit drei Weichen. An jeder Weiche hängt eine Laterne unter einem bunten Block. Die Weichen stellt dein Partner im Stellwerk. Erzähl ihm nach jeder Fahrt, wo du angekommen bist und an welcher Farbe es links oder rechts ging. Zurück zum Start führt der Weg am Westrand.",
+          "en": "Your ticket: one to {ziel}, please. Every end stop has a glowing picture above its buffer, {ziel} has {symbol}. The button on top of the cart dispenser gives you a cart. Sit in it and press the button on the post next to it, and off you go through dark tunnels with three switches. At each switch a lantern hangs under a coloured block. Your partner sets the switches in the signal box. After every ride tell them where you arrived and at which colour you went left or right. The way back to the start runs along the west edge."
         },
         {
-          "de": "Du sitzt im Stellwerk. Die drei Hebel stellen drei Weichen, jeder Hebel hat eine Farbe. Die Gleise siehst du von hier nicht. Dein Partner fährt los und erzählt dir, wo er ankommt. Stellt die Weichen so, dass er an seinem Ziel ankommt.",
-          "en": "You sit in the signal box. The three levers set three switches, each lever has a colour. You cannot see the tracks from here. Your partner rides off and tells you where they arrive. Set the switches so they arrive at their destination."
+          "de": "Du sitzt oben im Stellwerk. Die drei Hebel an der Wand stellen drei Weichen, jeder Hebel sitzt auf einem bunten Block. Die Gleise siehst du von hier nicht. Dein Partner fährt los und erzählt dir, wo er ankommt. Stellt die Weichen gemeinsam so, dass er an seinem Ziel ankommt.",
+          "en": "You sit upstairs in the signal box. The three levers on the wall set three switches, each lever sits on a coloured block. You cannot see the tracks from here. Your partner rides off and tells you where they arrive. Together, set the switches so they arrive at their destination."
         },
         {
-          "de": "Du fährst mit! Nimm den zweiten Wagen und fahrt nacheinander. Achte auf die Laternen und sag sie deinem Partner im Stellwerk.",
-          "en": "You ride too! Take the second cart, ride one after the other. Watch the lanterns and tell your partner in the signal box."
+          "de": "Du fährst mit! Nehmt nacheinander einen Wagen. Achte auf die Laternen und sag die Farben deinem Partner im Stellwerk.",
+          "en": "You ride too! Take a cart each, one after the other. Watch the lanterns and tell the colours to your partner in the signal box."
         }
       ],
       "hints": [
         {
-          "de": "Jeder Hebel gehört zu der Laterne mit seiner Farbe. Merkt euch nach jeder Fahrt: an welcher Laterne links oder rechts.",
-          "en": "Each lever belongs to the lantern of its colour. After every ride note: left or right at which lantern."
+          "de": "Jeder Hebel gehört zu der Laterne mit seiner Farbe. Merkt euch nach jeder Fahrt: An welcher Farbe ging es links, an welcher rechts?",
+          "en": "Each lever belongs to the lantern of its colour. After every ride note: at which colour did you go left, at which right?"
         },
         {
-          "de": "Hebel an heißt links, Hebel aus heißt rechts, in Fahrtrichtung. Die erste Weiche entscheidet, ob ihr nach Westen oder Osten fahrt.",
+          "de": "Hebel an heißt links, Hebel aus heißt rechts, in Fahrtrichtung. Die erste Weiche entscheidet, ob es nach Westen oder nach Osten geht.",
           "en": "Lever on means left, lever off means right, in the direction of travel. The first switch decides whether you go west or east."
         }
       ],
@@ -118,179 +117,258 @@
             "cW1": "minecraft:red_wool",
             "cW2": "minecraft:lime_wool",
             "cW3": "minecraft:blue_wool",
-            "nameE1": "Nordpol",
-            "nameE2": "Eisberg",
-            "nameE3": "Lebkuchenstadt",
-            "nameE4": "Tannenhain",
-            "nameE1en": "North Pole",
-            "nameE2en": "Iceberg",
-            "nameE3en": "Gingerbread Town",
-            "nameE4en": "Fir Grove",
             "endX": "20",
             "endX1": "18",
-            "endX2": "22"
+            "endX2": "22",
+            "item1": "minecraft:compass",
+            "item2": "minecraft:blue_ice",
+            "item3": "minecraft:cookie",
+            "item4": "minecraft:spruce_sapling"
           },
           "texts": {
             "ziel": {
               "de": "Lebkuchenstadt",
               "en": "Gingerbread Town"
+            },
+            "symbol": {
+              "de": "einen Keks",
+              "en": "a cookie"
             },
             "sol": {
               "de": "rot aus, blau an",
               "en": "red off, blue on"
             }
           },
-          "setup": "function kwevent:setup/16 {\"cW1\":\"minecraft:red_wool\",\"cW2\":\"minecraft:lime_wool\",\"cW3\":\"minecraft:blue_wool\",\"nameE1\":\"Nordpol\",\"nameE2\":\"Eisberg\",\"nameE3\":\"Lebkuchenstadt\",\"nameE4\":\"Tannenhain\",\"nameE1en\":\"North Pole\",\"nameE2en\":\"Iceberg\",\"nameE3en\":\"Gingerbread Town\",\"nameE4en\":\"Fir Grove\",\"endX\":20,\"endX1\":18,\"endX2\":22}"
+          "setup": [
+            "setblock ~19 ~7 ~20 {cW1}",
+            "setblock ~21 ~7 ~20 {cW2}",
+            "setblock ~23 ~7 ~20 {cW3}",
+            "setblock ~7 ~5 ~19 {cW1}",
+            "setblock ~4 ~5 ~14 {cW2}",
+            "setblock ~24 ~5 ~14 {cW3}",
+            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_1,limit=1] Item set value {id:\"{item1}\",count:1}",
+            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_2,limit=1] Item set value {id:\"{item2}\",count:1}",
+            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_3,limit=1] Item set value {id:\"{item3}\",count:1}",
+            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_4,limit=1] Item set value {id:\"{item4}\",count:1}"
+          ]
         },
         {
           "vars": {
             "cW1": "minecraft:yellow_wool",
             "cW2": "minecraft:red_wool",
             "cW3": "minecraft:white_wool",
-            "nameE1": "Tannenhain",
-            "nameE2": "Lebkuchenstadt",
-            "nameE3": "Nordpol",
-            "nameE4": "Eisberg",
-            "nameE1en": "Fir Grove",
-            "nameE2en": "Gingerbread Town",
-            "nameE3en": "North Pole",
-            "nameE4en": "Iceberg",
-            "endX": "3",
-            "endX1": "1",
-            "endX2": "5"
+            "endX": "2",
+            "endX1": "0",
+            "endX2": "4",
+            "item1": "minecraft:spruce_sapling",
+            "item2": "minecraft:cookie",
+            "item3": "minecraft:compass",
+            "item4": "minecraft:blue_ice"
           },
           "texts": {
             "ziel": {
               "de": "Tannenhain",
               "en": "Fir Grove"
             },
+            "symbol": {
+              "de": "ein Tannenbäumchen",
+              "en": "a little fir tree"
+            },
             "sol": {
               "de": "gelb an, rot an",
               "en": "yellow on, red on"
             }
           },
-          "setup": "function kwevent:setup/16 {\"cW1\":\"minecraft:yellow_wool\",\"cW2\":\"minecraft:red_wool\",\"cW3\":\"minecraft:white_wool\",\"nameE1\":\"Tannenhain\",\"nameE2\":\"Lebkuchenstadt\",\"nameE3\":\"Nordpol\",\"nameE4\":\"Eisberg\",\"nameE1en\":\"Fir Grove\",\"nameE2en\":\"Gingerbread Town\",\"nameE3en\":\"North Pole\",\"nameE4en\":\"Iceberg\",\"endX\":3,\"endX1\":1,\"endX2\":5}"
+          "setup": [
+            "setblock ~19 ~7 ~20 {cW1}",
+            "setblock ~21 ~7 ~20 {cW2}",
+            "setblock ~23 ~7 ~20 {cW3}",
+            "setblock ~7 ~5 ~19 {cW1}",
+            "setblock ~4 ~5 ~14 {cW2}",
+            "setblock ~24 ~5 ~14 {cW3}",
+            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_1,limit=1] Item set value {id:\"{item1}\",count:1}",
+            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_2,limit=1] Item set value {id:\"{item2}\",count:1}",
+            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_3,limit=1] Item set value {id:\"{item3}\",count:1}",
+            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_4,limit=1] Item set value {id:\"{item4}\",count:1}"
+          ]
         },
         {
           "vars": {
             "cW1": "minecraft:blue_wool",
             "cW2": "minecraft:orange_wool",
             "cW3": "minecraft:lime_wool",
-            "nameE1": "Eisberg",
-            "nameE2": "Nordpol",
-            "nameE3": "Tannenhain",
-            "nameE4": "Lebkuchenstadt",
-            "nameE1en": "Iceberg",
-            "nameE2en": "North Pole",
-            "nameE3en": "Fir Grove",
-            "nameE4en": "Gingerbread Town",
-            "endX": "12",
-            "endX1": "10",
-            "endX2": "14"
+            "endX": "8",
+            "endX1": "6",
+            "endX2": "10",
+            "item1": "minecraft:blue_ice",
+            "item2": "minecraft:compass",
+            "item3": "minecraft:spruce_sapling",
+            "item4": "minecraft:cookie"
           },
           "texts": {
             "ziel": {
               "de": "Nordpol",
               "en": "North Pole"
+            },
+            "symbol": {
+              "de": "einen Kompass",
+              "en": "a compass"
             },
             "sol": {
               "de": "blau an, orange aus",
               "en": "blue on, orange off"
             }
           },
-          "setup": "function kwevent:setup/16 {\"cW1\":\"minecraft:blue_wool\",\"cW2\":\"minecraft:orange_wool\",\"cW3\":\"minecraft:lime_wool\",\"nameE1\":\"Eisberg\",\"nameE2\":\"Nordpol\",\"nameE3\":\"Tannenhain\",\"nameE4\":\"Lebkuchenstadt\",\"nameE1en\":\"Iceberg\",\"nameE2en\":\"North Pole\",\"nameE3en\":\"Fir Grove\",\"nameE4en\":\"Gingerbread Town\",\"endX\":12,\"endX1\":10,\"endX2\":14}"
+          "setup": [
+            "setblock ~19 ~7 ~20 {cW1}",
+            "setblock ~21 ~7 ~20 {cW2}",
+            "setblock ~23 ~7 ~20 {cW3}",
+            "setblock ~7 ~5 ~19 {cW1}",
+            "setblock ~4 ~5 ~14 {cW2}",
+            "setblock ~24 ~5 ~14 {cW3}",
+            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_1,limit=1] Item set value {id:\"{item1}\",count:1}",
+            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_2,limit=1] Item set value {id:\"{item2}\",count:1}",
+            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_3,limit=1] Item set value {id:\"{item3}\",count:1}",
+            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_4,limit=1] Item set value {id:\"{item4}\",count:1}"
+          ]
         },
         {
           "vars": {
             "cW1": "minecraft:white_wool",
             "cW2": "minecraft:blue_wool",
             "cW3": "minecraft:red_wool",
-            "nameE1": "Lebkuchenstadt",
-            "nameE2": "Tannenhain",
-            "nameE3": "Eisberg",
-            "nameE4": "Nordpol",
-            "nameE1en": "Gingerbread Town",
-            "nameE2en": "Fir Grove",
-            "nameE3en": "Iceberg",
-            "nameE4en": "North Pole",
-            "endX": "28",
-            "endX1": "26",
-            "endX2": "30"
+            "endX": "29",
+            "endX1": "27",
+            "endX2": "31",
+            "item1": "minecraft:cookie",
+            "item2": "minecraft:spruce_sapling",
+            "item3": "minecraft:blue_ice",
+            "item4": "minecraft:compass"
           },
           "texts": {
             "ziel": {
               "de": "Nordpol",
               "en": "North Pole"
             },
+            "symbol": {
+              "de": "einen Kompass",
+              "en": "a compass"
+            },
             "sol": {
               "de": "weiß aus, rot aus",
               "en": "white off, red off"
             }
           },
-          "setup": "function kwevent:setup/16 {\"cW1\":\"minecraft:white_wool\",\"cW2\":\"minecraft:blue_wool\",\"cW3\":\"minecraft:red_wool\",\"nameE1\":\"Lebkuchenstadt\",\"nameE2\":\"Tannenhain\",\"nameE3\":\"Eisberg\",\"nameE4\":\"Nordpol\",\"nameE1en\":\"Gingerbread Town\",\"nameE2en\":\"Fir Grove\",\"nameE3en\":\"Iceberg\",\"nameE4en\":\"North Pole\",\"endX\":28,\"endX1\":26,\"endX2\":30}"
+          "setup": [
+            "setblock ~19 ~7 ~20 {cW1}",
+            "setblock ~21 ~7 ~20 {cW2}",
+            "setblock ~23 ~7 ~20 {cW3}",
+            "setblock ~7 ~5 ~19 {cW1}",
+            "setblock ~4 ~5 ~14 {cW2}",
+            "setblock ~24 ~5 ~14 {cW3}",
+            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_1,limit=1] Item set value {id:\"{item1}\",count:1}",
+            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_2,limit=1] Item set value {id:\"{item2}\",count:1}",
+            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_3,limit=1] Item set value {id:\"{item3}\",count:1}",
+            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_4,limit=1] Item set value {id:\"{item4}\",count:1}"
+          ]
         },
         {
           "vars": {
             "cW1": "minecraft:orange_wool",
             "cW2": "minecraft:white_wool",
             "cW3": "minecraft:yellow_wool",
-            "nameE1": "Tannenhain",
-            "nameE2": "Nordpol",
-            "nameE3": "Lebkuchenstadt",
-            "nameE4": "Eisberg",
-            "nameE1en": "Fir Grove",
-            "nameE2en": "North Pole",
-            "nameE3en": "Gingerbread Town",
-            "nameE4en": "Iceberg",
-            "endX": "28",
-            "endX1": "26",
-            "endX2": "30"
+            "endX": "29",
+            "endX1": "27",
+            "endX2": "31",
+            "item1": "minecraft:spruce_sapling",
+            "item2": "minecraft:compass",
+            "item3": "minecraft:cookie",
+            "item4": "minecraft:blue_ice"
           },
           "texts": {
             "ziel": {
               "de": "Eisberg",
               "en": "Iceberg"
             },
+            "symbol": {
+              "de": "einen Eisblock",
+              "en": "a block of ice"
+            },
             "sol": {
               "de": "orange aus, gelb aus",
               "en": "orange off, yellow off"
             }
           },
-          "setup": "function kwevent:setup/16 {\"cW1\":\"minecraft:orange_wool\",\"cW2\":\"minecraft:white_wool\",\"cW3\":\"minecraft:yellow_wool\",\"nameE1\":\"Tannenhain\",\"nameE2\":\"Nordpol\",\"nameE3\":\"Lebkuchenstadt\",\"nameE4\":\"Eisberg\",\"nameE1en\":\"Fir Grove\",\"nameE2en\":\"North Pole\",\"nameE3en\":\"Gingerbread Town\",\"nameE4en\":\"Iceberg\",\"endX\":28,\"endX1\":26,\"endX2\":30}"
+          "setup": [
+            "setblock ~19 ~7 ~20 {cW1}",
+            "setblock ~21 ~7 ~20 {cW2}",
+            "setblock ~23 ~7 ~20 {cW3}",
+            "setblock ~7 ~5 ~19 {cW1}",
+            "setblock ~4 ~5 ~14 {cW2}",
+            "setblock ~24 ~5 ~14 {cW3}",
+            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_1,limit=1] Item set value {id:\"{item1}\",count:1}",
+            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_2,limit=1] Item set value {id:\"{item2}\",count:1}",
+            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_3,limit=1] Item set value {id:\"{item3}\",count:1}",
+            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_4,limit=1] Item set value {id:\"{item4}\",count:1}"
+          ]
         },
         {
           "vars": {
             "cW1": "minecraft:lime_wool",
             "cW2": "minecraft:yellow_wool",
             "cW3": "minecraft:orange_wool",
-            "nameE1": "Eisberg",
-            "nameE2": "Lebkuchenstadt",
-            "nameE3": "Nordpol",
-            "nameE4": "Tannenhain",
-            "nameE1en": "Iceberg",
-            "nameE2en": "Gingerbread Town",
-            "nameE3en": "North Pole",
-            "nameE4en": "Fir Grove",
-            "endX": "12",
-            "endX1": "10",
-            "endX2": "14"
+            "endX": "8",
+            "endX1": "6",
+            "endX2": "10",
+            "item1": "minecraft:blue_ice",
+            "item2": "minecraft:cookie",
+            "item3": "minecraft:compass",
+            "item4": "minecraft:spruce_sapling"
           },
           "texts": {
             "ziel": {
               "de": "Lebkuchenstadt",
               "en": "Gingerbread Town"
             },
+            "symbol": {
+              "de": "einen Keks",
+              "en": "a cookie"
+            },
             "sol": {
               "de": "hellgrün an, gelb aus",
               "en": "light green on, yellow off"
             }
           },
-          "setup": "function kwevent:setup/16 {\"cW1\":\"minecraft:lime_wool\",\"cW2\":\"minecraft:yellow_wool\",\"cW3\":\"minecraft:orange_wool\",\"nameE1\":\"Eisberg\",\"nameE2\":\"Lebkuchenstadt\",\"nameE3\":\"Nordpol\",\"nameE4\":\"Tannenhain\",\"nameE1en\":\"Iceberg\",\"nameE2en\":\"Gingerbread Town\",\"nameE3en\":\"North Pole\",\"nameE4en\":\"Fir Grove\",\"endX\":12,\"endX1\":10,\"endX2\":14}"
+          "setup": [
+            "setblock ~19 ~7 ~20 {cW1}",
+            "setblock ~21 ~7 ~20 {cW2}",
+            "setblock ~23 ~7 ~20 {cW3}",
+            "setblock ~7 ~5 ~19 {cW1}",
+            "setblock ~4 ~5 ~14 {cW2}",
+            "setblock ~24 ~5 ~14 {cW3}",
+            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_1,limit=1] Item set value {id:\"{item1}\",count:1}",
+            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_2,limit=1] Item set value {id:\"{item2}\",count:1}",
+            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_3,limit=1] Item set value {id:\"{item3}\",count:1}",
+            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_4,limit=1] Item set value {id:\"{item4}\",count:1}"
+          ]
         }
       ],
-      "reset": "function kwevent:reset/16",
+      "setup": [
+        "fill ~19 ~7 ~21 ~23 ~7 ~21 minecraft:lever[face=wall,facing=south,powered=false] replace minecraft:lever",
+        "execute positioned ~-5 ~-2 ~-3 run kill @e[type=minecraft:minecart,dx=42,dy=14,dz=38]",
+        "execute positioned ~-5 ~-2 ~-3 run kill @e[type=minecraft:item,dx=42,dy=14,dz=38]",
+        "data merge block ~7 ~1 ~27 {Items:[{Slot:0b,id:\"minecraft:minecart\",count:1},{Slot:1b,id:\"minecraft:minecart\",count:1},{Slot:2b,id:\"minecraft:minecart\",count:1},{Slot:3b,id:\"minecraft:minecart\",count:1},{Slot:4b,id:\"minecraft:minecart\",count:1},{Slot:5b,id:\"minecraft:minecart\",count:1},{Slot:6b,id:\"minecraft:minecart\",count:1},{Slot:7b,id:\"minecraft:minecart\",count:1},{Slot:8b,id:\"minecraft:minecart\",count:1}]}",
+        "summon minecraft:minecart ~7.5 ~1.1 ~26.5"
+      ],
+      "reset": [
+        "fill ~19 ~7 ~21 ~23 ~7 ~21 minecraft:lever[face=wall,facing=south,powered=false] replace minecraft:lever",
+        "execute positioned ~-5 ~-2 ~-3 run kill @e[type=minecraft:minecart,dx=42,dy=14,dz=38]",
+        "execute positioned ~-5 ~-2 ~-3 run kill @e[type=minecraft:item,dx=42,dy=14,dz=38]",
+        "data merge block ~7 ~1 ~27 {Items:[{Slot:0b,id:\"minecraft:minecart\",count:1},{Slot:1b,id:\"minecraft:minecart\",count:1},{Slot:2b,id:\"minecraft:minecart\",count:1},{Slot:3b,id:\"minecraft:minecart\",count:1},{Slot:4b,id:\"minecraft:minecart\",count:1},{Slot:5b,id:\"minecraft:minecart\",count:1},{Slot:6b,id:\"minecraft:minecart\",count:1},{Slot:7b,id:\"minecraft:minecart\",count:1},{Slot:8b,id:\"minecraft:minecart\",count:1}]}"
+      ],
       "on_solve": [
-        "function kwevent:solve/16"
+        "particle minecraft:firework ~{endX} ~3 ~4 1 1 1 0.05 60 force",
+        "playsound minecraft:block.note_block.bell master @a[distance=..48] ~16 ~3 ~16 2 1.2"
       ]
     }
   ]

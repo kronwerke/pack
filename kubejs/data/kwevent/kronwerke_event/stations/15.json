@@ -1,6 +1,5 @@
 {
   "enabled": true,
-  "draft": "15_schneeballschlacht",
   "name": {
     "de": "Die Schneeballschlacht",
     "en": "The snowball fight"
@@ -10,42 +9,42 @@
   "minutes": 5,
   "build": "kwevent:build/15",
   "origin": {
-    "dim": "minecraft:overworld",
-    "x": 128.0,
-    "y": 130.0,
-    "z": 456.0
+    "dim": "kronwerke:testworld",
+    "x": 4000.0,
+    "y": 64.0,
+    "z": 5000.0
   },
   "pos": {
-    "dim": "minecraft:overworld",
-    "x": 144.0,
-    "y": 131.0,
-    "z": 472.0
+    "dim": "kronwerke:testworld",
+    "x": 4016.0,
+    "y": 65.0,
+    "z": 5019.0
   },
-  "box": 16.0,
+  "box": 20.0,
   "car": {
-    "dim": "minecraft:overworld",
-    "x": 144.0,
-    "y": 130.0,
-    "z": 491.0,
+    "dim": "kronwerke:testworld",
+    "x": 4016.0,
+    "y": 64.0,
+    "z": 5035.0,
     "facing": "east"
   },
   "spawns": {
     "A": [
-      12.5,
+      11.5,
       1.0,
-      29.5,
+      31.5,
       180.0
     ],
     "B": [
-      20.5,
+      19.5,
       1.0,
-      29.5,
+      31.5,
       180.0
     ],
     "C": [
-      21.5,
+      9.5,
       1.0,
-      29.5,
+      31.5,
       180.0
     ]
   },
@@ -58,9 +57,9 @@
       "conditions": [
         {
           "block": [
-            1,
-            6,
-            16
+            13,
+            8,
+            12
           ],
           "is": "minecraft:waxed_copper_bulb",
           "state": {
@@ -69,9 +68,9 @@
         },
         {
           "block": [
-            1,
-            6,
-            14
+            13,
+            8,
+            16
           ],
           "is": "minecraft:waxed_copper_bulb",
           "state": {
@@ -80,9 +79,9 @@
         },
         {
           "block": [
-            1,
-            6,
-            12
+            13,
+            8,
+            20
           ],
           "is": "minecraft:waxed_copper_bulb",
           "state": {
@@ -91,9 +90,9 @@
         },
         {
           "block": [
-            1,
-            4,
-            16
+            13,
+            5,
+            12
           ],
           "is": "minecraft:waxed_copper_bulb",
           "state": {
@@ -102,9 +101,9 @@
         },
         {
           "block": [
-            1,
-            4,
-            14
+            13,
+            5,
+            16
           ],
           "is": "minecraft:waxed_copper_bulb",
           "state": {
@@ -113,9 +112,9 @@
         },
         {
           "block": [
-            1,
-            4,
-            12
+            13,
+            5,
+            20
           ],
           "is": "minecraft:waxed_copper_bulb",
           "state": {
@@ -124,9 +123,9 @@
         },
         {
           "block": [
-            1,
+            13,
             2,
-            16
+            12
           ],
           "is": "minecraft:waxed_copper_bulb",
           "state": {
@@ -135,9 +134,9 @@
         },
         {
           "block": [
-            1,
+            13,
             2,
-            14
+            16
           ],
           "is": "minecraft:waxed_copper_bulb",
           "state": {
@@ -146,9 +145,9 @@
         },
         {
           "block": [
-            1,
+            13,
             2,
-            12
+            20
           ],
           "is": "minecraft:waxed_copper_bulb",
           "state": {
@@ -159,16 +158,16 @@
       "hold": 40,
       "pieces": [
         {
-          "de": "Vor dir hängt ein Sternbild aus neun Kupferlampen. So soll es leuchten: {bild}. Dein Partner wirft drüben Schneebälle auf Zielscheiben, und jeder Treffer schaltet eine deiner Lampen um, an oder aus. Welche Scheibe welche Lampe schaltet, weiß keiner. Sag ihm nach jedem Treffer, was passiert ist.",
-          "en": "In front of you hangs a star picture of nine copper lamps. This is how it should shine: {bild}. Over there your partner throws snowballs at targets, and every hit switches one of your lamps, on or off. Nobody knows which target switches which lamp. After every hit tell them what happened."
+          "de": "Vor dir steht das Zunfthaus. In seiner Wand sitzen neun Fensterlampen, drei Reihen zu je drei. So sollen sie am Ende leuchten, Reihe für Reihe von oben, X leuchtet, Punkt ist dunkel: {bild}. Dein Partner wirft hinter dem Haus Schneebälle auf neun Zielscheiben, und jeder Treffer schaltet eine deiner Lampen um, an oder aus. Welche Scheibe welche Lampe schaltet, weiß keiner. Sag ihm nach jedem Treffer, welche Lampe sich geändert hat.",
+          "en": "In front of you stands the guild house. Nine window lamps sit in its wall, three rows of three. This is how they should shine in the end, row by row from the top, X lit, dot dark: {bild}. Behind the house your partner throws snowballs at nine targets, and every hit switches one of your lamps, on or off. Nobody knows which target switches which lamp. After every hit tell them which lamp changed."
         },
         {
-          "de": "Schneeballschlacht! In der Kiste liegen Schneebälle, vor dir neun Zielscheiben mit bunten Farben darunter. Jeder Treffer schaltet bei deinem Partner eine Lampe um. Er weiß, wie die Lampen am Ende leuchten sollen. Wirf, sag die Farbe, und hör auf ihn. Noch ein Treffer auf dieselbe Scheibe schaltet die Lampe wieder zurück.",
-          "en": "Snowball fight! The chest holds snowballs, in front of you are nine targets with colours below them. Every hit switches a lamp on your partner's side. They know how the lamps should shine in the end. Throw, say the colour, and listen to them. Hitting the same target again switches that lamp back."
+          "de": "Schneeballschlacht! In der Kiste am Wurfstand liegen Schneebälle. Vor dir an der Scheune hängen neun Zielscheiben, unter jeder eine Farbe. Jeder Treffer schaltet bei deinem Partner vorn am Haus eine Lampe um. Er weiß, wie die Lampen am Ende leuchten sollen. Wirf, sag die Farbe, und hör auf ihn. Ein zweiter Treffer auf dieselbe Scheibe schaltet die Lampe wieder zurück.",
+          "en": "Snowball fight! The chest at the throwing stand holds snowballs. In front of you on the barn hang nine targets, a colour under each. Every hit switches a lamp at the front of the house on your partner's side. They know how the lamps should shine in the end. Throw, say the colour, and listen to them. A second hit on the same target switches that lamp back."
         },
         {
-          "de": "Du wirfst mit! Sprecht euch ab, wer welche Scheiben übernimmt, damit nicht zwei auf dieselbe werfen.",
-          "en": "You throw too! Agree who takes which targets, so two of you do not hit the same one."
+          "de": "Du stehst mit vor dem Haus. Achtet zu zweit auf die Lampen und sagt nach jedem Treffer sofort, welche sich geändert hat.",
+          "en": "You stand in front of the house too. Watch the lamps together and say right after every hit which one changed."
         }
       ],
       "hints": [
@@ -226,7 +225,27 @@
               "en": "white, orange, red, blue, light green"
             }
           },
-          "setup": "function kwevent:setup/15 {\"b1\":\"false\",\"b2\":\"false\",\"b3\":\"false\",\"b4\":\"false\",\"b5\":\"false\",\"b6\":\"true\",\"b7\":\"true\",\"b8\":\"false\",\"b9\":\"false\",\"l1\":\"minecraft:white_wool\",\"l2\":\"minecraft:black_wool\",\"l3\":\"minecraft:light_blue_wool\",\"l4\":\"minecraft:orange_wool\",\"l5\":\"minecraft:magenta_wool\",\"l6\":\"minecraft:red_wool\",\"l7\":\"minecraft:blue_wool\",\"l8\":\"minecraft:lime_wool\",\"l9\":\"minecraft:yellow_wool\",\"t1\":\"false\",\"t2\":\"true\",\"t3\":\"false\",\"t4\":\"true\",\"t5\":\"true\",\"t6\":\"true\",\"t7\":\"false\",\"t8\":\"true\",\"t9\":\"false\"}"
+          "setup": [
+            "fill ~14 ~2 ~12 ~14 ~8 ~20 minecraft:stone replace minecraft:redstone_block",
+            "setblock ~13 ~8 ~12 minecraft:waxed_copper_bulb[lit={b1},powered=false]",
+            "setblock ~13 ~8 ~16 minecraft:waxed_copper_bulb[lit={b2},powered=false]",
+            "setblock ~13 ~8 ~20 minecraft:waxed_copper_bulb[lit={b3},powered=false]",
+            "setblock ~13 ~5 ~12 minecraft:waxed_copper_bulb[lit={b4},powered=false]",
+            "setblock ~13 ~5 ~16 minecraft:waxed_copper_bulb[lit={b5},powered=false]",
+            "setblock ~13 ~5 ~20 minecraft:waxed_copper_bulb[lit={b6},powered=false]",
+            "setblock ~13 ~2 ~12 minecraft:waxed_copper_bulb[lit={b7},powered=false]",
+            "setblock ~13 ~2 ~16 minecraft:waxed_copper_bulb[lit={b8},powered=false]",
+            "setblock ~13 ~2 ~20 minecraft:waxed_copper_bulb[lit={b9},powered=false]",
+            "setblock ~21 ~7 ~4 {l1}",
+            "setblock ~25 ~7 ~4 {l2}",
+            "setblock ~29 ~7 ~4 {l3}",
+            "setblock ~21 ~4 ~4 {l4}",
+            "setblock ~25 ~4 ~4 {l5}",
+            "setblock ~29 ~4 ~4 {l6}",
+            "setblock ~21 ~1 ~4 {l7}",
+            "setblock ~25 ~1 ~4 {l8}",
+            "setblock ~29 ~1 ~4 {l9}"
+          ]
         },
         {
           "vars": {
@@ -264,11 +283,31 @@
               "en": "X (X.X / .X. / X.X)"
             },
             "hit": {
-              "de": "gelb, blau, schwarz, orange, hellblau, pink",
-              "en": "yellow, blue, black, orange, light blue, pink"
+              "de": "gelb, blau, schwarz, orange, hellblau, magenta",
+              "en": "yellow, blue, black, orange, light blue, magenta"
             }
           },
-          "setup": "function kwevent:setup/15 {\"b1\":\"true\",\"b2\":\"false\",\"b3\":\"false\",\"b4\":\"true\",\"b5\":\"false\",\"b6\":\"false\",\"b7\":\"false\",\"b8\":\"true\",\"b9\":\"false\",\"l1\":\"minecraft:yellow_wool\",\"l2\":\"minecraft:blue_wool\",\"l3\":\"minecraft:red_wool\",\"l4\":\"minecraft:black_wool\",\"l5\":\"minecraft:orange_wool\",\"l6\":\"minecraft:light_blue_wool\",\"l7\":\"minecraft:lime_wool\",\"l8\":\"minecraft:magenta_wool\",\"l9\":\"minecraft:white_wool\",\"t1\":\"true\",\"t2\":\"false\",\"t3\":\"true\",\"t4\":\"false\",\"t5\":\"true\",\"t6\":\"false\",\"t7\":\"true\",\"t8\":\"false\",\"t9\":\"true\"}"
+          "setup": [
+            "fill ~14 ~2 ~12 ~14 ~8 ~20 minecraft:stone replace minecraft:redstone_block",
+            "setblock ~13 ~8 ~12 minecraft:waxed_copper_bulb[lit={b1},powered=false]",
+            "setblock ~13 ~8 ~16 minecraft:waxed_copper_bulb[lit={b2},powered=false]",
+            "setblock ~13 ~8 ~20 minecraft:waxed_copper_bulb[lit={b3},powered=false]",
+            "setblock ~13 ~5 ~12 minecraft:waxed_copper_bulb[lit={b4},powered=false]",
+            "setblock ~13 ~5 ~16 minecraft:waxed_copper_bulb[lit={b5},powered=false]",
+            "setblock ~13 ~5 ~20 minecraft:waxed_copper_bulb[lit={b6},powered=false]",
+            "setblock ~13 ~2 ~12 minecraft:waxed_copper_bulb[lit={b7},powered=false]",
+            "setblock ~13 ~2 ~16 minecraft:waxed_copper_bulb[lit={b8},powered=false]",
+            "setblock ~13 ~2 ~20 minecraft:waxed_copper_bulb[lit={b9},powered=false]",
+            "setblock ~21 ~7 ~4 {l1}",
+            "setblock ~25 ~7 ~4 {l2}",
+            "setblock ~29 ~7 ~4 {l3}",
+            "setblock ~21 ~4 ~4 {l4}",
+            "setblock ~25 ~4 ~4 {l5}",
+            "setblock ~29 ~4 ~4 {l6}",
+            "setblock ~21 ~1 ~4 {l7}",
+            "setblock ~25 ~1 ~4 {l8}",
+            "setblock ~29 ~1 ~4 {l9}"
+          ]
         },
         {
           "vars": {
@@ -306,11 +345,31 @@
               "en": "fir (.X. / XXX / XXX)"
             },
             "hit": {
-              "de": "blau, hellblau, gelb, weiß, hellgrün, pink, schwarz",
-              "en": "blue, light blue, yellow, white, light green, pink, black"
+              "de": "blau, hellblau, gelb, weiß, hellgrün, magenta, schwarz",
+              "en": "blue, light blue, yellow, white, light green, magenta, black"
             }
           },
-          "setup": "function kwevent:setup/15 {\"b1\":\"true\",\"b2\":\"false\",\"b3\":\"false\",\"b4\":\"false\",\"b5\":\"true\",\"b6\":\"false\",\"b7\":\"false\",\"b8\":\"false\",\"b9\":\"false\",\"l1\":\"minecraft:orange_wool\",\"l2\":\"minecraft:blue_wool\",\"l3\":\"minecraft:light_blue_wool\",\"l4\":\"minecraft:yellow_wool\",\"l5\":\"minecraft:red_wool\",\"l6\":\"minecraft:white_wool\",\"l7\":\"minecraft:lime_wool\",\"l8\":\"minecraft:magenta_wool\",\"l9\":\"minecraft:black_wool\",\"t1\":\"false\",\"t2\":\"true\",\"t3\":\"false\",\"t4\":\"true\",\"t5\":\"true\",\"t6\":\"true\",\"t7\":\"true\",\"t8\":\"true\",\"t9\":\"true\"}"
+          "setup": [
+            "fill ~14 ~2 ~12 ~14 ~8 ~20 minecraft:stone replace minecraft:redstone_block",
+            "setblock ~13 ~8 ~12 minecraft:waxed_copper_bulb[lit={b1},powered=false]",
+            "setblock ~13 ~8 ~16 minecraft:waxed_copper_bulb[lit={b2},powered=false]",
+            "setblock ~13 ~8 ~20 minecraft:waxed_copper_bulb[lit={b3},powered=false]",
+            "setblock ~13 ~5 ~12 minecraft:waxed_copper_bulb[lit={b4},powered=false]",
+            "setblock ~13 ~5 ~16 minecraft:waxed_copper_bulb[lit={b5},powered=false]",
+            "setblock ~13 ~5 ~20 minecraft:waxed_copper_bulb[lit={b6},powered=false]",
+            "setblock ~13 ~2 ~12 minecraft:waxed_copper_bulb[lit={b7},powered=false]",
+            "setblock ~13 ~2 ~16 minecraft:waxed_copper_bulb[lit={b8},powered=false]",
+            "setblock ~13 ~2 ~20 minecraft:waxed_copper_bulb[lit={b9},powered=false]",
+            "setblock ~21 ~7 ~4 {l1}",
+            "setblock ~25 ~7 ~4 {l2}",
+            "setblock ~29 ~7 ~4 {l3}",
+            "setblock ~21 ~4 ~4 {l4}",
+            "setblock ~25 ~4 ~4 {l5}",
+            "setblock ~29 ~4 ~4 {l6}",
+            "setblock ~21 ~1 ~4 {l7}",
+            "setblock ~25 ~1 ~4 {l8}",
+            "setblock ~29 ~1 ~4 {l9}"
+          ]
         },
         {
           "vars": {
@@ -352,7 +411,27 @@
               "en": "light blue, yellow, black, white, blue"
             }
           },
-          "setup": "function kwevent:setup/15 {\"b1\":\"false\",\"b2\":\"true\",\"b3\":\"false\",\"b4\":\"false\",\"b5\":\"false\",\"b6\":\"true\",\"b7\":\"true\",\"b8\":\"false\",\"b9\":\"false\",\"l1\":\"minecraft:magenta_wool\",\"l2\":\"minecraft:light_blue_wool\",\"l3\":\"minecraft:yellow_wool\",\"l4\":\"minecraft:lime_wool\",\"l5\":\"minecraft:black_wool\",\"l6\":\"minecraft:white_wool\",\"l7\":\"minecraft:orange_wool\",\"l8\":\"minecraft:blue_wool\",\"l9\":\"minecraft:red_wool\",\"t1\":\"true\",\"t2\":\"true\",\"t3\":\"true\",\"t4\":\"true\",\"t5\":\"false\",\"t6\":\"true\",\"t7\":\"true\",\"t8\":\"true\",\"t9\":\"true\"}"
+          "setup": [
+            "fill ~14 ~2 ~12 ~14 ~8 ~20 minecraft:stone replace minecraft:redstone_block",
+            "setblock ~13 ~8 ~12 minecraft:waxed_copper_bulb[lit={b1},powered=false]",
+            "setblock ~13 ~8 ~16 minecraft:waxed_copper_bulb[lit={b2},powered=false]",
+            "setblock ~13 ~8 ~20 minecraft:waxed_copper_bulb[lit={b3},powered=false]",
+            "setblock ~13 ~5 ~12 minecraft:waxed_copper_bulb[lit={b4},powered=false]",
+            "setblock ~13 ~5 ~16 minecraft:waxed_copper_bulb[lit={b5},powered=false]",
+            "setblock ~13 ~5 ~20 minecraft:waxed_copper_bulb[lit={b6},powered=false]",
+            "setblock ~13 ~2 ~12 minecraft:waxed_copper_bulb[lit={b7},powered=false]",
+            "setblock ~13 ~2 ~16 minecraft:waxed_copper_bulb[lit={b8},powered=false]",
+            "setblock ~13 ~2 ~20 minecraft:waxed_copper_bulb[lit={b9},powered=false]",
+            "setblock ~21 ~7 ~4 {l1}",
+            "setblock ~25 ~7 ~4 {l2}",
+            "setblock ~29 ~7 ~4 {l3}",
+            "setblock ~21 ~4 ~4 {l4}",
+            "setblock ~25 ~4 ~4 {l5}",
+            "setblock ~29 ~4 ~4 {l6}",
+            "setblock ~21 ~1 ~4 {l7}",
+            "setblock ~25 ~1 ~4 {l8}",
+            "setblock ~29 ~1 ~4 {l9}"
+          ]
         },
         {
           "vars": {
@@ -394,7 +473,27 @@
               "en": "red, yellow, blue, light blue, orange, light green"
             }
           },
-          "setup": "function kwevent:setup/15 {\"b1\":\"true\",\"b2\":\"true\",\"b3\":\"false\",\"b4\":\"false\",\"b5\":\"false\",\"b6\":\"false\",\"b7\":\"false\",\"b8\":\"false\",\"b9\":\"false\",\"l1\":\"minecraft:red_wool\",\"l2\":\"minecraft:yellow_wool\",\"l3\":\"minecraft:magenta_wool\",\"l4\":\"minecraft:blue_wool\",\"l5\":\"minecraft:black_wool\",\"l6\":\"minecraft:light_blue_wool\",\"l7\":\"minecraft:orange_wool\",\"l8\":\"minecraft:lime_wool\",\"l9\":\"minecraft:white_wool\",\"t1\":\"true\",\"t2\":\"false\",\"t3\":\"false\",\"t4\":\"true\",\"t5\":\"true\",\"t6\":\"false\",\"t7\":\"true\",\"t8\":\"true\",\"t9\":\"true\"}"
+          "setup": [
+            "fill ~14 ~2 ~12 ~14 ~8 ~20 minecraft:stone replace minecraft:redstone_block",
+            "setblock ~13 ~8 ~12 minecraft:waxed_copper_bulb[lit={b1},powered=false]",
+            "setblock ~13 ~8 ~16 minecraft:waxed_copper_bulb[lit={b2},powered=false]",
+            "setblock ~13 ~8 ~20 minecraft:waxed_copper_bulb[lit={b3},powered=false]",
+            "setblock ~13 ~5 ~12 minecraft:waxed_copper_bulb[lit={b4},powered=false]",
+            "setblock ~13 ~5 ~16 minecraft:waxed_copper_bulb[lit={b5},powered=false]",
+            "setblock ~13 ~5 ~20 minecraft:waxed_copper_bulb[lit={b6},powered=false]",
+            "setblock ~13 ~2 ~12 minecraft:waxed_copper_bulb[lit={b7},powered=false]",
+            "setblock ~13 ~2 ~16 minecraft:waxed_copper_bulb[lit={b8},powered=false]",
+            "setblock ~13 ~2 ~20 minecraft:waxed_copper_bulb[lit={b9},powered=false]",
+            "setblock ~21 ~7 ~4 {l1}",
+            "setblock ~25 ~7 ~4 {l2}",
+            "setblock ~29 ~7 ~4 {l3}",
+            "setblock ~21 ~4 ~4 {l4}",
+            "setblock ~25 ~4 ~4 {l5}",
+            "setblock ~29 ~4 ~4 {l6}",
+            "setblock ~21 ~1 ~4 {l7}",
+            "setblock ~25 ~1 ~4 {l8}",
+            "setblock ~29 ~1 ~4 {l9}"
+          ]
         },
         {
           "vars": {
@@ -432,16 +531,46 @@
               "en": "corners (X.X / ... / X.X)"
             },
             "hit": {
-              "de": "pink, rot, hellblau, schwarz, hellgrün, weiß",
-              "en": "pink, red, light blue, black, light green, white"
+              "de": "magenta, rot, hellblau, schwarz, hellgrün, weiß",
+              "en": "magenta, red, light blue, black, light green, white"
             }
           },
-          "setup": "function kwevent:setup/15 {\"b1\":\"false\",\"b2\":\"true\",\"b3\":\"false\",\"b4\":\"false\",\"b5\":\"true\",\"b6\":\"false\",\"b7\":\"false\",\"b8\":\"false\",\"b9\":\"false\",\"l1\":\"minecraft:magenta_wool\",\"l2\":\"minecraft:red_wool\",\"l3\":\"minecraft:light_blue_wool\",\"l4\":\"minecraft:black_wool\",\"l5\":\"minecraft:lime_wool\",\"l6\":\"minecraft:yellow_wool\",\"l7\":\"minecraft:white_wool\",\"l8\":\"minecraft:blue_wool\",\"l9\":\"minecraft:orange_wool\",\"t1\":\"true\",\"t2\":\"false\",\"t3\":\"true\",\"t4\":\"false\",\"t5\":\"false\",\"t6\":\"false\",\"t7\":\"true\",\"t8\":\"false\",\"t9\":\"true\"}"
+          "setup": [
+            "fill ~14 ~2 ~12 ~14 ~8 ~20 minecraft:stone replace minecraft:redstone_block",
+            "setblock ~13 ~8 ~12 minecraft:waxed_copper_bulb[lit={b1},powered=false]",
+            "setblock ~13 ~8 ~16 minecraft:waxed_copper_bulb[lit={b2},powered=false]",
+            "setblock ~13 ~8 ~20 minecraft:waxed_copper_bulb[lit={b3},powered=false]",
+            "setblock ~13 ~5 ~12 minecraft:waxed_copper_bulb[lit={b4},powered=false]",
+            "setblock ~13 ~5 ~16 minecraft:waxed_copper_bulb[lit={b5},powered=false]",
+            "setblock ~13 ~5 ~20 minecraft:waxed_copper_bulb[lit={b6},powered=false]",
+            "setblock ~13 ~2 ~12 minecraft:waxed_copper_bulb[lit={b7},powered=false]",
+            "setblock ~13 ~2 ~16 minecraft:waxed_copper_bulb[lit={b8},powered=false]",
+            "setblock ~13 ~2 ~20 minecraft:waxed_copper_bulb[lit={b9},powered=false]",
+            "setblock ~21 ~7 ~4 {l1}",
+            "setblock ~25 ~7 ~4 {l2}",
+            "setblock ~29 ~7 ~4 {l3}",
+            "setblock ~21 ~4 ~4 {l4}",
+            "setblock ~25 ~4 ~4 {l5}",
+            "setblock ~29 ~4 ~4 {l6}",
+            "setblock ~21 ~1 ~4 {l7}",
+            "setblock ~25 ~1 ~4 {l8}",
+            "setblock ~29 ~1 ~4 {l9}"
+          ]
         }
       ],
-      "reset": "function kwevent:reset/15",
+      "setup": [
+        "data merge block ~25 ~1 ~18 {Items:[{Slot:0b,id:\"minecraft:snowball\",count:16},{Slot:1b,id:\"minecraft:snowball\",count:16},{Slot:2b,id:\"minecraft:snowball\",count:16},{Slot:3b,id:\"minecraft:snowball\",count:16}]}"
+      ],
+      "reset": [
+        "fill ~14 ~2 ~12 ~14 ~8 ~20 minecraft:stone replace minecraft:redstone_block",
+        "fill ~13 ~2 ~12 ~13 ~8 ~20 minecraft:waxed_copper_bulb[lit=false,powered=false] replace minecraft:waxed_copper_bulb",
+        "execute positioned ~-2 ~-4 ~-2 run kill @e[type=minecraft:snowball,dx=36,dy=24,dz=36]",
+        "execute positioned ~-2 ~-4 ~-2 run kill @e[type=minecraft:item,dx=36,dy=24,dz=36]"
+      ],
       "on_solve": [
-        "function kwevent:solve/15"
+        "particle minecraft:firework ~12 ~6 ~16 1 3 4 0.03 80 force",
+        "particle minecraft:firework ~25 ~6 ~5 3 3 1 0.03 80 force",
+        "playsound minecraft:entity.player.levelup master @a[distance=..48] ~16 ~4 ~16 2 1"
       ]
     }
   ]

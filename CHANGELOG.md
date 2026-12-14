@@ -800,3 +800,7 @@ The first version of the season. What it brings since 0.25.7:
 
 - Kronwerke Core 1.0.13: commentator mode for the winter hunt (in spectator mode: arrow keys follow the next or previous player, overview of all groups, free camera) and test players driven by commands (`/kw play`).
 - Winter hunt: stations 01 to 12 rebuilt as their own scenes in the train world, each a real place with two separate areas for the pair (`kwevent:build/NN`, pieces under `kwevent:st/NN/`): the village square with the transformer house, the ice harvest pond, the toy maker's house, Grandma's house with the light board, the snowy castle, the station hall with the departure board, the forester's lodge, Grandma's cottage with the safe, the post office, the farmhouse, the village school and the advent house. No signs; puzzles checked and adjusted.
+
+## 1.0.17
+
+- Winter hunt: stations 13 to 16 rebuilt as scenes of their own as well: the glacier crevasses below a mountain station, the Christmas market at the town hall, the guild house with the window lamps and the mountain railway yard with its signal box.

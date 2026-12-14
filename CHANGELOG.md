@@ -772,3 +772,7 @@ The first version of the season. What it brings since 0.25.7:
 
 - Winter hunt lobby: lights in the station hall and under the platform roof, a Christmas tree with presents in the hall, eight market stalls on the station square (`kwevent:lobby/decor`). The treasure chest appears on the square at the finale.
 - Stations: the wall between the two halves of a station is visible only 10 blocks high, with invisible barrier above, instead of a 40 block tower in the landscape.
+
+## 1.0.11
+
+- Kronwerke Core 1.0.8: no "Overworld" dimension titles over every arrival during the winter hunt, and players put into a travel car without a place of their own no longer stand inside each other.

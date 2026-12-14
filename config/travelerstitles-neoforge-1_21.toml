@@ -3,3 +3,7 @@
 	["Traveler's Titles"."Biome Titles"]
 		#Shown on every biome change, which is a lot in a pack with Biomes O' Plenty. Dimension titles stay on.
 		"Enable Biome Titles" = false
+
+	["Traveler's Titles"."Dimension Titles"]
+		#The hunt's train world has no name of its own and would show "???".
+		"Blacklisted Dimensions" = "[kronwerke:testworld]"

@@ -196,14 +196,29 @@ fillbiome ~64 ~40 ~64 ~95 ~56 ~95 minecraft:snowy_taiga
 fillbiome ~64 ~-24 ~96 ~95 ~7 ~103 minecraft:snowy_taiga
 fillbiome ~64 ~8 ~96 ~95 ~39 ~103 minecraft:snowy_taiga
 fillbiome ~64 ~40 ~96 ~95 ~56 ~103 minecraft:snowy_taiga
-fill ~2 ~2 ~14 ~2 ~2 ~16 minecraft:lever[face=floor,facing=east,powered=false] replace minecraft:lever
-fill ~29 ~2 ~14 ~29 ~2 ~16 minecraft:lever[face=floor,facing=west,powered=false] replace minecraft:lever
-fill ~2 ~2 ~6 ~2 ~2 ~8 minecraft:stone_button[face=floor,facing=east,powered=false] replace minecraft:stone_button
-fill ~29 ~2 ~6 ~29 ~2 ~8 minecraft:stone_button[face=floor,facing=west,powered=false] replace minecraft:stone_button
-fill ~6 ~0 ~9 ~7 ~0 ~13 minecraft:spruce_trapdoor[facing=north,half=top,open=true] replace minecraft:spruce_trapdoor
-fill ~24 ~0 ~9 ~25 ~0 ~13 minecraft:spruce_trapdoor[facing=north,half=top,open=true] replace minecraft:spruce_trapdoor
-setblock ~6 ~-1 ~5 minecraft:stone
-setblock ~25 ~-1 ~5 minecraft:stone
+# the puzzle in its start state
+fill ~2 ~2 ~12 ~2 ~2 ~14 minecraft:lever[face=floor,facing=east,powered=false] replace minecraft:lever
+fill ~29 ~2 ~12 ~29 ~2 ~14 minecraft:lever[face=floor,facing=west,powered=false] replace minecraft:lever
+fill ~2 ~2 ~3 ~2 ~2 ~5 minecraft:stone_button[face=floor,facing=east,powered=false] replace minecraft:stone_button
+fill ~29 ~2 ~3 ~29 ~2 ~5 minecraft:stone_button[face=floor,facing=west,powered=false] replace minecraft:stone_button
+fill ~6 ~0 ~6 ~7 ~0 ~10 minecraft:air
+fill ~6 ~1 ~5 ~7 ~5 ~5 minecraft:spruce_planks
+fill ~6 ~2 ~5 ~7 ~2 ~5 minecraft:stripped_spruce_log[axis=y]
+fill ~6 ~4 ~5 ~7 ~4 ~5 minecraft:stripped_spruce_log[axis=y]
+fill ~24 ~0 ~6 ~25 ~0 ~10 minecraft:air
+fill ~24 ~1 ~5 ~25 ~5 ~5 minecraft:spruce_planks
+fill ~24 ~2 ~5 ~25 ~2 ~5 minecraft:stripped_spruce_log[axis=y]
+fill ~24 ~4 ~5 ~25 ~4 ~5 minecraft:stripped_spruce_log[axis=y]
+setblock ~6 ~-1 ~2 minecraft:stone
+setblock ~25 ~-1 ~2 minecraft:stone
+scoreboard players set #13bdA kw.tmp 0
+scoreboard players set #13bdB kw.tmp 0
+scoreboard players set #13armA kw.tmp 0
+scoreboard players set #13armB kw.tmp 0
+scoreboard players set #13onA kw.tmp 0
+scoreboard players set #13onB kw.tmp 0
+scoreboard players set #13firA kw.tmp 0
+scoreboard players set #13firB kw.tmp 0
 # the logic marker (kwevent:tick runs kwevent:logic/13 at it) and its scores
 kill @e[type=minecraft:marker,tag=kwevent.p13,distance=..2]
 execute align xyz run summon minecraft:marker ~ ~ ~ {Tags:["kwevent","kwevent.logic","kwevent.p13","kwevent.b13"]}

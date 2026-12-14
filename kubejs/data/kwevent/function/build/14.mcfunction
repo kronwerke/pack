@@ -96,15 +96,15 @@ fill ~64 ~-10 ~96 ~95 ~21 ~103 minecraft:air
 fill ~64 ~22 ~96 ~95 ~53 ~103 minecraft:air
 fill ~64 ~54 ~96 ~95 ~59 ~103 minecraft:air
 # the scene: structure pieces kwevent:st/14/<name> (min corner)
-place template kwevent:st/14/p00 ~-64 ~-9 ~-64
-place template kwevent:st/14/p01 ~-64 ~-9 ~-16
-place template kwevent:st/14/p02 ~-64 ~-9 ~48
-place template kwevent:st/14/p10 ~-16 ~-9 ~-64
-place template kwevent:st/14/p11 ~-16 ~-9 ~-16
-place template kwevent:st/14/p12 ~-16 ~-9 ~48
-place template kwevent:st/14/p20 ~48 ~-9 ~-64
-place template kwevent:st/14/p21 ~48 ~-9 ~-16
-place template kwevent:st/14/p22 ~48 ~-9 ~48
+place template kwevent:st/14/p00 ~-64 ~-10 ~-64
+place template kwevent:st/14/p01 ~-64 ~-10 ~-16
+place template kwevent:st/14/p02 ~-64 ~-10 ~48
+place template kwevent:st/14/p10 ~-16 ~-10 ~-64
+place template kwevent:st/14/p11 ~-16 ~-10 ~-16
+place template kwevent:st/14/p12 ~-16 ~-10 ~48
+place template kwevent:st/14/p20 ~48 ~-10 ~-64
+place template kwevent:st/14/p21 ~48 ~-10 ~-16
+place template kwevent:st/14/p22 ~48 ~-10 ~48
 # snowy biome over the whole scene, y 40..120
 fillbiome ~-64 ~-24 ~-64 ~-33 ~7 ~-33 minecraft:snowy_taiga
 fillbiome ~-64 ~8 ~-64 ~-33 ~39 ~-33 minecraft:snowy_taiga
@@ -196,3 +196,5 @@ fillbiome ~64 ~40 ~64 ~95 ~56 ~95 minecraft:snowy_taiga
 fillbiome ~64 ~-24 ~96 ~95 ~7 ~103 minecraft:snowy_taiga
 fillbiome ~64 ~8 ~96 ~95 ~39 ~103 minecraft:snowy_taiga
 fillbiome ~64 ~40 ~96 ~95 ~56 ~103 minecraft:snowy_taiga
+# the report board starts with every lever off
+fill ~18 ~1 ~18 ~18 ~3 ~23 minecraft:lever[face=wall,facing=east,powered=false] replace minecraft:lever

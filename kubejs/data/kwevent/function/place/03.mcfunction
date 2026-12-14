@@ -1,2 +1,2 @@
-# build puzzle 03 on its terrain box box11 (kronwerke:testworld), ground origin [200, 70, 150]
-execute in kronwerke:testworld positioned 200 70 150 run function kwevent:build/03
+# build puzzle 03 at its real spot in the event overworld (cut once into box11), ground origin [80, 67, -500]
+execute in minecraft:overworld positioned 80 67 -500 run function kwevent:build/03

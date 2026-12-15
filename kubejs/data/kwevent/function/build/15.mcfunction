@@ -234,6 +234,17 @@ fillbiome ~96 ~8 ~96 ~103 ~39 ~107 minecraft:snowy_taiga
 fillbiome ~96 ~40 ~96 ~103 ~56 ~107 minecraft:snowy_taiga
 fill ~14 ~2 ~8 ~14 ~8 ~20 minecraft:stone replace minecraft:redstone_block
 fill ~13 ~2 ~8 ~13 ~8 ~20 minecraft:waxed_copper_bulb[lit=false,powered=false] replace minecraft:waxed_copper_bulb
+# the throwing yard reaches up to the barn: no fence between the posts at z 15 (the targets were 12 blocks off behind it, the low row hidden by it)
+setblock ~21 ~1 ~15 minecraft:air
+setblock ~22 ~1 ~15 minecraft:air
+setblock ~23 ~1 ~15 minecraft:air
+setblock ~25 ~1 ~15 minecraft:air
+setblock ~26 ~1 ~15 minecraft:air
+setblock ~27 ~1 ~15 minecraft:air
+setblock ~29 ~1 ~15 minecraft:air
+setblock ~30 ~1 ~15 minecraft:air
+setblock ~31 ~1 ~15 minecraft:air
+setblock ~33 ~1 ~15 minecraft:air
 # the logic marker (kwevent:tick runs kwevent:logic/15 at it)
 kill @e[type=minecraft:marker,tag=kwevent.p15,distance=..2]
 execute align xyz run summon minecraft:marker ~ ~ ~ {Tags:["kwevent","kwevent.logic","kwevent.p15","kwevent.b15"]}

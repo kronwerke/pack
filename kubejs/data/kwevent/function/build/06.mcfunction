@@ -135,7 +135,7 @@ place template kwevent:st/06/t1_2 ~0 ~-14 ~64
 place template kwevent:st/06/t2_0 ~64 ~-14 ~-64
 place template kwevent:st/06/t2_1 ~64 ~-14 ~0
 place template kwevent:st/06/t2_2 ~64 ~-14 ~64
-# the board shows dashes until a group arrives; the note behind the counter
+# the board shows dashes until a group arrives
 data merge block ~21 ~7 ~13 {RawCustomText:'"--"',CustomText:'"--"',CustomTextIndex:0}
 data merge block ~23 ~7 ~13 {RawCustomText:'"--"',CustomText:'"--"',CustomTextIndex:0}
 data merge block ~25 ~7 ~13 {RawCustomText:'"--"',CustomText:'"--"',CustomTextIndex:0}
@@ -160,4 +160,8 @@ data merge block ~30 ~3 ~13 {RawCustomText:'"--"',CustomText:'"--"',CustomTextIn
 data merge block ~32 ~3 ~13 {RawCustomText:'"--"',CustomText:'"--"',CustomTextIndex:0}
 data merge block ~34 ~3 ~13 {RawCustomText:'"--"',CustomText:'"--"',CustomTextIndex:0}
 data merge block ~36 ~3 ~13 {RawCustomText:'"--"',CustomText:'"--"',CustomTextIndex:0}
-summon minecraft:item_frame ~20.5 ~3.5 ~20.5 {Facing:5b,Fixed:1b,Invulnerable:1b,Item:{id:"minecraft:paper",count:1},Tags:["kwevent","kwevent.b06"]}
+# the station master's note: a waxed sign behind the counter, the riddle's setup writes it
+setblock ~20 ~3 ~20 minecraft:air
+setblock ~20 ~3 ~20 minecraft:spruce_wall_sign[facing=east,waterlogged=false]{is_waxed:1b}
+# the open trapdoor (bench back) inside the waiting room door blocked the way in
+setblock ~6 ~1 ~25 minecraft:air

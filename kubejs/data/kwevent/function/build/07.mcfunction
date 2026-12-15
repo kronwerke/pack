@@ -124,3 +124,15 @@ place template kwevent:st/07/t1_2 ~0 ~-14 ~64
 place template kwevent:st/07/t2_0 ~64 ~-14 ~-64
 place template kwevent:st/07/t2_1 ~64 ~-14 ~0
 place template kwevent:st/07/t2_2 ~64 ~-14 ~64
+# the kiosk between the two halves of the platform is closed for good: its iron doors (west 13 28, east 18 30)
+# looked like a way on but opened only when boarding, so players waited at them
+setblock ~13 ~2 ~28 minecraft:air
+setblock ~13 ~1 ~28 minecraft:air
+setblock ~13 ~1 ~28 minecraft:spruce_log[axis=z]
+setblock ~13 ~2 ~28 minecraft:stripped_spruce_log[axis=z]
+setblock ~18 ~2 ~30 minecraft:air
+setblock ~18 ~1 ~30 minecraft:air
+setblock ~18 ~1 ~30 minecraft:spruce_log[axis=z]
+setblock ~18 ~2 ~30 minecraft:stripped_spruce_log[axis=z]
+fill ~14 ~1 ~28 ~14 ~2 ~30 minecraft:spruce_planks
+fill ~15 ~1 ~30 ~17 ~2 ~30 minecraft:spruce_planks

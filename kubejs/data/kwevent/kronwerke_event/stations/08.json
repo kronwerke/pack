@@ -108,16 +108,16 @@
       "hold": 20,
       "pieces": [
         {
-          "de": "Du bist in Omas Stube. Oma zählt auf ihre Art: Nur warme, gelbe Laternen zählen, die blauen nicht. Bei Kerzen zählt jede Flamme, die brennt. Nur Töpfe mit einem Tannenbäumchen zählen, leere nicht. Und am Kamin zählen nur die roten Strümpfe. Dein Partner steht nebenan in Omas Kammer am Tresor und weiß, was gezählt wird.",
-          "en": "You are in Grandma's living room. Grandma counts her own way: only warm yellow lanterns count, not the blue ones. For candles every burning flame counts. Only pots with a little fir count, empty ones do not. And at the fireplace only the red stockings count. Your partner stands next door at the safe in Grandma's room and knows what has to be counted."
+          "de": "Geh vom Bahnsteig durch den linken Garten zu Omas Haus und hinein in Omas Stube. Oma zählt auf ihre Art: Nur warme, gelbe Laternen zählen, die blauen nicht. Bei Kerzen zählt jede Flamme, die brennt. Nur Töpfe mit einem Tannenbäumchen zählen, leere nicht. Und am Kamin zählen nur die roten Strümpfe. Dein Partner steht nebenan in Omas Kammer am Tresor und weiß, was gezählt wird.",
+          "en": "Walk from the platform through the left garden to Grandma's house and into her living room. Grandma counts her own way: only warm yellow lanterns count, not the blue ones. For candles every burning flame counts. Only pots with a little fir count, empty ones do not. And at the fireplace only the red stockings count. Your partner stands next door at the safe in Grandma's room and knows what has to be counted."
         },
         {
-          "de": "Du bist in Omas Kammer vor ihrem Tresor: drei Hebel, über jedem ein Bild, unter jedem eine leuchtende Zahl. Jeder Hebel muss auf so vielen stehen, wie es Dinge seiner Sorte in Omas Stube gibt. Rechtsklick dreht ihn eine Stufe weiter, mit Schleichen eine zurück. Die Stube sieht nur dein Partner.",
-          "en": "You are in Grandma's room in front of her safe: three levers, a picture above each, a glowing number below each. Each lever must stand at the number of things of its kind in Grandma's living room. Right click turns it one step up, sneak and right click one step down. Only your partner can see the living room."
+          "de": "Geh vom Bahnsteig durch den rechten Garten zu Omas Haus und hinein in Omas Kammer. Dort steht ihr Tresor: drei Hebel, über jedem ein Bild, unter jedem eine leuchtende Zahl. Jeder Hebel muss auf so vielen stehen, wie es Dinge seiner Sorte in Omas Stube gibt. Rechtsklick dreht ihn eine Stufe weiter, mit Schleichen eine zurück. Die Stube sieht nur dein Partner.",
+          "en": "Walk from the platform through the right garden to Grandma's house and into her room. There stands her safe: three levers, a picture above each, a glowing number below each. Each lever must stand at the number of things of its kind in Grandma's living room. Right click turns it one step up, sneak and right click one step down. Only your partner can see the living room."
         },
         {
-          "de": "Du bist mit in Omas Stube. Zählt beide und vergleicht, bevor ihr die Zahl nach drüben ruft. Zweimal zählen ist bei Oma Pflicht.",
-          "en": "You are in Grandma's living room too. Both of you count and compare before you call the number over. Counting twice is a must at Grandma's."
+          "de": "Geh mit in Omas Stube. Zählt beide und vergleicht, bevor ihr die Zahl nach drüben ruft. Zweimal zählen ist bei Oma Pflicht.",
+          "en": "Go into Grandma's living room too. Both of you count and compare before you call the number over. Counting twice is a must at Grandma's."
         }
       ],
       "hints": [
@@ -126,8 +126,8 @@
           "en": "The safe says what to count, the room has the things, and Grandma has rules. First tell each other the three pictures."
         },
         {
-          "de": "Bei den Kerzen zählt nicht der Halter, sondern jede brennende Flamme. Blaue Laternen, leere Töpfe und Strümpfe, die nicht rot sind, zählen nicht. Schaut auch auf den Kaminsims, die Fensterbänke und das Regal über dem Küchenschrank.",
-          "en": "For candles count every burning flame, not the candle. Blue lanterns, empty pots and stockings that are not red do not count. Also look at the mantelpiece, the window sills and the shelf above the kitchen cupboard."
+          "de": "Zählt nur die drei Sorten auf den Bildern am Tresor: {pic1}, {pic2}, {pic3}. {regeln} Schaut auch auf den Kaminsims, die Fensterbänke und das Regal über dem Küchenschrank.",
+          "en": "Count only the three kinds in the pictures on the safe: {pic1}, {pic2}, {pic3}. {regeln} Also look at the mantelpiece, the window sills and the shelf above the kitchen cupboard."
         }
       ],
       "solution": {
@@ -168,6 +168,10 @@
             "pic3": {
               "de": "Strumpf",
               "en": "stocking"
+            },
+            "regeln": {
+              "de": "Nur gelbe Laternen zählen, blaue nicht. Bei Kerzen zählt jede brennende Flamme, nicht der Halter. Nur rote Strümpfe zählen.",
+              "en": "Only yellow lanterns count, blue ones do not. For candles count every burning flame, not the candle. Only red stockings count."
             }
           },
           "setup": [
@@ -238,6 +242,10 @@
             "pic3": {
               "de": "Kerze",
               "en": "candle"
+            },
+            "regeln": {
+              "de": "Nur Töpfe mit einem Tannenbäumchen zählen, leere nicht. Nur gelbe Laternen zählen, blaue nicht. Bei Kerzen zählt jede brennende Flamme, nicht der Halter.",
+              "en": "Only pots with a little fir count, empty ones do not. Only yellow lanterns count, blue ones do not. For candles count every burning flame, not the candle."
             }
           },
           "setup": [
@@ -309,6 +317,10 @@
             "pic3": {
               "de": "Laterne",
               "en": "lantern"
+            },
+            "regeln": {
+              "de": "Nur rote Strümpfe zählen. Nur Töpfe mit einem Tannenbäumchen zählen, leere nicht. Nur gelbe Laternen zählen, blaue nicht.",
+              "en": "Only red stockings count. Only pots with a little fir count, empty ones do not. Only yellow lanterns count, blue ones do not."
             }
           },
           "setup": [
@@ -379,6 +391,10 @@
             "pic3": {
               "de": "Tannenbäumchen",
               "en": "little fir"
+            },
+            "regeln": {
+              "de": "Bei Kerzen zählt jede brennende Flamme, nicht der Halter. Nur rote Strümpfe zählen. Nur Töpfe mit einem Tannenbäumchen zählen, leere nicht.",
+              "en": "For candles count every burning flame, not the candle. Only red stockings count. Only pots with a little fir count, empty ones do not."
             }
           },
           "setup": [
@@ -448,6 +464,10 @@
             "pic3": {
               "de": "Strumpf",
               "en": "stocking"
+            },
+            "regeln": {
+              "de": "Nur gelbe Laternen zählen, blaue nicht. Nur Töpfe mit einem Tannenbäumchen zählen, leere nicht. Nur rote Strümpfe zählen.",
+              "en": "Only yellow lanterns count, blue ones do not. Only pots with a little fir count, empty ones do not. Only red stockings count."
             }
           },
           "setup": [
@@ -517,6 +537,10 @@
             "pic3": {
               "de": "Tannenbäumchen",
               "en": "little fir"
+            },
+            "regeln": {
+              "de": "Bei Kerzen zählt jede brennende Flamme, nicht der Halter. Nur gelbe Laternen zählen, blaue nicht. Nur Töpfe mit einem Tannenbäumchen zählen, leere nicht.",
+              "en": "For candles count every burning flame, not the candle. Only yellow lanterns count, blue ones do not. Only pots with a little fir count, empty ones do not."
             }
           },
           "setup": [

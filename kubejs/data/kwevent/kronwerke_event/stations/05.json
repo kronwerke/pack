@@ -103,16 +103,16 @@
       "hold": 20,
       "pieces": [
         {
-          "de": "Links von dir ist das Westtor der Burg. Im Torgang dahinter sind drei Eisentore, über jedem hängt ein Wappen. Ein Tor geht nur auf, solange dein Partner im Torhaus die passende Kurbel dreht. Beschreib ihm jedes Wappen genau und ruf, wann er drehen soll. Hinter dem letzten Tor ist die Windenhalle mit deinen eigenen Kurbeln: damit holst du deinen Partner durch seinen Torgang. Halte Rechtsklick auf einer Kurbel gedrückt, dann dreht sie sich.",
-          "en": "To your left is the castle's west gate. In the passage behind it are three iron gates, a coat of arms above each. A gate opens only while your partner in the gatehouse turns the matching crank. Describe each coat of arms exactly and call out when to turn. Behind the last gate is the winch hall with your own cranks: with them you bring your partner through their passage. Hold right click on a crank to turn it."
+          "de": "Geh links den Bahnsteig entlang bis zur Burgmauer und dort nach rechts (Norden) durch das Westtor, den Torbogen mit der Laterne. Dahinter liegt dein Torgang mit drei Eisentoren, über jedem hängt ein Wappen. Ein Tor geht nur auf, wenn dein Partner im Torhaus die passende Kurbel dreht. Beschreib ihm jedes Wappen genau (Grundfarbe, Farbe und Form des Zeichens) und sag ihm, wann er drehen soll. Hinter dem letzten Tor ist die Windenhalle mit deinen eigenen Kurbeln, auch unter Wappen: damit holst du deinen Partner durch seinen Torgang. Rechtsklick auf eine Kurbel dreht sie; das Tor bleibt danach noch etwa zwei Sekunden offen, Rechtsklick gedrückt halten hält es offen. Die Eisentür rechts neben dir bleibt zu, bis ihr fertig seid.",
+          "en": "Walk left along the platform to the castle wall and there turn right (north) through the west gate, the archway with the lantern. Behind it is your passage with three iron gates, a coat of arms above each. A gate opens only when your partner in the gatehouse turns the matching crank. Describe each coat of arms exactly (background colour, colour and shape of the sign) and tell them when to turn. Behind the last gate is the winch hall with your own cranks, also under coats of arms: with them you bring your partner through their passage. Right click a crank to turn it; the gate then stays open for about two seconds, holding right click keeps it open. The iron door right next to you stays shut until you are done."
         },
         {
-          "de": "Vor dir ist die Doppeltür des Torhauses. Drinnen stehen Kurbeln, über jeder hängt ein Wappen. Jede Kurbel öffnet ein Tor im Torgang deines Partners, aber nur, solange du drehst. Halte Rechtsklick auf der Kurbel gedrückt, dann dreht sie sich. Lässt du los, geht das Tor wieder zu. Danach bist du dran: Dein eigener Torgang beginnt an der Tür im Osten des Torhauses.",
-          "en": "In front of you is the double door of the gatehouse. Inside are cranks, a coat of arms above each. Each crank opens a gate in your partner's passage, but only while you turn it. Hold right click on a crank to turn it. Let go and the gate closes again. Then it is your turn: your own passage starts at the door in the east of the gatehouse."
+          "de": "Geradeaus vor dir ist die Doppeltür des Torhauses. Drinnen stehen vier Kurbeln, über jeder hängt ein Wappen. Jede Kurbel kann ein Tor im Torgang deines Partners öffnen: Rechtsklick dreht sie, danach bleibt das Tor noch etwa zwei Sekunden offen, Rechtsklick gedrückt halten hält es offen. Es zählt immer nur eine Kurbel: Drehst du eine andere, geht das vorige Tor zu. Danach bist du dran: Dein eigener Torgang beginnt am Durchgang in der Ostwand des Torhauses, seine Kurbeln dreht dein Partner. Die Eisentür links neben dir bleibt zu, bis ihr fertig seid.",
+          "en": "Straight ahead of you is the double door of the gatehouse. Inside are four cranks, a coat of arms above each. Each crank can open a gate in your partner's passage: right click turns it, the gate then stays open for about two seconds, holding right click keeps it open. Only one crank counts at a time: turn another and the previous gate closes. Then it is your turn: your own passage starts at the opening in the east wall of the gatehouse, and your partner turns its cranks. The iron door left of you stays shut until you are done."
         },
         {
-          "de": "Du gehst mit durch das Westtor. Schaut euch die Wappen zu zweit an. In der Windenhalle könnt ihr zu zweit kurbeln: Einer hält ein Tor auf, der andere hat schon die nächste Kurbel in der Hand.",
-          "en": "You go through the west gate too. Look at the coats of arms together. In the winch hall two of you can crank: one holds a gate open while the other already grabs the next crank."
+          "de": "Du gehst mit durch das Westtor: links den Bahnsteig entlang, dann nach Norden durch den Torbogen. Schaut euch die Wappen zu zweit an. In der Windenhalle könnt ihr euch aufteilen: Einer liest die Wappen vor, der andere dreht.",
+          "en": "You go through the west gate too: left along the platform, then north through the archway. Look at the coats of arms together. In the winch hall you can split the work: one reads out the coats of arms, the other turns."
         }
       ],
       "hints": [
@@ -121,16 +121,20 @@
           "en": "The coats of arms above the gates also hang above the cranks on the other side. Describe background, colour of the sign and the sign. Not every crank belongs to a gate."
         },
         {
-          "de": "X und Plus sehen sich ähnlich, genauso weiß auf blau und blau auf weiß, und ein Strich kann quer oder senkrecht sein. Erst wer am Ende des Torgangs ankommt, findet dort die Kurbeln für den anderen.",
-          "en": "X and plus look alike, and so do white on blue and blue on white, and a line can be across or upright. Only who reaches the end of the passage finds the cranks for the other one there."
+          "de": "X und Plus sehen sich ähnlich, genauso weiß auf blau und blau auf weiß, und ein Strich kann waagerecht oder senkrecht sein. Die Kurbeln für den Osttorgang stehen erst in der Windenhalle am Ende des Westtorgangs.",
+          "en": "X and plus look alike, and so do white on blue and blue on white, and a line can be horizontal or vertical. The cranks for the east passage are only in the winch hall at the end of the west passage."
         }
       ],
       "solution": {
-        "de": "Westtorgang: Kurbeln mit {solA}, in dieser Reihenfolge. Osttorgang: Kurbeln mit {solB}.",
-        "en": "West passage: cranks with {solA}, in this order. East passage: cranks with {solB}."
+        "de": "Im Torhaus gehören drei der vier Kurbeln zum Westtorgang, vom ersten Tor bis zum letzten: {solA}. In der Windenhalle am Ende des Westtorgangs gehören drei der vier Kurbeln zum Osttorgang, vom ersten Tor bis zum letzten: {solB}. Die vierte Kurbel in jedem Raum öffnet nichts.",
+        "en": "In the gatehouse three of the four cranks belong to the west passage, from the first gate to the last: {solA}. In the winch hall at the end of the west passage three of the four cranks belong to the east passage, from the first gate to the last: {solB}. The fourth crank in each room opens nothing."
       },
       "reset": [
         "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.solved 0",
+        "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.ka 0",
+        "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.la 0",
+        "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.kb 0",
+        "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.lb 0",
         "fill ~-2 ~2 ~-10 ~10 ~2 ~-10 minecraft:air replace create:hand_crank",
         "fill ~15 ~2 ~7 ~27 ~2 ~7 minecraft:air replace create:hand_crank"
       ],
@@ -145,12 +149,12 @@
           "vars": {},
           "texts": {
             "solA": {
-              "de": "weiß mit blauem X, weiß mit rotem Strich senkrecht, rot mit weißer Blume",
-              "en": "white with blue X, white, red vertical line, red with white flower"
+              "de": "weiß mit blauem X, weiß mit senkrechtem rotem Strich, rot mit weißer Blume",
+              "en": "white with blue X, white with a vertical red line, red with white flower"
             },
             "solB": {
-              "de": "blau mit weißem X, weiß mit rotem Strich waagerecht, weiß mit roter Blume",
-              "en": "blue with white X, white, red horizontal line, white with red flower"
+              "de": "blau mit weißem X, weiß mit waagerechtem rotem Strich, weiß mit roter Blume",
+              "en": "blue with white X, white with a horizontal red line, white with red flower"
             }
           },
           "setup": [
@@ -188,7 +192,11 @@
             "setblock ~34 ~4 ~4 minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:stripe_middle\",color:\"red\"}]}",
             "setblock ~0 ~4 ~2 minecraft:red_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:flower\",color:\"white\"}]}",
             "setblock ~34 ~4 ~-1 minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:flower\",color:\"red\"}]}",
-            "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.solved 0"
+            "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.solved 0",
+            "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.ka 0",
+            "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.la 0",
+            "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.kb 0",
+            "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.lb 0"
           ]
         },
         {
@@ -199,8 +207,8 @@
               "en": "white with blue plus, white with red flower, blue with white X"
             },
             "solB": {
-              "de": "weiß mit rotem Strich senkrecht, blau mit weißem Plus, rot mit weißer Blume",
-              "en": "white, red vertical line, blue with white plus, red with white flower"
+              "de": "weiß mit senkrechtem rotem Strich, blau mit weißem Plus, rot mit weißer Blume",
+              "en": "white with a vertical red line, blue with white plus, red with white flower"
             }
           },
           "setup": [
@@ -238,19 +246,23 @@
             "setblock ~34 ~4 ~4 minecraft:blue_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:straight_cross\",color:\"white\"}]}",
             "setblock ~0 ~4 ~2 minecraft:blue_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:cross\",color:\"white\"}]}",
             "setblock ~34 ~4 ~-1 minecraft:red_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:flower\",color:\"white\"}]}",
-            "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.solved 0"
+            "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.solved 0",
+            "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.ka 0",
+            "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.la 0",
+            "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.kb 0",
+            "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.lb 0"
           ]
         },
         {
           "vars": {},
           "texts": {
             "solA": {
-              "de": "weiß mit rotem Strich waagerecht, weiß mit blauem X, blau mit weißem Plus",
-              "en": "white, red horizontal line, white with blue X, blue with white plus"
+              "de": "weiß mit waagerechtem rotem Strich, weiß mit blauem X, blau mit weißem Plus",
+              "en": "white with a horizontal red line, white with blue X, blue with white plus"
             },
             "solB": {
-              "de": "weiß mit roter Blume, weiß mit blauem Plus, weiß mit rotem Strich senkrecht",
-              "en": "white with red flower, white with blue plus, white, red vertical line"
+              "de": "weiß mit roter Blume, weiß mit blauem Plus, weiß mit senkrechtem rotem Strich",
+              "en": "white with red flower, white with blue plus, white with a vertical red line"
             }
           },
           "setup": [
@@ -288,7 +300,11 @@
             "setblock ~34 ~4 ~4 minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:straight_cross\",color:\"blue\"}]}",
             "setblock ~0 ~4 ~2 minecraft:blue_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:straight_cross\",color:\"white\"}]}",
             "setblock ~34 ~4 ~-1 minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:stripe_center\",color:\"red\"}]}",
-            "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.solved 0"
+            "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.solved 0",
+            "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.ka 0",
+            "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.la 0",
+            "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.kb 0",
+            "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.lb 0"
           ]
         },
         {
@@ -299,8 +315,8 @@
               "en": "red with white flower, blue with white X, white with blue plus"
             },
             "solB": {
-              "de": "weiß mit blauem X, weiß mit roter Blume, weiß mit rotem Strich waagerecht",
-              "en": "white with blue X, white with red flower, white, red horizontal line"
+              "de": "weiß mit blauem X, weiß mit roter Blume, weiß mit waagerechtem rotem Strich",
+              "en": "white with blue X, white with red flower, white with a horizontal red line"
             }
           },
           "setup": [
@@ -338,19 +354,23 @@
             "setblock ~34 ~4 ~4 minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:flower\",color:\"red\"}]}",
             "setblock ~0 ~4 ~2 minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:straight_cross\",color:\"blue\"}]}",
             "setblock ~34 ~4 ~-1 minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:stripe_middle\",color:\"red\"}]}",
-            "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.solved 0"
+            "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.solved 0",
+            "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.ka 0",
+            "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.la 0",
+            "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.kb 0",
+            "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.lb 0"
           ]
         },
         {
           "vars": {},
           "texts": {
             "solA": {
-              "de": "blau mit weißem Plus, weiß mit rotem Strich waagerecht, weiß mit roter Blume",
-              "en": "blue with white plus, white, red horizontal line, white with red flower"
+              "de": "blau mit weißem Plus, weiß mit waagerechtem rotem Strich, weiß mit roter Blume",
+              "en": "blue with white plus, white with a horizontal red line, white with red flower"
             },
             "solB": {
-              "de": "rot mit weißer Blume, weiß mit rotem Strich senkrecht, weiß mit blauem X",
-              "en": "red with white flower, white, red vertical line, white with blue X"
+              "de": "rot mit weißer Blume, weiß mit senkrechtem rotem Strich, weiß mit blauem X",
+              "en": "red with white flower, white with a vertical red line, white with blue X"
             }
           },
           "setup": [
@@ -388,7 +408,11 @@
             "setblock ~34 ~4 ~4 minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:stripe_center\",color:\"red\"}]}",
             "setblock ~0 ~4 ~2 minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:flower\",color:\"red\"}]}",
             "setblock ~34 ~4 ~-1 minecraft:white_wall_banner[facing=south]{patterns:[{pattern:\"minecraft:cross\",color:\"blue\"}]}",
-            "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.solved 0"
+            "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.solved 0",
+            "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.ka 0",
+            "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.la 0",
+            "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.kb 0",
+            "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.lb 0"
           ]
         }
       ]

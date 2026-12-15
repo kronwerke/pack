@@ -73,12 +73,12 @@
       ],
       "pieces": [
         {
-          "de": "Geh durch die Tür vor dir in den Wartesaal des Bahnhofs. Deine Fahrkarte ist halb erfroren, lesbar ist noch: Ziel {ziel}. Ihr seid um {zeit} am Bahnhof, frühere Züge sind schon weg. {wunsch} Ihr nehmt den nächsten Zug, den ihr noch schafft. Die Abfahrtstafel in der Schalterhalle sieht nur dein Partner. Tippt die Abfahrtszeit ein, die wirklich gilt.",
-          "en": "Go through the door in front of you into the station's waiting room. Your ticket is half frozen, you can still read: destination {ziel}. You reach the station at {zeit}, earlier trains are gone. {wunsch} You take the next train you can still catch. Only your partner can see the departure board in the ticket hall. Type the departure time that really counts."
+          "de": "Geh durch die Holztür links vor dir in den Wartesaal des Bahnhofs. Deine Fahrkarte ist halb erfroren, lesbar ist noch: Ziel {ziel}. Ihr seid um {zeit} am Bahnhof, frühere Züge sind schon weg. {wunsch} Ihr nehmt den nächsten Zug, den ihr noch schafft. Die Abfahrtstafel in der Schalterhalle sieht nur dein Partner. Tippt die Abfahrtszeit ein, die wirklich gilt.",
+          "en": "Go through the wooden door ahead on your left into the station's waiting room. Your ticket is half frozen, you can still read: destination {ziel}. You reach the station at {zeit}, earlier trains are gone. {wunsch} You take the next train you can still catch. Only your partner can see the departure board in the ticket hall. Type the departure time that really counts."
         },
         {
-          "de": "Geh durch die Doppeltür vor dir in die Schalterhalle. Die leuchtenden Röhren an der Wand gegenüber sind die Abfahrtstafel: links die Züge eins bis drei, rechts vier bis sechs, von oben nach unten. Jede Zeile: Ziel, Stunde, Minute, Gleis. Die Abkürzungen: NP Nordpol, SD Schneedorf, EK Eiskirchen, TB Tannenbach, RH Rentierhausen, KW Kronwerke. Hinter dem Schalter hängt ein Zettel vom Bahnhofsvorsteher: {notiz} Wohin ihr wollt, weiß dein Partner.",
-          "en": "Go through the double door in front of you into the ticket hall. The glowing tubes on the opposite wall are the departure board: on the left trains one to three, on the right four to six, from top to bottom. Each row: destination, hour, minute, platform. The codes: NP North Pole, SD Snowville, EK Icechurch, TB Firbrook, RH Reindeerhome, KW Kronwerke. Behind the counter hangs a note from the station master: {notiz} Your partner knows where you want to go."
+          "de": "Geh durch die Doppeltür rechts vor dir in die Schalterhalle. Die leuchtenden Röhren an der Wand gegenüber sind die Abfahrtstafel: links die Züge eins bis drei, rechts vier bis sechs, von oben nach unten. Jede Zeile: Ziel, Stunde, Minute, Gleis. Die Abkürzungen: NP Nordpol, SD Schneedorf, EK Eiskirchen, TB Tannenbach, RH Rentierhausen, KW Kronwerke. Hinter dem Schalter hängt ein Schild vom Bahnhofsvorsteher: {notiz} Wohin ihr wollt, weiß dein Partner.",
+          "en": "Go through the double door ahead on your right into the ticket hall. The glowing tubes on the opposite wall are the departure board: on the left trains one to three, on the right four to six, from top to bottom. Each row: destination, hour, minute, platform. The codes: NP North Pole, SD Snowville, EK Icechurch, TB Firbrook, RH Reindeerhome, KW Kronwerke. Behind the counter hangs a sign from the station master (in German): {notiz} Your partner knows where you want to go."
         },
         {
           "de": "Du wartest mit im Wartesaal. Hör gut zu, wenn dein Partner drüben die Tafel vorliest, und rechne mit.",
@@ -91,8 +91,8 @@
           "en": "One of you knows where and when, the other sees the board and knows the disruptions. First find all trains to the right destination."
         },
         {
-          "de": "Streicht Züge, die zu früh fahren oder die der Zettel streicht. Eine Verspätung kann die Reihenfolge ändern.",
-          "en": "Cross out trains that leave too early or that the note cancels. A delay can change the order."
+          "de": "Streicht Züge, die zu früh fahren, die der Zettel streicht oder die nicht zu eurem Wunsch passen. Eine Verspätung kann die Reihenfolge ändern.",
+          "en": "Cross out trains that leave too early, that the note cancels or that do not fit your wish. A delay can change the order."
         }
       ],
       "solution": {
@@ -123,7 +123,8 @@
         "data merge block ~30 ~3 ~13 {RawCustomText:'\"--\"',CustomText:'\"--\"',CustomTextIndex:0}",
         "data merge block ~32 ~3 ~13 {RawCustomText:'\"--\"',CustomText:'\"--\"',CustomTextIndex:0}",
         "data merge block ~34 ~3 ~13 {RawCustomText:'\"--\"',CustomText:'\"--\"',CustomTextIndex:0}",
-        "data merge block ~36 ~3 ~13 {RawCustomText:'\"--\"',CustomText:'\"--\"',CustomTextIndex:0}"
+        "data merge block ~36 ~3 ~13 {RawCustomText:'\"--\"',CustomText:'\"--\"',CustomTextIndex:0}",
+        "data merge block ~20 ~3 ~20 {is_waxed:1b,front_text:{messages:['\"\"','\"\"','\"\"','\"\"']}}"
       ],
       "on_solve": [
         "playsound minecraft:block.bell.use block @a[distance=..60] ~16 ~12 ~18 2 1.2",
@@ -175,7 +176,8 @@
             "data merge block ~30 ~3 ~13 {RawCustomText:'\"TB\"',CustomText:'\"TB\"',CustomTextIndex:0}",
             "data merge block ~32 ~3 ~13 {RawCustomText:'\"20\"',CustomText:'\"20\"',CustomTextIndex:0}",
             "data merge block ~34 ~3 ~13 {RawCustomText:'\"05\"',CustomText:'\"05\"',CustomTextIndex:0}",
-            "data merge block ~36 ~3 ~13 {RawCustomText:'\"2\"',CustomText:'\"2\"',CustomTextIndex:0}"
+            "data merge block ~36 ~3 ~13 {RawCustomText:'\"2\"',CustomText:'\"2\"',CustomTextIndex:0}",
+            "data merge block ~20 ~3 ~20 {is_waxed:1b,front_text:{messages:['\"Gleis 4 fällt\"','\"heute aus.\"','\"\"','\"\"']}}"
           ]
         },
         {
@@ -222,7 +224,8 @@
             "data merge block ~30 ~3 ~13 {RawCustomText:'\"EK\"',CustomText:'\"EK\"',CustomTextIndex:0}",
             "data merge block ~32 ~3 ~13 {RawCustomText:'\"19\"',CustomText:'\"19\"',CustomTextIndex:0}",
             "data merge block ~34 ~3 ~13 {RawCustomText:'\"30\"',CustomText:'\"30\"',CustomTextIndex:0}",
-            "data merge block ~36 ~3 ~13 {RawCustomText:'\"4\"',CustomText:'\"4\"',CustomTextIndex:0}"
+            "data merge block ~36 ~3 ~13 {RawCustomText:'\"4\"',CustomText:'\"4\"',CustomTextIndex:0}",
+            "data merge block ~20 ~3 ~20 {is_waxed:1b,front_text:{messages:['\"Gleis 5 ist\"','\"zugeschneit,\"','\"dort fährt\"','\"nichts.\"']}}"
           ]
         },
         {
@@ -269,7 +272,8 @@
             "data merge block ~30 ~3 ~13 {RawCustomText:'\"RH\"',CustomText:'\"RH\"',CustomTextIndex:0}",
             "data merge block ~32 ~3 ~13 {RawCustomText:'\"20\"',CustomText:'\"20\"',CustomTextIndex:0}",
             "data merge block ~34 ~3 ~13 {RawCustomText:'\"40\"',CustomText:'\"40\"',CustomTextIndex:0}",
-            "data merge block ~36 ~3 ~13 {RawCustomText:'\"5\"',CustomText:'\"5\"',CustomTextIndex:0}"
+            "data merge block ~36 ~3 ~13 {RawCustomText:'\"5\"',CustomText:'\"5\"',CustomTextIndex:0}",
+            "data merge block ~20 ~3 ~20 {is_waxed:1b,front_text:{messages:['\"Alle Züge auf\"','\"Gleis 4 fahren\"','\"heute 10 Minuten\"','\"später.\"']}}"
           ]
         },
         {
@@ -316,7 +320,8 @@
             "data merge block ~30 ~3 ~13 {RawCustomText:'\"NP\"',CustomText:'\"NP\"',CustomTextIndex:0}",
             "data merge block ~32 ~3 ~13 {RawCustomText:'\"18\"',CustomText:'\"18\"',CustomTextIndex:0}",
             "data merge block ~34 ~3 ~13 {RawCustomText:'\"45\"',CustomText:'\"45\"',CustomTextIndex:0}",
-            "data merge block ~36 ~3 ~13 {RawCustomText:'\"2\"',CustomText:'\"2\"',CustomTextIndex:0}"
+            "data merge block ~36 ~3 ~13 {RawCustomText:'\"2\"',CustomText:'\"2\"',CustomTextIndex:0}",
+            "data merge block ~20 ~3 ~20 {is_waxed:1b,front_text:{messages:['\"Gleis 1 ist\"','\"gesperrt, dort\"','\"fährt nichts.\"','\"\"']}}"
           ]
         },
         {
@@ -363,7 +368,8 @@
             "data merge block ~30 ~3 ~13 {RawCustomText:'\"SD\"',CustomText:'\"SD\"',CustomTextIndex:0}",
             "data merge block ~32 ~3 ~13 {RawCustomText:'\"21\"',CustomText:'\"21\"',CustomTextIndex:0}",
             "data merge block ~34 ~3 ~13 {RawCustomText:'\"45\"',CustomText:'\"45\"',CustomTextIndex:0}",
-            "data merge block ~36 ~3 ~13 {RawCustomText:'\"2\"',CustomText:'\"2\"',CustomTextIndex:0}"
+            "data merge block ~36 ~3 ~13 {RawCustomText:'\"2\"',CustomText:'\"2\"',CustomTextIndex:0}",
+            "data merge block ~20 ~3 ~20 {is_waxed:1b,front_text:{messages:['\"Auf Gleis 4\"','\"fährt heute\"','\"nur ein Bus.\"','\"\"']}}"
           ]
         },
         {
@@ -410,7 +416,8 @@
             "data merge block ~30 ~3 ~13 {RawCustomText:'\"KW\"',CustomText:'\"KW\"',CustomTextIndex:0}",
             "data merge block ~32 ~3 ~13 {RawCustomText:'\"22\"',CustomText:'\"22\"',CustomTextIndex:0}",
             "data merge block ~34 ~3 ~13 {RawCustomText:'\"50\"',CustomText:'\"50\"',CustomTextIndex:0}",
-            "data merge block ~36 ~3 ~13 {RawCustomText:'\"2\"',CustomText:'\"2\"',CustomTextIndex:0}"
+            "data merge block ~36 ~3 ~13 {RawCustomText:'\"2\"',CustomText:'\"2\"',CustomTextIndex:0}",
+            "data merge block ~20 ~3 ~20 {is_waxed:1b,front_text:{messages:['\"Alle Züge auf\"','\"Gleis 5 fahren\"','\"heute 15 Minuten\"','\"später.\"']}}"
           ]
         }
       ]

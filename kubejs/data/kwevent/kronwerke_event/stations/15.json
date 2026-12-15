@@ -158,16 +158,16 @@
       "hold": 40,
       "pieces": [
         {
-          "de": "Vor dir steht die rote Gillestuga, das Gemeindehaus des Dorfes. In ihrer Wand zum Platz sitzen neun Fensterlampen, drei Reihen zu je drei. So sollen sie am Ende leuchten, Reihe für Reihe von oben, X leuchtet, Punkt ist dunkel: {bild}. Dein Partner wirft hinter dem Haus Schneebälle auf neun Zielscheiben, und jeder Treffer schaltet eine deiner Lampen um, an oder aus. Welche Scheibe welche Lampe schaltet, weiß keiner. Sag ihm nach jedem Treffer, welche Lampe sich geändert hat.",
-          "en": "In front of you stands the red Gillestuga, the village hall. In its wall facing the square sit nine window lamps, three rows of three. This is how they should shine in the end, row by row from the top, X lit, dot dark: {bild}. Behind the hall your partner throws snowballs at nine targets, and every hit switches one of your lamps, on or off. Nobody knows which target switches which lamp. After every hit tell them which lamp changed."
+          "de": "Geh vom Bahnsteig nach Norden auf den Dorfplatz. Rechts von dir steht die rote Gillestuga, das Gemeindehaus des Dorfes. In ihrer Wand zum Platz sitzen neun Fensterlampen, drei Reihen zu je drei. So sollen sie am Ende leuchten, Reihe für Reihe von oben, X leuchtet, Punkt ist dunkel: {bild}. Dein Partner wirft hinter dem Haus Schneebälle auf neun Zielscheiben, und jeder Treffer schaltet eine deiner Lampen um, an oder aus. Welche Scheibe welche Lampe schaltet, weiß keiner. Sag ihm nach jedem Treffer, welche Lampe sich geändert hat.",
+          "en": "Walk from the platform north onto the village square. To your right stands the red Gillestuga, the village hall. In its wall facing the square sit nine window lamps, three rows of three. This is how they should shine in the end, row by row from the top, X lit, dot dark: {bild}. Behind the hall your partner throws snowballs at nine targets, and every hit switches one of your lamps, on or off. Nobody knows which target switches which lamp. After every hit tell them which lamp changed."
         },
         {
-          "de": "Schneeballschlacht! Im Fass neben dem Holzstapel an der Halle liegen Schneebälle. Vor dir an der roten Scheune hängen hinter dem Zaun neun Zielscheiben, unter jeder eine farbige Tafel. Jeder Treffer schaltet bei deinem Partner vorn am Haus eine Lampe um. Er weiß, wie die Lampen am Ende leuchten sollen. Wirf, sag die Farbe, und hör auf ihn. Ein zweiter Treffer auf dieselbe Scheibe schaltet die Lampe wieder zurück.",
-          "en": "Snowball fight! The barrel by the woodpile next to the hall holds snowballs. Beyond the fence, on the red barn, hang nine targets, a coloured plate under each. Every hit switches a lamp at the front of the hall on your partner's side. They know how the lamps should shine in the end. Throw, say the colour, and listen to them. A second hit on the same target switches that lamp back."
+          "de": "Schneeballschlacht! Geh vom Bahnsteig nach Norden auf den Hof. In den Fässern im Hof liegen Schneebälle. Vor dir, an der roten Scheune am Ende des Hofs, hängen neun Zielscheiben, unter jeder eine farbige Tafel. Zwischen den Pfosten kannst du bis an die Scheune heran. Jeder Treffer klingelt an der Scheibe und schaltet bei deinem Partner vorn an der Halle eine Lampe um. Er weiß, wie die Lampen am Ende leuchten sollen. Wirf, sag die Farbe, und hör auf ihn. Ein zweiter Treffer auf dieselbe Scheibe schaltet die Lampe wieder zurück.",
+          "en": "Snowball fight! Walk from the platform north into the yard. The barrels in the yard hold snowballs. Ahead of you, on the red barn at the end of the yard, hang nine targets, a coloured plate under each. You can walk between the posts right up to the barn. Every hit rings at the target and switches a lamp at the front of the hall on your partner's side. They know how the lamps should shine in the end. Throw, say the colour, and listen to them. A second hit on the same target switches that lamp back."
         },
         {
-          "de": "Du stehst mit auf dem Platz vor der Halle. Achtet zu zweit auf die Lampen und sagt nach jedem Treffer sofort, welche sich geändert hat.",
-          "en": "You stand on the square in front of the hall too. Watch the lamps together and say right after every hit which one changed."
+          "de": "Geh mit auf den Dorfplatz vor der Halle. Achtet zu zweit auf die Lampen und sagt nach jedem Treffer sofort, welche sich geändert hat.",
+          "en": "Go onto the square in front of the hall too. Watch the lamps together and say right after every hit which one changed."
         }
       ],
       "hints": [
@@ -559,7 +559,11 @@
         }
       ],
       "setup": [
-        "data merge block ~21 ~1 ~24 {Items:[{Slot:0b,id:\"minecraft:snowball\",count:16},{Slot:1b,id:\"minecraft:snowball\",count:16},{Slot:2b,id:\"minecraft:snowball\",count:16},{Slot:3b,id:\"minecraft:snowball\",count:16}]}"
+        "execute unless entity @e[type=minecraft:marker,tag=kwevent.p15,distance=..2] run summon minecraft:marker ~ ~ ~ {Tags:[\"kwevent\",\"kwevent.logic\",\"kwevent.p15\",\"kwevent.b15\"]}",
+        "fill ~21 ~1 ~15 ~33 ~1 ~15 minecraft:air replace minecraft:spruce_fence",
+        "data merge block ~21 ~1 ~24 {Items:[{Slot:0b,id:\"minecraft:snowball\",count:16},{Slot:1b,id:\"minecraft:snowball\",count:16},{Slot:2b,id:\"minecraft:snowball\",count:16},{Slot:3b,id:\"minecraft:snowball\",count:16}]}",
+        "data merge block ~21 ~1 ~25 {Items:[{Slot:0b,id:\"minecraft:snowball\",count:16},{Slot:1b,id:\"minecraft:snowball\",count:16},{Slot:2b,id:\"minecraft:snowball\",count:16},{Slot:3b,id:\"minecraft:snowball\",count:16}]}",
+        "data merge block ~24 ~1 ~28 {Items:[{Slot:0b,id:\"minecraft:snowball\",count:16},{Slot:1b,id:\"minecraft:snowball\",count:16},{Slot:2b,id:\"minecraft:snowball\",count:16},{Slot:3b,id:\"minecraft:snowball\",count:16}]}"
       ],
       "reset": [
         "fill ~14 ~2 ~8 ~14 ~8 ~20 minecraft:stone replace minecraft:redstone_block",

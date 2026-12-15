@@ -66,26 +66,26 @@
       ],
       "pieces": [
         {
-          "de": "Du stehst in der Werkstatt des Spielzeugmachers. An der Nordwand hängt ein altes Glockenspiel mit acht Tasten, über jeder Taste ein Bild. Nebenan in der Stube kann dein Partner eine Spieluhr laufen lassen, die eine kurze Melodie spielt; du hörst sie durch die dicke Kaminwand. Jede Taste klingt anders. Finde für jeden Ton der Melodie die Taste, die genau so klingt, und sag deinem Partner die Bilder in der richtigen Reihenfolge.",
-          "en": "You are in the toy maker's workshop. On the north wall hangs an old glockenspiel with eight keys, a picture above each key. Next door in the parlour your partner can start a music box that plays a short tune; you hear it through the thick chimney wall. Every key sounds different. For every note of the tune find the key that sounds exactly the same, and tell your partner the pictures in the right order."
+          "de": "Geh vom Bahnsteig den linken Weg hinauf und durch die linke Tür des Hauses in die Werkstatt des Spielzeugmachers. An der Nordwand hängt ein altes Glockenspiel mit acht Tasten, über jeder Taste ein Bild. Nebenan in der Stube kann dein Partner eine Spieluhr laufen lassen, die eine kurze Melodie spielt; du hörst sie durch die dicke Kaminwand. Jede Taste klingt anders. Finde für jeden Ton der Melodie die Taste, die genau so klingt, und sag deinem Partner die Bilder in der richtigen Reihenfolge.",
+          "en": "Walk from the platform up the left path and through the house's left door into the toy maker's workshop. On the north wall hangs an old glockenspiel with eight keys, a picture above each key. Next door in the parlour your partner can start a music box that plays a short tune; you hear it through the thick chimney wall. Every key sounds different. For every note of the tune find the key that sounds exactly the same, and tell your partner the pictures in the right order."
         },
         {
-          "de": "Du stehst in der Stube. In der Kaminwand steckt eine Spieluhr in einem dunklen Holzschrank: Drück den Knopf daran, dann spielt sie eine kurze Melodie, so oft du willst. Dein Partner hat nebenan ein Glockenspiel mit Bildern auf den Tasten. Dein Zettel sagt, welcher Buchstabe zu welchem Bild gehört: {decoder}. Die Töne der Melodie ergeben der Reihe nach ein Wort. Tippt es ein.",
-          "en": "You are in the parlour. A music box sits in a dark wooden cabinet in the chimney wall: press its button and it plays a short tune, as often as you like. Next door your partner has a glockenspiel with pictures on its keys. Your note says which letter belongs to which picture: {decoder}. The notes of the tune, in order, spell a word. Type it in."
+          "de": "Geh vom Bahnsteig den rechten Weg hinauf und durch die rechte Tür des Hauses in die Stube. In der Kaminwand steckt eine Spieluhr in einem dunklen Holzschrank: Drück den Knopf daran, dann spielt sie eine kurze Melodie, so oft du willst. Dein Partner hat nebenan ein Glockenspiel mit Bildern auf den Tasten. Dein Zettel sagt, welcher Buchstabe zu welchem Bild gehört: {decoder}. Die Töne der Melodie ergeben der Reihe nach ein Wort. Tippt es ein.",
+          "en": "Walk from the platform up the right path and through the house's right door into the parlour. A music box sits in a dark wooden cabinet in the chimney wall: press its button and it plays a short tune, as often as you like. Next door your partner has a glockenspiel with pictures on its keys. Your note says which letter belongs to which picture: {decoder}. The notes of the tune, in order, spell a German word. Type it in."
         },
         {
-          "de": "Du stehst mit am Glockenspiel. Teilt euch die Arbeit: du probierst die linken vier Tasten, dein Nachbar die rechten vier. Wer den Ton zuerst findet, ruft das Bild.",
-          "en": "You stand at the glockenspiel too. Split the work: you try the left four keys, your neighbour the right four. Whoever finds the note first calls out the picture."
+          "de": "Geh mit durch die linke Tür in die Werkstatt ans Glockenspiel. Teilt euch die Arbeit: du probierst die linken vier Tasten, dein Nachbar die rechten vier. Wer den Ton zuerst findet, ruft das Bild.",
+          "en": "Go through the left door into the workshop to the glockenspiel too. Split the work: you try the left four keys, your neighbour the right four. Whoever finds the note first calls out the picture."
         }
       ],
       "hints": [
         {
-          "de": "Jede Taste ist ein anderes Instrument: Kuhglocke, Glocke, Xylophon, Banjo und mehr. Hört zuerst auf das Instrument, dann auf hoch oder tief.",
-          "en": "Every key is a different instrument: cow bell, bell, xylophone, banjo and more. Listen for the instrument first, then for high or low."
+          "de": "Jede Taste ist ein anderes Instrument: Kuhglocke, Glocke, Xylophon, Banjo, Bass und mehr. Die Melodie hat so viele Töne wie das Wort Buchstaben. Hört zuerst auf das Instrument, dann auf hoch oder tief.",
+          "en": "Every key is a different instrument: cow bell, bell, xylophone, banjo, bass and more. The tune has as many notes as the word has letters. Listen for the instrument first, then for high or low."
         },
         {
-          "de": "Geht Ton für Ton vor. Der erste Ton ist {first_inst}, das ist die Taste mit {first_icon}. Ein Bild darf auch zweimal vorkommen.",
-          "en": "Go note by note. The first note is {first_inst}, that is the key with {first_icon}. A picture may come up twice."
+          "de": "Geht Ton für Ton vor und schreibt mit. Der erste Ton ist {first_inst}, das ist die Taste mit {first_icon}. Ein Bild darf auch zweimal vorkommen.",
+          "en": "Go note by note and write it down. The first note is {first_inst}, that is the key with {first_icon}. A picture may come up twice."
         }
       ],
       "solution": {
@@ -95,37 +95,37 @@
       "variants": [
         {
           "vars": {
-            "word": "FROST"
+            "word": "TANNE"
           },
           "texts": {
             "decoder": {
-              "de": "Schneeball O, Glocke A, Karotte F, Keks E, Stern S, Tannenbäumchen N, Milch R, Kürbis T",
-              "en": "snowball O, bell A, carrot F, cookie E, star S, little fir N, milk R, pumpkin T"
+              "de": "Schneeball E, Glocke T, Karotte S, Keks A, Stern R, Tannenbäumchen N, Milch L, Kürbis I",
+              "en": "snowball E, bell T, carrot S, cookie A, star R, little fir N, milk L, pumpkin I"
             },
             "first_inst": {
-              "de": "das Banjo",
-              "en": "the banjo"
+              "de": "die Glocke",
+              "en": "the bell"
             },
             "first_icon": {
-              "de": "der Karotte",
-              "en": "the carrot"
+              "de": "der Glocke",
+              "en": "the bell"
             }
           },
           "setup": [
-            "setblock ~15 ~1 ~13 minecraft:hay_block",
-            "setblock ~15 ~2 ~13 minecraft:note_block[instrument=banjo,note=10,powered=false]",
+            "setblock ~15 ~1 ~13 minecraft:gold_block",
+            "setblock ~15 ~2 ~13 minecraft:note_block[instrument=bell,note=6,powered=false]",
             "setblock ~15 ~3 ~13 minecraft:air",
-            "setblock ~15 ~1 ~11 minecraft:soul_sand",
-            "setblock ~15 ~2 ~11 minecraft:note_block[instrument=cow_bell,note=12,powered=false]",
+            "setblock ~15 ~1 ~11 minecraft:bone_block",
+            "setblock ~15 ~2 ~11 minecraft:note_block[instrument=xylophone,note=18,powered=false]",
             "setblock ~15 ~3 ~11 minecraft:air",
-            "setblock ~15 ~1 ~9 minecraft:packed_ice",
-            "setblock ~15 ~2 ~9 minecraft:note_block[instrument=chime,note=12,powered=false]",
+            "setblock ~15 ~1 ~9 minecraft:oak_planks",
+            "setblock ~15 ~2 ~9 minecraft:note_block[instrument=bass,note=8,powered=false]",
             "setblock ~15 ~3 ~9 minecraft:air",
-            "setblock ~15 ~1 ~7 minecraft:glowstone",
-            "setblock ~15 ~2 ~7 minecraft:note_block[instrument=pling,note=14,powered=false]",
+            "setblock ~15 ~1 ~7 minecraft:oak_planks",
+            "setblock ~15 ~2 ~7 minecraft:note_block[instrument=bass,note=8,powered=false]",
             "setblock ~15 ~3 ~7 minecraft:air",
-            "setblock ~15 ~1 ~5 minecraft:pumpkin",
-            "setblock ~15 ~2 ~5 minecraft:note_block[instrument=didgeridoo,note=4,powered=false]",
+            "setblock ~15 ~1 ~5 minecraft:packed_ice",
+            "setblock ~15 ~2 ~5 minecraft:note_block[instrument=chime,note=12,powered=false]",
             "setblock ~15 ~3 ~5 minecraft:air",
             "setblock ~15 ~3 ~3 minecraft:white_wool",
             "setblock ~15 ~3 ~1 minecraft:white_wool"
@@ -133,52 +133,50 @@
         },
         {
           "vars": {
-            "word": "WINTER"
+            "word": "STERN"
           },
           "texts": {
             "decoder": {
-              "de": "Schneeball E, Glocke I, Karotte R, Keks N, Stern O, Tannenbäumchen W, Milch S, Kürbis T",
-              "en": "snowball E, bell I, carrot R, cookie N, star O, little fir W, milk S, pumpkin T"
+              "de": "Schneeball N, Glocke A, Karotte T, Keks E, Stern S, Tannenbäumchen I, Milch R, Kürbis L",
+              "en": "snowball N, bell A, carrot T, cookie E, star S, little fir I, milk R, pumpkin L"
             },
             "first_inst": {
-              "de": "der Bass",
-              "en": "the bass"
+              "de": "das E-Piano (Pling)",
+              "en": "the electric piano (pling)"
             },
             "first_icon": {
-              "de": "dem Tannenbäumchen",
-              "en": "the little fir"
+              "de": "dem Stern",
+              "en": "the star"
             }
           },
           "setup": [
-            "setblock ~15 ~1 ~13 minecraft:oak_planks",
-            "setblock ~15 ~2 ~13 minecraft:note_block[instrument=bass,note=8,powered=false]",
+            "setblock ~15 ~1 ~13 minecraft:glowstone",
+            "setblock ~15 ~2 ~13 minecraft:note_block[instrument=pling,note=14,powered=false]",
             "setblock ~15 ~3 ~13 minecraft:air",
-            "setblock ~15 ~1 ~11 minecraft:gold_block",
-            "setblock ~15 ~2 ~11 minecraft:note_block[instrument=bell,note=6,powered=false]",
+            "setblock ~15 ~1 ~11 minecraft:hay_block",
+            "setblock ~15 ~2 ~11 minecraft:note_block[instrument=banjo,note=10,powered=false]",
             "setblock ~15 ~3 ~11 minecraft:air",
             "setblock ~15 ~1 ~9 minecraft:bone_block",
             "setblock ~15 ~2 ~9 minecraft:note_block[instrument=xylophone,note=18,powered=false]",
             "setblock ~15 ~3 ~9 minecraft:air",
-            "setblock ~15 ~1 ~7 minecraft:pumpkin",
-            "setblock ~15 ~2 ~7 minecraft:note_block[instrument=didgeridoo,note=4,powered=false]",
+            "setblock ~15 ~1 ~7 minecraft:soul_sand",
+            "setblock ~15 ~2 ~7 minecraft:note_block[instrument=cow_bell,note=12,powered=false]",
             "setblock ~15 ~3 ~7 minecraft:air",
             "setblock ~15 ~1 ~5 minecraft:packed_ice",
             "setblock ~15 ~2 ~5 minecraft:note_block[instrument=chime,note=12,powered=false]",
             "setblock ~15 ~3 ~5 minecraft:air",
-            "setblock ~15 ~1 ~3 minecraft:hay_block",
-            "setblock ~15 ~2 ~3 minecraft:note_block[instrument=banjo,note=10,powered=false]",
-            "setblock ~15 ~3 ~3 minecraft:air",
+            "setblock ~15 ~3 ~3 minecraft:white_wool",
             "setblock ~15 ~3 ~1 minecraft:white_wool"
           ]
         },
         {
           "vars": {
-            "word": "SAUNA"
+            "word": "STILLE"
           },
           "texts": {
             "decoder": {
-              "de": "Schneeball E, Glocke U, Karotte R, Keks N, Stern A, Tannenbäumchen T, Milch S, Kürbis O",
-              "en": "snowball E, bell U, carrot R, cookie N, star A, little fir T, milk S, pumpkin O"
+              "de": "Schneeball L, Glocke R, Karotte E, Keks N, Stern I, Tannenbäumchen A, Milch S, Kürbis T",
+              "en": "snowball L, bell R, carrot E, cookie N, star I, little fir A, milk S, pumpkin T"
             },
             "first_inst": {
               "de": "die Kuhglocke",
@@ -193,70 +191,32 @@
             "setblock ~15 ~1 ~13 minecraft:soul_sand",
             "setblock ~15 ~2 ~13 minecraft:note_block[instrument=cow_bell,note=12,powered=false]",
             "setblock ~15 ~3 ~13 minecraft:air",
-            "setblock ~15 ~1 ~11 minecraft:glowstone",
-            "setblock ~15 ~2 ~11 minecraft:note_block[instrument=pling,note=14,powered=false]",
-            "setblock ~15 ~3 ~11 minecraft:air",
-            "setblock ~15 ~1 ~9 minecraft:gold_block",
-            "setblock ~15 ~2 ~9 minecraft:note_block[instrument=bell,note=6,powered=false]",
-            "setblock ~15 ~3 ~9 minecraft:air",
-            "setblock ~15 ~1 ~7 minecraft:bone_block",
-            "setblock ~15 ~2 ~7 minecraft:note_block[instrument=xylophone,note=18,powered=false]",
-            "setblock ~15 ~3 ~7 minecraft:air",
-            "setblock ~15 ~1 ~5 minecraft:glowstone",
-            "setblock ~15 ~2 ~5 minecraft:note_block[instrument=pling,note=14,powered=false]",
-            "setblock ~15 ~3 ~5 minecraft:air",
-            "setblock ~15 ~3 ~3 minecraft:white_wool",
-            "setblock ~15 ~3 ~1 minecraft:white_wool"
-          ]
-        },
-        {
-          "vars": {
-            "word": "ADVENT"
-          },
-          "texts": {
-            "decoder": {
-              "de": "Schneeball A, Glocke N, Karotte V, Keks T, Stern I, Tannenbäumchen E, Milch R, Kürbis D",
-              "en": "snowball A, bell N, carrot V, cookie T, star I, little fir E, milk R, pumpkin D"
-            },
-            "first_inst": {
-              "de": "das Glockenspiel",
-              "en": "the chime"
-            },
-            "first_icon": {
-              "de": "dem Schneeball",
-              "en": "the snowball"
-            }
-          },
-          "setup": [
-            "setblock ~15 ~1 ~13 minecraft:packed_ice",
-            "setblock ~15 ~2 ~13 minecraft:note_block[instrument=chime,note=12,powered=false]",
-            "setblock ~15 ~3 ~13 minecraft:air",
             "setblock ~15 ~1 ~11 minecraft:pumpkin",
             "setblock ~15 ~2 ~11 minecraft:note_block[instrument=didgeridoo,note=4,powered=false]",
             "setblock ~15 ~3 ~11 minecraft:air",
-            "setblock ~15 ~1 ~9 minecraft:hay_block",
-            "setblock ~15 ~2 ~9 minecraft:note_block[instrument=banjo,note=10,powered=false]",
+            "setblock ~15 ~1 ~9 minecraft:glowstone",
+            "setblock ~15 ~2 ~9 minecraft:note_block[instrument=pling,note=14,powered=false]",
             "setblock ~15 ~3 ~9 minecraft:air",
-            "setblock ~15 ~1 ~7 minecraft:oak_planks",
-            "setblock ~15 ~2 ~7 minecraft:note_block[instrument=bass,note=8,powered=false]",
+            "setblock ~15 ~1 ~7 minecraft:packed_ice",
+            "setblock ~15 ~2 ~7 minecraft:note_block[instrument=chime,note=12,powered=false]",
             "setblock ~15 ~3 ~7 minecraft:air",
-            "setblock ~15 ~1 ~5 minecraft:gold_block",
-            "setblock ~15 ~2 ~5 minecraft:note_block[instrument=bell,note=6,powered=false]",
+            "setblock ~15 ~1 ~5 minecraft:packed_ice",
+            "setblock ~15 ~2 ~5 minecraft:note_block[instrument=chime,note=12,powered=false]",
             "setblock ~15 ~3 ~5 minecraft:air",
-            "setblock ~15 ~1 ~3 minecraft:bone_block",
-            "setblock ~15 ~2 ~3 minecraft:note_block[instrument=xylophone,note=18,powered=false]",
+            "setblock ~15 ~1 ~3 minecraft:hay_block",
+            "setblock ~15 ~2 ~3 minecraft:note_block[instrument=banjo,note=10,powered=false]",
             "setblock ~15 ~3 ~3 minecraft:air",
             "setblock ~15 ~3 ~1 minecraft:white_wool"
           ]
         },
         {
           "vars": {
-            "word": "STOLLEN"
+            "word": "LATERNE"
           },
           "texts": {
             "decoder": {
-              "de": "Schneeball E, Glocke L, Karotte A, Keks S, Stern T, Tannenbäumchen N, Milch O, Kürbis R",
-              "en": "snowball E, bell L, carrot A, cookie S, star T, little fir N, milk O, pumpkin R"
+              "de": "Schneeball S, Glocke E, Karotte N, Keks L, Stern T, Tannenbäumchen R, Milch I, Kürbis A",
+              "en": "snowball S, bell E, carrot N, cookie L, star T, little fir R, milk I, pumpkin A"
             },
             "first_inst": {
               "de": "das Xylophon",
@@ -271,64 +231,66 @@
             "setblock ~15 ~1 ~13 minecraft:bone_block",
             "setblock ~15 ~2 ~13 minecraft:note_block[instrument=xylophone,note=18,powered=false]",
             "setblock ~15 ~3 ~13 minecraft:air",
-            "setblock ~15 ~1 ~11 minecraft:glowstone",
-            "setblock ~15 ~2 ~11 minecraft:note_block[instrument=pling,note=14,powered=false]",
+            "setblock ~15 ~1 ~11 minecraft:pumpkin",
+            "setblock ~15 ~2 ~11 minecraft:note_block[instrument=didgeridoo,note=4,powered=false]",
             "setblock ~15 ~3 ~11 minecraft:air",
-            "setblock ~15 ~1 ~9 minecraft:soul_sand",
-            "setblock ~15 ~2 ~9 minecraft:note_block[instrument=cow_bell,note=12,powered=false]",
+            "setblock ~15 ~1 ~9 minecraft:glowstone",
+            "setblock ~15 ~2 ~9 minecraft:note_block[instrument=pling,note=14,powered=false]",
             "setblock ~15 ~3 ~9 minecraft:air",
             "setblock ~15 ~1 ~7 minecraft:gold_block",
             "setblock ~15 ~2 ~7 minecraft:note_block[instrument=bell,note=6,powered=false]",
             "setblock ~15 ~3 ~7 minecraft:air",
-            "setblock ~15 ~1 ~5 minecraft:gold_block",
-            "setblock ~15 ~2 ~5 minecraft:note_block[instrument=bell,note=6,powered=false]",
+            "setblock ~15 ~1 ~5 minecraft:oak_planks",
+            "setblock ~15 ~2 ~5 minecraft:note_block[instrument=bass,note=8,powered=false]",
             "setblock ~15 ~3 ~5 minecraft:air",
-            "setblock ~15 ~1 ~3 minecraft:packed_ice",
-            "setblock ~15 ~2 ~3 minecraft:note_block[instrument=chime,note=12,powered=false]",
+            "setblock ~15 ~1 ~3 minecraft:hay_block",
+            "setblock ~15 ~2 ~3 minecraft:note_block[instrument=banjo,note=10,powered=false]",
             "setblock ~15 ~3 ~3 minecraft:air",
-            "setblock ~15 ~1 ~1 minecraft:oak_planks",
-            "setblock ~15 ~2 ~1 minecraft:note_block[instrument=bass,note=8,powered=false]",
+            "setblock ~15 ~1 ~1 minecraft:gold_block",
+            "setblock ~15 ~2 ~1 minecraft:note_block[instrument=bell,note=6,powered=false]",
             "setblock ~15 ~3 ~1 minecraft:air"
           ]
         },
         {
           "vars": {
-            "word": "WINTER"
+            "word": "RENTIER"
           },
           "texts": {
             "decoder": {
-              "de": "Schneeball N, Glocke S, Karotte T, Keks R, Stern W, Tannenbäumchen A, Milch E, Kürbis I",
-              "en": "snowball N, bell S, carrot T, cookie R, star W, little fir A, milk E, pumpkin I"
+              "de": "Schneeball T, Glocke I, Karotte R, Keks S, Stern N, Tannenbäumchen L, Milch A, Kürbis E",
+              "en": "snowball T, bell I, carrot R, cookie S, star N, little fir L, milk A, pumpkin E"
             },
             "first_inst": {
-              "de": "das Pling",
-              "en": "the pling"
+              "de": "das Banjo",
+              "en": "the banjo"
             },
             "first_icon": {
-              "de": "dem Stern",
-              "en": "the star"
+              "de": "der Karotte",
+              "en": "the carrot"
             }
           },
           "setup": [
-            "setblock ~15 ~1 ~13 minecraft:glowstone",
-            "setblock ~15 ~2 ~13 minecraft:note_block[instrument=pling,note=14,powered=false]",
+            "setblock ~15 ~1 ~13 minecraft:hay_block",
+            "setblock ~15 ~2 ~13 minecraft:note_block[instrument=banjo,note=10,powered=false]",
             "setblock ~15 ~3 ~13 minecraft:air",
             "setblock ~15 ~1 ~11 minecraft:pumpkin",
             "setblock ~15 ~2 ~11 minecraft:note_block[instrument=didgeridoo,note=4,powered=false]",
             "setblock ~15 ~3 ~11 minecraft:air",
-            "setblock ~15 ~1 ~9 minecraft:packed_ice",
-            "setblock ~15 ~2 ~9 minecraft:note_block[instrument=chime,note=12,powered=false]",
+            "setblock ~15 ~1 ~9 minecraft:glowstone",
+            "setblock ~15 ~2 ~9 minecraft:note_block[instrument=pling,note=14,powered=false]",
             "setblock ~15 ~3 ~9 minecraft:air",
-            "setblock ~15 ~1 ~7 minecraft:hay_block",
-            "setblock ~15 ~2 ~7 minecraft:note_block[instrument=banjo,note=10,powered=false]",
+            "setblock ~15 ~1 ~7 minecraft:packed_ice",
+            "setblock ~15 ~2 ~7 minecraft:note_block[instrument=chime,note=12,powered=false]",
             "setblock ~15 ~3 ~7 minecraft:air",
-            "setblock ~15 ~1 ~5 minecraft:soul_sand",
-            "setblock ~15 ~2 ~5 minecraft:note_block[instrument=cow_bell,note=12,powered=false]",
+            "setblock ~15 ~1 ~5 minecraft:gold_block",
+            "setblock ~15 ~2 ~5 minecraft:note_block[instrument=bell,note=6,powered=false]",
             "setblock ~15 ~3 ~5 minecraft:air",
-            "setblock ~15 ~1 ~3 minecraft:bone_block",
-            "setblock ~15 ~2 ~3 minecraft:note_block[instrument=xylophone,note=18,powered=false]",
+            "setblock ~15 ~1 ~3 minecraft:pumpkin",
+            "setblock ~15 ~2 ~3 minecraft:note_block[instrument=didgeridoo,note=4,powered=false]",
             "setblock ~15 ~3 ~3 minecraft:air",
-            "setblock ~15 ~3 ~1 minecraft:white_wool"
+            "setblock ~15 ~1 ~1 minecraft:hay_block",
+            "setblock ~15 ~2 ~1 minecraft:note_block[instrument=banjo,note=10,powered=false]",
+            "setblock ~15 ~3 ~1 minecraft:air"
           ]
         }
       ],

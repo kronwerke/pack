@@ -8,7 +8,6 @@
   "difficulty": 2,
   "minutes": 6,
   "take_back": [
-    "minecraft:amethyst_shard",
     "minecraft:beetroot",
     "minecraft:bell",
     "minecraft:birch_sapling",
@@ -19,6 +18,7 @@
     "minecraft:compass",
     "minecraft:cookie",
     "minecraft:diamond",
+    "minecraft:emerald",
     "minecraft:firework_rocket",
     "minecraft:fishing_rod",
     "minecraft:goat_horn",
@@ -135,16 +135,16 @@
       "hold": 10,
       "pieces": [
         {
-          "de": "Du stehst in der Schalterhalle der Post. Deine zwei Wunschzettel: {r1} {r2} Diese Sachen stecken in den Geschenken auf dem Sortiertisch deines Partners. In den sechs Geschenken unter deinem Weihnachtsbaum liegen dafür seine Wünsche. Ein Geschenk öffnest du mit Rechtsklick wie eine Truhe. Erzählt euch, was drin ist. Die vier gewünschten Sachen kommen in den Briefkasten: Du wirfst deine oben in den Schlitz des gelben Kastens an der Wand, dein Partner legt seine hinten direkt ins Fach. Ins Fach passen nur fünf Dinge.",
-          "en": "You are in the post hall. Your two wish notes: {r1} {r2} These things are in the presents on your partner's sorting table. The six presents under your Christmas tree hold their wishes instead. Open a present with right click, like a chest. Tell each other what is inside. The four wished things go into the post box: you drop yours into the slot at the top of the yellow box on the wall, your partner puts theirs straight into the compartment from behind. The compartment holds only five things."
+          "de": "Geh vom Bahnsteig durch die Doppeltür vor dir in die Schalterhalle der Post. Deine zwei Wunschzettel: {r1} {r2} Diese Sachen stecken in den Geschenken auf dem Sortiertisch deines Partners. In den sechs Geschenken unter deinem Weihnachtsbaum liegen dafür seine Wünsche. Ein Geschenk öffnest du mit Rechtsklick wie eine Truhe. Erzählt euch, was drin ist. Die vier gewünschten Sachen kommen in den Briefkasten: Im gelben Kasten an der Wand sitzt ein Trichter. Rechtsklick darauf öffnet ihn, dort legst du deine Sachen hinein (oder du wirfst sie oben in den Schlitz darüber), sie fallen dann ins Fach. Dein Partner legt seine hinten direkt ins Fach. Ins Fach passen nur fünf Dinge.",
+          "en": "Walk from the platform through the double door in front of you into the post hall. Your two wish notes: {r1} {r2} These things are in the presents on your partner's sorting table. The six presents under your Christmas tree hold their wishes instead. Open a present with right click, like a chest. Tell each other what is inside. The four wished things go into the post box: in the yellow box on the wall sits a hopper. Right click it to open it and put your things in (or throw them into the slot above it), they then drop into the compartment. Your partner puts theirs straight into the compartment from behind. The compartment holds only five things."
         },
         {
-          "de": "Du bist im Sortierraum der Post. Deine zwei Wunschzettel: {r3} {r4} Diese Sachen stecken in den Geschenken unter dem Weihnachtsbaum deines Partners in der Schalterhalle. In den sechs Geschenken auf deinem Sortiertisch liegen dafür seine Wünsche. Ein Geschenk öffnest du mit Rechtsklick wie eine Truhe. Erzählt euch, was drin ist. Die vier gewünschten Sachen kommen ins Fach des Briefkastens hier in der Wand, das du mit Rechtsklick öffnest: Deine legst du selbst hinein, die deines Partners fallen von oben hinein. Ins Fach passen nur fünf Dinge.",
-          "en": "You are in the sorting room of the post office. Your two wish notes: {r3} {r4} These things are in the presents under your partner's Christmas tree in the post hall. The six presents on your sorting table hold their wishes instead. Open a present with right click, like a chest. Tell each other what is inside. The four wished things go into the compartment of the post box here in the wall, which you open with right click: you put yours in yourself, your partner's drop in from above. The compartment holds only five things."
+          "de": "Geh vom Bahnsteig rechts die Gasse entlang nach Norden in den Posthof. An seiner Südseite führt die Tür mit dem Schild Sortierraum in den Sortierraum der Post. Deine zwei Wunschzettel: {r3} {r4} Diese Sachen stecken in den Geschenken unter dem Weihnachtsbaum deines Partners in der Schalterhalle. In den sechs Geschenken auf deinem Sortiertisch liegen dafür seine Wünsche. Ein Geschenk öffnest du mit Rechtsklick wie eine Truhe. Erzählt euch, was drin ist. Die vier gewünschten Sachen kommen ins Fach des Briefkastens hier in der Wand, das du mit Rechtsklick öffnest: Deine legst du selbst hinein, die deines Partners kommen von der Schalterhalle aus hinein. Ins Fach passen nur fünf Dinge.",
+          "en": "Walk from the platform along the lane on the right, north into the post yard. On its south side the door with the sign Sortierraum (sorting room) leads into the sorting room of the post office. Your two wish notes: {r3} {r4} These things are in the presents under your partner's Christmas tree in the post hall. The six presents on your sorting table hold their wishes instead. Open a present with right click, like a chest. Tell each other what is inside. The four wished things go into the compartment of the post box here in the wall, which you open with right click: you put yours in yourself, your partner's come in from the post hall side. The compartment holds only five things."
         },
         {
-          "de": "Du hilfst in der Schalterhalle beim Auspacken. Öffne die Geschenke unter dem Baum und lies laut vor, was drin ist. Ins Fach des Briefkastens passen nur fünf Dinge, also nichts Falsches einwerfen.",
-          "en": "You help unpack in the post hall. Open the presents under the tree and read out what is inside. The post box holds only five things, so do not drop anything wrong into it."
+          "de": "Geh mit in die Schalterhalle und hilf beim Auspacken. Öffne die Geschenke unter dem Baum und lies laut vor, was drin ist. Ins Fach des Briefkastens passen nur fünf Dinge, also nichts Falsches einwerfen.",
+          "en": "Go into the post hall too and help unpack. Open the presents under the tree and read out what is inside. The post box holds only five things, so do not drop anything wrong into it."
         }
       ],
       "hints": [
@@ -153,8 +153,8 @@
           "en": "Your wishes are with the other one. Unpack every present and read each other what is in each."
         },
         {
-          "de": "Achtet auf die kleinen Wörter in den Wünschen: aus Leder oder aus Gold, leer oder beschrieben, Wolle oder Teppich. Nur vier Sachen gehören in den Briefkasten. Was falsch drin liegt, kann dein Partner im Sortierraum wieder herausnehmen.",
-          "en": "Watch the small words in the wishes: leather or gold, empty or written, wool or carpet. Only four things go into the post box. Your partner in the sorting room can take out anything wrong."
+          "de": "Achtet auf die kleinen Wörter in den Wünschen: {tipp}. Unter den Geschenken liegen ähnliche Sachen, aber nur vier gehören in den Briefkasten. Was falsch im Fach liegt, holt ihr im Sortierraum wieder heraus.",
+          "en": "Watch the small words in the wishes: {tipp}. The presents hold similar things, but only four belong in the post box. Anything wrong in the compartment can be taken out again in the sorting room."
         }
       ],
       "solution": {
@@ -162,8 +162,11 @@
         "en": "Into the post box go {w1en}, {w2en}, {w3en} and {w4en}."
       },
       "setup": [
+        "setblock ~22 ~1 ~14 minecraft:spruce_door[facing=south,half=lower,hinge=left,open=true,powered=false]",
         "data merge block ~16 ~3 ~22 {Items:[]}",
         "data merge block ~16 ~2 ~22 {Items:[]}",
+        "setblock ~15 ~2 ~22 minecraft:hopper[enabled=true,facing=east]",
+        "data merge block ~15 ~2 ~22 {Items:[]}",
         "data merge block ~4 ~1 ~22 {Items:[]}",
         "data merge block ~5 ~1 ~20 {Items:[]}",
         "data merge block ~7 ~1 ~20 {Items:[]}",
@@ -219,10 +222,14 @@
             "w1en": "the leather cap",
             "w2de": "die Feuerwerksrakete",
             "w2en": "the firework rocket",
-            "w3de": "den Keks",
+            "w3de": "der Keks",
             "w3en": "the cookie",
-            "w4de": "den Kompass",
-            "w4en": "the compass"
+            "w4de": "der Kompass",
+            "w4en": "the compass",
+            "tipp": {
+              "de": "Mütze aus Leder, am Himmel, Schokostückchen, rote Nadel",
+              "en": "leather cap, in the sky, chocolate chips, red needle"
+            }
           },
           "setup": [
             "setblock ~4 ~1 ~22 supplementaries:present_red[packed=false]{Items:[{Slot:0b,{a1},count:1}]}",
@@ -281,8 +288,12 @@
             "w2en": "the carrot",
             "w3de": "das beschriebene Buch",
             "w3en": "the written book",
-            "w4de": "den Milcheimer",
-            "w4en": "the milk bucket"
+            "w4de": "der Milcheimer",
+            "w4en": "the milk bucket",
+            "tipp": {
+              "de": "laut klingeln, nicht aus Gold, eine Geschichte geschrieben, etwas Weißes",
+              "en": "rings loudly, not made of gold, a story written in them, something white"
+            }
           },
           "setup": [
             "setblock ~4 ~1 ~22 supplementaries:present_red[packed=false]{Items:[{Slot:0b,{a1},count:1}]}",
@@ -310,7 +321,7 @@
             "b1": "id:\"minecraft:diamond\"",
             "b2": "id:\"minecraft:spruce_sapling\"",
             "b3": "id:\"minecraft:birch_sapling\"",
-            "b4": "id:\"minecraft:amethyst_shard\"",
+            "b4": "id:\"minecraft:emerald\"",
             "b5": "id:\"minecraft:oak_sapling\"",
             "b6": "id:\"minecraft:nether_star\"",
             "w1": "minecraft:spruce_sapling",
@@ -335,14 +346,18 @@
               "de": "Oma strickt Socken, sie braucht rote Wolle, keinen Teppich.",
               "en": "Grandma knits socks, she needs red wool, not a carpet."
             },
-            "w1de": "den Fichtensetzling",
+            "w1de": "der Fichtensetzling",
             "w1en": "the spruce sapling",
-            "w2de": "den Netherstern",
+            "w2de": "der Netherstern",
             "w2en": "the nether star",
-            "w3de": "den Schneeball",
+            "w3de": "der Schneeball",
             "w3en": "the snowball",
             "w4de": "die rote Wolle",
-            "w4en": "the red wool"
+            "w4en": "the red wool",
+            "tipp": {
+              "de": "grün im Winter, Stern, ein Stück zum Werfen, Wolle statt Teppich",
+              "en": "green in winter, star, one piece to throw, wool not carpet"
+            }
           },
           "setup": [
             "setblock ~4 ~1 ~22 supplementaries:present_red[packed=false]{Items:[{Slot:0b,{a1},count:1}]}",
@@ -402,7 +417,11 @@
             "w3de": "die Uhr",
             "w3en": "the clock",
             "w4de": "das Ziegenhorn",
-            "w4en": "the goat horn"
+            "w4en": "the goat horn",
+            "tipp": {
+              "de": "fischen, in einer Flasche, golden und zeigt die Zeit, Horn zum Tröten",
+              "en": "fish, in a bottle, golden and shows the time, a horn to toot"
+            }
           },
           "setup": [
             "setblock ~4 ~1 ~22 supplementaries:present_red[packed=false]{Items:[{Slot:0b,{a1},count:1}]}",
@@ -459,10 +478,14 @@
             "w1en": "the leather cap",
             "w2de": "die Feuerwerksrakete",
             "w2en": "the firework rocket",
-            "w3de": "den Keks",
+            "w3de": "der Keks",
             "w3en": "the cookie",
-            "w4de": "den Kompass",
-            "w4en": "the compass"
+            "w4de": "der Kompass",
+            "w4en": "the compass",
+            "tipp": {
+              "de": "Mütze aus Leder, am Himmel, Schokostückchen, rote Nadel",
+              "en": "leather cap, in the sky, chocolate chips, red needle"
+            }
           },
           "setup": [
             "setblock ~4 ~1 ~22 supplementaries:present_red[packed=false]{Items:[{Slot:0b,{a1},count:1}]}",
@@ -491,7 +514,7 @@
             "b2": "id:\"minecraft:nether_star\"",
             "b3": "id:\"minecraft:diamond\"",
             "b4": "id:\"minecraft:spruce_sapling\"",
-            "b5": "id:\"minecraft:amethyst_shard\"",
+            "b5": "id:\"minecraft:emerald\"",
             "b6": "id:\"minecraft:birch_sapling\"",
             "w1": "minecraft:spruce_sapling",
             "w2": "minecraft:nether_star",
@@ -515,14 +538,18 @@
               "de": "Oma strickt Socken, sie braucht rote Wolle, keinen Teppich.",
               "en": "Grandma knits socks, she needs red wool, not a carpet."
             },
-            "w1de": "den Fichtensetzling",
+            "w1de": "der Fichtensetzling",
             "w1en": "the spruce sapling",
-            "w2de": "den Netherstern",
+            "w2de": "der Netherstern",
             "w2en": "the nether star",
-            "w3de": "den Schneeball",
+            "w3de": "der Schneeball",
             "w3en": "the snowball",
             "w4de": "die rote Wolle",
-            "w4en": "the red wool"
+            "w4en": "the red wool",
+            "tipp": {
+              "de": "grün im Winter, Stern, ein Stück zum Werfen, Wolle statt Teppich",
+              "en": "green in winter, star, one piece to throw, wool not carpet"
+            }
           },
           "setup": [
             "setblock ~4 ~1 ~22 supplementaries:present_red[packed=false]{Items:[{Slot:0b,{a1},count:1}]}",
@@ -543,6 +570,8 @@
       "reset": [
         "data merge block ~16 ~3 ~22 {Items:[]}",
         "data merge block ~16 ~2 ~22 {Items:[]}",
+        "setblock ~15 ~2 ~22 minecraft:hopper[enabled=true,facing=east]",
+        "data merge block ~15 ~2 ~22 {Items:[]}",
         "data merge block ~4 ~1 ~22 {Items:[]}",
         "data merge block ~5 ~1 ~20 {Items:[]}",
         "data merge block ~7 ~1 ~20 {Items:[]}",

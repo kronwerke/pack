@@ -154,16 +154,16 @@
       "hold": 20,
       "pieces": [
         {
-          "de": "Du stehst in Omas roter Stube vor Opas selbstgebauter Schalttafel mit acht Hebeln (gezählt von oben nach unten, in jeder Reihe von links nach rechts). Draußen am Giebel zum Garten wächst ein immergrünes Spalier mit acht bunten Lichtern, das nur dein Partner sieht. Oma wünscht sich heute genau diese Farben: {wish}. Die sollen leuchten, alle anderen bleiben aus. Keiner weiß mehr, welcher Hebel welche Lichter schaltet, manche schalten mehrere.",
-          "en": "You are in Grandma's red parlour in front of Grandpa's home-made switch board with eight levers (counted from top to bottom, each row from left to right). Outside on the gable facing the garden grows an evergreen espalier with eight coloured lights that only your partner can see. Tonight Grandma wants exactly these colours: {wish}. They should shine, all others stay dark. Nobody remembers which lever switches which lights, and some switch several."
+          "de": "Geh vom Bahnsteig den Weg geradeaus zum roten Haus und durch die Tür in Omas rote Stube. Dort ist Opas selbstgebaute Schalttafel mit acht Hebeln (gezählt von oben nach unten, in jeder Reihe von links nach rechts). Draußen am Giebel zum Garten wächst ein immergrünes Spalier mit acht bunten Lichtern, das nur dein Partner sieht. Oma wünscht sich heute genau diese Farben: {wish}. Die sollen leuchten, alle anderen bleiben aus. Keiner weiß mehr, welcher Hebel welche Lichter schaltet, manche schalten mehrere.",
+          "en": "Walk from the platform straight along the path to the red house and through the door into Grandma's red parlour. There is Grandpa's home-made switch board with eight levers (counted from top to bottom, each row from left to right). Outside on the gable facing the garden grows an evergreen espalier with eight coloured lights that only your partner can see. Tonight Grandma wants exactly these colours: {wish}. They should shine, all others stay dark. Nobody remembers which lever switches which lights, and some switch several."
         },
         {
-          "de": "Du stehst in Omas Garten vor dem Giebel des roten Hauses. Am Giebel wächst ein immergrünes Spalier mit acht bunten Lichtern. Die Schalttafel hat dein Partner drinnen. Sag ihm genau, welche Farben an und welche aus gehen, wenn er einen Hebel umlegt. Welche Farben Oma sich wünscht, weiß nur er.",
-          "en": "You are in Grandma's garden in front of the gable of the red house. On the gable grows an evergreen espalier with eight coloured lights. Your partner is inside at the switch board. Tell them exactly which colours go on and which go off when they flip a lever. Only they know which colours Grandma wants."
+          "de": "Geh vom Bahnsteig rechts den Weg nach Norden in Omas Garten. Links von dir ist der Giebel des roten Hauses. An ihm wächst ein immergrünes Spalier mit acht bunten Lichtern. Die Schalttafel hat dein Partner drinnen. Sag ihm genau, welche Farben an und welche aus gehen, wenn er einen Hebel umlegt. Welche Farben Oma sich wünscht, weiß nur er.",
+          "en": "Walk from the platform along the path on the right, north into Grandma's garden. To your left is the gable of the red house. On it grows an evergreen espalier with eight coloured lights. Your partner is inside at the switch board. Tell them exactly which colours go on and which go off when they flip a lever. Only they know which colours Grandma wants."
         },
         {
-          "de": "Du stehst mit an der Schalttafel. Du bedienst die unterste Reihe (drei Hebel), dein Nachbar die oberen fünf. Fragt euren Partner im Garten nach jeder Änderung.",
-          "en": "You stand at the switch board too. You work the bottom row (three levers), your neighbour the upper five. Ask your partner in the garden after every change."
+          "de": "Geh mit in die rote Stube an die Schalttafel. Du bedienst die unterste Reihe (drei Hebel), dein Nachbar die oberen fünf. Fragt euren Partner im Garten nach jeder Änderung.",
+          "en": "Go into the red parlour to the switch board too. You work the bottom row (three levers), your neighbour the upper five. Ask your partner in the garden after every change."
         }
       ],
       "hints": [
@@ -191,7 +191,7 @@
             "on6": "true",
             "on7": "false",
             "on8": "false",
-            "levers": "2 3"
+            "levers": "2, 3"
           },
           "texts": {
             "wish": {
@@ -220,7 +220,7 @@
             "on6": "false",
             "on7": "true",
             "on8": "false",
-            "levers": "1 2 8"
+            "levers": "1, 2, 8"
           },
           "texts": {
             "wish": {
@@ -249,12 +249,12 @@
             "on6": "true",
             "on7": "false",
             "on8": "true",
-            "levers": "2 3 6"
+            "levers": "2, 3, 6"
           },
           "texts": {
             "wish": {
-              "de": "Rot, Blau, Grün, Orange, Gelb",
-              "en": "red, blue, green, orange, yellow"
+              "de": "Rot, Blau, Hellgrün, Orange, Gelb",
+              "en": "red, blue, light green, orange, yellow"
             }
           },
           "setup": [
@@ -278,12 +278,12 @@
             "on6": "false",
             "on7": "true",
             "on8": "false",
-            "levers": "1 7 8"
+            "levers": "1, 7, 8"
           },
           "texts": {
             "wish": {
-              "de": "Weiß, Grün, Blau, Lila, Gelb",
-              "en": "white, green, blue, purple, yellow"
+              "de": "Weiß, Hellgrün, Blau, Lila, Gelb",
+              "en": "white, light green, blue, purple, yellow"
             }
           },
           "setup": [
@@ -307,12 +307,12 @@
             "on6": "true",
             "on7": "true",
             "on8": "true",
-            "levers": "2 5 6 8"
+            "levers": "2, 5, 6, 8"
           },
           "texts": {
             "wish": {
-              "de": "Grün, Rosa, Orange, Gelb",
-              "en": "green, pink, orange, yellow"
+              "de": "Hellgrün, Rosa, Orange, Gelb",
+              "en": "light green, pink, orange, yellow"
             }
           },
           "setup": [
@@ -336,12 +336,12 @@
             "on6": "true",
             "on7": "true",
             "on8": "false",
-            "levers": "3 5 7 8"
+            "levers": "3, 5, 7, 8"
           },
           "texts": {
             "wish": {
-              "de": "Grün, Weiß, Gelb, Orange, Rot",
-              "en": "green, white, yellow, orange, red"
+              "de": "Hellgrün, Weiß, Gelb, Orange, Rot",
+              "en": "light green, white, yellow, orange, red"
             }
           },
           "setup": [
@@ -364,7 +364,23 @@
         "setblock ~13 ~3 ~11 minecraft:lever[face=wall,facing=west,powered=false]",
         "setblock ~13 ~2 ~7 minecraft:lever[face=wall,facing=west,powered=false]",
         "setblock ~13 ~2 ~9 minecraft:lever[face=wall,facing=west,powered=false]",
-        "setblock ~13 ~2 ~12 minecraft:lever[face=wall,facing=west,powered=false]"
+        "setblock ~13 ~2 ~12 minecraft:lever[face=wall,facing=west,powered=false]",
+        "setblock ~15 ~5 ~9 minecraft:repeater[delay=1,facing=west,locked=false,powered=false]",
+        "setblock ~15 ~4 ~7 minecraft:repeater[delay=1,facing=west,locked=false,powered=false]",
+        "setblock ~15 ~4 ~10 minecraft:repeater[delay=1,facing=west,locked=false,powered=false]",
+        "setblock ~15 ~3 ~8 minecraft:repeater[delay=1,facing=west,locked=false,powered=false]",
+        "setblock ~15 ~3 ~11 minecraft:repeater[delay=1,facing=west,locked=false,powered=false]",
+        "setblock ~15 ~2 ~7 minecraft:repeater[delay=1,facing=west,locked=false,powered=false]",
+        "setblock ~15 ~2 ~9 minecraft:repeater[delay=1,facing=west,locked=false,powered=false]",
+        "setblock ~15 ~2 ~12 minecraft:repeater[delay=1,facing=west,locked=false,powered=false]",
+        "setblock ~16 ~6 ~9 minecraft:redstone_lamp[lit=false]",
+        "setblock ~16 ~5 ~10 minecraft:redstone_lamp[lit=false]",
+        "setblock ~16 ~4 ~9 minecraft:redstone_lamp[lit=false]",
+        "setblock ~16 ~3 ~7 minecraft:redstone_lamp[lit=false]",
+        "setblock ~16 ~3 ~9 minecraft:redstone_lamp[lit=false]",
+        "setblock ~16 ~3 ~10 minecraft:redstone_lamp[lit=false]",
+        "setblock ~16 ~3 ~12 minecraft:redstone_lamp[lit=false]",
+        "setblock ~16 ~2 ~6 minecraft:redstone_lamp[lit=false]"
       ],
       "reset": [
         "setblock ~13 ~5 ~9 minecraft:lever[face=wall,facing=west,powered=false]",
@@ -374,7 +390,23 @@
         "setblock ~13 ~3 ~11 minecraft:lever[face=wall,facing=west,powered=false]",
         "setblock ~13 ~2 ~7 minecraft:lever[face=wall,facing=west,powered=false]",
         "setblock ~13 ~2 ~9 minecraft:lever[face=wall,facing=west,powered=false]",
-        "setblock ~13 ~2 ~12 minecraft:lever[face=wall,facing=west,powered=false]"
+        "setblock ~13 ~2 ~12 minecraft:lever[face=wall,facing=west,powered=false]",
+        "setblock ~15 ~5 ~9 minecraft:repeater[delay=1,facing=west,locked=false,powered=false]",
+        "setblock ~15 ~4 ~7 minecraft:repeater[delay=1,facing=west,locked=false,powered=false]",
+        "setblock ~15 ~4 ~10 minecraft:repeater[delay=1,facing=west,locked=false,powered=false]",
+        "setblock ~15 ~3 ~8 minecraft:repeater[delay=1,facing=west,locked=false,powered=false]",
+        "setblock ~15 ~3 ~11 minecraft:repeater[delay=1,facing=west,locked=false,powered=false]",
+        "setblock ~15 ~2 ~7 minecraft:repeater[delay=1,facing=west,locked=false,powered=false]",
+        "setblock ~15 ~2 ~9 minecraft:repeater[delay=1,facing=west,locked=false,powered=false]",
+        "setblock ~15 ~2 ~12 minecraft:repeater[delay=1,facing=west,locked=false,powered=false]",
+        "setblock ~16 ~6 ~9 minecraft:redstone_lamp[lit=false]",
+        "setblock ~16 ~5 ~10 minecraft:redstone_lamp[lit=false]",
+        "setblock ~16 ~4 ~9 minecraft:redstone_lamp[lit=false]",
+        "setblock ~16 ~3 ~7 minecraft:redstone_lamp[lit=false]",
+        "setblock ~16 ~3 ~9 minecraft:redstone_lamp[lit=false]",
+        "setblock ~16 ~3 ~10 minecraft:redstone_lamp[lit=false]",
+        "setblock ~16 ~3 ~12 minecraft:redstone_lamp[lit=false]",
+        "setblock ~16 ~2 ~6 minecraft:redstone_lamp[lit=false]"
       ],
       "on_solve": [
         "playsound minecraft:block.note_block.chime block @a[distance=..60] ~17 ~4 ~9 2 1.2",

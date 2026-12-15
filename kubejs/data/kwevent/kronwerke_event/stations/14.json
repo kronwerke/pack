@@ -1,7 +1,7 @@
 {
   "enabled": true,
   "name": {
-    "de": "Fehler auf dem Wintermarkt",
+    "de": "Fehlersuche auf dem Wintermarkt",
     "en": "Spot the difference at the winter market"
   },
   "family": "look",
@@ -189,16 +189,16 @@
       "hold": 20,
       "pieces": [
         {
-          "de": "Willkommen auf dem Wintermarkt im Rathaushof! Hinter dem Rathaus liegt der andere Hof mit dem gleichen Markt, nur spiegelverkehrt. Fünf Dinge sind dort anders als bei dir. Dein Partner hat drüben die Meldetafel. Beschreib ihm alles ganz genau: die vier Buden, den Baum mit seinem Stern, den Schneemann, das Feuer und den Holzstapel.",
-          "en": "Welcome to the winter market in the town hall yard! Behind the town hall lies the other yard with the same market, only mirrored. Five things there are different from yours. Your partner has the report board over there. Describe everything in detail: the four stalls, the tree with its star, the snowman, the fire and the log pile."
+          "de": "Geh vom Bahnsteig durch den Torbogen links in deinen Hof: Willkommen auf dem Wintermarkt am Rathaus! Auf der anderen Seite des Rathauses liegt ein zweiter Hof mit dem gleichen Markt, nur spiegelverkehrt. Fünf Dinge sind dort anders als bei dir. Dein Partner hat drüben die Meldetafel. Beschreib ihm alles ganz genau: die vier Buden, den Baum mit seinem Stern, den Schneemann, das Feuer und den Holzstapel.",
+          "en": "Walk from the platform through the archway on the left into your yard: welcome to the winter market at the town hall! On the other side of the town hall lies a second yard with the same market, only mirrored. Five things there are different from yours. Your partner has the report board over there. Describe everything in detail: the four stalls, the tree with its star, the snowman, the fire and the log pile."
         },
         {
-          "de": "Willkommen auf dem Wintermarkt im Rathaushof! Hinter dem Rathaus liegt der andere Hof mit dem gleichen Markt, nur spiegelverkehrt. Fünf Dinge sind dort anders als bei dir. In der breiten Nische der Rathauswand hängt die Meldetafel: zwölf Hebel, über jedem ein Bild der Stelle, die anders sein kann. Legt genau die fünf Hebel um, wo sich die Märkte unterscheiden. Vorsicht: Manches sieht auf beiden Seiten seltsam aus.",
-          "en": "Welcome to the winter market in the town hall yard! Behind the town hall lies the other yard with the same market, only mirrored. Five things there are different from yours. In the wide niche of the town hall wall hangs the report board: twelve levers, each with a picture of a spot that can differ. Flip exactly the five levers where the markets differ. Careful: some things look odd on both sides."
+          "de": "Geh vom Bahnsteig durch den Torbogen rechts in deinen Hof: Willkommen auf dem Wintermarkt am Rathaus! Auf der anderen Seite des Rathauses liegt ein zweiter Hof mit dem gleichen Markt, nur spiegelverkehrt. Fünf Dinge sind dort anders als bei dir. In der breiten Nische der Rathauswand in deinem Hof hängt die Meldetafel: zwölf Hebel, über jedem ein Bild der Stelle, die anders sein kann. Das Bild zeigt nur, welche Stelle gemeint ist, nicht ihre Farbe. Legt genau die fünf Hebel um, wo sich die Märkte unterscheiden. Vorsicht: Manches sieht auf beiden Seiten seltsam aus.",
+          "en": "Walk from the platform through the archway on the right into your yard: welcome to the winter market at the town hall! On the other side of the town hall lies a second yard with the same market, only mirrored. Five things there are different from yours. In the wide niche of the town hall wall in your yard hangs the report board: twelve levers, each with a picture of a spot that can differ. A picture only shows which spot is meant, not its colour. Flip exactly the five levers where the markets differ. Careful: some things look odd on both sides."
         },
         {
-          "de": "Ihr seid zu dritt auf dem Markt. Teilt euch auf: du beschreibst die beiden Buden an der Nordseite und den Baum, dein Nachbar die beiden Buden an der Seite, den Schneemann, das Feuer und den Holzstapel.",
-          "en": "There are three of you at the market. Split it up: you describe the two stalls on the north side and the tree, your neighbour the two stalls on the side, the snowman, the fire and the log pile."
+          "de": "Ihr seid zu dritt. Geh mit durch den linken Torbogen auf den Markt. Teilt euch auf: du beschreibst die beiden Buden an der Nordseite und den Baum, dein Nachbar die beiden Buden an der Seite, den Schneemann, das Feuer und den Holzstapel.",
+          "en": "There are three of you. Go through the left archway onto the market too. Split it up: you describe the two stalls on the north side and the tree, your neighbour the two stalls on the side, the snowman, the fire and the log pile."
         }
       ],
       "hints": [
@@ -207,8 +207,8 @@
           "en": "Go through the twelve pictures of the board one by one and compare each spot: colour, number, whether it is there at all."
         },
         {
-          "de": "Zählt die Kerzen in der Vitrine. Schaut auf die Farbe der Laternenflamme, der Fahne, des Feuers und des Sterns, ob der Schneemann leuchtet, aus welchem Holz der Stapel ist, ob an der Glühweinbude eine Glocke steht. Es sind genau fünf.",
-          "en": "Count the candles in the glass case. Check the colour of the lantern flame, the flag, the fire and the star, whether the snowman glows, which wood the log pile is, whether the mulled wine stall has a bell. There are exactly five."
+          "de": "Die fünf Unterschiede stecken {wo}. Vergleicht dort ganz genau: Farbe, Anzahl, Holz, Licht und ob etwas fehlt.",
+          "en": "The five differences are {wo}. Compare those spots closely: colour, number, wood, light and whether something is missing."
         }
       ],
       "solution": {
@@ -259,6 +259,10 @@
             "Dnames": {
               "de": "Topfpflanze (Kuchenbude), Fahne (Kerzenbude), Kiste (Deckenbude), Teppich (Deckenbude), Feuer",
               "en": "potted plant (cake stall), flag (candle stall), chest (blanket stall), rug (blanket stall), fire"
+            },
+            "wo": {
+              "de": "an der Kuchenbude, an der Kerzenbude, zweimal an der Deckenbude und beim Feuer",
+              "en": "one at the cake stall, one at the candle stall, two at the blanket stall and one at the fire"
             }
           },
           "setup": [
@@ -333,6 +337,10 @@
             "Dnames": {
               "de": "Laterne (Kerzenbude), Kiste (Deckenbude), Teppich (Deckenbude), Stern auf dem Baum, Holzstapel",
               "en": "lantern (candle stall), chest (blanket stall), rug (blanket stall), star on the tree, log pile"
+            },
+            "wo": {
+              "de": "an der Kerzenbude, zweimal an der Deckenbude, am Baum und beim Holzstapel",
+              "en": "one at the candle stall, two at the blanket stall, one at the tree and one at the log pile"
             }
           },
           "setup": [
@@ -407,6 +415,10 @@
             "Dnames": {
               "de": "Laterne (Kerzenbude), Topfpflanze (Kuchenbude), Kuchen (Kuchenbude), Teppich (Deckenbude), Feuer",
               "en": "lantern (candle stall), potted plant (cake stall), cake (cake stall), rug (blanket stall), fire"
+            },
+            "wo": {
+              "de": "an der Kerzenbude, zweimal an der Kuchenbude, an der Deckenbude und beim Feuer",
+              "en": "one at the candle stall, two at the cake stall, one at the blanket stall and one at the fire"
             }
           },
           "setup": [
@@ -481,6 +493,10 @@
             "Dnames": {
               "de": "Kopf des Schneemanns, Kiste (Deckenbude), Teppich (Deckenbude), Glocke (Glühweinbude), Feuer",
               "en": "snowman's head, chest (blanket stall), rug (blanket stall), bell (mulled wine stall), fire"
+            },
+            "wo": {
+              "de": "am Schneemann, zweimal an der Deckenbude, an der Glühweinbude und beim Feuer",
+              "en": "one at the snowman, two at the blanket stall, one at the mulled wine stall and one at the fire"
             }
           },
           "setup": [
@@ -555,6 +571,10 @@
             "Dnames": {
               "de": "Kuchen (Kuchenbude), Fahne (Kerzenbude), Kopf des Schneemanns, Stern auf dem Baum, Holzstapel",
               "en": "cake (cake stall), flag (candle stall), snowman's head, star on the tree, log pile"
+            },
+            "wo": {
+              "de": "an der Kuchenbude, an der Kerzenbude, am Schneemann, am Baum und beim Holzstapel",
+              "en": "one at the cake stall, one at the candle stall, one at the snowman, one at the tree and one at the log pile"
             }
           },
           "setup": [
@@ -629,6 +649,10 @@
             "Dnames": {
               "de": "Laterne (Kerzenbude), Kopf des Schneemanns, Teppich (Deckenbude), Stern auf dem Baum, Holzstapel",
               "en": "lantern (candle stall), snowman's head, rug (blanket stall), star on the tree, log pile"
+            },
+            "wo": {
+              "de": "an der Kerzenbude, am Schneemann, an der Deckenbude, am Baum und beim Holzstapel",
+              "en": "one at the candle stall, one at the snowman, one at the blanket stall, one at the tree and one at the log pile"
             }
           },
           "setup": [

@@ -85,16 +85,16 @@
       "hold": 20,
       "pieces": [
         {
-          "de": "Deine Fahrkarte: einmal nach {ziel}, bitte. Hinter dem Berg liegt der kleine Kopfbahnhof mit vier Gleisen, und über jedem Prellbock hängt eine Tafel mit einem leuchtenden Bild, {ziel} hat {symbol}. Mit dem Knopf oben auf dem Wagenspender unter dem Vordach holst du einen Wagen. Setz dich hinein und drück den Knopf auf dem Pfosten daneben, dann geht es los, durch dunkle Tunnel mit drei Weichen. An jeder Weiche hängt eine Laterne unter einem bunten Block. Die Weichen stellt dein Partner im Stellwerk. Erzähl ihm nach jeder Fahrt, wo du angekommen bist und an welcher Farbe es links oder rechts ging. Zurück zum Start führt der Weg am Westrand des Berges.",
-          "en": "Your ticket: one to {ziel}, please. Behind the mountain lies the little terminus with four tracks, and above every buffer stop hangs a board with a glowing picture, {ziel} has {symbol}. The button on top of the cart dispenser under the canopy gives you a cart. Sit in it and press the button on the post next to it, and off you go through dark tunnels with three switches. At each switch a lantern hangs under a coloured block. Your partner sets the switches in the signal box. After every ride tell them where you arrived and at which colour you went left or right. The way back to the start runs along the west side of the mountain."
+          "de": "Deine Fahrkarte: einmal nach {ziel}, bitte. Hinter dem Berg liegt der kleine Kopfbahnhof mit vier Gleisen, über jedem Prellbock hängt eine Tafel mit einem leuchtenden Bild, {ziel} hat {symbol}. Gleich beim Bahnsteig, links vor dir unter dem Vordach, steht der Wagenspender, davor wartet schon ein Wagen auf dem Gleis. Setz dich hinein (Rechtsklick auf den Wagen) und drück den Holzknopf auf dem Pfosten daneben, dann geht es los, durch dunkle Tunnel über zwei der drei Weichen. An jeder Weiche hängt eine Laterne unter einem bunten Block. Die Weichen stellt dein Partner im Stellwerk. Erzähl ihm nach jeder Fahrt, wo du angekommen bist und an welcher Farbe es links oder rechts ging. Aussteigen kannst du mit der Schleichen-Taste. Zurück zum Start führt der Weg am Westrand des Berges, dort holst du mit dem Knopf oben auf dem Wagenspender einen neuen Wagen.",
+          "en": "Your ticket: one to {ziel}, please. Behind the mountain lies the little terminus with four tracks, and above every buffer stop hangs a board with a glowing picture, {ziel} has {symbol}. Right by the platform, ahead of you on the left under the canopy, stands the cart dispenser, and a cart already waits on the track in front of it. Get in (right click the cart) and press the wooden button on the post next to it, and off you go through dark tunnels over two of the three switches. At each switch a lantern hangs under a coloured block. Your partner sets the switches in the signal box. After every ride tell them where you arrived and at which colour you went left or right. You get out with the sneak key. The way back to the start runs along the west side of the mountain; there the button on top of the cart dispenser gives you a new cart."
         },
         {
-          "de": "Du sitzt oben im Stellwerk am Berg. Die drei Hebel an der Wand stellen drei Weichen, jeder Hebel sitzt auf einem bunten Block. Die Gleise im Berg siehst du von hier nicht. Dein Partner fährt los und erzählt dir, wo er ankommt. Stellt die Weichen gemeinsam so, dass er an seinem Ziel ankommt.",
-          "en": "You sit upstairs in the signal box at the foot of the mountain. The three levers on the wall set three switches, each lever sits on a coloured block. You cannot see the tracks in the mountain from here. Your partner rides off and tells you where they arrive. Together, set the switches so they arrive at their destination."
+          "de": "Geh vom Bahnsteig durch die Tür vor dir ins Stellwerk am Berg und die Treppe hinauf in den oberen Raum. Die drei Hebel an der Wand stellen drei Weichen, jeder Hebel sitzt auf einem bunten Block. Auf jeder Fahrt kommt dein Partner nur an zwei der drei Weichen vorbei. Die Gleise im Berg siehst du von hier nicht. Dein Partner fährt los und erzählt dir, wo er ankommt. Stellt die Weichen gemeinsam so, dass er an seinem Ziel ankommt.",
+          "en": "Walk from the platform through the door in front of you into the signal box at the foot of the mountain and up the stairs to the upper room. The three levers on the wall set three switches, each lever sits on a coloured block. On every ride your partner passes only two of the three switches. You cannot see the tracks in the mountain from here. Your partner rides off and tells you where they arrive. Together, set the switches so they arrive at their destination."
         },
         {
-          "de": "Du fährst mit! Nehmt nacheinander einen Wagen. Achte auf die Laternen und sag die Farben deinem Partner im Stellwerk.",
-          "en": "You ride too! Take a cart each, one after the other. Watch the lanterns and tell the colours to your partner in the signal box."
+          "de": "Du fährst mit! Nehmt nacheinander einen Wagen: Der erste steht schon vor dem Wagenspender, den nächsten gibt der Knopf oben auf dem Spender. Achte auf die Laternen und sag die Farben deinem Partner im Stellwerk.",
+          "en": "You ride too! Take a cart each, one after the other: the first already stands in front of the cart dispenser, the button on top of the dispenser gives the next. Watch the lanterns and tell the colours to your partner in the signal box."
         }
       ],
       "hints": [
@@ -103,13 +103,13 @@
           "en": "Each lever belongs to the lantern of its colour. After every ride note: at which colour did you go left, at which right?"
         },
         {
-          "de": "Hebel an heißt links, Hebel aus heißt rechts, in Fahrtrichtung. Die erste Weiche entscheidet, ob es nach Westen oder nach Osten geht.",
-          "en": "Lever on means left, lever off means right, in the direction of travel. The first switch decides whether you go west or east."
+          "de": "Hebel an heißt links, Hebel aus heißt rechts, in Fahrtrichtung. Die erste Weiche entscheidet, ob es nach Westen oder nach Osten geht, danach kommt nur noch eine der beiden anderen Weichen.",
+          "en": "Lever on means left, lever off means right, in the direction of travel. The first switch decides whether you go west or east; after it you pass only one of the other two switches."
         }
       ],
       "solution": {
-        "de": "Stellwerk: {sol}. Dann nach {ziel} fahren.",
-        "en": "Signal box: {sol}. Then ride to {ziel}."
+        "de": "Stellwerk: {sol}, der dritte Hebel ist egal. Dann nach {ziel} fahren.",
+        "en": "Signal box: {sol}; the third lever does not matter. Then ride to {ziel}."
       },
       "variants": [
         {
@@ -146,10 +146,10 @@
             "setblock ~7 ~5 ~19 {cW1}",
             "setblock ~4 ~5 ~14 {cW2}",
             "setblock ~24 ~5 ~14 {cW3}",
-            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_1,limit=1] Item set value {id:\"{item1}\",count:1}",
-            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_2,limit=1] Item set value {id:\"{item2}\",count:1}",
-            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_3,limit=1] Item set value {id:\"{item3}\",count:1}",
-            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_4,limit=1] Item set value {id:\"{item4}\",count:1}"
+            "scoreboard players set #16f1 kw.tmp 1",
+            "scoreboard players set #16f2 kw.tmp 2",
+            "scoreboard players set #16f3 kw.tmp 3",
+            "scoreboard players set #16f4 kw.tmp 4"
           ]
         },
         {
@@ -186,10 +186,10 @@
             "setblock ~7 ~5 ~19 {cW1}",
             "setblock ~4 ~5 ~14 {cW2}",
             "setblock ~24 ~5 ~14 {cW3}",
-            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_1,limit=1] Item set value {id:\"{item1}\",count:1}",
-            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_2,limit=1] Item set value {id:\"{item2}\",count:1}",
-            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_3,limit=1] Item set value {id:\"{item3}\",count:1}",
-            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_4,limit=1] Item set value {id:\"{item4}\",count:1}"
+            "scoreboard players set #16f1 kw.tmp 4",
+            "scoreboard players set #16f2 kw.tmp 3",
+            "scoreboard players set #16f3 kw.tmp 1",
+            "scoreboard players set #16f4 kw.tmp 2"
           ]
         },
         {
@@ -226,10 +226,10 @@
             "setblock ~7 ~5 ~19 {cW1}",
             "setblock ~4 ~5 ~14 {cW2}",
             "setblock ~24 ~5 ~14 {cW3}",
-            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_1,limit=1] Item set value {id:\"{item1}\",count:1}",
-            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_2,limit=1] Item set value {id:\"{item2}\",count:1}",
-            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_3,limit=1] Item set value {id:\"{item3}\",count:1}",
-            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_4,limit=1] Item set value {id:\"{item4}\",count:1}"
+            "scoreboard players set #16f1 kw.tmp 2",
+            "scoreboard players set #16f2 kw.tmp 1",
+            "scoreboard players set #16f3 kw.tmp 4",
+            "scoreboard players set #16f4 kw.tmp 3"
           ]
         },
         {
@@ -266,10 +266,11 @@
             "setblock ~7 ~5 ~19 {cW1}",
             "setblock ~4 ~5 ~14 {cW2}",
             "setblock ~24 ~5 ~14 {cW3}",
-            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_1,limit=1] Item set value {id:\"{item1}\",count:1}",
-            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_2,limit=1] Item set value {id:\"{item2}\",count:1}",
-            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_3,limit=1] Item set value {id:\"{item3}\",count:1}",
-            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_4,limit=1] Item set value {id:\"{item4}\",count:1}"
+            "scoreboard players set #16f1 kw.tmp 3",
+            "scoreboard players set #16f2 kw.tmp 4",
+            "scoreboard players set #16f3 kw.tmp 2",
+            "scoreboard players set #16f4 kw.tmp 1",
+            "setblock ~19 ~7 ~21 minecraft:lever[face=wall,facing=south,powered=true]"
           ]
         },
         {
@@ -306,10 +307,11 @@
             "setblock ~7 ~5 ~19 {cW1}",
             "setblock ~4 ~5 ~14 {cW2}",
             "setblock ~24 ~5 ~14 {cW3}",
-            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_1,limit=1] Item set value {id:\"{item1}\",count:1}",
-            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_2,limit=1] Item set value {id:\"{item2}\",count:1}",
-            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_3,limit=1] Item set value {id:\"{item3}\",count:1}",
-            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_4,limit=1] Item set value {id:\"{item4}\",count:1}"
+            "scoreboard players set #16f1 kw.tmp 4",
+            "scoreboard players set #16f2 kw.tmp 1",
+            "scoreboard players set #16f3 kw.tmp 3",
+            "scoreboard players set #16f4 kw.tmp 2",
+            "setblock ~23 ~7 ~21 minecraft:lever[face=wall,facing=south,powered=true]"
           ]
         },
         {
@@ -346,10 +348,10 @@
             "setblock ~7 ~5 ~19 {cW1}",
             "setblock ~4 ~5 ~14 {cW2}",
             "setblock ~24 ~5 ~14 {cW3}",
-            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_1,limit=1] Item set value {id:\"{item1}\",count:1}",
-            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_2,limit=1] Item set value {id:\"{item2}\",count:1}",
-            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_3,limit=1] Item set value {id:\"{item3}\",count:1}",
-            "data modify entity @e[type=minecraft:glow_item_frame,tag=kwevent.e16_4,limit=1] Item set value {id:\"{item4}\",count:1}"
+            "scoreboard players set #16f1 kw.tmp 2",
+            "scoreboard players set #16f2 kw.tmp 3",
+            "scoreboard players set #16f3 kw.tmp 1",
+            "scoreboard players set #16f4 kw.tmp 4"
           ]
         }
       ],

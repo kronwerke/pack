@@ -827,3 +827,20 @@ The first version of the season. What it brings since 0.25.7:
 
 - Kronwerke Core 1.0.15: station setups that set a block with data clear it first (presents stayed empty, banners kept their pattern), solutions in the book with the visit's values, truer texts in the train.
 - Winter hunt, fixes after a first test with players: station 13 has snow bridges from the platform to the switch shelf (it could only be reached with three running jumps) and its spring flags can be seen; station 12's B finds the garden by a lit lane and its piece describes the way (it said B starts in the garden), no doors that lead nowhere; station 11's teacher's house door stands open; station 08 has exactly one picture over each safe lever.
+
+## 1.0.23
+
+- Kronwerke Core 1.0.16: nobody stays stuck on a seat after a teleport, car doors stay shut until the puzzle is solved, the treasure chest appears in every case, the treasure opens at the end of the evening anyway and pieces brought stay counted, a five minute warning before the finale and no new station in its last three minutes, voice in a train per group.
+- Winter hunt, fixes after a full test evening with twenty players:
+  - The finale says where the treasure stands (from the start square north down the stairs).
+  - 04: every lamp is dark at the start of a visit (the lamps of the group before stayed lit).
+  - 05: one turn of a crank keeps its gate open for about three seconds, only one crank per hall counts at a time; barriers above the platform fences; clearer route and crank texts.
+  - 06: the waiting room door is free (a bench back blocked it), the note behind the counter is a sign.
+  - 07: the kiosk between the platform halves is closed, map fields are explained as 2 by 2 blocks.
+  - 09: the mail slot leads into the compartment through a hopper, the sorting room door stands open with a sign, the presents no longer hold the finale piece item, the solution's grammar.
+  - 10: the pot needs one piece per field, the text says so.
+  - 12: every window stays open a second, more decoy colours, the button's place in the text.
+  - 15: the fence in front of the targets is gone, snowballs in all three barrels, every hit rings.
+  - 16: the arrival pictures are set once a second (they all showed a cookie), two variants could be solved alone, texts for the waiting cart and the two switches per ride.
+  - 03: new words with one set of letters for all decoders, so the word cannot be guessed from one side; 11, 13, 14: clearer texts (chalk dots, the spring launcher, the board's pictures).
+  - Every station's texts describe the way from the platform.

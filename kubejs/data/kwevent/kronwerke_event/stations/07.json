@@ -73,16 +73,16 @@
       "hold": 100,
       "pieces": [
         {
-          "de": "Geh vom Bahnsteig ins Forsthaus vor dir. In den Boden der Halle ist eine Karte der Lichtung dahinter gewebt, von der Galerie oben siehst du sie am besten. Oben auf der Karte ist Norden (weg vom Gleis). Ein Feld der Karte ist ein Teppich, draußen auf der Lichtung sind das 2 mal 2 Blöcke; die hellen und dunklen Bretter am Rand der Galerie zeigen die Felder zum Abzählen. Weiß ist Schnee, Dunkelgrün sind die Stämme der Tannen, Hellblau ist der zugefrorene Teich, Braun ist der Weg, Orange der Schneemann, Gelb sind die zwei Laternen, Grau die Felsen, Schwarz der Hochsitz, Heu die Futterkrippe. Das rote Feld ist der Schatz. Lotse deinen Partner genau auf das rote Feld. Steht er fünf Sekunden still darauf, habt ihr den Schatz.",
-          "en": "Walk from the platform into the forester's lodge in front of you. A map of the clearing behind it is woven into the floor of the hall; you see it best from the gallery upstairs. The top of the map is north (away from the track). One square of the map is one carpet; out on the clearing that is 2 by 2 blocks. The light and dark boards along the edge of the gallery mark the squares for counting. White is snow, dark green are the trunks of the firs, light blue is the frozen pond, brown is the path, orange the snowman, yellow the two lanterns, grey the rocks, black the hunting stand, hay the feeding rack. The red square is the treasure. Guide your partner exactly onto the red square. When they stand still on it for five seconds, you have the treasure."
+          "de": "Ort: das Forsthaus, oben auf der Galerie.\nDer Boden unten ist eine Karte der Lichtung, oben ist Norden. Das rote Feld ist der Schatz. Lotse deinen Partner dorthin: Ein Feld sind draußen 2 Schritte.\nHellblau Teich, Orange Schneemann, Gelb Laternen, Grau Felsen, Schwarz Hochsitz, Dunkelgrün Tannen, Braun Weg, Heu Futterkrippe.",
+          "en": "Place: the forester's lodge, up on the gallery.\nThe floor below is a map of the clearing, north is up. The red square is the treasure. Guide your partner there: one square is 2 steps outside.\nLight blue pond, orange snowman, yellow lanterns, grey rocks, black hunting stand, dark green firs, brown path, hay feeding rack."
         },
         {
-          "de": "Geh vom Bahnsteig geradeaus durch das Gatter vor dir auf die Lichtung. Irgendwo hier liegt ein Schatz, aber nichts verrät ihn. Dein Partner hat die Karte. Erzähl ihm, was du um dich herum siehst, und lass dich hinführen. Ein Feld seiner Karte sind hier 2 mal 2 Blöcke. Norden ist weg vom Gleis, der Zug steht im Süden. Wenn ihr glaubt, du stehst richtig, bleib fünf Sekunden ganz still stehen.",
-          "en": "Walk from the platform straight ahead through the gate in front of you onto the clearing. Somewhere here a treasure is buried, but nothing gives it away. Your partner has the map. Tell them what you see around you and let them lead you. One square of their map is 2 by 2 blocks here. North is away from the track, the train is in the south. When you think you are on the spot, stand perfectly still for five seconds."
+          "de": "Ort: die Lichtung, durch das Gatter geradeaus.\nHier liegt ein Schatz, aber nur dein Partner hat die Karte. Sag ihm, was du siehst, und lass dich hinführen. Norden ist weg vom Zug. Am Ziel bleibst du 5 Sekunden still stehen.",
+          "en": "Place: the clearing, straight through the gate.\nA treasure lies here, but only your partner has the map. Tell them what you see and let them lead you. North is away from the train. At the spot, stand still for 5 seconds."
         },
         {
-          "de": "Geh mit ins Forsthaus. Schaut zu zweit auf die Karte: Einer zählt die Felder, der andere lotst.",
-          "en": "Go into the forester's lodge too. Look at the map together: one counts the squares, the other guides."
+          "de": "Ort: das Forsthaus, oben auf der Galerie.\nDer Boden unten ist die Karte. Du zählst die Felder, dein Nachbar lotst.",
+          "en": "Place: the forester's lodge, up on the gallery.\nThe floor below is the map. You count the squares, your neighbour guides."
         }
       ],
       "hints": [
@@ -297,7 +297,11 @@
             "setblock ~10 ~1 ~17 minecraft:white_carpet"
           ]
         }
-      ]
+      ],
+      "goal": {
+        "de": "Auf dem Schatz 5 Sekunden stehen",
+        "en": "Stand on the treasure for 5 seconds"
+      }
     }
   ]
 }

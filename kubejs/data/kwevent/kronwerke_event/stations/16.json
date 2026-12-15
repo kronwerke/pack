@@ -85,16 +85,16 @@
       "hold": 20,
       "pieces": [
         {
-          "de": "Deine Fahrkarte: einmal nach {ziel}, bitte. Hinter dem Berg liegt der kleine Kopfbahnhof mit vier Gleisen, über jedem Prellbock hängt eine Tafel mit einem leuchtenden Bild, {ziel} hat {symbol}. Gleich beim Bahnsteig, links vor dir unter dem Vordach, steht der Wagenspender, davor wartet schon ein Wagen auf dem Gleis. Setz dich hinein (Rechtsklick auf den Wagen) und drück den Holzknopf auf dem Pfosten daneben, dann geht es los, durch dunkle Tunnel über zwei der drei Weichen. An jeder Weiche hängt eine Laterne unter einem bunten Block. Die Weichen stellt dein Partner im Stellwerk. Erzähl ihm nach jeder Fahrt, wo du angekommen bist und an welcher Farbe es links oder rechts ging. Aussteigen kannst du mit der Schleichen-Taste. Zurück zum Start führt der Weg am Westrand des Berges, dort holst du mit dem Knopf oben auf dem Wagenspender einen neuen Wagen.",
-          "en": "Your ticket: one to {ziel}, please. Behind the mountain lies the little terminus with four tracks, and above every buffer stop hangs a board with a glowing picture, {ziel} has {symbol}. Right by the platform, ahead of you on the left under the canopy, stands the cart dispenser, and a cart already waits on the track in front of it. Get in (right click the cart) and press the wooden button on the post next to it, and off you go through dark tunnels over two of the three switches. At each switch a lantern hangs under a coloured block. Your partner sets the switches in the signal box. After every ride tell them where you arrived and at which colour you went left or right. You get out with the sneak key. The way back to the start runs along the west side of the mountain; there the button on top of the cart dispenser gives you a new cart."
+          "de": "Ort: das Vordach links am Bahnsteig.\nDein Ziel: {ziel}. Das Bild über dem Gleis zeigt {symbol}.\nSetz dich in den Wagen und drück den Holzknopf. Im Tunnel hängen Laternen unter bunten Blöcken: Sag deinem Partner, bei welcher Farbe du links oder rechts gefahren bist. Er stellt die Weichen.\nFalsch? Aussteigen mit Schleichen, am Westrand zurück, Knopf auf dem Spender gibt einen neuen Wagen.",
+          "en": "Place: the canopy on the left of the platform.\nYour stop: {ziel}. The picture above its track shows {symbol}.\nGet into the cart and press the wooden button. Lanterns hang under coloured blocks in the tunnel: tell your partner at which colour you went left or right. They set the switches.\nWrong? Sneak to get out, walk back along the west side, the button on the dispenser gives a new cart."
         },
         {
-          "de": "Geh vom Bahnsteig durch die Tür vor dir ins Stellwerk am Berg und die Treppe hinauf in den oberen Raum. Die drei Hebel an der Wand stellen drei Weichen, jeder Hebel sitzt auf einem bunten Block. Auf jeder Fahrt kommt dein Partner nur an zwei der drei Weichen vorbei. Die Gleise im Berg siehst du von hier nicht. Dein Partner fährt los und erzählt dir, wo er ankommt. Stellt die Weichen gemeinsam so, dass er an seinem Ziel ankommt.",
-          "en": "Walk from the platform through the door in front of you into the signal box at the foot of the mountain and up the stairs to the upper room. The three levers on the wall set three switches, each lever sits on a coloured block. On every ride your partner passes only two of the three switches. You cannot see the tracks in the mountain from here. Your partner rides off and tells you where they arrive. Together, set the switches so they arrive at their destination."
+          "de": "Ort: das Stellwerk vor dir, oben.\nDrei Hebel stellen drei Weichen, jeder hat eine Farbe. Dein Partner fährt los und sagt dir, bei welcher Farbe er links oder rechts gefahren ist. Stell die Hebel um, bis er an seinem Ziel ankommt.",
+          "en": "Place: the signal box in front of you, upstairs.\nThree levers set three switches, each has a colour. Your partner rides off and tells you at which colour they went left or right. Change the levers until they arrive at their stop."
         },
         {
-          "de": "Du fährst mit! Nehmt nacheinander einen Wagen: Der erste steht schon vor dem Wagenspender, den nächsten gibt der Knopf oben auf dem Spender. Achte auf die Laternen und sag die Farben deinem Partner im Stellwerk.",
-          "en": "You ride too! Take a cart each, one after the other: the first already stands in front of the cart dispenser, the button on top of the dispenser gives the next. Watch the lanterns and tell the colours to your partner in the signal box."
+          "de": "Ort: das Vordach links am Bahnsteig.\nDu fährst mit: Der Knopf auf dem Wagenspender gibt dir einen eigenen Wagen. Achte auf die Farben an den Laternen.",
+          "en": "Place: the canopy on the left of the platform.\nYou ride too: the button on the cart dispenser gives you a cart of your own. Watch the colours at the lanterns."
         }
       ],
       "hints": [
@@ -371,7 +371,11 @@
       "on_solve": [
         "particle minecraft:firework ~{endX} ~3 ~-3 1 1 1 0.05 60 force",
         "playsound minecraft:block.note_block.bell master @a[distance=..48] ~14 ~3 ~10 2 1.2"
-      ]
+      ],
+      "goal": {
+        "de": "Mit dem Wagen ans richtige Ziel",
+        "en": "Ride the cart to the right stop"
+      }
     }
   ]
 }

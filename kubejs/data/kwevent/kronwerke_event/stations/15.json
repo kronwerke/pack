@@ -158,16 +158,16 @@
       "hold": 40,
       "pieces": [
         {
-          "de": "Geh vom Bahnsteig nach Norden auf den Dorfplatz. Rechts von dir steht die rote Gillestuga, das Gemeindehaus des Dorfes. In ihrer Wand zum Platz sitzen neun Fensterlampen, drei Reihen zu je drei. So sollen sie am Ende leuchten, Reihe für Reihe von oben, X leuchtet, Punkt ist dunkel: {bild}. Dein Partner wirft hinter dem Haus Schneebälle auf neun Zielscheiben, und jeder Treffer schaltet eine deiner Lampen um, an oder aus. Welche Scheibe welche Lampe schaltet, weiß keiner. Sag ihm nach jedem Treffer, welche Lampe sich geändert hat.",
-          "en": "Walk from the platform north onto the village square. To your right stands the red Gillestuga, the village hall. In its wall facing the square sit nine window lamps, three rows of three. This is how they should shine in the end, row by row from the top, X lit, dot dark: {bild}. Behind the hall your partner throws snowballs at nine targets, and every hit switches one of your lamps, on or off. Nobody knows which target switches which lamp. After every hit tell them which lamp changed."
+          "de": "Ort: der Dorfplatz im Norden.\nRechts am roten Haus sind neun Lampen, 3 mal 3. So sollen sie leuchten (X an, Punkt aus): {bild}.\nDein Partner wirft hinten Schneebälle auf Scheiben, jeder Treffer schaltet eine Lampe um. Sag ihm jedes Mal, welche.",
+          "en": "Place: the village square in the north.\nNine lamps, 3 by 3, are on the red house to the right. They should shine like this (X on, dot off): {bild}.\nBehind it your partner throws snowballs at targets, every hit switches one lamp. Tell them each time which one."
         },
         {
-          "de": "Schneeballschlacht! Geh vom Bahnsteig nach Norden auf den Hof. In den Fässern im Hof liegen Schneebälle. Vor dir, an der roten Scheune am Ende des Hofs, hängen neun Zielscheiben, unter jeder eine farbige Tafel. Zwischen den Pfosten kannst du bis an die Scheune heran. Jeder Treffer klingelt an der Scheibe und schaltet bei deinem Partner vorn an der Halle eine Lampe um. Er weiß, wie die Lampen am Ende leuchten sollen. Wirf, sag die Farbe, und hör auf ihn. Ein zweiter Treffer auf dieselbe Scheibe schaltet die Lampe wieder zurück.",
-          "en": "Snowball fight! Walk from the platform north into the yard. The barrels in the yard hold snowballs. Ahead of you, on the red barn at the end of the yard, hang nine targets, a coloured plate under each. You can walk between the posts right up to the barn. Every hit rings at the target and switches a lamp at the front of the hall on your partner's side. They know how the lamps should shine in the end. Throw, say the colour, and listen to them. A second hit on the same target switches that lamp back."
+          "de": "Ort: der Hof im Norden.\nHol Schneebälle aus den Fässern und wirf sie auf die neun Scheiben an der Scheune. Jeder Treffer schaltet bei deinem Partner eine Lampe um. Sag ihm die Farbe unter der Scheibe, er sagt dir, was passiert. Nochmal treffen schaltet zurück.",
+          "en": "Place: the yard in the north.\nTake snowballs from the barrels and throw them at the nine targets on the barn. Every hit switches a lamp on your partner's side. Tell them the colour below the target, they tell you what happens. Hitting again switches back."
         },
         {
-          "de": "Geh mit auf den Dorfplatz vor der Halle. Achtet zu zweit auf die Lampen und sagt nach jedem Treffer sofort, welche sich geändert hat.",
-          "en": "Go onto the square in front of the hall too. Watch the lamps together and say right after every hit which one changed."
+          "de": "Ort: der Dorfplatz im Norden.\nAchte mit auf die neun Lampen und ruf sofort, welche sich geändert hat.",
+          "en": "Place: the village square in the north.\nWatch the nine lamps too and call out at once which one changed."
         }
       ],
       "hints": [
@@ -576,7 +576,12 @@
         "particle minecraft:firework ~26 ~7 ~5 4 3 1 0.03 80 force",
         "playsound minecraft:block.bell.use master @a[distance=..48] ~16 ~16 ~14 2 1",
         "playsound minecraft:entity.player.levelup master @a[distance=..48] ~16 ~4 ~16 2 1"
-      ]
+      ],
+      "goal": {
+        "de": "Lampen zum richtigen Bild schalten",
+        "en": "Switch the lamps to the right picture"
+      },
+      "progress": true
     }
   ]
 }

@@ -103,16 +103,16 @@
       "hold": 20,
       "pieces": [
         {
-          "de": "Geh links den Bahnsteig entlang bis zur Burgmauer und dort nach rechts (Norden) durch das Westtor, den Torbogen mit der Laterne. Dahinter liegt dein Torgang mit drei Eisentoren, über jedem hängt ein Wappen. Ein Tor geht nur auf, wenn dein Partner im Torhaus die passende Kurbel dreht. Beschreib ihm jedes Wappen genau (Grundfarbe, Farbe und Form des Zeichens) und sag ihm, wann er drehen soll. Hinter dem letzten Tor ist die Windenhalle mit deinen eigenen Kurbeln, auch unter Wappen: damit holst du deinen Partner durch seinen Torgang. Rechtsklick auf eine Kurbel dreht sie; das Tor bleibt danach noch etwa zwei Sekunden offen, Rechtsklick gedrückt halten hält es offen. Die Eisentür rechts neben dir bleibt zu, bis ihr fertig seid.",
-          "en": "Walk left along the platform to the castle wall and there turn right (north) through the west gate, the archway with the lantern. Behind it is your passage with three iron gates, a coat of arms above each. A gate opens only when your partner in the gatehouse turns the matching crank. Describe each coat of arms exactly (background colour, colour and shape of the sign) and tell them when to turn. Behind the last gate is the winch hall with your own cranks, also under coats of arms: with them you bring your partner through their passage. Right click a crank to turn it; the gate then stays open for about two seconds, holding right click keeps it open. The iron door right next to you stays shut until you are done."
+          "de": "Ort: das Westtor, links am Bahnsteig entlang.\nVor dir liegen drei Tore mit Wappen. Beschreib deinem Partner das Wappen, dann dreht er die passende Kurbel und du gehst durch.\nHinter dem letzten Tor stehen deine Kurbeln: Damit holst du ihn nach. Rechtsklick gedrückt halten hält ein Tor offen.",
+          "en": "Place: the west gate, left along the platform.\nThree gates with coats of arms lie ahead. Describe the arms to your partner, they turn the matching crank and you walk through.\nBehind the last gate are your cranks: bring them through the same way. Holding right click keeps a gate open."
         },
         {
-          "de": "Geradeaus vor dir ist die Doppeltür des Torhauses. Drinnen stehen vier Kurbeln, über jeder hängt ein Wappen. Jede Kurbel kann ein Tor im Torgang deines Partners öffnen: Rechtsklick dreht sie, danach bleibt das Tor noch etwa zwei Sekunden offen, Rechtsklick gedrückt halten hält es offen. Es zählt immer nur eine Kurbel: Drehst du eine andere, geht das vorige Tor zu. Danach bist du dran: Dein eigener Torgang beginnt am Durchgang in der Ostwand des Torhauses, seine Kurbeln dreht dein Partner. Die Eisentür links neben dir bleibt zu, bis ihr fertig seid.",
-          "en": "Straight ahead of you is the double door of the gatehouse. Inside are four cranks, a coat of arms above each. Each crank can open a gate in your partner's passage: right click turns it, the gate then stays open for about two seconds, holding right click keeps it open. Only one crank counts at a time: turn another and the previous gate closes. Then it is your turn: your own passage starts at the opening in the east wall of the gatehouse, and your partner turns its cranks. The iron door left of you stays shut until you are done."
+          "de": "Ort: das Torhaus, Doppeltür geradeaus.\nDein Partner beschreibt dir Wappen. Such die Kurbel mit dem gleichen Wappen und halt Rechtsklick gedrückt, bis er durch ist. Eine Kurbel passt nirgends.\nDanach tauscht ihr: Dein Gang beginnt am Durchgang rechts, und er kurbelt für dich.",
+          "en": "Place: the gatehouse, double door straight ahead.\nYour partner describes coats of arms. Find the crank with the same arms and hold right click until they are through. One crank fits nowhere.\nThen you swap: your passage starts at the opening on the right, and they crank for you."
         },
         {
-          "de": "Du gehst mit durch das Westtor: links den Bahnsteig entlang, dann nach Norden durch den Torbogen. Schaut euch die Wappen zu zweit an. In der Windenhalle könnt ihr euch aufteilen: Einer liest die Wappen vor, der andere dreht.",
-          "en": "You go through the west gate too: left along the platform, then north through the archway. Look at the coats of arms together. In the winch hall you can split the work: one reads out the coats of arms, the other turns."
+          "de": "Ort: das Westtor, links am Bahnsteig entlang.\nGeh mit durch die drei Tore und hilf beim Beschreiben der Wappen. In der Halle dahinter liest einer vor, einer kurbelt.",
+          "en": "Place: the west gate, left along the platform.\nWalk through the three gates too and help describe the coats of arms. In the hall behind them one reads out, one cranks."
         }
       ],
       "hints": [
@@ -415,7 +415,12 @@
             "scoreboard players set @e[type=minecraft:marker,tag=kwevent.p05,distance=..2] kw.lb 0"
           ]
         }
-      ]
+      ],
+      "goal": {
+        "de": "Beide durch ihre drei Tore bringen",
+        "en": "Get both through their three gates"
+      },
+      "progress": true
     }
   ]
 }

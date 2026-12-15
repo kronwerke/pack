@@ -189,16 +189,16 @@
       "hold": 20,
       "pieces": [
         {
-          "de": "Geh vom Bahnsteig durch den Torbogen links in deinen Hof: Willkommen auf dem Wintermarkt am Rathaus! Auf der anderen Seite des Rathauses liegt ein zweiter Hof mit dem gleichen Markt, nur spiegelverkehrt. Fünf Dinge sind dort anders als bei dir. Dein Partner hat drüben die Meldetafel. Beschreib ihm alles ganz genau: die vier Buden, den Baum mit seinem Stern, den Schneemann, das Feuer und den Holzstapel.",
-          "en": "Walk from the platform through the archway on the left into your yard: welcome to the winter market at the town hall! On the other side of the town hall lies a second yard with the same market, only mirrored. Five things there are different from yours. Your partner has the report board over there. Describe everything in detail: the four stalls, the tree with its star, the snowman, the fire and the log pile."
+          "de": "Ort: der Markt links, durch den Torbogen.\nDein Partner hat drüben den gleichen Markt, nur gespiegelt. Fünf Dinge sind anders. Er fragt dich nach zwölf Stellen, sag ihm genau, was du dort siehst: Farbe, Anzahl, ob es da ist.",
+          "en": "Place: the market on the left, through the archway.\nYour partner has the same market over there, only mirrored. Five things differ. They ask you about twelve spots, tell them exactly what you see there: colour, number, whether it is there."
         },
         {
-          "de": "Geh vom Bahnsteig durch den Torbogen rechts in deinen Hof: Willkommen auf dem Wintermarkt am Rathaus! Auf der anderen Seite des Rathauses liegt ein zweiter Hof mit dem gleichen Markt, nur spiegelverkehrt. Fünf Dinge sind dort anders als bei dir. In der breiten Nische der Rathauswand in deinem Hof hängt die Meldetafel: zwölf Hebel, über jedem ein Bild der Stelle, die anders sein kann. Das Bild zeigt nur, welche Stelle gemeint ist, nicht ihre Farbe. Legt genau die fünf Hebel um, wo sich die Märkte unterscheiden. Vorsicht: Manches sieht auf beiden Seiten seltsam aus.",
-          "en": "Walk from the platform through the archway on the right into your yard: welcome to the winter market at the town hall! On the other side of the town hall lies a second yard with the same market, only mirrored. Five things there are different from yours. In the wide niche of the town hall wall in your yard hangs the report board: twelve levers, each with a picture of a spot that can differ. A picture only shows which spot is meant, not its colour. Flip exactly the five levers where the markets differ. Careful: some things look odd on both sides."
+          "de": "Ort: der Markt rechts, durch den Torbogen.\nDein Partner hat drüben den gleichen Markt, nur gespiegelt. Fünf Dinge sind anders. An der Rathauswand sind zwölf Hebel, jedes Bild zeigt eine Stelle. Frag eine nach der anderen ab und leg genau die fünf Hebel um, bei denen etwas anders ist.",
+          "en": "Place: the market on the right, through the archway.\nYour partner has the same market over there, only mirrored. Five things differ. On the town hall wall are twelve levers, each picture shows a spot. Ask about one after another and flip exactly the five levers where something differs."
         },
         {
-          "de": "Ihr seid zu dritt. Geh mit durch den linken Torbogen auf den Markt. Teilt euch auf: du beschreibst die beiden Buden an der Nordseite und den Baum, dein Nachbar die beiden Buden an der Seite, den Schneemann, das Feuer und den Holzstapel.",
-          "en": "There are three of you. Go through the left archway onto the market too. Split it up: you describe the two stalls on the north side and the tree, your neighbour the two stalls on the side, the snowman, the fire and the log pile."
+          "de": "Ort: der Markt links, durch den Torbogen.\nDu beschreibst die beiden Buden im Norden und den Baum, dein Nachbar den Rest.",
+          "en": "Place: the market on the left, through the archway.\nYou describe the two stalls in the north and the tree, your neighbour the rest."
         }
       ],
       "hints": [
@@ -695,7 +695,11 @@
         "particle minecraft:firework ~4 ~6 ~12 3 3 6 0.02 120 force",
         "particle minecraft:firework ~27 ~6 ~12 3 3 6 0.02 120 force",
         "playsound minecraft:block.bell.use master @a[distance=..60] ~15 ~20 ~10 2 1"
-      ]
+      ],
+      "goal": {
+        "de": "Fünf Unterschiede finden",
+        "en": "Find five differences"
+      }
     }
   ]
 }

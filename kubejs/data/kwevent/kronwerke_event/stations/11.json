@@ -56,16 +56,16 @@
       ],
       "pieces": [
         {
-          "de": "Geh vom Bahnsteig links hinauf zur Dorfschule mit dem Glockenturm und hinein ins Klassenzimmer. An der langen Wand gegenüber den Fenstern hängen neun Kreidebilder von Schneeflocken in einer Reihe, alle fast gleich. Zähl sie von links nach rechts, wenn du vor der Wand stehst: Das linke ist 1, das rechte ist 9. Die Unterschiede sind einzelne Kreidepunkte, geh bis auf zwei, drei Blöcke an die Tafeln heran. Dein Partner hat drüben drei davon und beschreibt sie dir. Such sie hier, sag ihm ihre Plätze, und tippt die drei Zahlen in seiner Reihenfolge ein.",
-          "en": "Walk from the platform up on the left to the village school with the bell tower and into the classroom. Nine chalk pictures of snowflakes hang in a row on the long wall opposite the windows, all nearly alike. Count them from left to right as you face the wall: the left one is 1, the right one is 9. The differences are single chalk dots, so walk up to two or three blocks from the boards. Your partner has three of them over there and describes them to you. Find them here, tell them their places, and type the three numbers in their order."
+          "de": "Ort: die Dorfschule, links hinauf.\nAn der Wand hängen neun Schneeflocken, von links 1 bis 9. Dein Partner beschreibt dir drei davon. Finde sie und nenn ihm die Nummern. Geh nah heran.\nAchtet auf: Mitte, Querstriche, Spitzen, Punkte zwischen den Armen.",
+          "en": "Place: the village school, up on the left.\nNine snowflakes hang on the wall, 1 to 9 from the left. Your partner describes three of them. Find them and tell them the numbers. Go up close.\nLook at: centre, crossbars, tips, dots between the arms."
         },
         {
-          "de": "Geh vom Bahnsteig rechts durch den Garten zum Haus des Lehrers neben der Dorfschule und hinein in sein Arbeitszimmer. An der Wand gegenüber der Tür hängen drei Kreidebilder von Schneeflocken, von links nach rechts I, II und III. Geh nah heran, die Unterschiede sind einzelne Kreidepunkte. Dein Partner hat im Klassenzimmer eine ganze Reihe davon, fast alle gleich. Beschreib jede deiner Flocken so genau, dass er genau diese findet: die Mitte, die Querstriche an den Armen, die Spitzen, und was zwischen den Armen ist. Er nennt dir ihre Plätze. Tippt sie in der Reihenfolge I, II, III ein.",
-          "en": "Walk from the platform on the right through the garden to the teacher's house next to the village school and into his study. Three chalk pictures of snowflakes hang on the wall opposite the door, from left to right I, II and III. Walk up close, the differences are single chalk dots. Your partner has a whole row of them in the classroom, almost all alike. Describe each of your flakes so exactly that they find that very one: the centre, the crossbars on the arms, the tips, and what is between the arms. They tell you the places. Type them in the order I, II, III."
+          "de": "Ort: das Haus des Lehrers, rechts durch den Garten.\nAn der Wand hängen drei Schneeflocken. Beschreib sie deinem Partner von links nach rechts: Mitte, Querstriche, Spitzen, Punkte zwischen den Armen. Er nennt dir zu jeder eine Nummer. Tippt die drei Zahlen in dieser Reihenfolge ein.",
+          "en": "Place: the teacher's house, through the garden on the right.\nThree snowflakes hang on the wall. Describe them to your partner from left to right: centre, crossbars, tips, dots between the arms. They give you a number for each. Type the three numbers in that order."
         },
         {
-          "de": "Geh mit ins Klassenzimmer. Teilt euch die Wand: Du nimmst die Bilder 1 bis 5 von links, dein Nachbar den Rest.",
-          "en": "Go into the classroom too. Split the wall: you take the pictures 1 to 5 from the left, your neighbour the rest."
+          "de": "Ort: die Dorfschule, links hinauf.\nDu suchst bei den Bildern 1 bis 5, dein Nachbar bei 6 bis 9.",
+          "en": "Place: the village school, up on the left.\nYou search pictures 1 to 5, your neighbour 6 to 9."
         }
       ],
       "hints": [
@@ -239,7 +239,11 @@
         "playsound minecraft:block.bell.resonate block @a[distance=..60] ~10 ~16 ~9 0.6 1.0",
         "particle minecraft:snowflake ~10 ~3 ~6 7 1 1 0 60 force",
         "particle minecraft:snowflake ~28 ~3 ~7 2 1 1 0 30 force"
-      ]
+      ],
+      "goal": {
+        "de": "Drei Flocken finden, Zahlen tippen",
+        "en": "Find three flakes, type the numbers"
+      }
     }
   ]
 }

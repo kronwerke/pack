@@ -73,16 +73,16 @@
       ],
       "pieces": [
         {
-          "de": "Geh durch die Holztür links vor dir in den Wartesaal des Bahnhofs. Deine Fahrkarte ist halb erfroren, lesbar ist noch: Ziel {ziel}. Ihr seid um {zeit} am Bahnhof, frühere Züge sind schon weg. {wunsch} Ihr nehmt den nächsten Zug, den ihr noch schafft. Die Abfahrtstafel in der Schalterhalle sieht nur dein Partner. Tippt die Abfahrtszeit ein, die wirklich gilt.",
-          "en": "Go through the wooden door ahead on your left into the station's waiting room. Your ticket is half frozen, you can still read: destination {ziel}. You reach the station at {zeit}, earlier trains are gone. {wunsch} You take the next train you can still catch. Only your partner can see the departure board in the ticket hall. Type the departure time that really counts."
+          "de": "Ort: der Wartesaal, Tür links.\nIhr wollt nach: {ziel}.\nIhr seid am Bahnhof um: {zeit}. {wunsch}\nDein Partner sieht die Abfahrtstafel. Welchen Zug erreicht ihr als nächsten? Tippt seine Abfahrtszeit ein, zum Beispiel 1830.",
+          "en": "Place: the waiting room, door on the left.\nYou want to go to: {ziel}.\nYou are at the station at: {zeit}. {wunsch}\nYour partner sees the departure board. Which train can you catch next? Type its departure time, like 1830."
         },
         {
-          "de": "Geh durch die Doppeltür rechts vor dir in die Schalterhalle. Die leuchtenden Röhren an der Wand gegenüber sind die Abfahrtstafel: links die Züge eins bis drei, rechts vier bis sechs, von oben nach unten. Jede Zeile: Ziel, Stunde, Minute, Gleis. Die Abkürzungen: NP Nordpol, SD Schneedorf, EK Eiskirchen, TB Tannenbach, RH Rentierhausen, KW Kronwerke. Hinter dem Schalter hängt ein Schild vom Bahnhofsvorsteher: {notiz} Wohin ihr wollt, weiß dein Partner.",
-          "en": "Go through the double door ahead on your right into the ticket hall. The glowing tubes on the opposite wall are the departure board: on the left trains one to three, on the right four to six, from top to bottom. Each row: destination, hour, minute, platform. The codes: NP North Pole, SD Snowville, EK Icechurch, TB Firbrook, RH Reindeerhome, KW Kronwerke. Behind the counter hangs a sign from the station master (in German): {notiz} Your partner knows where you want to go."
+          "de": "Ort: die Schalterhalle, Doppeltür rechts.\nDie Tafel zeigt pro Zug: Ziel, Stunde, Minute, Gleis.\nNP Nordpol, SD Schneedorf, EK Eiskirchen, TB Tannenbach, RH Rentierhausen, KW Kronwerke.\nAchtung: {notiz}\nDein Partner weiß, wohin ihr wollt.",
+          "en": "Place: the ticket hall, double door on the right.\nThe board shows for each train: destination, hour, minute, platform.\nNP North Pole, SD Snowville, EK Icechurch, TB Firbrook, RH Reindeerhome, KW Kronwerke.\nAttention: {notiz}\nYour partner knows where you want to go."
         },
         {
-          "de": "Du wartest mit im Wartesaal. Hör gut zu, wenn dein Partner drüben die Tafel vorliest, und rechne mit.",
-          "en": "You wait in the waiting room too. Listen well when your partner reads out the board and work it out together."
+          "de": "Ort: der Wartesaal, Tür links.\nDein Partner drüben liest die Tafel vor. Schreib mit und rechnet zusammen.",
+          "en": "Place: the waiting room, door on the left.\nYour partner over there reads out the board. Take notes and work it out together."
         }
       ],
       "hints": [
@@ -420,7 +420,11 @@
             "data merge block ~20 ~3 ~20 {is_waxed:1b,front_text:{messages:['\"Alle Züge auf\"','\"Gleis 5 fahren\"','\"heute 15 Minuten\"','\"später.\"']}}"
           ]
         }
-      ]
+      ],
+      "goal": {
+        "de": "Abfahrtszeit eures Zuges eintippen",
+        "en": "Type your train's departure time"
+      }
     }
   ]
 }

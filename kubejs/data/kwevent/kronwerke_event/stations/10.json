@@ -91,16 +91,16 @@
       "hold": 10,
       "pieces": [
         {
-          "de": "Geh vom Bahnsteig den Weg geradeaus durch den Garten zum Bauernhaus und hinein in Omas Küche. Draußen vor dem Küchenfenster steht der Schneemann und friert. Er wünscht sich etwas Warmes: \"{wunsch}\" Auf dem Herd steht der Kochtopf, der Herd darunter ist schon an. Rechtsklick öffnet den Topf: links sind sechs Zutatenfelder in zwei Reihen. Jedes Stück kommt in ein eigenes Feld, zwei gleiche Zutaten also in zwei Felder (Rechtsklick mit dem Stapel legt ein einzelnes Stück ab). Die drei Felder rechts davon (fertiges Essen, Schüssel, Ausgabe) braucht ihr nicht. Liegen genau die richtigen Zutaten drin, kocht es etwa zehn Sekunden, dann ist das Essen im Topf. Die Rezepte und die Vorratskammer hat dein Partner. Was er dir durch die Durchreiche schickt, landet im Fass auf der Anrichte an der Wand.",
-          "en": "Walk from the platform straight along the path through the garden to the farmhouse and into Grandma's kitchen. Outside the kitchen window the snowman stands and freezes. He wishes for something warm: \"{wunsch}\" The cooking pot sits on the stove, which is already lit. Right click opens the pot: on the left are six ingredient slots in two rows. Every piece goes into a slot of its own, so two of the same ingredient go into two slots (right click with the stack puts down a single piece). You do not need the three slots to the right of them (finished meal, bowl, output). With exactly the right ingredients inside it cooks for about ten seconds, then the meal is in the pot. Your partner has the recipes and the pantry. What they send through the hatch lands in the barrel on the counter by the wall."
+          "de": "Ort: Omas Küche, geradeaus durch den Garten.\nDer Schneemann sagt: \"{wunsch}\"\nFrag deinen Partner, welches Rezept passt. Die Zutaten kommen durch die Wand in dein Fass auf der Anrichte.\nRechtsklick auf den Kochtopf: Leg jedes Stück in ein eigenes Feld links, sonst nichts. Nach 10 Sekunden ist es fertig.",
+          "en": "Place: Grandma's kitchen, straight through the garden.\nThe snowman says: \"{wunsch}\"\nAsk your partner which recipe fits. The ingredients come through the wall into your barrel on the counter.\nRight click the cooking pot: put every piece into a slot of its own on the left, nothing else. It is done after 10 seconds."
         },
         {
-          "de": "Geh vom Bahnsteig rechts den Weg mit den Laternen hinauf in den Hof und durch die Tür in Omas Vorratskammer. Omas Rezeptkarten: Heiße Schokolade: 1 Milchflasche, 1 Zucker, 2 Kakaobohnen. Apfelwein: 2 Äpfel, 1 Zucker. Gemüsesuppe: 1 Karotte, 1 Kartoffel, 1 Rote Bete, 1 Weißkohl. Kürbissuppe: 1 Kürbisscheibe, 1 Weißkohl, 1 rohes Schweinefleisch, 1 Milchflasche. Suppe aus Roter Bete: 3 Rote Bete. Was der Schneemann sich wünscht, weiß dein Partner in der Küche. Die Zutaten liegen in den Fässern. Leg sie in den Trichter der Durchreiche in der Wand, dann rutschen sie zu ihm.",
-          "en": "Walk from the platform up the path with the lanterns on the right into the yard and through the door into Grandma's pantry. Grandma's recipe cards: Hot cocoa: 1 milk bottle, 1 sugar, 2 cocoa beans. Apple cider: 2 apples, 1 sugar. Vegetable soup: 1 carrot, 1 potato, 1 beetroot, 1 cabbage. Pumpkin soup: 1 pumpkin slice, 1 cabbage, 1 raw porkchop, 1 milk bottle. Beetroot soup: 3 beetroots. Your partner in the kitchen knows what the snowman wishes for. The ingredients are in the barrels. Put them into the hopper of the hatch in the wall and they slide over to your partner."
+          "de": "Ort: die Vorratskammer, rechts den Laternenweg hinauf.\nDein Partner weiß, was der Schneemann will. Deine Rezepte:\n- Heiße Schokolade: Milchflasche, Zucker, 2 Kakaobohnen\n- Apfelwein: 2 Äpfel, Zucker\n- Gemüsesuppe: Karotte, Kartoffel, Rote Bete, Weißkohl\n- Kürbissuppe: Kürbisscheibe, Weißkohl, rohes Schweinefleisch, Milchflasche\n- Rote-Bete-Suppe: 3 Rote Bete\nHol die Zutaten aus den Fässern und leg sie in den Trichter in der Wand.",
+          "en": "Place: the pantry, up the lantern path on the right.\nYour partner knows what the snowman wants. Your recipes:\n- Hot cocoa: milk bottle, sugar, 2 cocoa beans\n- Apple cider: 2 apples, sugar\n- Vegetable soup: carrot, potato, beetroot, cabbage\n- Pumpkin soup: pumpkin slice, cabbage, raw porkchop, milk bottle\n- Beetroot soup: 3 beetroots\nTake the ingredients from the barrels and put them into the hopper in the wall."
         },
         {
-          "de": "Geh mit in die Küche und hilf dort. Sag deinem Partner in der Vorratskammer, was der Schneemann will, und koch mit.",
-          "en": "Go into the kitchen too and help there. Tell your partner in the pantry what the snowman wants, and cook along."
+          "de": "Ort: Omas Küche, geradeaus durch den Garten.\nHilf beim Kochen: Hol die Zutaten aus dem Fass auf der Anrichte und reich sie weiter.",
+          "en": "Place: Grandma's kitchen, straight through the garden.\nHelp with the cooking: fetch the ingredients from the barrel on the counter and pass them on."
         }
       ],
       "hints": [
@@ -253,7 +253,11 @@
         "particle minecraft:campfire_cosy_smoke ~9.5 ~2.8 ~11.5 0.1 0.2 0.1 0.01 6 force",
         "playsound minecraft:entity.snow_golem.ambient neutral @a[distance=..60] ~6.5 ~1 ~21.5 1 1.3",
         "playsound minecraft:block.note_block.chime block @a[distance=..60] ~9 ~2 ~11 1 1.2"
-      ]
+      ],
+      "goal": {
+        "de": "Dem Schneemann sein Essen kochen",
+        "en": "Cook the snowman his meal"
+      }
     }
   ]
 }

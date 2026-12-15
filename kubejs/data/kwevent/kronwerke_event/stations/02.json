@@ -88,16 +88,16 @@
       "hold": 10,
       "pieces": [
         {
-          "de": "Geh vom Bahnsteig nach Norden in die linke der beiden Hütten, das ist deine. Hinter ihr, durch die Nordtür, liegt eine Schlucht mit einem zugefrorenen Bach, darüber führt eine unsichtbare Brücke aus klarem Eis vom Steg bis zum Absatz mit dem Hebel am Eisfall. Wo sie liegt, zeigt die Karte im Boden der Hütte deines Partners. Die Karte in deiner Hütte zeigt dagegen seine Brücke: weiß ist Eis, grau ist Abgrund. Einer läuft, der andere sagt Feld für Feld an, dann tauscht ihr. Die Spalten haben die Farben der Wimpel am anderen Ende (von links: Rot, Gelb, Grün, Lila, Schwarz), die Reihen zählt ihr an den Laternen am Geländer vom Steg aus. Wer hinunterfällt, geht unten zurück zur Leiter am Steg. Am Ende legt jeder seinen Hebel um.",
-          "en": "Walk from the platform north into the left one of the two huts, that one is yours. Behind it, through the north door, is a gorge with a frozen creek, and an invisible bridge of clear ice leads over it from the jetty to the ledge with the lever by the frozen waterfall. Where it lies is shown by the map in the floor of your partner's hut. The map in your hut shows their bridge instead: white is ice, grey is the drop. One walks, the other calls the squares one by one, then you swap. The columns have the colours of the pennants at the far end (from the left: red, yellow, green, purple, black), the rows are counted by the lanterns on the railing from the jetty. Whoever falls walks back down below to the ladder at the jetty. In the end each of you flips their lever."
+          "de": "Ort: die linke Hütte.\nHinter ihrer Nordtür führt eine unsichtbare Brücke zu deinem Hebel. Den Weg kennt nur dein Partner. Die Karte in deinem Boden zeigt dafür seine Brücke (Weiß ist Eis).\nSagt Felder an, zum Beispiel \"Gelb 3\": Farbe vom Wimpel, Reihe von der Laterne am Geländer.\nRuntergefallen? Unten zurück zur Leiter.",
+          "en": "Place: the left hut.\nBehind its north door an invisible bridge leads to your lever. Only your partner knows the way. The map in your floor shows their bridge instead (white is ice).\nCall squares, like \"yellow 3\": colour from the pennant, row from the lantern on the railing.\nFell down? Walk back below to the ladder."
         },
         {
-          "de": "Geh vom Bahnsteig nach Norden in die rechte der beiden Hütten, das ist deine. Hinter ihr, durch die Nordtür, liegt eine Schlucht mit einem zugefrorenen Bach, darüber führt eine unsichtbare Brücke aus klarem Eis vom Steg bis zum Absatz mit dem Hebel am Eisfall. Wo sie liegt, zeigt die Karte im Boden der Hütte deines Partners. Die Karte in deiner Hütte zeigt dagegen seine Brücke: weiß ist Eis, grau ist Abgrund. Einer läuft, der andere sagt Feld für Feld an, dann tauscht ihr. Die Spalten haben die Farben der Wimpel am anderen Ende (von links: Rot, Gelb, Grün, Lila, Schwarz), die Reihen zählt ihr an den Laternen am Geländer vom Steg aus. Wer hinunterfällt, geht unten zurück zur Leiter am Steg. Am Ende legt jeder seinen Hebel um.",
-          "en": "Walk from the platform north into the right one of the two huts, that one is yours. Behind it, through the north door, is a gorge with a frozen creek, and an invisible bridge of clear ice leads over it from the jetty to the ledge with the lever by the frozen waterfall. Where it lies is shown by the map in the floor of your partner's hut. The map in your hut shows their bridge instead: white is ice, grey is the drop. One walks, the other calls the squares one by one, then you swap. The columns have the colours of the pennants at the far end (from the left: red, yellow, green, purple, black), the rows are counted by the lanterns on the railing from the jetty. Whoever falls walks back down below to the ladder at the jetty. In the end each of you flips their lever."
+          "de": "Ort: die rechte Hütte.\nHinter ihrer Nordtür führt eine unsichtbare Brücke zu deinem Hebel. Den Weg kennt nur dein Partner. Die Karte in deinem Boden zeigt dafür seine Brücke (Weiß ist Eis).\nSagt Felder an, zum Beispiel \"Gelb 3\": Farbe vom Wimpel, Reihe von der Laterne am Geländer.\nRuntergefallen? Unten zurück zur Leiter.",
+          "en": "Place: the right hut.\nBehind its north door an invisible bridge leads to your lever. Only your partner knows the way. The map in your floor shows their bridge instead (white is ice).\nCall squares, like \"yellow 3\": colour from the pennant, row from the lantern on the railing.\nFell down? Walk back below to the ladder."
         },
         {
-          "de": "Ihr seid zu dritt, also hast du den besten Job: Du bist Lotse. Geh mit in die linke Hütte. Steh an der Karte dort und hilf beim Ansagen, oder lauf selbst über die Schlucht. Wenn beide Hebel umgelegt sind, seid ihr fertig.",
-          "en": "There are three of you, so you get the best job: you are the guide. Go into the left hut too. Stand at the map there and help call the squares, or walk the gorge yourself. When both levers are flipped, you are done."
+          "de": "Ort: die linke Hütte.\nDu bist der Lotse: Lies die Karte im Boden ab und sag dem Partner drüben seinen Weg an. Fertig seid ihr, wenn beide Hebel umgelegt sind.",
+          "en": "Place: the left hut.\nYou are the guide: read the map in the floor and call the way for the partner over there. You are done when both levers are flipped."
         }
       ],
       "hints": [
@@ -280,7 +280,12 @@
         "playsound minecraft:block.bell.use block @a[distance=..60] ~16 ~7 ~25 2 1.0",
         "particle minecraft:snowflake ~6 ~3 ~6 3 2 4 0.02 80 normal",
         "particle minecraft:snowflake ~25 ~3 ~6 3 2 4 0.02 80 normal"
-      ]
+      ],
+      "goal": {
+        "de": "Beide Hebel am anderen Ende umlegen",
+        "en": "Flip both levers at the far end"
+      },
+      "progress": true
     }
   ]
 }

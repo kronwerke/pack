@@ -264,16 +264,16 @@
       "hold": 20,
       "pieces": [
         {
-          "de": "Geh vom Bahnsteig die Gasse nach Norden hinauf bis zum Trafoturm an ihrem Ende und hinein. Der große Lichterbaum auf dem Dorfplatz ist dunkel. Im Turm hängt an drei Wänden je ein Sicherungskasten: links, geradeaus und rechts, wenn du von der Tür hereinkommst. In jedem Kasten laufen bunte Drähte (glatter hellgrauer Stein ist ein leerer Platz, kein Draht), rechts neben jeder Reihe sitzt ein Hebel. Pro Kasten muss genau ein Hebel an sein, alle anderen aus. Welcher? Das weiß nur dein Partner aus seinem Handbuch. Sag ihm Kasten für Kasten genau, was du siehst: wie viele Drähte und welche Farben, von oben nach unten.",
-          "en": "Walk from the platform up the lane to the north, to the transformer tower at its end, and go in. The big light tree on the village square is dark. In the tower there is a fuse cabinet on three walls: left, straight ahead and right as you come in through the door. Each cabinet has coloured wires (smooth light grey stone is an empty spot, not a wire), with a lever to the right of every row. In each cabinet exactly one lever must be on, all others off. Which one? Only your partner knows, from the manual. Tell them cabinet by cabinet exactly what you see: how many wires and which colours, from top to bottom."
+          "de": "Ort: der Turm am Ende der Gasse.\nDu siehst drei Sicherungskästen: links, geradeaus, rechts. Sag deinem Partner für jeden Kasten die Drahtfarben von oben nach unten (hellgrauer Stein zählt nicht). Er nennt dir den Hebel, der an muss. Alle anderen bleiben aus.",
+          "en": "Place: the tower at the end of the lane.\nYou see three fuse cabinets: left, straight ahead, right. Tell your partner the wire colours of each from top to bottom (light grey stone does not count). They tell you the one lever that must be on. All others stay off."
         },
         {
-          "de": "Geh vom Bahnsteig nach Norden durch das Tor auf den Dorfplatz zum dunklen Lichterbaum. Dein Partner steht im Trafoturm vor drei Sicherungskästen (links, geradeaus, rechts). Hier ist das Handbuch. Für jeden Kasten: Zählt die Drähte von oben, glatter hellgrauer Stein ist ein leerer Platz, kein Draht. Nimm die erste Regel, die passt, und sag, welcher Hebel an muss (von oben gezählt).\nVier Drähte: Kein roter dabei? Der zweite. Sonst, ist der letzte weiß? Der letzte. Sonst, mehr als ein blauer? Der letzte blaue. Sonst der erste.\nFünf Drähte: Ist der letzte schwarz? Der vierte. Sonst, genau ein roter und mehr als ein gelber? Der erste. Sonst, kein schwarzer dabei? Der zweite. Sonst der erste.\nSechs Drähte: Kein gelber dabei? Der dritte. Sonst, genau ein gelber und mehr als ein weißer? Der vierte. Sonst, kein roter dabei? Der letzte. Sonst der vierte.\nWenn alles stimmt, leuchtet der Baum.",
-          "en": "Walk from the platform north through the gate onto the village square, to the dark light tree. Your partner is in the transformer tower in front of three fuse cabinets (left, straight ahead, right). Here is the manual. For each cabinet: count the wires from the top, smooth light grey stone is an empty spot, not a wire. Take the first rule that fits and say which lever must be on (counted from the top).\nFour wires: no red one? The second. Otherwise, is the last one white? The last. Otherwise, more than one blue? The last blue one. Otherwise the first.\nFive wires: is the last one black? The fourth. Otherwise, exactly one red and more than one yellow? The first. Otherwise, no black one? The second. Otherwise the first.\nSix wires: no yellow one? The third. Otherwise, exactly one yellow and more than one white? The fourth. Otherwise, no red one? The last. Otherwise the fourth.\nWhen everything is right, the tree lights up."
+          "de": "Ort: der Dorfplatz durch das Tor.\nDein Partner nennt dir Drahtfarben. Nimm die erste Regel, die passt, und nenn ihm den Hebel (von oben gezählt).\n\n4 Drähte:\n- kein Rot: 2. Hebel\n- letzter ist Weiß: letzter\n- mehr als ein Blau: letzter blauer\n- sonst: 1.\n\n5 Drähte:\n- letzter ist Schwarz: 4.\n- genau ein Rot und mehr als ein Gelb: 1.\n- kein Schwarz: 2.\n- sonst: 1.\n\n6 Drähte:\n- kein Gelb: 3.\n- genau ein Gelb und mehr als ein Weiß: 4.\n- kein Rot: letzter\n- sonst: 4.",
+          "en": "Place: the village square through the gate.\nYour partner tells you wire colours. Take the first rule that fits and tell them the lever (counted from the top).\n\n4 wires:\n- no red: 2nd lever\n- last one is white: last\n- more than one blue: last blue one\n- otherwise: 1st\n\n5 wires:\n- last one is black: 4th\n- exactly one red and more than one yellow: 1st\n- no black: 2nd\n- otherwise: 1st\n\n6 wires:\n- no yellow: 3rd\n- exactly one yellow and more than one white: 4th\n- no red: last\n- otherwise: 4th"
         },
         {
-          "de": "Geh mit deinem Nachbarn die Gasse hinauf in den Trafoturm und hilf dort. Der rechte Kasten gehört dir: Beschreib ihn dem Partner mit dem Handbuch, Draht für Draht von oben, und stell seinen Hebel. Die anderen zwei macht dein Nachbar.",
-          "en": "Go up the lane into the transformer tower with your neighbour and help there. The right cabinet is yours: describe it to the partner with the manual, wire by wire from the top, and set its lever. Your neighbour does the other two."
+          "de": "Ort: der Turm am Ende der Gasse.\nDer rechte Kasten gehört dir: Lies seine Drahtfarben von oben vor und leg den Hebel um, den dein Partner nennt.",
+          "en": "Place: the tower at the end of the lane.\nThe right cabinet is yours: read out its wire colours from the top and flip the lever your partner names."
         }
       ],
       "hints": [
@@ -623,7 +623,11 @@
         "setblock ~24 ~20 ~12 minecraft:redstone_block",
         "playsound minecraft:block.note_block.chime block @a[distance=..60] ~24 ~10 ~12 2 1.2",
         "particle minecraft:end_rod ~24 ~10 ~12 3 6 3 0.02 60 normal"
-      ]
+      ],
+      "goal": {
+        "de": "Pro Kasten genau ein Hebel an",
+        "en": "Exactly one lever on per cabinet"
+      }
     }
   ]
 }

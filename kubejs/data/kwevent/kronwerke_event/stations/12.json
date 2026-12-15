@@ -56,16 +56,16 @@
       ],
       "pieces": [
         {
-          "de": "Geh vom Bahnsteig die Stufen hinauf auf den Weihnachtsmarkt. Vor dir steht das Adventshaus, das Fachwerkhaus mit dem Stern im Giebel. Seine Giebelseite hat sechs kleine Fenster mit geschlossenen Holzläden, zwei Reihen zu drei. Wenn dein Partner hinten an der Tür klingelt, hörst du die Glocke, und die Fenster gehen eins nach dem anderen für einen Augenblick auf, und jedes zeigt eine Farbe. Merk dir die Farben in der Reihenfolge, in der sie aufblitzen, und sag sie deinem Partner. Er kann so oft klingeln, wie ihr wollt.",
-          "en": "Walk up the steps from the platform onto the Christmas market. In front of you is the advent house, the half-timbered house with the star in its gable. Its gabled front has six small windows with closed wooden shutters, two rows of three. When your partner rings at the back door, you hear the bell and the windows open one after another for a moment, each showing a colour. Remember the colours in the order they flash and tell your partner. They can ring as often as you like."
+          "de": "Ort: der Weihnachtsmarkt, die Stufen hinauf.\nSchau auf das Haus mit dem Stern. Wenn dein Partner hinten klingelt, gehen die Fenster nacheinander auf und zeigen Farben. Sag ihm die Farben in der richtigen Reihenfolge. Er kann beliebig oft klingeln.",
+          "en": "Place: the Christmas market, up the steps.\nWatch the house with the star. When your partner rings at the back, the windows open one after another and show colours. Tell them the colours in the right order. They can ring as often as you like."
         },
         {
-          "de": "Deine Klingel ist hinten im Garten des Adventshauses. Der Weg: Geh auf dem Bahnsteig nach rechts bis zum steinernen Torbogen, durch ihn hinauf in die Gasse an der Stadtmauer, die Gasse entlang nach Norden (Laternen zeigen den Weg) und an ihrem Ende links unter dem hölzernen Bogen in den Garten. An der Rückseite des Hauses ist die eiserne Hintertür, über ihr hängt eine Laterne. Die Klingel ist der kleine schwarze Knopf an der Wand, drei Blöcke links von der Tür, wenn du davor stehst. Drück ihn, dann gehen vorne am Haus die Fenster nacheinander auf, nur dein Partner auf dem Marktplatz sieht sie. Auf deinem Zettel steht, welcher Buchstabe zu welcher Farbe gehört: {legend}. Nicht jede Farbe kommt vor, und eine Farbe kann zweimal kommen. Die Farben in der Reihenfolge, in der die Fenster aufgehen, ergeben ein Wort. Tippt es ein.",
-          "en": "Your doorbell is in the garden behind the advent house. The way: walk right along the platform to the stone archway, up through it into the lane along the town wall, follow the lane north (lanterns show the way) and at its end turn left under the wooden arch into the garden. At the back of the house is the iron back door with a lantern above it. The bell is the small black button on the wall, three blocks left of the door as you face it. Press it and the windows at the front of the house open one after another; only your partner on the market square sees them. Your note says which letter belongs to which colour: {legend}. Not every colour comes up, and a colour may come twice. The colours in the order the windows open spell a word (it may be a German word). Type it in."
+          "de": "Ort: der Garten hinter dem Haus. Rechts durch den Torbogen, die Gasse nach Norden, am Ende links.\nDrück den schwarzen Knopf links neben der Eisentür. Dein Partner sieht dann vorne Farben. Jede ist ein Buchstabe:\n{legend}\nTippt das Wort ein.",
+          "en": "Place: the garden behind the house. Right through the archway, north along the lane, left at its end.\nPress the black button to the left of the iron door. Your partner then sees colours at the front. Each is a letter:\n{legend}\nType the word (it may be German)."
         },
         {
-          "de": "Du schaust mit auf das Adventshaus. Teilt euch die Arbeit: Du merkst dir die ersten drei Farben, dein Nachbar die letzten drei.",
-          "en": "You watch the advent house too. Split the work: you remember the first three colours, your neighbour the last three."
+          "de": "Ort: der Weihnachtsmarkt, die Stufen hinauf.\nDu merkst dir die ersten drei Farben, dein Nachbar die letzten drei.",
+          "en": "Place: the Christmas market, up the steps.\nYou remember the first three colours, your neighbour the last three."
         }
       ],
       "hints": [
@@ -283,7 +283,11 @@
         "particle minecraft:end_rod ~14 ~8 ~17 3 3 0.2 0.02 40 force",
         "playsound minecraft:block.bell.use block @a[distance=..60] ~14 ~6 ~16 1 1.0",
         "playsound minecraft:block.bell.resonate block @a[distance=..60] ~14 ~6 ~16 0.6 1.2"
-      ]
+      ],
+      "goal": {
+        "de": "Farben merken, Wort tippen",
+        "en": "Remember colours, type the word"
+      }
     }
   ]
 }

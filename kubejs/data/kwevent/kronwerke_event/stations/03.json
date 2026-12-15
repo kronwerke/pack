@@ -66,16 +66,16 @@
       ],
       "pieces": [
         {
-          "de": "Geh vom Bahnsteig den linken Weg hinauf und durch die linke Tür des Hauses in die Werkstatt des Spielzeugmachers. An der Nordwand hängt ein altes Glockenspiel mit acht Tasten, über jeder Taste ein Bild. Nebenan in der Stube kann dein Partner eine Spieluhr laufen lassen, die eine kurze Melodie spielt; du hörst sie durch die dicke Kaminwand. Jede Taste klingt anders. Finde für jeden Ton der Melodie die Taste, die genau so klingt, und sag deinem Partner die Bilder in der richtigen Reihenfolge.",
-          "en": "Walk from the platform up the left path and through the house's left door into the toy maker's workshop. On the north wall hangs an old glockenspiel with eight keys, a picture above each key. Next door in the parlour your partner can start a music box that plays a short tune; you hear it through the thick chimney wall. Every key sounds different. For every note of the tune find the key that sounds exactly the same, and tell your partner the pictures in the right order."
+          "de": "Ort: die Werkstatt, linke Haustür.\nAn der Wand hängen acht Tasten mit Bildern. Nebenan spielt dein Partner eine Melodie ab. Finde für jeden Ton die Taste, die gleich klingt, und sag ihm die Bilder der Reihe nach.",
+          "en": "Place: the workshop, left house door.\nEight keys with pictures hang on the wall. Next door your partner plays a tune. Find the key that sounds the same for every note and tell them the pictures in order."
         },
         {
-          "de": "Geh vom Bahnsteig den rechten Weg hinauf und durch die rechte Tür des Hauses in die Stube. In der Kaminwand steckt eine Spieluhr in einem dunklen Holzschrank: Drück den Knopf daran, dann spielt sie eine kurze Melodie, so oft du willst. Dein Partner hat nebenan ein Glockenspiel mit Bildern auf den Tasten. Dein Zettel sagt, welcher Buchstabe zu welchem Bild gehört: {decoder}. Die Töne der Melodie ergeben der Reihe nach ein Wort. Tippt es ein.",
-          "en": "Walk from the platform up the right path and through the house's right door into the parlour. A music box sits in a dark wooden cabinet in the chimney wall: press its button and it plays a short tune, as often as you like. Next door your partner has a glockenspiel with pictures on its keys. Your note says which letter belongs to which picture: {decoder}. The notes of the tune, in order, spell a German word. Type it in."
+          "de": "Ort: die Stube, rechte Haustür.\nDer Knopf am dunklen Schrank spielt eine Melodie, so oft du willst. Dein Partner nennt dir dazu Bilder. Jedes Bild ist ein Buchstabe:\n{decoder}\nTippt das Wort ein.",
+          "en": "Place: the parlour, right house door.\nThe button on the dark cabinet plays a tune, as often as you like. Your partner names pictures for it. Every picture is a letter:\n{decoder}\nType the (German) word."
         },
         {
-          "de": "Geh mit durch die linke Tür in die Werkstatt ans Glockenspiel. Teilt euch die Arbeit: du probierst die linken vier Tasten, dein Nachbar die rechten vier. Wer den Ton zuerst findet, ruft das Bild.",
-          "en": "Go through the left door into the workshop to the glockenspiel too. Split the work: you try the left four keys, your neighbour the right four. Whoever finds the note first calls out the picture."
+          "de": "Ort: die Werkstatt, linke Haustür.\nDu probierst die linken vier Tasten, dein Nachbar die rechten vier. Wer den Ton findet, ruft das Bild.",
+          "en": "Place: the workshop, left house door.\nYou try the left four keys, your neighbour the right four. Whoever finds the note calls out the picture."
         }
       ],
       "hints": [
@@ -318,7 +318,11 @@
         "playsound minecraft:block.note_block.chime block @a[distance=..60] ~16 ~3 ~10 2 1.0",
         "playsound minecraft:block.note_block.chime block @a[distance=..60] ~16 ~3 ~10 2 1.5",
         "particle minecraft:note ~16 ~24 ~10 2 1 2 1 30 normal"
-      ]
+      ],
+      "goal": {
+        "de": "Melodie hören, Wort tippen",
+        "en": "Hear the tune, type the word"
+      }
     }
   ]
 }

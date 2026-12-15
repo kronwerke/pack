@@ -108,16 +108,16 @@
       "hold": 20,
       "pieces": [
         {
-          "de": "Geh vom Bahnsteig durch den linken Garten zu Omas Haus und hinein in Omas Stube. Oma zählt auf ihre Art: Nur warme, gelbe Laternen zählen, die blauen nicht. Bei Kerzen zählt jede Flamme, die brennt. Nur Töpfe mit einem Tannenbäumchen zählen, leere nicht. Und am Kamin zählen nur die roten Strümpfe. Dein Partner steht nebenan in Omas Kammer am Tresor und weiß, was gezählt wird.",
-          "en": "Walk from the platform through the left garden to Grandma's house and into her living room. Grandma counts her own way: only warm yellow lanterns count, not the blue ones. For candles every burning flame counts. Only pots with a little fir count, empty ones do not. And at the fireplace only the red stockings count. Your partner stands next door at the safe in Grandma's room and knows what has to be counted."
+          "de": "Ort: Omas Stube, durch den linken Garten.\nDein Partner sagt dir, welche drei Dinge du hier zählen sollst. Omas Regeln:\n- Laternen: nur gelbe\n- Kerzen: jede brennende Flamme\n- Töpfe: nur mit Tannenbäumchen\n- Strümpfe: nur rote",
+          "en": "Place: Grandma's living room, through the left garden.\nYour partner tells you which three things to count here. Grandma's rules:\n- lanterns: only yellow ones\n- candles: every burning flame\n- pots: only with a little fir\n- stockings: only red ones"
         },
         {
-          "de": "Geh vom Bahnsteig durch den rechten Garten zu Omas Haus und hinein in Omas Kammer. Dort steht ihr Tresor: drei Hebel, über jedem ein Bild, unter jedem eine leuchtende Zahl. Jeder Hebel muss auf so vielen stehen, wie es Dinge seiner Sorte in Omas Stube gibt. Rechtsklick dreht ihn eine Stufe weiter, mit Schleichen eine zurück. Die Stube sieht nur dein Partner.",
-          "en": "Walk from the platform through the right garden to Grandma's house and into her room. There stands her safe: three levers, a picture above each, a glowing number below each. Each lever must stand at the number of things of its kind in Grandma's living room. Right click turns it one step up, sneak and right click one step down. Only your partner can see the living room."
+          "de": "Ort: Omas Kammer, durch den rechten Garten.\nAm Tresor sind drei Hebel, über jedem ein Bild. Sag deinem Partner die drei Bilder, er zählt diese Dinge nebenan. Stell jeden Hebel auf seine Zahl: Rechtsklick höher, mit Schleichen niedriger.",
+          "en": "Place: Grandma's room, through the right garden.\nThe safe has three levers, a picture above each. Tell your partner the three pictures, they count those things next door. Set each lever to its number: right click up, with sneak down."
         },
         {
-          "de": "Geh mit in Omas Stube. Zählt beide und vergleicht, bevor ihr die Zahl nach drüben ruft. Zweimal zählen ist bei Oma Pflicht.",
-          "en": "Go into Grandma's living room too. Both of you count and compare before you call the number over. Counting twice is a must at Grandma's."
+          "de": "Ort: Omas Stube, durch den linken Garten.\nZähl auch und vergleich mit deinem Nachbarn, bevor ihr eine Zahl hinüberruft.",
+          "en": "Place: Grandma's living room, through the left garden.\nCount too and compare with your neighbour before you call a number over."
         }
       ],
       "hints": [
@@ -593,6 +593,18 @@
             "setblock ~25 ~3 ~7 create:analog_lever[face=wall,facing=south]{State:0}"
           ]
         }
+      ],
+      "goal": {
+        "de": "Zählen und drei Zahlen einstellen",
+        "en": "Count and set three numbers"
+      },
+      "setup": [
+        "setblock ~19 ~3 ~5 minecraft:air",
+        "setblock ~19 ~3 ~5 minecraft:redstone_wire",
+        "setblock ~22 ~3 ~5 minecraft:air",
+        "setblock ~22 ~3 ~5 minecraft:redstone_wire",
+        "setblock ~25 ~3 ~5 minecraft:air",
+        "setblock ~25 ~3 ~5 minecraft:redstone_wire"
       ]
     }
   ]

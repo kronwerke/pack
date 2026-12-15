@@ -154,16 +154,16 @@
       "hold": 20,
       "pieces": [
         {
-          "de": "Geh vom Bahnsteig den Weg geradeaus zum roten Haus und durch die Tür in Omas rote Stube. Dort ist Opas selbstgebaute Schalttafel mit acht Hebeln (gezählt von oben nach unten, in jeder Reihe von links nach rechts). Draußen am Giebel zum Garten wächst ein immergrünes Spalier mit acht bunten Lichtern, das nur dein Partner sieht. Oma wünscht sich heute genau diese Farben: {wish}. Die sollen leuchten, alle anderen bleiben aus. Keiner weiß mehr, welcher Hebel welche Lichter schaltet, manche schalten mehrere.",
-          "en": "Walk from the platform straight along the path to the red house and through the door into Grandma's red parlour. There is Grandpa's home-made switch board with eight levers (counted from top to bottom, each row from left to right). Outside on the gable facing the garden grows an evergreen espalier with eight coloured lights that only your partner can see. Tonight Grandma wants exactly these colours: {wish}. They should shine, all others stay dark. Nobody remembers which lever switches which lights, and some switch several."
+          "de": "Ort: die Stube im roten Haus.\nLeuchten sollen genau: {wish}.\nDu hast acht Hebel, aber nur dein Partner sieht die Lichter. Leg einen Hebel nach dem anderen um und frag, was sich ändert.",
+          "en": "Place: the parlour in the red house.\nExactly these should shine: {wish}.\nYou have eight levers, but only your partner sees the lights. Flip one lever at a time and ask what changes."
         },
         {
-          "de": "Geh vom Bahnsteig rechts den Weg nach Norden in Omas Garten. Links von dir ist der Giebel des roten Hauses. An ihm wächst ein immergrünes Spalier mit acht bunten Lichtern. Die Schalttafel hat dein Partner drinnen. Sag ihm genau, welche Farben an und welche aus gehen, wenn er einen Hebel umlegt. Welche Farben Oma sich wünscht, weiß nur er.",
-          "en": "Walk from the platform along the path on the right, north into Grandma's garden. To your left is the gable of the red house. On it grows an evergreen espalier with eight coloured lights. Your partner is inside at the switch board. Tell them exactly which colours go on and which go off when they flip a lever. Only they know which colours Grandma wants."
+          "de": "Ort: der Garten rechts vom roten Haus.\nAm Giebel hängen acht bunte Lichter. Dein Partner legt drinnen Hebel um. Sag ihm jedes Mal, welche Farben an und welche aus gehen. Er weiß, welche leuchten sollen.",
+          "en": "Place: the garden to the right of the red house.\nEight coloured lights hang on the gable. Your partner flips levers inside. Each time, tell them which colours go on and which go off. They know which ones should shine."
         },
         {
-          "de": "Geh mit in die rote Stube an die Schalttafel. Du bedienst die unterste Reihe (drei Hebel), dein Nachbar die oberen fünf. Fragt euren Partner im Garten nach jeder Änderung.",
-          "en": "Go into the red parlour to the switch board too. You work the bottom row (three levers), your neighbour the upper five. Ask your partner in the garden after every change."
+          "de": "Ort: die Stube im roten Haus.\nDu bedienst die drei Hebel in der untersten Reihe, dein Nachbar die oberen fünf. Immer nur einen auf einmal.",
+          "en": "Place: the parlour in the red house.\nYou work the three levers in the bottom row, your neighbour the upper five. Only ever one at a time."
         }
       ],
       "hints": [
@@ -411,7 +411,11 @@
       "on_solve": [
         "playsound minecraft:block.note_block.chime block @a[distance=..60] ~17 ~4 ~9 2 1.2",
         "particle minecraft:end_rod ~18 ~4 ~9 1 2 3 0.02 40 normal"
-      ]
+      ],
+      "goal": {
+        "de": "Nur die Wunschfarben leuchten lassen",
+        "en": "Light only the wished colours"
+      }
     }
   ]
 }

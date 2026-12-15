@@ -844,3 +844,10 @@ The first version of the season. What it brings since 0.25.7:
   - 16: the arrival pictures are set once a second (they all showed a cookie), two variants could be solved alone, texts for the waiting cart and the two switches per ride.
   - 03: new words with one set of letters for all decoders, so the word cannot be guessed from one side; 11, 13, 14: clearer texts (chalk dots, the spring launcher, the board's pictures).
   - Every station's texts describe the way from the platform.
+
+## 1.0.24
+
+- Kronwerke Core 1.0.17: stations are held loaded and set up before the group arrives, presents unpack by one right click, no stage locks during the hunt, the corner of the screen says what to do and how much is done, "Prüfen" and "Weiterfahren" in the book, the commentator's camera no longer gets stuck.
+- Winter hunt: every piece of every station rewritten, half as long: where to go, then what to do. One line per station for the corner of the screen.
+- 09: the wanted things go into the post box by a right click with them in hand; new hints.
+- 06: the answer is accepted (none was before). 08: the redstone wires are reset at the start of a visit.

@@ -1,0 +1,50 @@
+{
+ "variants": [
+  [
+   "B use 29 2 14",
+   "A use 2 2 13",
+   "wait 1",
+   "B use 29 2 4",
+   "A use 2 2 3",
+   "wait 1"
+  ],
+  [
+   "B use 29 2 12",
+   "A use 2 2 12",
+   "wait 1",
+   "B use 29 2 5",
+   "A use 2 2 5",
+   "wait 1"
+  ],
+  [
+   "B use 29 2 13",
+   "A use 2 2 14",
+   "wait 1",
+   "B use 29 2 3",
+   "A use 2 2 4",
+   "wait 1"
+  ],
+  [
+   "B use 29 2 14",
+   "A use 2 2 13",
+   "wait 1",
+   "B use 29 2 4",
+   "A use 2 2 3",
+   "wait 1"
+  ],
+  [
+   "B use 29 2 13",
+   "A use 2 2 12",
+   "wait 1",
+   "B use 29 2 5",
+   "A use 2 2 4",
+   "wait 1"
+  ]
+ ],
+ "after": [
+  "A walk 6 1 2",
+  "A to 6 10 -2",
+  "B walk 25 1 2",
+  "B to 25 10 -2"
+ ]
+}

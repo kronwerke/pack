@@ -851,3 +851,8 @@ The first version of the season. What it brings since 0.25.7:
 - Winter hunt: every piece of every station rewritten, half as long: where to go, then what to do. One line per station for the corner of the screen.
 - 09: the wanted things go into the post box by a right click with them in hand; new hints.
 - 06: the answer is accepted (none was before). 08: the redstone wires are reset at the start of a visit.
+
+## 1.0.25
+
+- Kronwerke Core 1.0.18: closed train doors are solid, players stay in the station building and on the platforms until the finale and within the station at a puzzle, the treasure chest stands only during the finale, and the stations can be played through by players the server moves itself.
+- Winter hunt: `area` for the lobby and all 16 stations, walkthroughs for the self-playing test, the car's doors stand closed and solid from the start.

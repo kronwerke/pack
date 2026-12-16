@@ -123,6 +123,8 @@ place template kwevent:st/16/p12 ~-16 ~-10 ~48
 place template kwevent:st/16/p20 ~48 ~-10 ~-64
 place template kwevent:st/16/p21 ~48 ~-10 ~-16
 place template kwevent:st/16/p22 ~48 ~-10 ~48
+# a map on the window pane: nothing to hang on
+execute positioned ~20.5 ~7.5 ~26.5 run kill @e[type=minecraft:item_frame,distance=..1]
 # snowy biome over the whole scene, y 40..120
 fillbiome ~-64 ~-24 ~-64 ~-33 ~7 ~-33 minecraft:snowy_taiga
 fillbiome ~-64 ~8 ~-64 ~-33 ~39 ~-33 minecraft:snowy_taiga

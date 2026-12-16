@@ -861,3 +861,8 @@ The first version of the season. What it brings since 0.25.7:
 
 - Kronwerke Core 1.0.19: stations open again after a reset of the hunt, and the buildings are placed piece by piece.
 - Winter hunt, the buildings repaired: 497 beams and posts at stations 05 and 06 had block names the game does not know and were missing; doors at 01, 03, 04, 16 and in the lobby popped off (they stood on paths or gravel, or had three lower halves); 131 lanterns in the lobby and many at the stations had nothing to hang from and fell; 11 snowmen came alive and walked away; the riverbed of station 16 ran into the void; stray halves of beds, ferns, a torch and a sign.
+
+## 1.0.27
+
+- Kronwerke Core 1.0.20: `/kw event try` for two people at one station, empty inventories between stations, no more doubled and floating item frames.
+- Winter hunt, station 09: a yellow post box on both sides of the wall instead of three hoppers pushed into each other, and the text says that no names are written and nothing is wrapped. A frame inside the chimney of station 15 hangs in front of it, one on a window pane of station 16 is gone.

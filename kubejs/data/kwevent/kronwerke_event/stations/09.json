@@ -140,12 +140,12 @@
       "hold": 10,
       "pieces": [
         {
-          "de": "Ort: die Post, Doppeltür geradeaus.\nDas wünschen sich zwei Leute:\n- {r1}\n- {r2}\nDiese Sachen hat dein Partner. Seine Wünsche liegen in deinen Geschenken unter dem Baum. Rechtsklick packt ein Geschenk aus.\nNimm, was er braucht, in die Hand und klick damit auf den gelben Briefkasten.",
-          "en": "Place: the post office, double door straight ahead.\nTwo people wish for this:\n- {r1}\n- {r2}\nYour partner has these things. Their wishes are in your presents under the tree. Right click unpacks a present.\nTake what they need into your hand and click the yellow post box with it."
+          "de": "Ort: die Post, Doppeltür geradeaus.\nDas wünschen sich zwei Leute:\n- {r1}\n- {r2}\nDiese Sachen hat dein Partner. Seine Wünsche liegen in deinen Geschenken unter dem Baum. Rechtsklick packt ein Geschenk aus.\nNimm, was er braucht, in die Hand und klick damit auf den gelben Briefkasten. Namen schreiben oder einpacken müsst ihr nichts, nur das richtige Geschenk zählt.",
+          "en": "Place: the post office, double door straight ahead.\nTwo people wish for this:\n- {r1}\n- {r2}\nYour partner has these things. Their wishes are in your presents under the tree. Right click unpacks a present.\nTake what they need into your hand and click the yellow post box with it. No names to write and nothing to wrap, only the right present counts."
         },
         {
-          "de": "Ort: der Sortierraum, rechts die Gasse entlang.\nDas wünschen sich zwei Leute:\n- {r3}\n- {r4}\nDiese Sachen hat dein Partner. Seine Wünsche liegen in deinen Geschenken auf dem Tisch. Rechtsklick packt ein Geschenk aus.\nNimm, was er braucht, in die Hand und klick damit auf den Briefkasten in der Wand.",
-          "en": "Place: the sorting room, along the lane on the right.\nTwo people wish for this:\n- {r3}\n- {r4}\nYour partner has these things. Their wishes are in your presents on the table. Right click unpacks a present.\nTake what they need into your hand and click the post box in the wall with it."
+          "de": "Ort: der Sortierraum, rechts die Gasse entlang.\nDas wünschen sich zwei Leute:\n- {r3}\n- {r4}\nDiese Sachen hat dein Partner. Seine Wünsche liegen in deinen Geschenken auf dem Tisch. Rechtsklick packt ein Geschenk aus.\nNimm, was er braucht, in die Hand und klick damit auf den gelben Briefkasten. Namen schreiben oder einpacken müsst ihr nichts, nur das richtige Geschenk zählt.",
+          "en": "Place: the sorting room, along the lane on the right.\nTwo people wish for this:\n- {r3}\n- {r4}\nYour partner has these things. Their wishes are in your presents on the table. Right click unpacks a present.\nTake what they need into your hand and click the yellow post box with it. No names to write and nothing to wrap, only the right present counts."
         },
         {
           "de": "Ort: die Post, Doppeltür geradeaus.\nHilf beim Auspacken: Rechtsklick auf ein Geschenk unter dem Baum. Lies vor, was drin ist.",
@@ -168,10 +168,7 @@
       },
       "setup": [
         "setblock ~22 ~1 ~14 minecraft:spruce_door[facing=south,half=lower,hinge=left,open=true,powered=false]",
-        "data merge block ~16 ~3 ~22 {Items:[]}",
         "data merge block ~16 ~2 ~22 {Items:[]}",
-        "setblock ~15 ~2 ~22 minecraft:hopper[enabled=true,facing=east]",
-        "data merge block ~15 ~2 ~22 {Items:[]}",
         "data merge block ~4 ~1 ~22 {Items:[]}",
         "data merge block ~5 ~1 ~20 {Items:[]}",
         "data merge block ~7 ~1 ~20 {Items:[]}",
@@ -573,10 +570,7 @@
         }
       ],
       "reset": [
-        "data merge block ~16 ~3 ~22 {Items:[]}",
         "data merge block ~16 ~2 ~22 {Items:[]}",
-        "setblock ~15 ~2 ~22 minecraft:hopper[enabled=true,facing=east]",
-        "data merge block ~15 ~2 ~22 {Items:[]}",
         "data merge block ~4 ~1 ~22 {Items:[]}",
         "data merge block ~5 ~1 ~20 {Items:[]}",
         "data merge block ~7 ~1 ~20 {Items:[]}",

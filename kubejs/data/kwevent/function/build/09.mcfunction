@@ -102,8 +102,6 @@ summon minecraft:item_frame ~2.5 ~3.5 ~22.5 {Facing:5b,Fixed:1b,Invulnerable:1b,
 summon minecraft:item_frame ~2.5 ~3.5 ~26.5 {Facing:5b,Fixed:1b,Invulnerable:1b,Invisible:0b,Tags:["kwevent","kwevent.b09"],Item:{id:"minecraft:paper",count:1}}
 summon minecraft:item_frame ~17.5 ~3.5 ~19.5 {Facing:5b,Fixed:1b,Invulnerable:1b,Invisible:0b,Tags:["kwevent","kwevent.b09"],Item:{id:"minecraft:paper",count:1}}
 summon minecraft:item_frame ~17.5 ~3.5 ~25.5 {Facing:5b,Fixed:1b,Invulnerable:1b,Invisible:0b,Tags:["kwevent","kwevent.b09"],Item:{id:"minecraft:paper",count:1}}
-# the post box slot in the hall: a hopper in the yellow box feeds the compartment (right click to put in, or throw into the slot above)
-setblock ~15 ~2 ~22 minecraft:hopper[enabled=true,facing=east]
 # the sorting room door stands open and has a sign on the yard side
 setblock ~22 ~1 ~14 minecraft:spruce_door[facing=south,half=lower,hinge=left,open=true,powered=false]
 setblock ~22 ~2 ~14 minecraft:spruce_door[facing=south,half=upper,hinge=left,open=true,powered=false]

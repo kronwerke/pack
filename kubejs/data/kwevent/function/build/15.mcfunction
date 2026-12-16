@@ -123,6 +123,9 @@ place template kwevent:st/15/p12 ~-16 ~-10 ~48
 place template kwevent:st/15/p20 ~48 ~-10 ~-64
 place template kwevent:st/15/p21 ~48 ~-10 ~-16
 place template kwevent:st/15/p22 ~48 ~-10 ~48
+# the structure has this frame inside the chimney: it hangs in front of it
+execute positioned ~17.5 ~2.5 ~29.5 run kill @e[type=minecraft:item_frame,distance=..1]
+summon minecraft:item_frame ~15.5 ~2.5 ~29.5 {Facing:4b,Fixed:1b,Invulnerable:1b,Item:{id:"minecraft:map",count:1}}
 # snowy biome over the whole scene, y 40..120
 fillbiome ~-64 ~-24 ~-64 ~-33 ~7 ~-33 minecraft:snowy_taiga
 fillbiome ~-64 ~8 ~-64 ~-33 ~39 ~-33 minecraft:snowy_taiga

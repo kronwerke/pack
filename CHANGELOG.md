@@ -856,3 +856,8 @@ The first version of the season. What it brings since 0.25.7:
 
 - Kronwerke Core 1.0.18: closed train doors are solid, players stay in the station building and on the platforms until the finale and within the station at a puzzle, the treasure chest stands only during the finale, and the stations can be played through by players the server moves itself.
 - Winter hunt: `area` for the lobby and all 16 stations, walkthroughs for the self-playing test, the car's doors stand closed and solid from the start.
+
+## 1.0.26
+
+- Kronwerke Core 1.0.19: stations open again after a reset of the hunt, and the buildings are placed piece by piece.
+- Winter hunt, the buildings repaired: 497 beams and posts at stations 05 and 06 had block names the game does not know and were missing; doors at 01, 03, 04, 16 and in the lobby popped off (they stood on paths or gravel, or had three lower halves); 131 lanterns in the lobby and many at the stations had nothing to hang from and fell; 11 snowmen came alive and walked away; the riverbed of station 16 ran into the void; stray halves of beds, ferns, a torch and a sign.

@@ -9,7 +9,7 @@ layout-meta {
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  [loading_requirement_container_meta:c2dcd9ec-2afb-5b86-ab23-ca072d299a0a-1763000000366] = [groups:][instances:]
+  [loading_requirement_container_meta:c2dcd9ec-2afb-5b86-ab23-ca072d299a0a-1763000000387] = [groups:][instances:]
 }
 
 customization {
@@ -32,9 +32,9 @@ layout_action_executable_blocks {
 }
 
 element {
-  button_element_executable_block_identifier = 094942c4-9b9e-5412-978f-14d18e50d651-1763000000355
-  [executable_action_instance:9f90223d-53cb-5815-8fb1-a8b18fd48f46-1763000000356][action_type:joinserver] = kronwerke.net
-  [executable_block:094942c4-9b9e-5412-978f-14d18e50d651-1763000000355][type:generic] = [executables:9f90223d-53cb-5815-8fb1-a8b18fd48f46-1763000000356;]
+  button_element_executable_block_identifier = 934de836-226d-51f2-adac-7af31fe870be-1763000000371
+  [executable_action_instance:79874f85-5296-50cf-bae8-3c1441286cef-1763000000372][action_type:joinserver] = kronwerke.net:25570
+  [executable_block:934de836-226d-51f2-adac-7af31fe870be-1763000000371][type:generic] = [executables:79874f85-5296-50cf-bae8-3c1441286cef-1763000000372;]
   backgroundnormal = [source:local]/config/fancymenu/assets/kronwerke/btn_join.png
   backgroundhovered = [source:local]/config/fancymenu/assets/kronwerke/btn_join_hover.png
   underline_label_on_hover = false
@@ -44,8 +44,8 @@ element {
   description = {"placeholder":"local","values":{"key":"kwmenu.join.tip"}}
   label = {"placeholder":"local","values":{"key":"kwmenu.join"}}
   navigatable = true
-  widget_active_state_requirement_container_identifier = 17cccbb0-ed59-560a-abe3-57609f555aa8-1763000000357
-  [loading_requirement_container_meta:17cccbb0-ed59-560a-abe3-57609f555aa8-1763000000357] = [groups:][instances:]
+  widget_active_state_requirement_container_identifier = 08449f00-e94d-556a-9821-d7864ed93bc8-1763000000373
+  [loading_requirement_container_meta:08449f00-e94d-556a-9821-d7864ed93bc8-1763000000373] = [groups:][instances:]
   is_template = false
   template_apply_width = false
   template_apply_height = false
@@ -57,7 +57,7 @@ element {
   template_share_with = buttons
   nine_slice_slider_handle = false
   element_type = custom_button
-  instance_identifier = eed036f7-09ca-57c7-afea-3d4283c0e846-1763000000359
+  instance_identifier = 50dc1a9e-a1d9-58cc-b140-7279f5becba5-1763000000374
   appearance_delay = no_delay
   disappearance_delay = no_delay
   fade_in_v2 = no_fading
@@ -72,8 +72,91 @@ element {
   width = 148
   height = 24
   stay_on_screen = false
-  element_loading_requirement_container_identifier = 2062faeb-0584-5497-8178-b9841f8aaa8b-1763000000358
-  [loading_requirement_container_meta:2062faeb-0584-5497-8178-b9841f8aaa8b-1763000000358] = [groups:][instances:]
+  element_loading_requirement_container_identifier = a9eefb91-456e-53dc-84bf-d5eb1a5e280e-1763000000369
+  [loading_requirement_container_meta:a9eefb91-456e-53dc-84bf-d5eb1a5e280e-1763000000369] = [groups:][instances:3391db26-d0b8-55b8-8a31-783c27908cde-1763000000370;]
+  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:3391db26-d0b8-55b8-8a31-783c27908cde-1763000000370] = ["mode":"smaller-than","number":"{"placeholder":"unix_time"}","compare_with":"1797649200000"]$
+  enable_parallax = false
+  invert_parallax = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  load_once_per_session = false
+  layer_hidden_in_editor = false
+  advanced_rotation_mode = false
+  advanced_vertical_tilt_mode = false
+  advanced_horizontal_tilt_mode = false
+  should_be_affected_by_decoration_overlays = true
+  in_editor_color = #FFC800FF
+  advanced_posx = -2147483648
+  advanced_posy = -2147483648
+  advanced_width = -2147483648
+  advanced_height = -2147483648
+  stretch_x = false
+  stretch_y = false
+  appearance_delay_seconds = 1.0
+  disappearance_delay_seconds = 1.0
+  fade_in_speed = 1.0
+  fade_out_speed = 1.0
+  base_opacity = 1.0
+  parallax_intensity_x = 0.5
+  parallax_intensity_y = 0.5
+  rotation_degrees = 0.0
+  advanced_rotation_degrees = 0.0
+  vertical_tilt_degrees = 0.0
+  advanced_vertical_tilt_degrees = 0.0
+  horizontal_tilt_degrees = 0.0
+  advanced_horizontal_tilt_degrees = 0.0
+  label_scale = 1.0
+  label_shadow = true
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+}
+
+element {
+  button_element_executable_block_identifier = 094942c4-9b9e-5412-978f-14d18e50d651-1763000000377
+  [executable_action_instance:9f90223d-53cb-5815-8fb1-a8b18fd48f46-1763000000378][action_type:joinserver] = kronwerke.net
+  [executable_block:094942c4-9b9e-5412-978f-14d18e50d651-1763000000377][type:generic] = [executables:9f90223d-53cb-5815-8fb1-a8b18fd48f46-1763000000378;]
+  backgroundnormal = [source:local]/config/fancymenu/assets/kronwerke/btn_join.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/kronwerke/btn_join_hover.png
+  underline_label_on_hover = false
+  transparent_background = false
+  restartbackgroundanimations = true
+  nine_slice_custom_background = false
+  description = {"placeholder":"local","values":{"key":"kwmenu.join.tip"}}
+  label = {"placeholder":"local","values":{"key":"kwmenu.join"}}
+  navigatable = true
+  widget_active_state_requirement_container_identifier = 17cccbb0-ed59-560a-abe3-57609f555aa8-1763000000379
+  [loading_requirement_container_meta:17cccbb0-ed59-560a-abe3-57609f555aa8-1763000000379] = [groups:][instances:]
+  is_template = false
+  template_apply_width = false
+  template_apply_height = false
+  template_apply_posx = false
+  template_apply_posy = false
+  template_apply_opacity = false
+  template_apply_visibility = false
+  template_apply_label = false
+  template_share_with = buttons
+  nine_slice_slider_handle = false
+  element_type = custom_button
+  instance_identifier = eed036f7-09ca-57c7-afea-3d4283c0e846-1763000000380
+  appearance_delay = no_delay
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  auto_sizing = false
+  auto_sizing_base_screen_width = 1920
+  auto_sizing_base_screen_height = 1080
+  sticky_anchor = false
+  anchor_point = top-centered
+  x = -74
+  y = 4
+  width = 148
+  height = 24
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = 2062faeb-0584-5497-8178-b9841f8aaa8b-1763000000375
+  [loading_requirement_container_meta:2062faeb-0584-5497-8178-b9841f8aaa8b-1763000000375] = [groups:][instances:c772384c-fb52-590e-b1af-017e58a2f372-1763000000376;]
+  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:c772384c-fb52-590e-b1af-017e58a2f372-1763000000376] = ["mode":"bigger-than-or-equals","number":"{"placeholder":"unix_time"}","compare_with":"1797649200000"]$
   enable_parallax = false
   invert_parallax = false
   animated_offset_x = 0
@@ -114,7 +197,7 @@ element {
 
 element {
   element_type = image
-  instance_identifier = 09ca3a1d-ec09-5169-a1be-0516549bec41-1763000000362
+  instance_identifier = 09ca3a1d-ec09-5169-a1be-0516549bec41-1763000000383
   appearance_delay = no_delay
   disappearance_delay = no_delay
   fade_in_v2 = no_fading
@@ -129,9 +212,9 @@ element {
   width = 104
   height = 14
   stay_on_screen = false
-  element_loading_requirement_container_identifier = 02e7af8b-a0e3-5d61-8b6d-bb2a2b8c7c9c-1763000000360
-  [loading_requirement_container_meta:02e7af8b-a0e3-5d61-8b6d-bb2a2b8c7c9c-1763000000360] = [groups:][instances:639441b8-7ee1-508b-a9d9-28482e9e5002-1763000000361;]
-  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:639441b8-7ee1-508b-a9d9-28482e9e5002-1763000000361] = ["mode":"bigger-than-or-equals","number":"{"placeholder":"json","values":{"source":"https://kronwerke.com/api/status","json_path":"$.server.players"}}","compare_with":"0"]$
+  element_loading_requirement_container_identifier = 02e7af8b-a0e3-5d61-8b6d-bb2a2b8c7c9c-1763000000381
+  [loading_requirement_container_meta:02e7af8b-a0e3-5d61-8b6d-bb2a2b8c7c9c-1763000000381] = [groups:][instances:639441b8-7ee1-508b-a9d9-28482e9e5002-1763000000382;]
+  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:639441b8-7ee1-508b-a9d9-28482e9e5002-1763000000382] = ["mode":"bigger-than-or-equals","number":"{"placeholder":"json","values":{"source":"https://kronwerke.com/api/status","json_path":"$.server.players"}}","compare_with":"0"]$
   enable_parallax = false
   invert_parallax = false
   animated_offset_x = 0
@@ -201,7 +284,7 @@ element {
   table_row_background_color = #282828FF
   table_alternate_row_color = #3C3C3CFF
   element_type = text_v2
-  instance_identifier = 9e132c5f-4bd3-57d2-94d1-960b780d68c3-1763000000365
+  instance_identifier = 9e132c5f-4bd3-57d2-94d1-960b780d68c3-1763000000386
   appearance_delay = no_delay
   disappearance_delay = no_delay
   fade_in_v2 = no_fading
@@ -216,9 +299,9 @@ element {
   width = 104
   height = 16
   stay_on_screen = false
-  element_loading_requirement_container_identifier = 43ef931c-3366-55d3-87ad-5f61f3f09926-1763000000363
-  [loading_requirement_container_meta:43ef931c-3366-55d3-87ad-5f61f3f09926-1763000000363] = [groups:][instances:b1bf8ad1-391f-5f7f-8996-7feb36f519ba-1763000000364;]
-  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:b1bf8ad1-391f-5f7f-8996-7feb36f519ba-1763000000364] = ["mode":"bigger-than-or-equals","number":"{"placeholder":"json","values":{"source":"https://kronwerke.com/api/status","json_path":"$.server.players"}}","compare_with":"0"]$
+  element_loading_requirement_container_identifier = 43ef931c-3366-55d3-87ad-5f61f3f09926-1763000000384
+  [loading_requirement_container_meta:43ef931c-3366-55d3-87ad-5f61f3f09926-1763000000384] = [groups:][instances:b1bf8ad1-391f-5f7f-8996-7feb36f519ba-1763000000385;]
+  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:b1bf8ad1-391f-5f7f-8996-7feb36f519ba-1763000000385] = ["mode":"bigger-than-or-equals","number":"{"placeholder":"json","values":{"source":"https://kronwerke.com/api/status","json_path":"$.server.players"}}","compare_with":"0"]$
   enable_parallax = false
   invert_parallax = false
   animated_offset_x = 0

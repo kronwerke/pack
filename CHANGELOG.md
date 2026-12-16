@@ -873,3 +873,9 @@ The first version of the season. What it brings since 0.25.7:
 - Winter hunt, station 09 is a new riddle: eight presents under each of two trees, 16 things in all, and six people who wait for something, three known to each player. Things are passed through the yellow box in the wall, then packed into a present with the first name on it. Every packing is answered with a sound and a line; typos do not matter. Six rounds.
 - Station 07: the treasure is dug up with a shovel instead of standing still on it.
 - Station 15: the corner no longer counts the right lamps. With it the thrower could win alone.
+
+## 1.0.29
+
+- Kronwerke Core 1.0.22: the hunt's book set anew, no minimap during the hunt, a time at which the event server opens.
+- Winter hunt, station 09: in the book the line of somebody who has their present is ticked and struck through.
+- The big button in the main menu and above the server list leads to the event server until the hunt of 18.12. is over (19.12., 04:00), then to the main server again by itself.

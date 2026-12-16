@@ -171,38 +171,44 @@
       "conditions": [
         {
           "gift": "opa",
-          "item": "{g_opa}"
+          "item": "{g_opa}",
+          "line": "{l_opa}"
         },
         {
           "gift": "lotte",
-          "item": "{g_lotte}"
+          "item": "{g_lotte}",
+          "line": "{l_lotte}"
         },
         {
           "gift": "gerda",
-          "item": "{g_gerda}"
+          "item": "{g_gerda}",
+          "line": "{l_gerda}"
         },
         {
           "gift": "paul",
-          "item": "{g_paul}"
+          "item": "{g_paul}",
+          "line": "{l_paul}"
         },
         {
           "gift": "emil",
-          "item": "{g_emil}"
+          "item": "{g_emil}",
+          "line": "{l_emil}"
         },
         {
           "gift": "frida",
-          "item": "{g_frida}"
+          "item": "{g_frida}",
+          "line": "{l_frida}"
         }
       ],
       "hold": 10,
       "pieces": [
         {
-          "de": "Ort: die Post, Doppeltür geradeaus.\n1. Pack die Geschenke unter dem Baum aus (Rechtsklick). Darauf warten:\n- {r1}\n- {r2}\n- {r3}\n2. Reicht euch durch die gelbe Kiste in der Wand, was der andere braucht.\n3. Rechtsklick auf ein leeres Geschenk: Sache hinein, Vornamen drauf, Klebeband-Knopf.",
-          "en": "Place: the post office, double door straight ahead.\n1. Unpack the presents under the tree (right click). Waiting for them:\n- {r1}\n- {r2}\n- {r3}\n2. Pass each other what is needed through the yellow box in the wall.\n3. Right click an empty present: thing in, first name on it, tape button."
+          "de": "Ort: die Post, Doppeltür geradeaus.\n1. Pack die Geschenke unter dem Baum aus (Rechtsklick). Es warten:\n- {r1}\n- {r2}\n- {r3}\n2. Reicht euch durch die gelbe Kiste in der Wand, was der andere braucht.\n3. Rechtsklick auf ein leeres Geschenk: Sache hinein, Vornamen drauf, Klebeband-Knopf.",
+          "en": "Place: the post office, double door straight ahead.\n1. Unpack the presents under the tree (right click). Waiting for a present:\n- {r1}\n- {r2}\n- {r3}\n2. Pass each other what is needed through the yellow box in the wall.\n3. Right click an empty present: thing in, first name on it, tape button."
         },
         {
-          "de": "Ort: der Sortierraum, rechts die Gasse entlang.\n1. Pack die Geschenke unter dem Baum aus (Rechtsklick). Darauf warten:\n- {r4}\n- {r5}\n- {r6}\n2. Reicht euch durch die gelbe Kiste in der Wand, was der andere braucht.\n3. Rechtsklick auf ein leeres Geschenk: Sache hinein, Vornamen drauf, Klebeband-Knopf.",
-          "en": "Place: the sorting room, along the lane on the right.\n1. Unpack the presents under the tree (right click). Waiting for them:\n- {r4}\n- {r5}\n- {r6}\n2. Pass each other what is needed through the yellow box in the wall.\n3. Right click an empty present: thing in, first name on it, tape button."
+          "de": "Ort: der Sortierraum, rechts die Gasse entlang.\n1. Pack die Geschenke unter dem Baum aus (Rechtsklick). Es warten:\n- {r4}\n- {r5}\n- {r6}\n2. Reicht euch durch die gelbe Kiste in der Wand, was der andere braucht.\n3. Rechtsklick auf ein leeres Geschenk: Sache hinein, Vornamen drauf, Klebeband-Knopf.",
+          "en": "Place: the sorting room, along the lane on the right.\n1. Unpack the presents under the tree (right click). Waiting for a present:\n- {r4}\n- {r5}\n- {r6}\n2. Pass each other what is needed through the yellow box in the wall.\n3. Right click an empty present: thing in, first name on it, tape button."
         },
         {
           "de": "Ort: die Post, Doppeltür geradeaus.\nHilf beim Auspacken (Rechtsklick auf ein Geschenk) und beim Durchreichen durch die gelbe Kiste in der Wand.",
@@ -284,7 +290,13 @@
             "g_gerda": "minecraft:cookie",
             "g_paul": "minecraft:compass",
             "g_emil": "minecraft:fishing_rod",
-            "g_frida": "minecraft:goat_horn"
+            "g_frida": "minecraft:goat_horn",
+            "l_opa": "r1",
+            "l_lotte": "r2",
+            "l_gerda": "r4",
+            "l_paul": "r5",
+            "l_emil": "r6",
+            "l_frida": "r3"
           },
           "texts": {
             "r1": {
@@ -368,7 +380,13 @@
             "g_gerda": "minecraft:honey_bottle",
             "g_paul": "minecraft:spruce_sapling",
             "g_emil": "minecraft:carrot",
-            "g_frida": "minecraft:writable_book"
+            "g_frida": "minecraft:writable_book",
+            "l_opa": "r1",
+            "l_lotte": "r4",
+            "l_gerda": "r2",
+            "l_paul": "r5",
+            "l_emil": "r6",
+            "l_frida": "r3"
           },
           "texts": {
             "r1": {
@@ -452,7 +470,13 @@
             "g_gerda": "minecraft:milk_bucket",
             "g_paul": "minecraft:golden_carrot",
             "g_emil": "minecraft:iron_shovel",
-            "g_frida": "minecraft:blue_dye"
+            "g_frida": "minecraft:blue_dye",
+            "l_opa": "r4",
+            "l_lotte": "r1",
+            "l_gerda": "r5",
+            "l_paul": "r2",
+            "l_emil": "r6",
+            "l_frida": "r3"
           },
           "texts": {
             "r1": {
@@ -536,7 +560,13 @@
             "g_gerda": "minecraft:pumpkin_pie",
             "g_paul": "minecraft:map",
             "g_emil": "minecraft:leather_boots",
-            "g_frida": "minecraft:emerald"
+            "g_frida": "minecraft:emerald",
+            "l_opa": "r4",
+            "l_lotte": "r5",
+            "l_gerda": "r1",
+            "l_paul": "r6",
+            "l_emil": "r2",
+            "l_frida": "r3"
           },
           "texts": {
             "r1": {
@@ -620,7 +650,13 @@
             "g_gerda": "minecraft:sweet_berries",
             "g_paul": "minecraft:saddle",
             "g_emil": "minecraft:flint_and_steel",
-            "g_frida": "minecraft:shears"
+            "g_frida": "minecraft:shears",
+            "l_opa": "r4",
+            "l_lotte": "r5",
+            "l_gerda": "r1",
+            "l_paul": "r2",
+            "l_emil": "r3",
+            "l_frida": "r6"
           },
           "texts": {
             "r1": {
@@ -704,7 +740,13 @@
             "g_gerda": "minecraft:sunflower",
             "g_paul": "minecraft:painting",
             "g_emil": "minecraft:music_disc_cat",
-            "g_frida": "minecraft:egg"
+            "g_frida": "minecraft:egg",
+            "l_opa": "r1",
+            "l_lotte": "r4",
+            "l_gerda": "r5",
+            "l_paul": "r6",
+            "l_emil": "r2",
+            "l_frida": "r3"
           },
           "texts": {
             "r1": {

@@ -866,3 +866,10 @@ The first version of the season. What it brings since 0.25.7:
 
 - Kronwerke Core 1.0.20: `/kw event try` for two people at one station, empty inventories between stations, no more doubled and floating item frames.
 - Winter hunt, station 09: a yellow post box on both sides of the wall instead of three hoppers pushed into each other, and the text says that no names are written and nothing is wrapped. A frame inside the chimney of station 15 hangs in front of it, one on a window pane of station 16 is gone.
+
+## 1.0.28
+
+- Kronwerke Core 1.0.21: presents that players pack and name, a treasure to dig up, a longer pause after the third wrong typed answer.
+- Winter hunt, station 09 is a new riddle: eight presents under each of two trees, 16 things in all, and six people who wait for something, three known to each player. Things are passed through the yellow box in the wall, then packed into a present with the first name on it. Every packing is answered with a sound and a line; typos do not matter. Six rounds.
+- Station 07: the treasure is dug up with a shovel instead of standing still on it.
+- Station 15: the corner no longer counts the right lamps. With it the thrower could win alone.

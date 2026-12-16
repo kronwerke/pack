@@ -96,6 +96,22 @@ place template kwevent:st/09/tile_1_2 ~-6 ~-14 ~52
 place template kwevent:st/09/tile_2_0 ~52 ~-14 ~-64
 place template kwevent:st/09/tile_2_1 ~52 ~-14 ~-6
 place template kwevent:st/09/tile_2_2 ~52 ~-14 ~52
+setblock ~4 ~1 ~22 supplementaries:present_red[packed=true]
+setblock ~5 ~1 ~20 supplementaries:present_green[packed=true]
+setblock ~7 ~1 ~20 supplementaries:present_light_blue[packed=true]
+setblock ~8 ~1 ~22 supplementaries:present_pink[packed=true]
+setblock ~7 ~1 ~24 supplementaries:present_brown[packed=true]
+setblock ~5 ~1 ~24 supplementaries:present_black[packed=true]
+setblock ~6 ~1 ~19 supplementaries:present_orange[packed=true]
+setblock ~6 ~1 ~25 supplementaries:present_cyan[packed=true]
+setblock ~20 ~1 ~20 supplementaries:present_lime[packed=true]
+setblock ~20 ~1 ~22 supplementaries:present_blue[packed=true]
+setblock ~24 ~1 ~20 supplementaries:present_magenta[packed=true]
+setblock ~24 ~1 ~22 supplementaries:present_purple[packed=true]
+setblock ~21 ~1 ~19 supplementaries:present_light_gray[packed=true]
+setblock ~23 ~1 ~19 supplementaries:present_white[packed=true]
+setblock ~21 ~1 ~23 supplementaries:present_yellow[packed=true]
+setblock ~23 ~1 ~23 supplementaries:present_gray[packed=true]
 # decoration entities (tagged, removed by the kill above on a rebuild)
 summon minecraft:item_frame ~12.5 ~4.5 ~18.5 {Facing:3b,Fixed:1b,Invulnerable:1b,Invisible:0b,Tags:["kwevent","kwevent.b09"],Item:{id:"minecraft:clock",count:1}}
 summon minecraft:item_frame ~2.5 ~3.5 ~22.5 {Facing:5b,Fixed:1b,Invulnerable:1b,Invisible:0b,Tags:["kwevent","kwevent.b09"],Item:{id:"minecraft:map",count:1}}

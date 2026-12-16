@@ -22,8 +22,30 @@
   },
   "box": 22.0,
   "area": [
-    [[-3, -24, -3], [36, 40, 32.5]],
-    [[2, -0.3, 32.5], [30, 40, 38]]
+    [
+      [
+        -3,
+        -24,
+        -3
+      ],
+      [
+        36,
+        40,
+        32.5
+      ]
+    ],
+    [
+      [
+        2,
+        -0.3,
+        32.5
+      ],
+      [
+        30,
+        40,
+        38
+      ]
+    ]
   ],
   "car": {
     "dim": "kronwerke:testworld",
@@ -53,36 +75,43 @@
       180.0
     ]
   },
-  "take_back": [],
+  "take_back": [
+    "minecraft:cookie",
+    "minecraft:emerald",
+    "minecraft:gold_ingot",
+    "minecraft:iron_shovel"
+  ],
   "riddles": [
     {
       "type": "all",
       "conditions": [
         {
-          "player": "B|C",
-          "area": [
+          "dug": [
             [
               "{x1}",
-              1,
+              0,
               "{z1}"
             ],
             [
               "{x2}",
-              3,
+              0,
               "{z2}"
             ]
           ]
         }
       ],
-      "hold": 100,
+      "hold": 5,
       "pieces": [
         {
           "de": "Ort: das Forsthaus, oben auf der Galerie.\nDer Boden unten ist eine Karte der Lichtung, oben ist Norden. Das rote Feld ist der Schatz. Lotse deinen Partner dorthin: Ein Feld sind draußen 2 Schritte.\nHellblau Teich, Orange Schneemann, Gelb Laternen, Grau Felsen, Schwarz Hochsitz, Dunkelgrün Tannen, Braun Weg, Heu Futterkrippe.",
           "en": "Place: the forester's lodge, up on the gallery.\nThe floor below is a map of the clearing, north is up. The red square is the treasure. Guide your partner there: one square is 2 steps outside.\nLight blue pond, orange snowman, yellow lanterns, grey rocks, black hunting stand, dark green firs, brown path, hay feeding rack."
         },
         {
-          "de": "Ort: die Lichtung, durch das Gatter geradeaus.\nHier liegt ein Schatz, aber nur dein Partner hat die Karte. Sag ihm, was du siehst, und lass dich hinführen. Norden ist weg vom Zug. Am Ziel bleibst du 5 Sekunden still stehen.",
-          "en": "Place: the clearing, straight through the gate.\nA treasure lies here, but only your partner has the map. Tell them what you see and let them lead you. North is away from the train. At the spot, stand still for 5 seconds."
+          "text": {
+            "de": "Ort: die Lichtung, durch das Gatter geradeaus.\nHier liegt ein Schatz, aber nur dein Partner hat die Karte. Sag ihm, was du siehst, und lass dich hinführen. Norden ist weg vom Zug. Am Ziel gräbst du: Schaufel in die Hand, Rechtsklick auf den Boden.",
+            "en": "Place: the clearing, straight through the gate.\nA treasure lies here, but only your partner has the map. Tell them what you see and let them lead you. North is away from the train. At the spot you dig: shovel in hand, right click the ground."
+          },
+          "give": "minecraft:iron_shovel"
         },
         {
           "de": "Ort: das Forsthaus, oben auf der Galerie.\nDer Boden unten ist die Karte. Du zählst die Felder, dein Nachbar lotst.",
@@ -100,10 +129,11 @@
         }
       ],
       "solution": {
-        "de": "{route}. Dort fünf Sekunden still stehen.",
-        "en": "{route}. Stand still there for five seconds."
+        "de": "{route}. Dort graben.",
+        "en": "{route}. Dig there."
       },
       "on_solve": [
+        "setblock ~{x1} ~1 ~{z1} minecraft:chest[facing=south]{Items:[{Slot:11b,id:\"minecraft:gold_ingot\",count:5},{Slot:13b,id:\"minecraft:cookie\",count:8},{Slot:15b,id:\"minecraft:emerald\",count:3}]}",
         "particle minecraft:totem_of_undying ~{x2} ~1.5 ~{z2} 0.6 0.6 0.6 0.3 60",
         "playsound minecraft:block.bell.use block @a[distance=..60] ~{x2} ~2 ~{z2} 2 1",
         "playsound minecraft:entity.player.levelup block @a[distance=..60] ~8 ~5 ~12 0.7 1.2"
@@ -114,7 +144,8 @@
             "x1": "19",
             "x2": "20",
             "z1": "6",
-            "z2": "7"
+            "z2": "7",
+            "snow": "3"
           },
           "texts": {
             "landmark": {
@@ -138,7 +169,8 @@
             "x1": "29",
             "x2": "30",
             "z1": "12",
-            "z2": "13"
+            "z2": "13",
+            "snow": "3"
           },
           "texts": {
             "landmark": {
@@ -162,7 +194,8 @@
             "x1": "21",
             "x2": "22",
             "z1": "14",
-            "z2": "15"
+            "z2": "15",
+            "snow": "1"
           },
           "texts": {
             "landmark": {
@@ -186,7 +219,8 @@
             "x1": "27",
             "x2": "28",
             "z1": "14",
-            "z2": "15"
+            "z2": "15",
+            "snow": "2"
           },
           "texts": {
             "landmark": {
@@ -210,7 +244,8 @@
             "x1": "23",
             "x2": "24",
             "z1": "0",
-            "z2": "1"
+            "z2": "1",
+            "snow": "3"
           },
           "texts": {
             "landmark": {
@@ -234,7 +269,8 @@
             "x1": "31",
             "x2": "32",
             "z1": "0",
-            "z2": "1"
+            "z2": "1",
+            "snow": "3"
           },
           "texts": {
             "landmark": {
@@ -258,7 +294,8 @@
             "x1": "25",
             "x2": "26",
             "z1": "20",
-            "z2": "21"
+            "z2": "21",
+            "snow": "2"
           },
           "texts": {
             "landmark": {
@@ -282,7 +319,8 @@
             "x1": "29",
             "x2": "30",
             "z1": "24",
-            "z2": "25"
+            "z2": "25",
+            "snow": "2"
           },
           "texts": {
             "landmark": {
@@ -303,9 +341,13 @@
         }
       ],
       "goal": {
-        "de": "Auf dem Schatz 5 Sekunden stehen",
-        "en": "Stand on the treasure for 5 seconds"
-      }
+        "de": "Den Schatz ausgraben",
+        "en": "Dig up the treasure"
+      },
+      "dig": "minecraft:iron_shovel",
+      "reset": [
+        "setblock ~{x1} ~1 ~{z1} minecraft:snow[layers={snow}]"
+      ]
     }
   ]
 }

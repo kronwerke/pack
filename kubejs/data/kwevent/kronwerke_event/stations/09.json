@@ -6,49 +6,85 @@
   },
   "family": "try",
   "difficulty": 2,
-  "minutes": 6,
+  "minutes": 8,
   "take_back": [
+    "minecraft:apple",
     "minecraft:beetroot",
     "minecraft:bell",
     "minecraft:birch_sapling",
+    "minecraft:blue_dye",
+    "minecraft:bone",
+    "minecraft:bone_meal",
     "minecraft:book",
     "minecraft:bread",
+    "minecraft:cake",
+    "minecraft:candle",
     "minecraft:carrot",
+    "minecraft:charcoal",
     "minecraft:clock",
+    "minecraft:coal",
+    "minecraft:cod",
     "minecraft:compass",
     "minecraft:cookie",
+    "minecraft:dandelion",
     "minecraft:diamond",
+    "minecraft:egg",
     "minecraft:emerald",
+    "minecraft:feather",
     "minecraft:firework_rocket",
     "minecraft:fishing_rod",
+    "minecraft:flint",
+    "minecraft:flint_and_steel",
+    "minecraft:glass_bottle",
+    "minecraft:glow_berries",
     "minecraft:goat_horn",
     "minecraft:gold_ingot",
     "minecraft:golden_carrot",
+    "minecraft:green_dye",
     "minecraft:gunpowder",
     "minecraft:honey_bottle",
     "minecraft:honeycomb",
     "minecraft:ice",
+    "minecraft:iron_horse_armor",
+    "minecraft:iron_pickaxe",
+    "minecraft:iron_shovel",
+    "minecraft:item_frame",
+    "minecraft:jukebox",
+    "minecraft:lantern",
+    "minecraft:lead",
     "minecraft:leather_boots",
     "minecraft:leather_chestplate",
     "minecraft:leather_helmet",
+    "minecraft:leather_leggings",
     "minecraft:map",
     "minecraft:milk_bucket",
+    "minecraft:music_disc_cat",
     "minecraft:nether_star",
     "minecraft:note_block",
     "minecraft:oak_sapling",
+    "minecraft:painting",
+    "minecraft:poppy",
+    "minecraft:potato",
+    "minecraft:pumpkin",
     "minecraft:pumpkin_pie",
     "minecraft:red_carpet",
+    "minecraft:red_dye",
     "minecraft:red_wool",
+    "minecraft:saddle",
+    "minecraft:shears",
     "minecraft:snow_block",
     "minecraft:snowball",
     "minecraft:spruce_sapling",
+    "minecraft:spyglass",
     "minecraft:stick",
     "minecraft:string",
     "minecraft:sugar",
+    "minecraft:sunflower",
+    "minecraft:sweet_berries",
+    "minecraft:torch",
     "minecraft:water_bucket",
     "minecraft:white_wool",
-    "minecraft:writable_book",
-    "minecraft:written_book"
+    "minecraft:writable_book"
   ],
   "build": "kwevent:build/09",
   "origin": {
@@ -65,9 +101,42 @@
   },
   "box": 19.5,
   "area": [
-    [[0, -24, 16.9], [34, 40, 32.5]],
-    [[16.5, -24, 3.9], [34, 40, 17]],
-    [[2, -0.3, 32.5], [30, 40, 38]]
+    [
+      [
+        0,
+        -24,
+        16.9
+      ],
+      [
+        34,
+        40,
+        32.5
+      ]
+    ],
+    [
+      [
+        16.5,
+        -24,
+        3.9
+      ],
+      [
+        34,
+        40,
+        17
+      ]
+    ],
+    [
+      [
+        2,
+        -0.3,
+        32.5
+      ],
+      [
+        30,
+        40,
+        38
+      ]
+    ]
   ],
   "car": {
     "dim": "kronwerke:testworld",
@@ -101,547 +170,786 @@
       "type": "all",
       "conditions": [
         {
-          "container": [
-            16,
-            2,
-            22
-          ],
-          "item": "{w1}",
-          "count": 1
+          "gift": "opa",
+          "item": "{g_opa}"
         },
         {
-          "container": [
-            16,
-            2,
-            22
-          ],
-          "item": "{w2}",
-          "count": 1
+          "gift": "lotte",
+          "item": "{g_lotte}"
         },
         {
-          "container": [
-            16,
-            2,
-            22
-          ],
-          "item": "{w3}",
-          "count": 1
+          "gift": "gerda",
+          "item": "{g_gerda}"
         },
         {
-          "container": [
-            16,
-            2,
-            22
-          ],
-          "item": "{w4}",
-          "count": 1
+          "gift": "paul",
+          "item": "{g_paul}"
+        },
+        {
+          "gift": "emil",
+          "item": "{g_emil}"
+        },
+        {
+          "gift": "frida",
+          "item": "{g_frida}"
         }
       ],
       "hold": 10,
       "pieces": [
         {
-          "de": "Ort: die Post, Doppeltür geradeaus.\nDas wünschen sich zwei Leute:\n- {r1}\n- {r2}\nDiese Sachen hat dein Partner. Seine Wünsche liegen in deinen Geschenken unter dem Baum. Rechtsklick packt ein Geschenk aus.\nNimm, was er braucht, in die Hand und klick damit auf den gelben Briefkasten. Namen schreiben oder einpacken müsst ihr nichts, nur das richtige Geschenk zählt.",
-          "en": "Place: the post office, double door straight ahead.\nTwo people wish for this:\n- {r1}\n- {r2}\nYour partner has these things. Their wishes are in your presents under the tree. Right click unpacks a present.\nTake what they need into your hand and click the yellow post box with it. No names to write and nothing to wrap, only the right present counts."
+          "de": "Ort: die Post, Doppeltür geradeaus.\n1. Pack die Geschenke unter dem Baum aus (Rechtsklick). Darauf warten:\n- {r1}\n- {r2}\n- {r3}\n2. Reicht euch durch die gelbe Kiste in der Wand, was der andere braucht.\n3. Rechtsklick auf ein leeres Geschenk: Sache hinein, Vornamen drauf, Klebeband-Knopf.",
+          "en": "Place: the post office, double door straight ahead.\n1. Unpack the presents under the tree (right click). Waiting for them:\n- {r1}\n- {r2}\n- {r3}\n2. Pass each other what is needed through the yellow box in the wall.\n3. Right click an empty present: thing in, first name on it, tape button."
         },
         {
-          "de": "Ort: der Sortierraum, rechts die Gasse entlang.\nDas wünschen sich zwei Leute:\n- {r3}\n- {r4}\nDiese Sachen hat dein Partner. Seine Wünsche liegen in deinen Geschenken auf dem Tisch. Rechtsklick packt ein Geschenk aus.\nNimm, was er braucht, in die Hand und klick damit auf den gelben Briefkasten. Namen schreiben oder einpacken müsst ihr nichts, nur das richtige Geschenk zählt.",
-          "en": "Place: the sorting room, along the lane on the right.\nTwo people wish for this:\n- {r3}\n- {r4}\nYour partner has these things. Their wishes are in your presents on the table. Right click unpacks a present.\nTake what they need into your hand and click the yellow post box with it. No names to write and nothing to wrap, only the right present counts."
+          "de": "Ort: der Sortierraum, rechts die Gasse entlang.\n1. Pack die Geschenke unter dem Baum aus (Rechtsklick). Darauf warten:\n- {r4}\n- {r5}\n- {r6}\n2. Reicht euch durch die gelbe Kiste in der Wand, was der andere braucht.\n3. Rechtsklick auf ein leeres Geschenk: Sache hinein, Vornamen drauf, Klebeband-Knopf.",
+          "en": "Place: the sorting room, along the lane on the right.\n1. Unpack the presents under the tree (right click). Waiting for them:\n- {r4}\n- {r5}\n- {r6}\n2. Pass each other what is needed through the yellow box in the wall.\n3. Right click an empty present: thing in, first name on it, tape button."
         },
         {
-          "de": "Ort: die Post, Doppeltür geradeaus.\nHilf beim Auspacken: Rechtsklick auf ein Geschenk unter dem Baum. Lies vor, was drin ist.",
-          "en": "Place: the post office, double door straight ahead.\nHelp unpacking: right click a present under the tree. Read out what was inside."
+          "de": "Ort: die Post, Doppeltür geradeaus.\nHilf beim Auspacken (Rechtsklick auf ein Geschenk) und beim Durchreichen durch die gelbe Kiste in der Wand.",
+          "en": "Place: the post office, double door straight ahead.\nHelp unpacking (right click a present) and passing things through the yellow box in the wall."
         }
       ],
       "hints": [
         {
-          "de": "Eure Wünsche liegen beim anderen. Packt alles aus und lest euch vor, was ihr gefunden habt.",
-          "en": "Your wishes are with the other one. Unpack everything and read out what you found."
+          "de": "Packt alle 16 Geschenke aus und lest euch vor, was ihr habt. Der Vorname reicht, kleine Tippfehler sind egal.",
+          "en": "Unpack all 16 presents and read out what you have. The first name is enough, small typos do not matter."
         },
         {
-          "de": "Achtet auf die kleinen Wörter: {tipp}. In den Briefkasten kommt nur, was wirklich gewünscht ist.",
-          "en": "Watch the small words: {tipp}. The post box only takes what was really wished for."
+          "de": "Zwei sind verraten: {t1}, {t2}.",
+          "en": "Two of them: {t1}, {t2}."
         }
       ],
       "solution": {
-        "de": "In den Briefkasten gehören {w1de}, {w2de}, {w3de} und {w4de}.",
-        "en": "Into the post box go {w1en}, {w2en}, {w3en} and {w4en}."
+        "de": "Es bekommen: {s_opa}, {s_lotte}, {s_gerda}, {s_paul}, {s_emil}, {s_frida}.",
+        "en": "They get: {s_opa}, {s_lotte}, {s_gerda}, {s_paul}, {s_emil}, {s_frida}."
       },
       "setup": [
         "setblock ~22 ~1 ~14 minecraft:spruce_door[facing=south,half=lower,hinge=left,open=true,powered=false]",
         "data merge block ~16 ~2 ~22 {Items:[]}",
-        "data merge block ~4 ~1 ~22 {Items:[]}",
-        "data merge block ~5 ~1 ~20 {Items:[]}",
-        "data merge block ~7 ~1 ~20 {Items:[]}",
-        "data merge block ~8 ~1 ~22 {Items:[]}",
-        "data merge block ~7 ~1 ~24 {Items:[]}",
-        "data merge block ~5 ~1 ~24 {Items:[]}",
-        "data merge block ~20 ~2 ~19 {Items:[]}",
-        "data merge block ~23 ~2 ~19 {Items:[]}",
-        "data merge block ~20 ~2 ~22 {Items:[]}",
-        "data merge block ~23 ~2 ~22 {Items:[]}",
-        "data merge block ~21 ~2 ~20 {Items:[]}",
-        "data merge block ~22 ~2 ~21 {Items:[]}",
+        "setblock ~4 ~1 ~22 minecraft:air",
+        "setblock ~5 ~1 ~20 minecraft:air",
+        "setblock ~7 ~1 ~20 minecraft:air",
+        "setblock ~8 ~1 ~22 minecraft:air",
+        "setblock ~7 ~1 ~24 minecraft:air",
+        "setblock ~5 ~1 ~24 minecraft:air",
+        "setblock ~6 ~1 ~19 minecraft:air",
+        "setblock ~6 ~1 ~25 minecraft:air",
+        "setblock ~20 ~1 ~20 minecraft:air",
+        "setblock ~20 ~1 ~22 minecraft:air",
+        "setblock ~24 ~1 ~20 minecraft:air",
+        "setblock ~24 ~1 ~22 minecraft:air",
+        "setblock ~21 ~1 ~19 minecraft:air",
+        "setblock ~23 ~1 ~19 minecraft:air",
+        "setblock ~21 ~1 ~23 minecraft:air",
+        "setblock ~23 ~1 ~23 minecraft:air",
+        "setblock ~4 ~1 ~22 supplementaries:present_red[packed=true]{Items:[{Slot:0b,id:\"{p01}\",count:1}]}",
+        "setblock ~5 ~1 ~20 supplementaries:present_green[packed=true]{Items:[{Slot:0b,id:\"{p02}\",count:1}]}",
+        "setblock ~7 ~1 ~20 supplementaries:present_light_blue[packed=true]{Items:[{Slot:0b,id:\"{p03}\",count:1}]}",
+        "setblock ~8 ~1 ~22 supplementaries:present_pink[packed=true]{Items:[{Slot:0b,id:\"{p04}\",count:1}]}",
+        "setblock ~7 ~1 ~24 supplementaries:present_brown[packed=true]{Items:[{Slot:0b,id:\"{p05}\",count:1}]}",
+        "setblock ~5 ~1 ~24 supplementaries:present_black[packed=true]{Items:[{Slot:0b,id:\"{p06}\",count:1}]}",
+        "setblock ~6 ~1 ~19 supplementaries:present_orange[packed=true]{Items:[{Slot:0b,id:\"{p07}\",count:1}]}",
+        "setblock ~6 ~1 ~25 supplementaries:present_cyan[packed=true]{Items:[{Slot:0b,id:\"{p08}\",count:1}]}",
+        "setblock ~20 ~1 ~20 supplementaries:present_lime[packed=true]{Items:[{Slot:0b,id:\"{p09}\",count:1}]}",
+        "setblock ~20 ~1 ~22 supplementaries:present_blue[packed=true]{Items:[{Slot:0b,id:\"{p10}\",count:1}]}",
+        "setblock ~24 ~1 ~20 supplementaries:present_magenta[packed=true]{Items:[{Slot:0b,id:\"{p11}\",count:1}]}",
+        "setblock ~24 ~1 ~22 supplementaries:present_purple[packed=true]{Items:[{Slot:0b,id:\"{p12}\",count:1}]}",
+        "setblock ~21 ~1 ~19 supplementaries:present_light_gray[packed=true]{Items:[{Slot:0b,id:\"{p13}\",count:1}]}",
+        "setblock ~23 ~1 ~19 supplementaries:present_white[packed=true]{Items:[{Slot:0b,id:\"{p14}\",count:1}]}",
+        "setblock ~21 ~1 ~23 supplementaries:present_yellow[packed=true]{Items:[{Slot:0b,id:\"{p15}\",count:1}]}",
+        "setblock ~23 ~1 ~23 supplementaries:present_gray[packed=true]{Items:[{Slot:0b,id:\"{p16}\",count:1}]}",
         "execute positioned ~-2 ~-4 ~-2 run kill @e[type=minecraft:item,dx=40,dy=24,dz=40]"
       ],
       "variants": [
         {
           "vars": {
-            "a1": "id:\"minecraft:bread\"",
-            "a2": "id:\"minecraft:compass\"",
-            "a3": "id:\"minecraft:map\"",
-            "a4": "id:\"minecraft:cookie\"",
-            "a5": "id:\"minecraft:clock\"",
-            "a6": "id:\"minecraft:pumpkin_pie\"",
-            "b1": "id:\"minecraft:snowball\"",
-            "b2": "id:\"minecraft:leather_boots\"",
-            "b3": "id:\"minecraft:firework_rocket\"",
-            "b4": "id:\"minecraft:gunpowder\"",
-            "b5": "id:\"minecraft:leather_helmet\"",
-            "b6": "id:\"minecraft:leather_chestplate\"",
-            "w1": "minecraft:leather_helmet",
-            "w2": "minecraft:firework_rocket",
-            "w3": "minecraft:cookie",
-            "w4": "minecraft:compass"
+            "p01": "minecraft:compass",
+            "p02": "minecraft:leather_chestplate",
+            "p03": "minecraft:bell",
+            "p04": "minecraft:cookie",
+            "p05": "minecraft:leather_boots",
+            "p06": "minecraft:firework_rocket",
+            "p07": "minecraft:pumpkin_pie",
+            "p08": "minecraft:string",
+            "p09": "minecraft:gunpowder",
+            "p10": "minecraft:leather_helmet",
+            "p11": "minecraft:fishing_rod",
+            "p12": "minecraft:bread",
+            "p13": "minecraft:map",
+            "p14": "minecraft:clock",
+            "p15": "minecraft:goat_horn",
+            "p16": "minecraft:stick",
+            "g_opa": "minecraft:leather_helmet",
+            "g_lotte": "minecraft:firework_rocket",
+            "g_gerda": "minecraft:cookie",
+            "g_paul": "minecraft:compass",
+            "g_emil": "minecraft:fishing_rod",
+            "g_frida": "minecraft:goat_horn"
           },
           "texts": {
             "r1": {
-              "de": "Opa friert an den Ohren und wünscht sich eine Mütze aus Leder.",
-              "en": "Grandpa's ears are cold, he wishes for a leather cap."
+              "de": "Opa friert an den Ohren.",
+              "en": "Grandpa has cold ears."
             },
             "r2": {
-              "de": "Die kleine Lotte will etwas, das am Himmel knallt und funkelt.",
-              "en": "Little Lotte wants something that bangs and sparkles in the sky."
+              "de": "Lotte will es am Himmel knallen und funkeln sehen.",
+              "en": "Lotte wants to see a bang and sparkles in the sky."
             },
             "r3": {
-              "de": "Tante Gerda will etwas Süßes, Rundes mit Schokostückchen.",
-              "en": "Aunt Gerda wants something sweet and round with chocolate chips."
+              "de": "Frida will in etwas hineinblasen, das man im ganzen Tal hört.",
+              "en": "Frida wants something to blow that the whole valley can hear."
             },
             "r4": {
-              "de": "Onkel Paul verläuft sich immer. Er wünscht sich etwas mit einer roten Nadel.",
-              "en": "Uncle Paul always gets lost. He wishes for something with a red needle."
+              "de": "Gerda will etwas mit Schokostückchen.",
+              "en": "Gerda wants something with chocolate chips."
             },
-            "w1de": "die Lederkappe",
-            "w1en": "the leather cap",
-            "w2de": "die Feuerwerksrakete",
-            "w2en": "the firework rocket",
-            "w3de": "der Keks",
-            "w3en": "the cookie",
-            "w4de": "der Kompass",
-            "w4en": "the compass",
-            "tipp": {
-              "de": "Mütze aus Leder, am Himmel, Schokostückchen, rote Nadel",
-              "en": "leather cap, in the sky, chocolate chips, red needle"
+            "r5": {
+              "de": "Paul verläuft sich und will eine Nadel, die ihm den Weg zeigt.",
+              "en": "Paul gets lost and wants a needle that shows him the way."
+            },
+            "r6": {
+              "de": "Emil will am See sitzen und auf einen Biss warten.",
+              "en": "Emil wants to sit by the lake and wait for a bite."
+            },
+            "s_opa": {
+              "de": "Opa die Lederkappe",
+              "en": "Grandpa the leather cap"
+            },
+            "s_lotte": {
+              "de": "Lotte die Feuerwerksrakete",
+              "en": "Lotte the firework rocket"
+            },
+            "s_gerda": {
+              "de": "Gerda der Keks",
+              "en": "Gerda the cookie"
+            },
+            "s_paul": {
+              "de": "Paul der Kompass",
+              "en": "Paul the compass"
+            },
+            "s_emil": {
+              "de": "Emil die Angel",
+              "en": "Emil the fishing rod"
+            },
+            "s_frida": {
+              "de": "Frida das Bockshorn",
+              "en": "Frida the goat horn"
+            },
+            "t1": {
+              "de": "Opa die Lederkappe",
+              "en": "Grandpa the leather cap"
+            },
+            "t2": {
+              "de": "Gerda der Keks",
+              "en": "Gerda the cookie"
             }
-          },
-          "setup": [
-            "setblock ~4 ~1 ~22 supplementaries:present_red[packed=false]{Items:[{Slot:0b,{a1},count:1}]}",
-            "setblock ~5 ~1 ~20 supplementaries:present_green[packed=false]{Items:[{Slot:0b,{a2},count:1}]}",
-            "setblock ~7 ~1 ~20 supplementaries:present_light_blue[packed=false]{Items:[{Slot:0b,{a3},count:1}]}",
-            "setblock ~8 ~1 ~22 supplementaries:present_pink[packed=false]{Items:[{Slot:0b,{a4},count:1}]}",
-            "setblock ~7 ~1 ~24 supplementaries:present_brown[packed=false]{Items:[{Slot:0b,{a5},count:1}]}",
-            "setblock ~5 ~1 ~24 supplementaries:present_black[packed=false]{Items:[{Slot:0b,{a6},count:1}]}",
-            "setblock ~20 ~2 ~19 supplementaries:present_lime[packed=false]{Items:[{Slot:0b,{b1},count:1}]}",
-            "setblock ~23 ~2 ~19 supplementaries:present_magenta[packed=false]{Items:[{Slot:0b,{b2},count:1}]}",
-            "setblock ~20 ~2 ~22 supplementaries:present_blue[packed=false]{Items:[{Slot:0b,{b3},count:1}]}",
-            "setblock ~23 ~2 ~22 supplementaries:present_purple[packed=false]{Items:[{Slot:0b,{b4},count:1}]}",
-            "setblock ~21 ~2 ~20 supplementaries:present_light_gray[packed=false]{Items:[{Slot:0b,{b5},count:1}]}",
-            "setblock ~22 ~2 ~21 supplementaries:present_white[packed=false]{Items:[{Slot:0b,{b6},count:1}]}"
-          ]
+          }
         },
         {
           "vars": {
-            "a1": "id:\"minecraft:water_bucket\"",
-            "a2": "id:\"minecraft:written_book\",components:{\"minecraft:written_book_content\":{title:\"Wintermärchen\",author:\"Oma\",pages:['\"Es war einmal ein Schneemann...\"']}}",
-            "a3": "id:\"minecraft:honey_bottle\"",
-            "a4": "id:\"minecraft:book\"",
-            "a5": "id:\"minecraft:milk_bucket\"",
-            "a6": "id:\"minecraft:writable_book\"",
-            "b1": "id:\"minecraft:golden_carrot\"",
-            "b2": "id:\"minecraft:bell\"",
-            "b3": "id:\"minecraft:note_block\"",
-            "b4": "id:\"minecraft:carrot\"",
-            "b5": "id:\"minecraft:beetroot\"",
-            "b6": "id:\"minecraft:goat_horn\"",
-            "w1": "minecraft:bell",
-            "w2": "minecraft:carrot",
-            "w3": "minecraft:written_book",
-            "w4": "minecraft:milk_bucket"
+            "p01": "minecraft:writable_book",
+            "p02": "minecraft:spruce_sapling",
+            "p03": "minecraft:oak_sapling",
+            "p04": "minecraft:ice",
+            "p05": "minecraft:book",
+            "p06": "minecraft:carrot",
+            "p07": "minecraft:sugar",
+            "p08": "minecraft:honeycomb",
+            "p09": "minecraft:clock",
+            "p10": "minecraft:honey_bottle",
+            "p11": "minecraft:snowball",
+            "p12": "minecraft:beetroot",
+            "p13": "minecraft:potato",
+            "p14": "minecraft:snow_block",
+            "p15": "minecraft:birch_sapling",
+            "p16": "minecraft:compass",
+            "g_opa": "minecraft:clock",
+            "g_lotte": "minecraft:snowball",
+            "g_gerda": "minecraft:honey_bottle",
+            "g_paul": "minecraft:spruce_sapling",
+            "g_emil": "minecraft:carrot",
+            "g_frida": "minecraft:writable_book"
           },
           "texts": {
             "r1": {
-              "de": "Oma will etwas für die Haustür, das laut klingelt.",
-              "en": "Grandma wants something for the front door that rings loudly."
+              "de": "Opa will wissen, wie spät es ist.",
+              "en": "Grandpa wants to know what time it is."
             },
             "r2": {
-              "de": "Der Schneemann braucht eine Nase, ganz normal, nicht aus Gold.",
-              "en": "The snowman needs a nose, a plain one, not made of gold."
+              "de": "Gerda hat Halsweh und will etwas Süßes aus der Flasche.",
+              "en": "Gerda has a sore throat and wants something sweet from a bottle."
             },
             "r3": {
-              "de": "Opa liest gern, aber nur Bücher, in die schon jemand eine Geschichte geschrieben hat.",
-              "en": "Grandpa loves reading, but only books that already have a story written in them."
+              "de": "Frida will sofort losschreiben, mit Feder und allem.",
+              "en": "Frida wants to start writing at once, quill and all."
             },
             "r4": {
-              "de": "Die Katze will etwas Weißes zu trinken, und zwar einen ganzen Eimer.",
-              "en": "The cat wants something white to drink, a whole bucket of it."
+              "de": "Lotte will jemandem etwas Kaltes, Rundes an den Kopf werfen.",
+              "en": "Lotte wants something cold and round to throw at somebody."
             },
-            "w1de": "die Glocke",
-            "w1en": "the bell",
-            "w2de": "die Karotte",
-            "w2en": "the carrot",
-            "w3de": "das beschriebene Buch",
-            "w3en": "the written book",
-            "w4de": "der Milcheimer",
-            "w4en": "the milk bucket",
-            "tipp": {
-              "de": "laut klingeln, nicht aus Gold, eine Geschichte geschrieben, etwas Weißes",
-              "en": "rings loudly, not made of gold, a story written in them, something white"
+            "r5": {
+              "de": "Paul will sich selbst einen Weihnachtsbaum ziehen.",
+              "en": "Paul wants to grow his own Christmas tree."
+            },
+            "r6": {
+              "de": "Emils Schneemann fehlt die Nase.",
+              "en": "Emil's snowman has no nose."
+            },
+            "s_opa": {
+              "de": "Opa die Uhr",
+              "en": "Grandpa the clock"
+            },
+            "s_lotte": {
+              "de": "Lotte der Schneeball",
+              "en": "Lotte the snowball"
+            },
+            "s_gerda": {
+              "de": "Gerda die Honigflasche",
+              "en": "Gerda the honey bottle"
+            },
+            "s_paul": {
+              "de": "Paul der Fichtensetzling",
+              "en": "Paul the spruce sapling"
+            },
+            "s_emil": {
+              "de": "Emil die Karotte",
+              "en": "Emil the carrot"
+            },
+            "s_frida": {
+              "de": "Frida das Buch mit Feder",
+              "en": "Frida the book and quill"
+            },
+            "t1": {
+              "de": "Opa die Uhr",
+              "en": "Grandpa the clock"
+            },
+            "t2": {
+              "de": "Paul der Fichtensetzling",
+              "en": "Paul the spruce sapling"
             }
-          },
-          "setup": [
-            "setblock ~4 ~1 ~22 supplementaries:present_red[packed=false]{Items:[{Slot:0b,{a1},count:1}]}",
-            "setblock ~5 ~1 ~20 supplementaries:present_green[packed=false]{Items:[{Slot:0b,{a2},count:1}]}",
-            "setblock ~7 ~1 ~20 supplementaries:present_light_blue[packed=false]{Items:[{Slot:0b,{a3},count:1}]}",
-            "setblock ~8 ~1 ~22 supplementaries:present_pink[packed=false]{Items:[{Slot:0b,{a4},count:1}]}",
-            "setblock ~7 ~1 ~24 supplementaries:present_brown[packed=false]{Items:[{Slot:0b,{a5},count:1}]}",
-            "setblock ~5 ~1 ~24 supplementaries:present_black[packed=false]{Items:[{Slot:0b,{a6},count:1}]}",
-            "setblock ~20 ~2 ~19 supplementaries:present_lime[packed=false]{Items:[{Slot:0b,{b1},count:1}]}",
-            "setblock ~23 ~2 ~19 supplementaries:present_magenta[packed=false]{Items:[{Slot:0b,{b2},count:1}]}",
-            "setblock ~20 ~2 ~22 supplementaries:present_blue[packed=false]{Items:[{Slot:0b,{b3},count:1}]}",
-            "setblock ~23 ~2 ~22 supplementaries:present_purple[packed=false]{Items:[{Slot:0b,{b4},count:1}]}",
-            "setblock ~21 ~2 ~20 supplementaries:present_light_gray[packed=false]{Items:[{Slot:0b,{b5},count:1}]}",
-            "setblock ~22 ~2 ~21 supplementaries:present_white[packed=false]{Items:[{Slot:0b,{b6},count:1}]}"
-          ]
+          }
         },
         {
           "vars": {
-            "a1": "id:\"minecraft:red_carpet\"",
-            "a2": "id:\"minecraft:snow_block\"",
-            "a3": "id:\"minecraft:snowball\"",
-            "a4": "id:\"minecraft:white_wool\"",
-            "a5": "id:\"minecraft:ice\"",
-            "a6": "id:\"minecraft:red_wool\"",
-            "b1": "id:\"minecraft:diamond\"",
-            "b2": "id:\"minecraft:spruce_sapling\"",
-            "b3": "id:\"minecraft:birch_sapling\"",
-            "b4": "id:\"minecraft:emerald\"",
-            "b5": "id:\"minecraft:oak_sapling\"",
-            "b6": "id:\"minecraft:nether_star\"",
-            "w1": "minecraft:spruce_sapling",
-            "w2": "minecraft:nether_star",
-            "w3": "minecraft:snowball",
-            "w4": "minecraft:red_wool"
+            "p01": "minecraft:milk_bucket",
+            "p02": "minecraft:iron_pickaxe",
+            "p03": "minecraft:diamond",
+            "p04": "minecraft:green_dye",
+            "p05": "minecraft:nether_star",
+            "p06": "minecraft:gold_ingot",
+            "p07": "minecraft:carrot",
+            "p08": "minecraft:red_wool",
+            "p09": "minecraft:golden_carrot",
+            "p10": "minecraft:red_carpet",
+            "p11": "minecraft:water_bucket",
+            "p12": "minecraft:iron_shovel",
+            "p13": "minecraft:red_dye",
+            "p14": "minecraft:emerald",
+            "p15": "minecraft:white_wool",
+            "p16": "minecraft:blue_dye",
+            "g_opa": "minecraft:red_wool",
+            "g_lotte": "minecraft:nether_star",
+            "g_gerda": "minecraft:milk_bucket",
+            "g_paul": "minecraft:golden_carrot",
+            "g_emil": "minecraft:iron_shovel",
+            "g_frida": "minecraft:blue_dye"
           },
           "texts": {
             "r1": {
-              "de": "Papa will ein kleines Bäumchen, das auch im Winter grün bleibt.",
-              "en": "Dad wants a little tree that stays green in winter."
+              "de": "Lottes Weihnachtsbaum fehlt das, was oben auf die Spitze kommt.",
+              "en": "Lotte's Christmas tree needs the thing that goes on the very top."
             },
             "r2": {
-              "de": "Für die Spitze vom Baum fehlt noch ein Stern.",
-              "en": "The top of the tree still needs a star."
+              "de": "Pauls Pferd frisst nur Gemüse, das glänzt.",
+              "en": "Paul's horse only eats vegetables that shine."
             },
             "r3": {
-              "de": "Die Zwillinge wollen eine Schneeballschlacht, aber nur ein Stück zum Werfen.",
-              "en": "The twins want a snowball fight, just one piece to throw."
+              "de": "Frida malt ein Bild, und der Himmel fehlt noch.",
+              "en": "Frida is painting a picture, and the sky is still missing."
             },
             "r4": {
-              "de": "Oma strickt Socken, sie braucht rote Wolle, keinen Teppich.",
-              "en": "Grandma knits socks, she needs red wool, not a carpet."
+              "de": "Opa strickt sich einen roten Schal.",
+              "en": "Grandpa is knitting himself a red scarf."
             },
-            "w1de": "der Fichtensetzling",
-            "w1en": "the spruce sapling",
-            "w2de": "der Netherstern",
-            "w2en": "the nether star",
-            "w3de": "der Schneeball",
-            "w3en": "the snowball",
-            "w4de": "die rote Wolle",
-            "w4en": "the red wool",
-            "tipp": {
-              "de": "grün im Winter, Stern, ein Stück zum Werfen, Wolle statt Teppich",
-              "en": "green in winter, star, one piece to throw, wool not carpet"
+            "r5": {
+              "de": "Gerda kocht Kakao und braucht das Weiße von der Kuh.",
+              "en": "Gerda makes cocoa and needs the white stuff from the cow."
+            },
+            "r6": {
+              "de": "Emil muss jeden Morgen den Schnee vom Weg räumen.",
+              "en": "Emil has to clear the snow off the path every morning."
+            },
+            "s_opa": {
+              "de": "Opa die rote Wolle",
+              "en": "Grandpa the red wool"
+            },
+            "s_lotte": {
+              "de": "Lotte der Netherstern",
+              "en": "Lotte the nether star"
+            },
+            "s_gerda": {
+              "de": "Gerda der Milcheimer",
+              "en": "Gerda the milk bucket"
+            },
+            "s_paul": {
+              "de": "Paul die goldene Karotte",
+              "en": "Paul the golden carrot"
+            },
+            "s_emil": {
+              "de": "Emil die Eisenschaufel",
+              "en": "Emil the iron shovel"
+            },
+            "s_frida": {
+              "de": "Frida der blaue Farbstoff",
+              "en": "Frida the blue dye"
+            },
+            "t1": {
+              "de": "Paul die goldene Karotte",
+              "en": "Paul the golden carrot"
+            },
+            "t2": {
+              "de": "Opa die rote Wolle",
+              "en": "Grandpa the red wool"
             }
-          },
-          "setup": [
-            "setblock ~4 ~1 ~22 supplementaries:present_red[packed=false]{Items:[{Slot:0b,{a1},count:1}]}",
-            "setblock ~5 ~1 ~20 supplementaries:present_green[packed=false]{Items:[{Slot:0b,{a2},count:1}]}",
-            "setblock ~7 ~1 ~20 supplementaries:present_light_blue[packed=false]{Items:[{Slot:0b,{a3},count:1}]}",
-            "setblock ~8 ~1 ~22 supplementaries:present_pink[packed=false]{Items:[{Slot:0b,{a4},count:1}]}",
-            "setblock ~7 ~1 ~24 supplementaries:present_brown[packed=false]{Items:[{Slot:0b,{a5},count:1}]}",
-            "setblock ~5 ~1 ~24 supplementaries:present_black[packed=false]{Items:[{Slot:0b,{a6},count:1}]}",
-            "setblock ~20 ~2 ~19 supplementaries:present_lime[packed=false]{Items:[{Slot:0b,{b1},count:1}]}",
-            "setblock ~23 ~2 ~19 supplementaries:present_magenta[packed=false]{Items:[{Slot:0b,{b2},count:1}]}",
-            "setblock ~20 ~2 ~22 supplementaries:present_blue[packed=false]{Items:[{Slot:0b,{b3},count:1}]}",
-            "setblock ~23 ~2 ~22 supplementaries:present_purple[packed=false]{Items:[{Slot:0b,{b4},count:1}]}",
-            "setblock ~21 ~2 ~20 supplementaries:present_light_gray[packed=false]{Items:[{Slot:0b,{b5},count:1}]}",
-            "setblock ~22 ~2 ~21 supplementaries:present_white[packed=false]{Items:[{Slot:0b,{b6},count:1}]}"
-          ]
+          }
         },
         {
           "vars": {
-            "a1": "id:\"minecraft:gold_ingot\"",
-            "a2": "id:\"minecraft:goat_horn\"",
-            "a3": "id:\"minecraft:bell\"",
-            "a4": "id:\"minecraft:clock\"",
-            "a5": "id:\"minecraft:compass\"",
-            "a6": "id:\"minecraft:note_block\"",
-            "b1": "id:\"minecraft:stick\"",
-            "b2": "id:\"minecraft:honeycomb\"",
-            "b3": "id:\"minecraft:fishing_rod\"",
-            "b4": "id:\"minecraft:sugar\"",
-            "b5": "id:\"minecraft:honey_bottle\"",
-            "b6": "id:\"minecraft:string\"",
-            "w1": "minecraft:fishing_rod",
-            "w2": "minecraft:honey_bottle",
-            "w3": "minecraft:clock",
-            "w4": "minecraft:goat_horn"
+            "p01": "minecraft:map",
+            "p02": "minecraft:leather_leggings",
+            "p03": "minecraft:fishing_rod",
+            "p04": "minecraft:pumpkin_pie",
+            "p05": "minecraft:string",
+            "p06": "minecraft:cod",
+            "p07": "minecraft:diamond",
+            "p08": "minecraft:pumpkin",
+            "p09": "minecraft:gold_ingot",
+            "p10": "minecraft:leather_boots",
+            "p11": "minecraft:leather_helmet",
+            "p12": "minecraft:cookie",
+            "p13": "minecraft:note_block",
+            "p14": "minecraft:bell",
+            "p15": "minecraft:compass",
+            "p16": "minecraft:emerald",
+            "g_opa": "minecraft:fishing_rod",
+            "g_lotte": "minecraft:bell",
+            "g_gerda": "minecraft:pumpkin_pie",
+            "g_paul": "minecraft:map",
+            "g_emil": "minecraft:leather_boots",
+            "g_frida": "minecraft:emerald"
           },
           "texts": {
             "r1": {
-              "de": "Onkel Paul will am Eisloch fischen.",
-              "en": "Uncle Paul wants to fish at the ice hole."
+              "de": "Gerda will Kuchen, aber nicht selbst backen.",
+              "en": "Gerda wants pie, but not bake it herself."
             },
             "r2": {
-              "de": "Oma hat Halsweh und will etwas Süßes von den Bienen, in einer Flasche.",
-              "en": "Grandma has a sore throat and wants something sweet from the bees, in a bottle."
+              "de": "Emil hat nasse Füße.",
+              "en": "Emil has wet feet."
             },
             "r3": {
-              "de": "Opa will etwas Goldenes, das die Zeit zeigt.",
-              "en": "Grandpa wants something golden that shows the time."
+              "de": "Frida will beim Dorfhändler etwas bezahlen.",
+              "en": "Frida wants to pay a villager for something."
             },
             "r4": {
-              "de": "Der kleine Max will ein Horn zum Tröten.",
-              "en": "Little Max wants a horn to toot."
+              "de": "Opa will am See sitzen und auf einen Biss warten.",
+              "en": "Grandpa wants to sit by the lake and wait for a bite."
             },
-            "w1de": "die Angel",
-            "w1en": "the fishing rod",
-            "w2de": "die Honigflasche",
-            "w2en": "the honey bottle",
-            "w3de": "die Uhr",
-            "w3en": "the clock",
-            "w4de": "das Ziegenhorn",
-            "w4en": "the goat horn",
-            "tipp": {
-              "de": "fischen, in einer Flasche, golden und zeigt die Zeit, Horn zum Tröten",
-              "en": "fish, in a bottle, golden and shows the time, a horn to toot"
+            "r5": {
+              "de": "Lotte will läuten, bis das ganze Dorf wach ist.",
+              "en": "Lotte wants to ring until the whole village is awake."
+            },
+            "r6": {
+              "de": "Paul will sehen, wie die Gegend von oben aussieht.",
+              "en": "Paul wants to see what the land looks like from above."
+            },
+            "s_opa": {
+              "de": "Opa die Angel",
+              "en": "Grandpa the fishing rod"
+            },
+            "s_lotte": {
+              "de": "Lotte die Glocke",
+              "en": "Lotte the bell"
+            },
+            "s_gerda": {
+              "de": "Gerda der Kürbiskuchen",
+              "en": "Gerda the pumpkin pie"
+            },
+            "s_paul": {
+              "de": "Paul die leere Karte",
+              "en": "Paul the empty map"
+            },
+            "s_emil": {
+              "de": "Emil die Lederstiefel",
+              "en": "Emil the leather boots"
+            },
+            "s_frida": {
+              "de": "Frida der Smaragd",
+              "en": "Frida the emerald"
+            },
+            "t1": {
+              "de": "Emil die Lederstiefel",
+              "en": "Emil the leather boots"
+            },
+            "t2": {
+              "de": "Opa die Angel",
+              "en": "Grandpa the fishing rod"
             }
-          },
-          "setup": [
-            "setblock ~4 ~1 ~22 supplementaries:present_red[packed=false]{Items:[{Slot:0b,{a1},count:1}]}",
-            "setblock ~5 ~1 ~20 supplementaries:present_green[packed=false]{Items:[{Slot:0b,{a2},count:1}]}",
-            "setblock ~7 ~1 ~20 supplementaries:present_light_blue[packed=false]{Items:[{Slot:0b,{a3},count:1}]}",
-            "setblock ~8 ~1 ~22 supplementaries:present_pink[packed=false]{Items:[{Slot:0b,{a4},count:1}]}",
-            "setblock ~7 ~1 ~24 supplementaries:present_brown[packed=false]{Items:[{Slot:0b,{a5},count:1}]}",
-            "setblock ~5 ~1 ~24 supplementaries:present_black[packed=false]{Items:[{Slot:0b,{a6},count:1}]}",
-            "setblock ~20 ~2 ~19 supplementaries:present_lime[packed=false]{Items:[{Slot:0b,{b1},count:1}]}",
-            "setblock ~23 ~2 ~19 supplementaries:present_magenta[packed=false]{Items:[{Slot:0b,{b2},count:1}]}",
-            "setblock ~20 ~2 ~22 supplementaries:present_blue[packed=false]{Items:[{Slot:0b,{b3},count:1}]}",
-            "setblock ~23 ~2 ~22 supplementaries:present_purple[packed=false]{Items:[{Slot:0b,{b4},count:1}]}",
-            "setblock ~21 ~2 ~20 supplementaries:present_light_gray[packed=false]{Items:[{Slot:0b,{b5},count:1}]}",
-            "setblock ~22 ~2 ~21 supplementaries:present_white[packed=false]{Items:[{Slot:0b,{b6},count:1}]}"
-          ]
+          }
         },
         {
           "vars": {
-            "a1": "id:\"minecraft:cookie\"",
-            "a2": "id:\"minecraft:pumpkin_pie\"",
-            "a3": "id:\"minecraft:clock\"",
-            "a4": "id:\"minecraft:compass\"",
-            "a5": "id:\"minecraft:map\"",
-            "a6": "id:\"minecraft:bread\"",
-            "b1": "id:\"minecraft:leather_chestplate\"",
-            "b2": "id:\"minecraft:leather_helmet\"",
-            "b3": "id:\"minecraft:snowball\"",
-            "b4": "id:\"minecraft:leather_boots\"",
-            "b5": "id:\"minecraft:gunpowder\"",
-            "b6": "id:\"minecraft:firework_rocket\"",
-            "w1": "minecraft:leather_helmet",
-            "w2": "minecraft:firework_rocket",
-            "w3": "minecraft:cookie",
-            "w4": "minecraft:compass"
+            "p01": "minecraft:spyglass",
+            "p02": "minecraft:glow_berries",
+            "p03": "minecraft:bone_meal",
+            "p04": "minecraft:glass_bottle",
+            "p05": "minecraft:flint_and_steel",
+            "p06": "minecraft:shears",
+            "p07": "minecraft:white_wool",
+            "p08": "minecraft:stick",
+            "p09": "minecraft:sweet_berries",
+            "p10": "minecraft:bone",
+            "p11": "minecraft:charcoal",
+            "p12": "minecraft:saddle",
+            "p13": "minecraft:flint",
+            "p14": "minecraft:apple",
+            "p15": "minecraft:lead",
+            "p16": "minecraft:iron_horse_armor",
+            "g_opa": "minecraft:spyglass",
+            "g_lotte": "minecraft:bone",
+            "g_gerda": "minecraft:sweet_berries",
+            "g_paul": "minecraft:saddle",
+            "g_emil": "minecraft:flint_and_steel",
+            "g_frida": "minecraft:shears"
           },
           "texts": {
             "r1": {
-              "de": "Opa friert an den Ohren und wünscht sich eine Mütze aus Leder.",
-              "en": "Grandpa's ears are cold, he wishes for a leather cap."
+              "de": "Gerda kocht Marmelade aus roten Beeren.",
+              "en": "Gerda makes jam from red berries."
             },
             "r2": {
-              "de": "Die kleine Lotte will etwas, das am Himmel knallt und funkelt.",
-              "en": "Little Lotte wants something that bangs and sparkles in the sky."
+              "de": "Paul will endlich auf seinem Pferd sitzen.",
+              "en": "Paul finally wants to sit on his horse."
             },
             "r3": {
-              "de": "Tante Gerda will etwas Süßes, Rundes mit Schokostückchen.",
-              "en": "Aunt Gerda wants something sweet and round with chocolate chips."
+              "de": "Emil bekommt das Lagerfeuer nicht an.",
+              "en": "Emil cannot get the campfire lit."
             },
             "r4": {
-              "de": "Onkel Paul verläuft sich immer. Er wünscht sich etwas mit einer roten Nadel.",
-              "en": "Uncle Paul always gets lost. He wishes for something with a red needle."
+              "de": "Opa will sich die Sterne aus der Nähe ansehen.",
+              "en": "Grandpa wants to look at the stars up close."
             },
-            "w1de": "die Lederkappe",
-            "w1en": "the leather cap",
-            "w2de": "die Feuerwerksrakete",
-            "w2en": "the firework rocket",
-            "w3de": "der Keks",
-            "w3en": "the cookie",
-            "w4de": "der Kompass",
-            "w4en": "the compass",
-            "tipp": {
-              "de": "Mütze aus Leder, am Himmel, Schokostückchen, rote Nadel",
-              "en": "leather cap, in the sky, chocolate chips, red needle"
+            "r5": {
+              "de": "Lottes Hund will etwas zum Nagen, aber keinen Stock.",
+              "en": "Lotte's dog wants something to chew, but not a stick."
+            },
+            "r6": {
+              "de": "Fridas Schaf hat viel zu viel Wolle.",
+              "en": "Frida's sheep has far too much wool."
+            },
+            "s_opa": {
+              "de": "Opa das Fernrohr",
+              "en": "Grandpa the spyglass"
+            },
+            "s_lotte": {
+              "de": "Lotte der Knochen",
+              "en": "Lotte the bone"
+            },
+            "s_gerda": {
+              "de": "Gerda die Süßbeeren",
+              "en": "Gerda the sweet berries"
+            },
+            "s_paul": {
+              "de": "Paul der Sattel",
+              "en": "Paul the saddle"
+            },
+            "s_emil": {
+              "de": "Emil das Feuerzeug",
+              "en": "Emil the flint and steel"
+            },
+            "s_frida": {
+              "de": "Frida die Schere",
+              "en": "Frida the shears"
+            },
+            "t1": {
+              "de": "Gerda die Süßbeeren",
+              "en": "Gerda the sweet berries"
+            },
+            "t2": {
+              "de": "Opa das Fernrohr",
+              "en": "Grandpa the spyglass"
             }
-          },
-          "setup": [
-            "setblock ~4 ~1 ~22 supplementaries:present_red[packed=false]{Items:[{Slot:0b,{a1},count:1}]}",
-            "setblock ~5 ~1 ~20 supplementaries:present_green[packed=false]{Items:[{Slot:0b,{a2},count:1}]}",
-            "setblock ~7 ~1 ~20 supplementaries:present_light_blue[packed=false]{Items:[{Slot:0b,{a3},count:1}]}",
-            "setblock ~8 ~1 ~22 supplementaries:present_pink[packed=false]{Items:[{Slot:0b,{a4},count:1}]}",
-            "setblock ~7 ~1 ~24 supplementaries:present_brown[packed=false]{Items:[{Slot:0b,{a5},count:1}]}",
-            "setblock ~5 ~1 ~24 supplementaries:present_black[packed=false]{Items:[{Slot:0b,{a6},count:1}]}",
-            "setblock ~20 ~2 ~19 supplementaries:present_lime[packed=false]{Items:[{Slot:0b,{b1},count:1}]}",
-            "setblock ~23 ~2 ~19 supplementaries:present_magenta[packed=false]{Items:[{Slot:0b,{b2},count:1}]}",
-            "setblock ~20 ~2 ~22 supplementaries:present_blue[packed=false]{Items:[{Slot:0b,{b3},count:1}]}",
-            "setblock ~23 ~2 ~22 supplementaries:present_purple[packed=false]{Items:[{Slot:0b,{b4},count:1}]}",
-            "setblock ~21 ~2 ~20 supplementaries:present_light_gray[packed=false]{Items:[{Slot:0b,{b5},count:1}]}",
-            "setblock ~22 ~2 ~21 supplementaries:present_white[packed=false]{Items:[{Slot:0b,{b6},count:1}]}"
-          ]
+          }
         },
         {
           "vars": {
-            "a1": "id:\"minecraft:snowball\"",
-            "a2": "id:\"minecraft:ice\"",
-            "a3": "id:\"minecraft:red_wool\"",
-            "a4": "id:\"minecraft:red_carpet\"",
-            "a5": "id:\"minecraft:white_wool\"",
-            "a6": "id:\"minecraft:snow_block\"",
-            "b1": "id:\"minecraft:oak_sapling\"",
-            "b2": "id:\"minecraft:nether_star\"",
-            "b3": "id:\"minecraft:diamond\"",
-            "b4": "id:\"minecraft:spruce_sapling\"",
-            "b5": "id:\"minecraft:emerald\"",
-            "b6": "id:\"minecraft:birch_sapling\"",
-            "w1": "minecraft:spruce_sapling",
-            "w2": "minecraft:nether_star",
-            "w3": "minecraft:snowball",
-            "w4": "minecraft:red_wool"
+            "p01": "minecraft:poppy",
+            "p02": "minecraft:egg",
+            "p03": "minecraft:sunflower",
+            "p04": "minecraft:item_frame",
+            "p05": "minecraft:coal",
+            "p06": "minecraft:carrot",
+            "p07": "minecraft:dandelion",
+            "p08": "minecraft:torch",
+            "p09": "minecraft:painting",
+            "p10": "minecraft:snowball",
+            "p11": "minecraft:feather",
+            "p12": "minecraft:music_disc_cat",
+            "p13": "minecraft:candle",
+            "p14": "minecraft:lantern",
+            "p15": "minecraft:cake",
+            "p16": "minecraft:jukebox",
+            "g_opa": "minecraft:candle",
+            "g_lotte": "minecraft:coal",
+            "g_gerda": "minecraft:sunflower",
+            "g_paul": "minecraft:painting",
+            "g_emil": "minecraft:music_disc_cat",
+            "g_frida": "minecraft:egg"
           },
           "texts": {
             "r1": {
-              "de": "Papa will ein kleines Bäumchen, das auch im Winter grün bleibt.",
-              "en": "Dad wants a little tree that stays green in winter."
+              "de": "Auf Opas Geburtstagskuchen fehlt das, was man auspustet.",
+              "en": "Grandpa's birthday cake needs the thing you blow out."
             },
             "r2": {
-              "de": "Für die Spitze vom Baum fehlt noch ein Stern.",
-              "en": "The top of the tree still needs a star."
+              "de": "Emil hat einen Plattenspieler, aber nichts zum Auflegen.",
+              "en": "Emil has a record player but nothing to play on it."
             },
             "r3": {
-              "de": "Die Zwillinge wollen eine Schneeballschlacht, aber nur ein Stück zum Werfen.",
-              "en": "The twins want a snowball fight, just one piece to throw."
+              "de": "Frida backt, und ihr fehlt das, was die Henne legt.",
+              "en": "Frida is baking and needs what the hen lays."
             },
             "r4": {
-              "de": "Oma strickt Socken, sie braucht rote Wolle, keinen Teppich.",
-              "en": "Grandma knits socks, she needs red wool, not a carpet."
+              "de": "Lottes Schneemann fehlen die schwarzen Augen.",
+              "en": "Lotte's snowman needs black eyes."
             },
-            "w1de": "der Fichtensetzling",
-            "w1en": "the spruce sapling",
-            "w2de": "der Netherstern",
-            "w2en": "the nether star",
-            "w3de": "der Schneeball",
-            "w3en": "the snowball",
-            "w4de": "die rote Wolle",
-            "w4en": "the red wool",
-            "tipp": {
-              "de": "grün im Winter, Stern, ein Stück zum Werfen, Wolle statt Teppich",
-              "en": "green in winter, star, one piece to throw, wool not carpet"
+            "r5": {
+              "de": "Gerda will die Blume, die ihren Kopf zur Sonne dreht.",
+              "en": "Gerda wants the flower that turns its head to the sun."
+            },
+            "r6": {
+              "de": "Paul will ein fertiges Bild für seine Wand.",
+              "en": "Paul wants a finished picture for his wall."
+            },
+            "s_opa": {
+              "de": "Opa die Kerze",
+              "en": "Grandpa the candle"
+            },
+            "s_lotte": {
+              "de": "Lotte die Kohle",
+              "en": "Lotte the coal"
+            },
+            "s_gerda": {
+              "de": "Gerda die Sonnenblume",
+              "en": "Gerda the sunflower"
+            },
+            "s_paul": {
+              "de": "Paul das Gemälde",
+              "en": "Paul the painting"
+            },
+            "s_emil": {
+              "de": "Emil die Schallplatte",
+              "en": "Emil the music disc"
+            },
+            "s_frida": {
+              "de": "Frida das Ei",
+              "en": "Frida the egg"
+            },
+            "t1": {
+              "de": "Opa die Kerze",
+              "en": "Grandpa the candle"
+            },
+            "t2": {
+              "de": "Lotte die Kohle",
+              "en": "Lotte the coal"
             }
-          },
-          "setup": [
-            "setblock ~4 ~1 ~22 supplementaries:present_red[packed=false]{Items:[{Slot:0b,{a1},count:1}]}",
-            "setblock ~5 ~1 ~20 supplementaries:present_green[packed=false]{Items:[{Slot:0b,{a2},count:1}]}",
-            "setblock ~7 ~1 ~20 supplementaries:present_light_blue[packed=false]{Items:[{Slot:0b,{a3},count:1}]}",
-            "setblock ~8 ~1 ~22 supplementaries:present_pink[packed=false]{Items:[{Slot:0b,{a4},count:1}]}",
-            "setblock ~7 ~1 ~24 supplementaries:present_brown[packed=false]{Items:[{Slot:0b,{a5},count:1}]}",
-            "setblock ~5 ~1 ~24 supplementaries:present_black[packed=false]{Items:[{Slot:0b,{a6},count:1}]}",
-            "setblock ~20 ~2 ~19 supplementaries:present_lime[packed=false]{Items:[{Slot:0b,{b1},count:1}]}",
-            "setblock ~23 ~2 ~19 supplementaries:present_magenta[packed=false]{Items:[{Slot:0b,{b2},count:1}]}",
-            "setblock ~20 ~2 ~22 supplementaries:present_blue[packed=false]{Items:[{Slot:0b,{b3},count:1}]}",
-            "setblock ~23 ~2 ~22 supplementaries:present_purple[packed=false]{Items:[{Slot:0b,{b4},count:1}]}",
-            "setblock ~21 ~2 ~20 supplementaries:present_light_gray[packed=false]{Items:[{Slot:0b,{b5},count:1}]}",
-            "setblock ~22 ~2 ~21 supplementaries:present_white[packed=false]{Items:[{Slot:0b,{b6},count:1}]}"
-          ]
+          }
         }
       ],
       "reset": [
         "data merge block ~16 ~2 ~22 {Items:[]}",
-        "data merge block ~4 ~1 ~22 {Items:[]}",
-        "data merge block ~5 ~1 ~20 {Items:[]}",
-        "data merge block ~7 ~1 ~20 {Items:[]}",
-        "data merge block ~8 ~1 ~22 {Items:[]}",
-        "data merge block ~7 ~1 ~24 {Items:[]}",
-        "data merge block ~5 ~1 ~24 {Items:[]}",
-        "data merge block ~20 ~2 ~19 {Items:[]}",
-        "data merge block ~23 ~2 ~19 {Items:[]}",
-        "data merge block ~20 ~2 ~22 {Items:[]}",
-        "data merge block ~23 ~2 ~22 {Items:[]}",
-        "data merge block ~21 ~2 ~20 {Items:[]}",
-        "data merge block ~22 ~2 ~21 {Items:[]}",
+        "setblock ~4 ~1 ~22 minecraft:air",
+        "setblock ~5 ~1 ~20 minecraft:air",
+        "setblock ~7 ~1 ~20 minecraft:air",
+        "setblock ~8 ~1 ~22 minecraft:air",
+        "setblock ~7 ~1 ~24 minecraft:air",
+        "setblock ~5 ~1 ~24 minecraft:air",
+        "setblock ~6 ~1 ~19 minecraft:air",
+        "setblock ~6 ~1 ~25 minecraft:air",
+        "setblock ~20 ~1 ~20 minecraft:air",
+        "setblock ~20 ~1 ~22 minecraft:air",
+        "setblock ~24 ~1 ~20 minecraft:air",
+        "setblock ~24 ~1 ~22 minecraft:air",
+        "setblock ~21 ~1 ~19 minecraft:air",
+        "setblock ~23 ~1 ~19 minecraft:air",
+        "setblock ~21 ~1 ~23 minecraft:air",
+        "setblock ~23 ~1 ~23 minecraft:air",
+        "setblock ~4 ~1 ~22 supplementaries:present_red[packed=true]",
+        "setblock ~5 ~1 ~20 supplementaries:present_green[packed=true]",
+        "setblock ~7 ~1 ~20 supplementaries:present_light_blue[packed=true]",
+        "setblock ~8 ~1 ~22 supplementaries:present_pink[packed=true]",
+        "setblock ~7 ~1 ~24 supplementaries:present_brown[packed=true]",
+        "setblock ~5 ~1 ~24 supplementaries:present_black[packed=true]",
+        "setblock ~6 ~1 ~19 supplementaries:present_orange[packed=true]",
+        "setblock ~6 ~1 ~25 supplementaries:present_cyan[packed=true]",
+        "setblock ~20 ~1 ~20 supplementaries:present_lime[packed=true]",
+        "setblock ~20 ~1 ~22 supplementaries:present_blue[packed=true]",
+        "setblock ~24 ~1 ~20 supplementaries:present_magenta[packed=true]",
+        "setblock ~24 ~1 ~22 supplementaries:present_purple[packed=true]",
+        "setblock ~21 ~1 ~19 supplementaries:present_light_gray[packed=true]",
+        "setblock ~23 ~1 ~19 supplementaries:present_white[packed=true]",
+        "setblock ~21 ~1 ~23 supplementaries:present_yellow[packed=true]",
+        "setblock ~23 ~1 ~23 supplementaries:present_gray[packed=true]",
         "execute positioned ~-2 ~-4 ~-2 run kill @e[type=minecraft:item,dx=40,dy=24,dz=40]"
       ],
       "on_solve": [
-        "particle minecraft:happy_villager ~16 ~3 ~22 1.5 1 1.5 0 40 force",
+        "particle minecraft:happy_villager ~6 ~2 ~22 2 1 2 0 40 force",
+        "particle minecraft:happy_villager ~22 ~2 ~21 2 1 2 0 40 force",
         "playsound minecraft:block.note_block.chime block @a[distance=..60] ~16 ~2 ~22 1 1.2",
         "playsound minecraft:block.note_block.chime block @a[distance=..60] ~6 ~2 ~22 1 1.5"
       ],
       "goal": {
-        "de": "Vier Wünsche in den Briefkasten",
-        "en": "Four wishes into the post box"
+        "de": "Sechs Geschenke richtig packen",
+        "en": "Pack six presents right"
       },
       "progress": true,
-      "deposit": [
-        [
-          15,
-          1,
-          22
+      "gifts": {
+        "places": [
+          [
+            4,
+            1,
+            22
+          ],
+          [
+            5,
+            1,
+            20
+          ],
+          [
+            7,
+            1,
+            20
+          ],
+          [
+            8,
+            1,
+            22
+          ],
+          [
+            7,
+            1,
+            24
+          ],
+          [
+            5,
+            1,
+            24
+          ],
+          [
+            6,
+            1,
+            19
+          ],
+          [
+            6,
+            1,
+            25
+          ],
+          [
+            20,
+            1,
+            20
+          ],
+          [
+            20,
+            1,
+            22
+          ],
+          [
+            24,
+            1,
+            20
+          ],
+          [
+            24,
+            1,
+            22
+          ],
+          [
+            21,
+            1,
+            19
+          ],
+          [
+            23,
+            1,
+            19
+          ],
+          [
+            21,
+            1,
+            23
+          ],
+          [
+            23,
+            1,
+            23
+          ]
         ],
-        [
-          15,
-          2,
-          22
-        ],
-        [
-          15,
-          3,
-          22
-        ],
-        [
-          16,
-          2,
-          22
-        ],
-        [
-          16,
-          3,
-          22
-        ],
-        [
-          17,
-          1,
-          22
-        ],
-        [
-          17,
-          2,
-          22
-        ],
-        [
-          17,
-          3,
-          22
-        ],
-        [
-          17,
-          2,
-          23
-        ]
-      ]
+        "names": {
+          "opa": {
+            "de": "Opa",
+            "en": "Grandpa",
+            "also": [
+              "Opa",
+              "Opi",
+              "Grandpa",
+              "Gramps",
+              "Granddad",
+              "Grandfather",
+              "Großvater"
+            ]
+          },
+          "lotte": {
+            "de": "Lotte",
+            "en": "Lotte",
+            "also": [
+              "Lotte"
+            ]
+          },
+          "gerda": {
+            "de": "Gerda",
+            "en": "Gerda",
+            "also": [
+              "Gerda"
+            ]
+          },
+          "paul": {
+            "de": "Paul",
+            "en": "Paul",
+            "also": [
+              "Paul"
+            ]
+          },
+          "emil": {
+            "de": "Emil",
+            "en": "Emil",
+            "also": [
+              "Emil"
+            ]
+          },
+          "frida": {
+            "de": "Frida",
+            "en": "Frida",
+            "also": [
+              "Frida"
+            ]
+          }
+        }
+      }
     }
-  ]
+  ],
+  "hint1_after": 240,
+  "hint2_after": 480,
+  "solution_after": 720
 }

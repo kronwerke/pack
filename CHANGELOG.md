@@ -879,3 +879,7 @@ The first version of the season. What it brings since 0.25.7:
 - Kronwerke Core 1.0.22: the hunt's book set anew, no minimap during the hunt, a time at which the event server opens.
 - Winter hunt, station 09: in the book the line of somebody who has their present is ticked and struck through.
 - The big button in the main menu and above the server list leads to the event server until the hunt of 18.12. is over (19.12., 04:00), then to the main server again by itself.
+
+## 1.0.30
+
+- Kronwerke Core 1.0.23: in the winter hunt players stay in the voice group of their station or train; operators see all groups in the voice chat's panel and go in and out.

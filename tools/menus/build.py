@@ -29,9 +29,6 @@ DAY_HOURS = '6,7,8,9,10,11,12,13,14,15,16,17,18,19'
 if os.environ.get('KW_MENU_FORCE') == 'night':        # for looking at the night pictures during the day
     NIGHT_HOURS, DAY_HOURS = ','.join(str(h) for h in range(24)), '99'
 START_MS = 1800118800000        # 16.01.2027 18:00 Europe/Berlin, the season's start
-# until this moment the big button leads to the event server (the winter hunt of 18.12.2026), then to the main server again
-EVENT_SERVER = 'kronwerke.net:25570'
-EVENT_UNTIL_MS = 1797649200000  # 19.12.2026 04:00 Europe/Berlin
 STAMP = '1763000000000'
 NS = uuid.UUID('6b726f6e-7765-726b-6500-000000000000')
 NONE = '-2147483648'
@@ -267,23 +264,13 @@ def picture(L, src, mode=None):
     return b
 
 
-def join_buttons(L, *at, **kw):
-    """The big button, twice in one place: to the event server until its evening is over, to the main server after."""
-    cmp = '["mode":"%s","number":"%s","compare_with":"%d"]$'
-    now = ph('unix_time')
-    b = ''
-    for name, mode, server in (('join_event', 'smaller-than', EVENT_SERVER), ('join', 'bigger-than-or-equals', SERVER)):
-        req = requirement(L + ':' + name, lines=[('fancymenu_visibility_requirement_is_number', 'if', cmp % (mode, now, EVENT_UNTIL_MS))])
-        b += button(L + ':' + name, local('join'), *at, [('joinserver', server)], tip=local('join.tip'), req=req, **kw)
-    return b
-
-
 def title(name, art, hours):
     L = name
     mode = 'night' if 'night' in name else 'dusk'
     b = picture(L, f'art_{mode}.png', mode)
     b += image(L + ':logo', 'logo.png', 'top-right', *LOGO)
-    b += join_buttons(L, 'top-right', COL, 78, CW, 32, 'btn_main.png', 'btn_main_hover.png')
+    b += button(L + ':join', local('join'), 'top-right', COL, 78, CW, 32, 'btn_main.png', 'btn_main_hover.png',
+                [('joinserver', SERVER)], tip=local('join.tip'))
     players = ph('json', source=STATUS, json_path='$.server.players')
     most = ph('json', source=STATUS, json_path='$.server.max')
     has_status = [('fancymenu_visibility_requirement_is_number', 'if', '["mode":"bigger-than-or-equals","number":"%s","compare_with":"0"]$' % players)]
@@ -336,7 +323,8 @@ def universal():
 
 def multiplayer():
     L = 'multi'
-    b = join_buttons(L, 'top-centered', -74, 4, CW, 24, 'btn_join.png', 'btn_join_hover.png')
+    b = button(L + ':join', local('join'), 'top-centered', -74, 4, CW, 24, 'btn_join.png', 'btn_join_hover.png', [('joinserver', SERVER)],
+               tip=local('join.tip'))
     players = ph('json', source=STATUS, json_path='$.server.players')
     most = ph('json', source=STATUS, json_path='$.server.max')
     has_status = [('fancymenu_visibility_requirement_is_number', 'if', '["mode":"bigger-than-or-equals","number":"%s","compare_with":"0"]$' % players)]

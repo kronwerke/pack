@@ -9,12 +9,12 @@ layout-meta {
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  [loading_requirement_container_meta:e03025a6-a751-570b-827d-fdc85062075a-1763000000366] = [groups:][instances:3189c68a-5078-569e-a28c-73595a1d702a-1763000000367;]
-  [loading_requirement:fancymenu_loading_requirement_is_world_loaded][requirement_mode:if_not][req_id:3189c68a-5078-569e-a28c-73595a1d702a-1763000000367] = 
+  [loading_requirement_container_meta:e03025a6-a751-570b-827d-fdc85062075a-1763000000352] = [groups:][instances:3189c68a-5078-569e-a28c-73595a1d702a-1763000000353;]
+  [loading_requirement:fancymenu_loading_requirement_is_world_loaded][requirement_mode:if_not][req_id:3189c68a-5078-569e-a28c-73595a1d702a-1763000000353] = 
 }
 
 menu_background {
-  instance_identifier = a613526f-ca6d-5b11-a7fb-101d12fe0bc2-1763000000368
+  instance_identifier = a613526f-ca6d-5b11-a7fb-101d12fe0bc2-1763000000354
   background_type = image
   show_background = true
   image_path = [source:local]/config/fancymenu/assets/kronwerke/menu_dim.png
@@ -49,7 +49,7 @@ layout_action_executable_blocks {
 
 element {
   element_type = image
-  instance_identifier = c62bee43-0c8d-5c1d-af27-cd475fb407d7-1763000000361
+  instance_identifier = c62bee43-0c8d-5c1d-af27-cd475fb407d7-1763000000347
   appearance_delay = no_delay
   disappearance_delay = no_delay
   fade_in_v2 = no_fading
@@ -64,9 +64,9 @@ element {
   width = 1280
   height = 720
   stay_on_screen = false
-  element_loading_requirement_container_identifier = ab2902bd-1b46-5358-9103-ebe21019c0ba-1763000000359
-  [loading_requirement_container_meta:ab2902bd-1b46-5358-9103-ebe21019c0ba-1763000000359] = [groups:][instances:7f7b001b-6177-502f-b419-11e59acb1241-1763000000360;]
-  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:7f7b001b-6177-502f-b419-11e59acb1241-1763000000360] = ["mode":"bigger-than","number":"{"placeholder":"maxnum","values":{"first":"{"placeholder":"calc","values":{"expression":"{"placeholder":"guiwidth"} - 640","decimal":"false"}}","second":"{"placeholder":"calc","values":{"expression":"{"placeholder":"guiheight"} - 360","decimal":"false"}}"}}","compare_with":"0"]$
+  element_loading_requirement_container_identifier = ab2902bd-1b46-5358-9103-ebe21019c0ba-1763000000345
+  [loading_requirement_container_meta:ab2902bd-1b46-5358-9103-ebe21019c0ba-1763000000345] = [groups:][instances:7f7b001b-6177-502f-b419-11e59acb1241-1763000000346;]
+  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:7f7b001b-6177-502f-b419-11e59acb1241-1763000000346] = ["mode":"bigger-than","number":"{"placeholder":"maxnum","values":{"first":"{"placeholder":"calc","values":{"expression":"{"placeholder":"guiwidth"} - 640","decimal":"false"}}","second":"{"placeholder":"calc","values":{"expression":"{"placeholder":"guiheight"} - 360","decimal":"false"}}"}}","compare_with":"0"]$
   enable_parallax = false
   invert_parallax = false
   animated_offset_x = 0
@@ -112,7 +112,7 @@ element {
 
 element {
   element_type = image
-  instance_identifier = 9f57f0c2-58fe-5dee-91e0-15db7cbc3f0d-1763000000365
+  instance_identifier = 9f57f0c2-58fe-5dee-91e0-15db7cbc3f0d-1763000000351
   appearance_delay = no_delay
   disappearance_delay = no_delay
   fade_in_v2 = no_fading
@@ -127,10 +127,10 @@ element {
   width = 640
   height = 360
   stay_on_screen = false
-  element_loading_requirement_container_identifier = bb2c9223-0528-594d-8917-1224a5cd2488-1763000000362
-  [loading_requirement_container_meta:bb2c9223-0528-594d-8917-1224a5cd2488-1763000000362] = [groups:][instances:2cf5907d-7e9d-5a25-a6e8-e3047d5d25ae-1763000000363;29a49a15-fdb1-5b1e-8db3-c1277fc34231-1763000000364;]
-  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:2cf5907d-7e9d-5a25-a6e8-e3047d5d25ae-1763000000363] = ["mode":"smaller-than","number":"{"placeholder":"guiwidth"}","compare_with":"641"]$
-  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:29a49a15-fdb1-5b1e-8db3-c1277fc34231-1763000000364] = ["mode":"smaller-than","number":"{"placeholder":"guiheight"}","compare_with":"361"]$
+  element_loading_requirement_container_identifier = bb2c9223-0528-594d-8917-1224a5cd2488-1763000000348
+  [loading_requirement_container_meta:bb2c9223-0528-594d-8917-1224a5cd2488-1763000000348] = [groups:][instances:2cf5907d-7e9d-5a25-a6e8-e3047d5d25ae-1763000000349;29a49a15-fdb1-5b1e-8db3-c1277fc34231-1763000000350;]
+  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:2cf5907d-7e9d-5a25-a6e8-e3047d5d25ae-1763000000349] = ["mode":"smaller-than","number":"{"placeholder":"guiwidth"}","compare_with":"641"]$
+  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:29a49a15-fdb1-5b1e-8db3-c1277fc34231-1763000000350] = ["mode":"smaller-than","number":"{"placeholder":"guiheight"}","compare_with":"361"]$
   enable_parallax = false
   invert_parallax = false
   animated_offset_x = 0

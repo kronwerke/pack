@@ -883,3 +883,7 @@ The first version of the season. What it brings since 0.25.7:
 ## 1.0.30
 
 - Kronwerke Core 1.0.23: in the winter hunt players stay in the voice group of their station or train; operators see all groups in the voice chat's panel and go in and out.
+
+## 1.0.31
+
+- The winter hunt is over: the big button in the main menu and above the server list leads to kronwerke.net again.
